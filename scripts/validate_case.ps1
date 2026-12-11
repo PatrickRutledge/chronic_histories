@@ -31,8 +31,18 @@ if (-not (Test-Path -LiteralPath $notesPath)) { throw "Missing notes directory: 
 if (-not (Test-Path -LiteralPath $provenancePath)) { throw "Missing provenance file: $provenancePath" }
 
 $caseText = Get-Content -Raw -LiteralPath $casePath
-if (-not ($caseText | Test-Json -SchemaFile $schemaPath)) {
-    throw 'Canonical JSON failed schema validation.'
+# Newer PowerShell releases report schema failures as errors instead of returning false, so collect
+# them and always fail with this script's own message.
+$schemaErrors = @()
+$schemaValid = $false
+try {
+    $schemaValid = $caseText | Test-Json -SchemaFile $schemaPath -ErrorAction SilentlyContinue -ErrorVariable +schemaErrors
+} catch {
+    $schemaErrors += $_
+}
+if (-not $schemaValid) {
+    $details = @($schemaErrors | ForEach-Object { $_.Exception.Message } | Where-Object { $_ }) -join ' '
+    throw "Canonical JSON failed schema validation. $details".Trim()
 }
 $case = $caseText | ConvertFrom-Json
 $fhir = Get-Content -Raw -LiteralPath $fhirPath | ConvertFrom-Json
