@@ -1,0 +1,54 @@
+# Infectious Diseases Referral
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+- Patient: Mary Mallon (real historical name used in a fictional teaching record)
+- Synthetic MRN: HR-ET027-SYN
+- Date: 2026-03-26
+- Fictional facility: St. Posthumous Health Center
+- Fictional author: Declan Marwick, MD
+- Calendar frame: modern shifted
+
+- To: Rosa Vasquez-Lund, MD, Infectious Diseases
+- Urgency: Routine, within two weeks; gallbladder ultrasound booked for the same morning
+
+## Referral question
+
+A well 37-year-old woman, a private cook born in Ireland, whose stool grew Salmonella Typhi in a health department investigation of typhoid in a family she cooked for, with links to illness in other households over several years. Please confirm whether she is a chronic carrier, advise on eradication treatment and on cholecystectomy, and help us plan clearance testing and her return to work. **S**
+
+## Questions for the consultant
+
+1. Does she meet the definition of a chronic carrier, and is the gallbladder the likely reservoir?
+2. Which antibiotic, dose and duration do you recommend to clear carriage, once susceptibility is known?
+3. Should she have a cholecystectomy now, later, or only if antibiotics fail, given that she does not want an operation?
+4. What testing does she need before she may prepare food for others again, and what should she do meanwhile to protect others?
+5. How can we meet the health department's requirements while protecting her privacy, her livelihood and her dignity?
+
+## Pertinent history
+
+Two health department stool cultures positive for Salmonella Typhi; no fever, abdominal pain, jaundice or diarrhea now or in memory; no recognized typhoid illness; no travel abroad in more than ten years. Never smoked; little alcohol; no medicines; no known allergy. Today: temperature 36.8 °C, blood pressure 124/78, pulse 82; BMI 26.9; abdomen soft and not tender, no Murphy sign, no liver or spleen enlargement. Hemoglobin 13.4, white count 6.8, platelets 262; ALT 22, AST 20, alkaline phosphatase 78, bilirubin 0.6; creatinine 0.78, eGFR 98. A repeat stool culture with susceptibility testing was sent today. The health department has excluded her from preparing food for others; she has no other income and no health coverage, and she is angry and frightened at being blamed for illness she cannot feel. She has asked that her diagnosis be shared with no one beyond her care team and the health department. **S**
+
+- Mary Mallon was probably born on 23 September 1869 in Cookstown, County Tyrone, in the north of Ireland. One reference work records that she said she had been born in America, in 1867. **D**
+- She emigrated alone from Ireland to the United States as a teenager in 1883 (some sources say 1883 or 1884) and at first lived with an aunt and uncle in New York City. **D**
+- She worked as a domestic cook for well-to-do New York families, including a post in Mamaroneck, New York, in 1900; illness followed in several households where she worked. **D**
+- In the summer of 1906 she was the cook for the household of the banker Charles Henry Warren at a rented house in Oyster Bay, Long Island, where six of the eleven people in the house fell ill with typhoid fever between 27 August and 3 September. **D**
+- The sanitary engineer George Soper, hired after the Oyster Bay outbreak, traced eight families for whom she had cooked over the previous decade; typhoid had followed her arrival in seven of them, with 22 cases in all. **D**
+- In March 1907, a healthy 37-year-old cook in a Park Avenue household, she refused to give specimens, was taken by the New York City Health Department to the Willard Parker Hospital, and her stool was found to be full of typhoid bacilli. She had been unaware of carrying typhoid and had committed no crime. She was the first person in North America identified as a healthy carrier of typhoid. **D**
+- She was then isolated at Riverside Hospital on North Brother Island in the East River, living in a cottage on the hospital grounds, under a city charter provision allowing the Board of Health to remove a person sick with an infectious disease. **D**
+
+13 later historical claims are omitted because they describe events after the index age. See the teaching note.
+
+Baseline: Hemoglobin: 13.4 g/dL; White cell count: 6.8 10*3/uL; Platelets: 262 10*3/uL; ALT: 22 U/L; AST: 20 U/L; Alkaline phosphatase: 78 U/L; Total bilirubin: 0.6 mg/dL; Creatinine: 0.78 mg/dL; eGFR: 98 mL/min/1.73 m²; PHQ-2: 1. All results are synthetic.
+
+BP 124/78 mmHg; pulse 82 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 98% on room air; weight 76 kg; BMI 26.9 kg/m². All vital signs are synthetic.
+
+## Current medications
+
+- No current medications. **S**
+
+## Plan so far
+
+- Work-up at intake: blood count, liver tests and creatinine, a stool culture with antimicrobial susceptibility testing, and a gallbladder ultrasound booked; no antibiotic until susceptibility is known, because most typhoid strains seen in this country are not susceptible to fluoroquinolones. Guideline: Clinical Guidance for Typhoid Fever and Paratyphoid Fever (2026); Gunn JS, et al. Salmonella chronic carriage: epidemiology, diagnosis, and gallbladder persistence. Trends Microbiol 2014;22(11):648-655 (PMID 25065707) (2014) **S**
+- Public health measures, explained and agreed: no preparing or serving food for others, and no child care or patient care work, until cleared; handwashing with soap after using the toilet and before eating; her own towel; bathroom cleaned with a disinfectant; the health department, not the clinic, contacts past employers and households. Guideline: 28 Pa. Code § 27.159, Special requirements for typhoid and paratyphoid fever (example of a state rule for chronic carriers) (2026); Hancock-Allen J, et al. Notes from the Field: Typhoid Fever Outbreak Associated with an Asymptomatic Carrier at a Restaurant, Weld County, Colorado, 2015. MMWR 2016;65(23):606-607 (2016); Public Health Code of Ethics (least restrictive alternative; avoiding stigmatization) (2019) **S**
+- Non-stigmatizing, confidential care: her name and person-first language in every note and conversation, never a nickname or a label such as typhoid carrier in place of her name; employers told only that she may not handle food for a health reason unless she agrees to more; results to her alone; time to talk at every visit. Guideline: Public Health Code of Ethics (least restrictive alternative; avoiding stigmatization) (2019) **S**
+- Income and work support: the clinic social worker (555-0147) helps her apply for unemployment benefits and health coverage, and look for work that does not involve food. Guideline: Public Health Code of Ethics (least restrictive alternative; avoiding stigmatization) (2019) **S**

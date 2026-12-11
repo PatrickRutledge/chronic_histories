@@ -1,0 +1,31 @@
+# Teaching Note — Sacagawea pilot
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+## Why this case matters
+
+This case shows how historical evidence can support a transparent fictional modern episode without presenting interpretation or generated content as documented fact.
+
+## Learning objectives
+
+1. Distinguish documented (**D**), retrospective (**R**), and synthetic (**S**) content.
+2. Keep historical and active problems distinct.
+3. Connect measurable goals and interventions to guidelines.
+4. Preserve strengths, function, identity, and agency.
+
+## Destigmatization message
+
+A health condition is one part of a person’s life and does not erase achievement, relationships, purpose, or agency.
+
+## Discussion questions
+
+- Which facts support concern without establishing a modern diagnosis?
+- Which entries belong in active problems, historical problems, or both?
+- What additional evidence would change an evidence grade?
+- How should an EHR distinguish synthetic and historical content?
+
+## Evidence-grade summary
+
+- **D:** Sacagawea was a Lemhi Shoshone woman, born about 1788 in the Lemhi River valley, in what is now Idaho; the day of her birth is not recorded. As a girl of 11 or 12 she was taken in a Hidatsa raid on her people's camp at the Three Forks of the Missouri, about five years before the expedition passed there in July 1805, and was held among the Hidatsa in the Knife River villages. While she was held among the Hidatsa, the French-Canadian trader Toussaint Charbonneau, who lived among them, claimed her as one of his wives; the Lewis and Clark scholar Irving Anderson writes that he had purchased her and another Shoshone captive from the Hidatsa, and that she was about 17 and pregnant in the winter of 1804 to 1805. On 11 February 1805, at the expedition's winter post among the Mandan and Hidatsa, she gave birth to her first child, a son, Jean Baptiste Charbonneau. Meriwether Lewis wrote that "her labour was tedious and the pain violent"; a trader gave her a small portion of a rattlesnake's rattle in water, and she delivered within about ten minutes, though Lewis doubted the remedy. In April 1805 she, her husband and their two-month-old son set out up the Missouri with the Corps of Discovery, its only woman. Lewis named a stream for her as "bird woman's River" in May 1805, and in June wrote that she was "our only dependence for a friendly negociation with the Snake Indians on whom we depend for horses." At the Great Falls of the Missouri in June 1805 she fell seriously ill. On 10 June Lewis and Clark both recorded that she was very sick and that Clark bled her; Clark bled her again on 11 June, and on 15 June gave her Peruvian bark, applied it externally "to her region," and recorded that she was "Sick & low Spirited," then worse, refusing all medicine. On 16 June 1805 Lewis found her "extreemly ill and much reduced by her indisposition": her pulse was "scarcely perceptible, very quick frequently irregular and attended with strong nervous symptoms, that of the twitching of the fingers and leaders of the arm," and "she complains principally of the lower region of the abdomen." He continued poultices of bark and laudanum, had her drink water from a sulphur spring, and judged that her disorder "originated principally from an obstruction of the mensis in consequence of taking could." She improved from 17 June: Lewis found her "free from pain clear of fever, her pulse regular." On 19 June she ate a large quantity of raw white apples (breadroot) and dried fish, her fever returned, and Lewis gave diluted nitre and 30 drops of laudanum; he wrote that he "rebuked Sharbono severely" for allowing it. She recovered over the following days. In August 1805 the expedition met the Lemhi Shoshone, and she recognized her people; their chief, Cameahwait, proved to be her brother, and she was reunited with a woman who had been taken prisoner with her. Clark wrote that she "danced for the joyful Sight." On 14 August 1805 Clark wrote: "I checked our interpreter for Strikeing his woman at their Dinner." In April 1811 the journalist Henry Brackenridge, travelling up the Missouri with Charbonneau and his Shoshone wife, "both of whom had accompanied Lewis and Clark to the Pacific," wrote that she "had become sickly, and longed to revisit her native country." John Luttig, clerk at the Missouri Fur Company's Fort Manuel, wrote on 20 December 1812: "this Evening the Wife of Charbonneau a Snake Squaw, died of a putrid fever she was a good and the best Woman in the fort, age abt 25 years she left a fine infant girl." The daughter, Lisette, had been born in the summer of 1812. William Clark's account book of 1825 to 1828, found in 1955, lists her as "Se car ja we au Dead." Eastern Shoshone oral tradition holds that she lived on for decades and died at Fort Washakie on the Wind River Reservation, Wyoming, on 9 April 1884, identifying her with an elderly woman known as Porivo; Grace Raymond Hebard published this account from 1907 (book, 1933), drawing on Charles Eastman's 1925 report. A Hidatsa oral account places her death in 1869 in Montana. Historians relying on written records of the time favour Fort Manuel in 1812, and Anderson criticizes the Wind River evidence as hearsay gathered a century later. Her name is spelled in many ways. Lewis rendered it "Sâh-câ-gar me-âh" and translated it as Bird Woman, a Hidatsa name; North Dakota uses Sakakawea for the Hidatsa form; many Shoshone use Sacajawea, which they say means "boat launcher"; and the spelling Sacagawea was adopted by the U.S. Bureau of Ethnology about 1905.
+- **R:** The cause of her Great Falls illness is unknown. The editors of the journals cite the physician-historian E. G. Chuinard's view that she may have had chronic pelvic inflammatory disease, possibly from a gonorrheal infection, and suggest that the twitching of her fingers and arms may have come from loss of minerals after the captains bled her. "Putrid fever" was a general term of the period, and the cause of her death is not known. The National Women's History Museum states that she died of typhus; Anderson suggests that her strength, already failing, was further strained by her pregnancy and the birth of her daughter that summer.
+- **S:** Shifted identity, fictional care team, modern encounters, results, plans, and outcomes.
