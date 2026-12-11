@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { NAMESPACE, ROUTES, SITE_SCRIPT, TRUE_DATE_NOTICE, allRecordsHref, commentsSection, faviconLink, feedbackUrl, logoImg, deterministicUuid, isTrueDateFrame, outputDirFor, parseClinician, patientName, splitName } from "./lib/common.mjs";
 import { reviewPage } from "./lib/review_page.mjs";
+import { buildIpsBundle, ipsPage } from "./lib/ips.mjs";
 import { INTERPRETATIONS, documentationOf, isConsultStep, isLab, isUnscheduled, rangeText, visitLabels, withUnit } from "./lib/episode.mjs";
 
 const inputPath = process.argv[2];
@@ -176,6 +177,7 @@ ${isTrueDateFrame(data) ? `  <div class="banner">${esc(TRUE_DATE_NOTICE)}</div>
         <a href="${esc(allRecordsHref(outputDir))}">All records</a>
         <a href="../case.json">Canonical JSON</a>
         <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
         <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>${isTrueDateFrame(data) ? "" : ` <a href="review.html">Review checklist</a>`}
         <a href="../sources.md">Evidence dossier</a>
         <a class="feedback" href="${esc(feedbackUrl(data.case_id, data.identity.display_name))}">Report a problem</a>
@@ -634,4 +636,7 @@ if (!isTrueDateFrame(data)) {
   await fs.writeFile(path.join(outputDir, "review.html"), reviewPage(data, sourcesText, outputDir), "utf8");
 }
 await fs.writeFile(path.join(outputDir, "fhir-bundle.json"), `${JSON.stringify(bundle, null, 2)}\n`, "utf8");
+const ipsBundle = buildIpsBundle({ data, entries: fhirEntries, urn, slug, tags: bundle.meta.tag, timestamp: bundle.timestamp, deterministicUuid, namespace: NAMESPACE });
+await fs.writeFile(path.join(outputDir, "ips-bundle.json"), `${JSON.stringify(ipsBundle, null, 2)}\n`, "utf8");
+await fs.writeFile(path.join(outputDir, "ips.html"), ipsPage(data, ipsBundle, outputDir), "utf8");
 console.log(JSON.stringify({ case_id: data.case_id, outputDir, resources: fhirEntries.length }));

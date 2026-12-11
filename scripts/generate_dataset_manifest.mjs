@@ -44,9 +44,14 @@ function conformanceStatus(caseDir) {
   const noteFiles = fs.existsSync(notesDir) ? fs.readdirSync(notesDir).filter(name => name.endsWith(".xml")) : [];
   const checked = new Map([].concat(summary.NoteDocuments ?? []).map(doc => [doc.File, doc.Sha256]));
   if (checked.size !== noteFiles.length || noteFiles.some(name => checked.get(`generated/ccda/${name}`) !== normalizedSha256(path.join(notesDir, name)))) return "stale";
-  const errors = ["CdaXsdErrors", "SchematronErrors", "NoteDocumentErrors", "FhirBaseErrors", "UsCoreErrors"].reduce((sum, key) => sum + (summary[key] ?? 0), 0);
-  if (errors > 0) return `fail (${errors} errors)`;
-  return summary.TerminologyUnverified > 0 ? `pass (${summary.TerminologyUnverified} codes unverified)` : "pass";
+  // Reports written before the International Patient Summary existed say so rather than counting as stale.
+  const ipsPath = path.join(caseDir, "generated", "ips-bundle.json");
+  if (summary.IpsSha256 && fs.existsSync(ipsPath) && summary.IpsSha256 !== normalizedSha256(ipsPath)) return "stale";
+  const ipsNote = summary.IpsSha256 ? "" : "; IPS not run";
+  const errors = ["CdaXsdErrors", "SchematronErrors", "NoteDocumentErrors", "FhirBaseErrors", "UsCoreErrors", "IpsErrors"].reduce((sum, key) => sum + (summary[key] ?? 0), 0);
+  if (errors > 0) return `fail (${errors} errors${ipsNote})`;
+  if (summary.TerminologyUnverified > 0) return `pass (${summary.TerminologyUnverified} codes unverified${ipsNote})`;
+  return ipsNote ? `pass (${ipsNote.slice(2)})` : "pass";
 }
 
 function row(caseDir) {
@@ -116,6 +121,7 @@ function indexRow(r) {
     [`${base}/sources.md`, "Sources"],
     [`${base}/generated/ccda.html`, "C-CDA"],
     [`${base}/generated/fhir-bundle.json`, "FHIR"],
+    [`${base}/generated/ips.html`, "IPS"],
     ...(trueDate ? [[`${base}/generated/true-date/index.html`, "True-date"]] : []),
     [issue, "Issue"],
     [feedbackUrl(r.case_id, r.display_name), "Report"],
@@ -148,7 +154,7 @@ const indexHtml = `<!doctype html>
 <div class="banner">SYNTHETIC RECORDS, NOT REAL MEDICAL RECORDS</div>
 <div class="title"><img class="seal" src="assets/chronos-seal.png" alt="Chronos Archive seal" width="72" height="72"><div><h1>The Human Record: all records</h1><div class="note">Chronos Archive · <a href="https://buymeacoffee.com/patrickrutledge">Support Chronos Archive</a></div></div></div>
 <p class="note">Synthetic modern clinical records for ${rows.length} deceased historical figures, for teaching and for testing health software. Each record grades every clinical claim: D (documented in the sources), R (retrospective interpretation) or S (synthetic, invented for teaching). The patients are historical; the visits, results and notes are not. All records are drafts under review.</p>
-<p class="note">Each row links to the record, its review checklist, its sources, its C-CDA and FHIR files, the true-date version where one exists, and its open review questions on GitHub. <strong>To help:</strong> use <em>Report</em> to send a correction (a source helps), or comment at the bottom of any record page. Both need only a free GitHub account. The Verified box is a reading aid kept only in this browser.</p>
+<p class="note">Each row links to the record, its review checklist, its sources, its C-CDA and FHIR files, its International Patient Summary (IPS), the true-date version where one exists, and its open review questions on GitHub. <strong>To help:</strong> use <em>Report</em> to send a correction (a source helps), or comment at the bottom of any record page. Both need only a free GitHub account. The Verified box is a reading aid kept only in this browser.</p>
 <div class="bar">
   <input type="search" id="q" placeholder="Search name, case ID, era or problem">
   <label><input type="checkbox" id="hide"> Hide verified</label>

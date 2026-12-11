@@ -13,7 +13,9 @@ $ccdaPath = Join-Path $CaseDirectory 'generated\ccda.xml'
 $notesPath = Join-Path $CaseDirectory 'generated\notes'
 $provenancePath = Join-Path $CaseDirectory 'generated\provenance.csv'
 
-foreach ($required in @($casePath, $schemaPath, $fhirPath, $ccdaPath)) {
+$ipsPath = Join-Path $CaseDirectory 'generated\ips-bundle.json'
+
+foreach ($required in @($casePath, $schemaPath, $fhirPath, $ipsPath, $ccdaPath)) {
     if (-not (Test-Path -LiteralPath $required)) {
         throw "Missing required file: $required"
     }
@@ -29,8 +31,18 @@ if (-not (Test-Path -LiteralPath $notesPath)) { throw "Missing notes directory: 
 if (-not (Test-Path -LiteralPath $provenancePath)) { throw "Missing provenance file: $provenancePath" }
 
 $caseText = Get-Content -Raw -LiteralPath $casePath
-if (-not ($caseText | Test-Json -SchemaFile $schemaPath)) {
-    throw 'Canonical JSON failed schema validation.'
+# Newer PowerShell releases report schema failures as errors instead of returning false, so collect
+# them and always fail with this script's own message.
+$schemaErrors = @()
+$schemaValid = $false
+try {
+    $schemaValid = $caseText | Test-Json -SchemaFile $schemaPath -ErrorAction SilentlyContinue -ErrorVariable +schemaErrors
+} catch {
+    $schemaErrors += $_
+}
+if (-not $schemaValid) {
+    $details = @($schemaErrors | ForEach-Object { $_.Exception.Message } | Where-Object { $_ }) -join ' '
+    throw "Canonical JSON failed schema validation. $details".Trim()
 }
 $case = $caseText | ConvertFrom-Json
 $fhir = Get-Content -Raw -LiteralPath $fhirPath | ConvertFrom-Json
@@ -272,6 +284,42 @@ if ($fhirCounts.Observation -ne $expectedFhirObservations) { $errors.Add("FHIR O
 if ($fhirCounts.Encounter -ne $case.clinical.encounters.Count) { $errors.Add('FHIR Encounter count differs from canonical encounters') }
 if ($fhirCounts.Goal -ne $case.care_plan.goals.Count) { $errors.Add('FHIR Goal count differs from canonical goals') }
 
+# International Patient Summary (IPS 2.0.1): a FHIR document whose Composition comes first and whose
+# section references all resolve inside the document. Formal profile validation is in run_conformance.ps1.
+$ips = Get-Content -Raw -LiteralPath $ipsPath | ConvertFrom-Json
+$ipsComposition = $ips.entry[0].resource
+if ($ips.type -ne 'document' -or -not $ips.identifier -or -not $ips.timestamp) { $errors.Add('IPS must be a document Bundle with an identifier and a timestamp') }
+if ($ipsComposition.resourceType -ne 'Composition' -or $ipsComposition.type.coding[0].code -ne '60591-5') { $errors.Add('IPS first entry must be the Patient summary Composition (LOINC 60591-5)') }
+if (@($ips.entry | Where-Object { $_.resource.resourceType -eq 'Composition' }).Count -ne 1) { $errors.Add('IPS must contain exactly one Composition') }
+if ($ipsComposition.text.div -notmatch [regex]::Escape($case.record_classification.banner)) { $errors.Add('IPS Composition narrative lacks the synthetic-record banner') }
+$ipsUrls = @($ips.entry.fullUrl)
+if (@($ipsUrls | Sort-Object -Unique).Count -ne $ipsUrls.Count) { $errors.Add('IPS has duplicate fullUrls') }
+foreach ($required in '11450-4', '48765-2', '10160-0') {
+    $ipsSection = @($ipsComposition.section | Where-Object { $_.code.coding[0].code -eq $required })
+    if ($ipsSection.Count -ne 1) { $errors.Add("IPS lacks required section $required") }
+    elseif (-not $ipsSection[0].entry -and -not $ipsSection[0].emptyReason) { $errors.Add("IPS section $required has neither entries nor an empty reason") }
+}
+foreach ($reference in @($ipsComposition.section.entry.reference) + @($ipsComposition.subject.reference, $ipsComposition.author.reference, $ipsComposition.custodian.reference)) {
+    if ($reference -and $ipsUrls -notcontains $reference) { $errors.Add("IPS reference does not resolve inside the document: $reference") }
+}
+$ipsCounts = @{}
+foreach ($entry in $ips.entry) { $ipsCounts[$entry.resource.resourceType] = 1 + [int]$ipsCounts[$entry.resource.resourceType] }
+foreach ($pair in @(@('Condition', $case.clinical.problems.Count), @('AllergyIntolerance', @($case.clinical.allergies).Count), @('MedicationRequest', @($case.clinical.medications).Count), @('Immunization', @($case.clinical.immunizations).Count), @('Procedure', @($case.clinical.procedures).Count))) {
+    if ([int]$ipsCounts[$pair[0]] -ne $pair[1]) { $errors.Add("IPS $($pair[0]) count $([int]$ipsCounts[$pair[0]]) differs from canonical $($pair[1])") }
+}
+$ipsObservationIds = @($ips.entry.resource | Where-Object { $_.resourceType -eq 'Observation' } | ForEach-Object id)
+foreach ($observation in $case.clinical.observations) {
+    $resourceId = ($observation.id.ToLowerInvariant() -replace '[^a-z0-9-.]+', '-').Trim('-')
+    if ($ipsObservationIds -notcontains $resourceId) { $errors.Add("IPS Results section lacks $($observation.id)") }
+}
+foreach ($entry in $ips.entry) {
+    $resource = $entry.resource
+    if (@('Composition', 'Patient', 'Practitioner', 'Organization') -contains $resource.resourceType) { continue }
+    $grades = @($resource.meta.tag | Where-Object { $_.system -eq 'https://github.com/PatrickRutledge/chronic_histories/fhir/evidence-grade' } | ForEach-Object code)
+    if ($grades.Count -ne 1) { $errors.Add("IPS $($resource.resourceType)/$($resource.id) lacks exactly one evidence grade") }
+}
+if (@($ips.entry.resource | Where-Object { $_.resourceType -eq 'Patient' }).identifier | Where-Object { $_.system -eq 'http://hl7.org/fhir/sid/us-ssn' }) { $errors.Add('IPS Patient carries a US Social Security number') }
+
 $ns = [Xml.XmlNamespaceManager]::new($ccda.NameTable)
 $ns.AddNamespace('cda', 'urn:hl7-org:v3')
 $ccdaProblems = $ccda.SelectNodes('//cda:section[cda:code[@code="11450-4"]]//cda:observation', $ns).Count
@@ -437,6 +485,7 @@ if ($errors.Count -gt 0) {
 }
 
 $conformance = 'NOT RUN'
+$ipsConformance = 'NOT RUN'
 $conformancePath = Join-Path $CaseDirectory 'generated\conformance\summary.json'
 if (Test-Path -LiteralPath $conformancePath) {
     $report = Get-Content -Raw -LiteralPath $conformancePath | ConvertFrom-Json
@@ -447,6 +496,8 @@ if (Test-Path -LiteralPath $conformancePath) {
     if ($checked.Count -ne $noteDocs.Count) { $fresh = $false }
     foreach ($doc in $noteDocs) { if ($checked["generated/ccda/$($doc.Name)"] -ne (Get-NormalizedSha256 $doc.FullName)) { $fresh = $false } }
     $conformance = if (-not $fresh) { 'STALE (rerun scripts/run_conformance.ps1)' } else { "XSD $($report.CdaXsdErrors), Schematron $($report.SchematronErrors), $($noteDocs.Count) note documents $([int]$report.NoteDocumentErrors), FHIR $($report.FhirBaseErrors), US Core $($report.UsCoreErrors) errors$(if ($report.TerminologyUnverified) { '; ' + $report.TerminologyUnverified + ' codes unverified (terminology server failure)' })" }
+    # Reports written before the IPS existed have no IPS result; that is reported, not counted as stale.
+    $ipsConformance = if (-not $report.IpsSha256) { 'NOT RUN' } elseif ($report.IpsSha256 -ne (Get-NormalizedSha256 $ipsPath)) { 'STALE (rerun scripts/run_conformance.ps1)' } else { "IPS $($report.IpsVersion): $($report.IpsErrors) errors" }
 }
 
 [pscustomobject]@{
@@ -464,4 +515,7 @@ if (Test-Path -LiteralPath $conformancePath) {
     CcdaNoteDocuments = @(Get-ChildItem -LiteralPath (Join-Path $CaseDirectory 'generated/ccda') -Filter '*.xml' -File -ErrorAction SilentlyContinue).Count
     ProvenanceRows = $provenanceRows.Count
     Conformance = $conformance
+    IpsSections = @($ipsComposition.section).Count
+    IpsResources = $ips.entry.Count
+    IpsConformance = $ipsConformance
 } | Format-List

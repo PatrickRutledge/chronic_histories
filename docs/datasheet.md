@@ -24,6 +24,7 @@ This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" 
 - `generated/ccda.xml`: C-CDA R2.1 Continuity of Care Document summarizing the episode.
 - `generated/ccda/`: one C-CDA R2.1 document per clinical event. `hp-01.xml` is a History and Physical, `progress-01.xml` onward are Progress Notes, one per follow-up visit (usually three to six), `referral-01.xml` is a Referral Note carrying the coded referral order, and `consult-01.xml` is a Consultation Note that fulfills that order. Each names the patient, birth date, and MRN, and passes the CDA XSD and C-CDA R2.1 Schematron.
 - `generated/fhir-bundle.json`: FHIR R4 collection bundle with US Core 6.1.0 profiles, including the referral as a `ServiceRequest` whose identifier matches the C-CDA order.
+- `generated/ips-bundle.json` and `generated/ips.html`: International Patient Summary, a FHIR R4 document Bundle conforming to HL7 IPS 2.0.1 (ISO 27269), with a readable page built from its section narratives. A snapshot at the last visit, built from the same resources as the collection bundle.
 - `generated/index.html`: a record page for people, with a comment thread on the online site.
 - `generated/review.html`: a review checklist gathering everything a reviewer has to judge.
 - `generated/notes/`: nine to twelve Markdown notes covering the history and physical, each progress visit, the referral and consultation where there is one, a care plan, a summary, and a teaching note.
@@ -63,7 +64,7 @@ This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" 
 
 - JSON Schema validation, plus project checks: age arithmetic, date bounds, claim links, grade consistency, identifier scans, and leakage of other cases' names (a record may name another figure on purpose in its documented history by listing that case in `identity.historical_mentions`; other cases' MRNs are never allowed).
 - C-CDA: the HL7 CDA XSD and the official C-CDA R2.1 Schematron.
-- FHIR: the HL7 FHIR Validator against base R4 and US Core 6.1.0, with codes checked against tx.fhir.org.
+- FHIR: the HL7 FHIR Validator against base R4 and US Core 6.1.0, and the International Patient Summary against IPS 2.0.1, with codes checked against tx.fhir.org.
 - Builds are deterministic, and hash manifests detect hand edits or stale outputs. Negative controls confirm that each check still fires.
 
 See [validation.md](validation.md) for what a pass does and does not establish.

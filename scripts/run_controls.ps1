@@ -179,7 +179,25 @@ try {
     $dir = New-ControlCase 'focused-unlisted-result' { param($c) $row = ($c.clinical.encounters | Where-Object id -eq 'ENC-002').documentation.monitoring[0]; $row.observation_ids = @($row.observation_ids | Where-Object { $_ -ne 'OBS-PHQ9-002' }) }
     Assert-Control 'focused visit result missing from its protocol table' (Invoke-Script $build @('-CaseDirectory', $dir)) 'is not in the protocol monitoring table'
 
+    $dir = New-ControlCase 'ips-section' $null
+    [void](Invoke-Script $build @('-CaseDirectory', $dir))
+    $ipsPath = Join-Path $dir 'generated\ips-bundle.json'
+    $ips = Get-Content -Raw $ipsPath | ConvertFrom-Json -Depth 100
+    $ips.entry[0].resource.section = @($ips.entry[0].resource.section | Where-Object { $_.code.coding[0].code -ne '10160-0' })
+    $ips | ConvertTo-Json -Depth 100 | Set-Content $ipsPath
+    Assert-Control 'IPS required section missing' (Invoke-Script $validate @('-CaseDirectory', $dir)) 'IPS lacks required section 10160-0'
+
     if ($Conformance) {
+        $dir = New-ControlCase 'ips-profile' $null
+        [void](Invoke-Script $build @('-CaseDirectory', $dir))
+        $ipsPath = Join-Path $dir 'generated\ips-bundle.json'
+        $ips = Get-Content -Raw $ipsPath | ConvertFrom-Json -Depth 100
+        $ips.entry[1].resource.PSObject.Properties.Remove('birthDate')
+        $ips | ConvertTo-Json -Depth 100 | Set-Content $ipsPath
+        $run = Invoke-Script $conformanceScript @('-CaseDirectory', $dir)
+        $summary = Get-Content -Raw (Join-Path $dir 'generated\conformance\summary.json') | ConvertFrom-Json
+        Assert-Control 'IPS required element' $run 'IpsErrors' { if ($summary.IpsErrors -lt 1) { 'IPS validation did not flag the missing birth date' } }
+
         $dir = New-ControlCase 'ccda' $null
         [void](Invoke-Script $build @('-CaseDirectory', $dir))
         $ccdaPath = Join-Path $dir 'generated\ccda.xml'

@@ -1,11 +1,12 @@
 # Runs formal conformance validation for one case and writes reports to
 # <case>/generated/conformance/. Exit code 1 when any error-level finding exists.
-# Stages: CDA XSD -> C-CDA R2.1 Schematron (errors, warnings) -> FHIR base R4 -> US Core.
+# Stages: CDA XSD -> C-CDA R2.1 Schematron (errors, warnings) -> FHIR base R4 -> US Core -> IPS.
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)][string]$CaseDirectory,
     [switch]$SkipFhir,
-    [string]$UsCoreVersion = '6.1.0'
+    [string]$UsCoreVersion = '6.1.0',
+    [string]$IpsVersion = '2.0.1'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -22,6 +23,7 @@ foreach ($required in $saxon, $fhirJar, $xsd) {
 $caseDir = (Resolve-Path -LiteralPath $CaseDirectory).Path
 $ccda = Join-Path $caseDir 'generated\ccda.xml'
 $bundle = Join-Path $caseDir 'generated\fhir-bundle.json'
+$ipsBundle = Join-Path $caseDir 'generated\ips-bundle.json'
 $reports = Join-Path $caseDir 'generated\conformance'
 New-Item -ItemType Directory -Force -Path $reports | Out-Null
 
@@ -125,11 +127,21 @@ if (-not $SkipFhir) {
     $summary.FhirBaseWarnings = & $count $base @('warning')
     $summary.UsCoreErrors = & $count $core @('error', 'fatal')
     $summary.UsCoreWarnings = & $count $core @('warning')
+
+    # The International Patient Summary is a separate FHIR document, validated against the IPS IG alone.
+    $ipsIssues = Invoke-Fhir $ipsBundle @('-ig', "hl7.fhir.uv.ips#$IpsVersion") (Join-Path $reports 'fhir-ips.json')
+    if ((Select-String -LiteralPath $ipsBundle -Pattern 'uv/ips/StructureDefinition/').Count -eq 0) { throw 'The IPS declares no IPS profile, so the IPS run would test nothing.' }
+    $summary.IpsSha256 = Get-NormalizedSha256 $ipsBundle
+    $summary.IpsVersion = $IpsVersion
+    $summary.TerminologyUnverified += @($ipsIssues | Where-Object { & $isTxFailure $_ }).Count
+    $summary.IpsErrors = & $count $ipsIssues @('error', 'fatal')
+    $summary.IpsWarnings = & $count $ipsIssues @('warning')
+    foreach ($issue in @($ipsIssues | Where-Object { @('error', 'fatal') -contains $_.severity -and -not (& $isTxFailure $_) })) { Write-Host "  IPS: $(@($issue.expression)[0]) $($issue.details.text)" }
 }
 
 [pscustomobject]$summary | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $reports 'summary.json')
 [pscustomobject]$summary | Select-Object * -ExcludeProperty NoteDocuments | Format-List
 $summary.NoteDocuments | ForEach-Object { '{0}: XSD {1}, Schematron {2} errors, {3} warnings' -f $_.File, $_.CdaXsdErrors, $_.SchematronErrors, $_.SchematronWarnings }
 
-$failed = $summary.CdaXsdErrors + $summary.SchematronErrors + $summary.NoteDocumentErrors + [int]$summary.FhirBaseErrors + [int]$summary.UsCoreErrors
+$failed = $summary.CdaXsdErrors + $summary.SchematronErrors + $summary.NoteDocumentErrors + [int]$summary.FhirBaseErrors + [int]$summary.UsCoreErrors + [int]$summary.IpsErrors
 if ($failed -gt 0) { exit 1 }
