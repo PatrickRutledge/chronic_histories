@@ -67,7 +67,7 @@ Reference ranges are typical adult female ranges chosen for the teaching record.
 
 ## Procedures, immunizations, and encounter types
 
-- Endoscopy and biopsy of upper gastrointestinal tract: SNOMED CT 445982009. Computed tomography of abdomen and pelvis with contrast: 432370003 (staging and restaging). Endoscopic ultrasonography guided fine needle aspiration of pancreatic lesion: 788641000. Insertion of biliary stent by ERCP: 83735008. Multidisciplinary care conference: 384682003. Genetic counseling: 79841006. Palliative care: 103735009. Pylorus-sparing pancreaticoduodenectomy: 116242006. Advance care planning: 713603004.
+- Endoscopy and biopsy of upper gastrointestinal tract: SNOMED CT 445982009. Computed tomography of abdomen and pelvis with contrast: 432370003 (staging and restaging). Endoscopic ultrasonography guided fine needle aspiration of pancreatic lesion: 788641000. Endoscopic retrograde cholangiopancreatography with insertion of biliary stent: 83735008. Multidisciplinary care conference: 384682003. Genetic counseling: 79841006. Palliative care: 103735009. Pylorus-sparing pancreaticoduodenectomy: 116242006. Advance care planning: 713603004.
 - Encounter types: SNOMED CT 390906007 (follow-up encounter) for the four focused chronic-care visits, 185345009 (encounter for symptom) for the sick visit, and 86013001 (periodic reevaluation and management of healthy individual) for the preventive visit. The services are named in plain text as CPT 99395 and 99497; CPT is not used as a coded value.
 - Immunizations: CVX 115 (Tdap, history), 216 (PCV20), 187 (recombinant zoster, two doses), 140 (influenza, inactivated), and 309 (COVID-19 mRNA).
 - Family history relationship: HL7 v3 RoleCode FTH.

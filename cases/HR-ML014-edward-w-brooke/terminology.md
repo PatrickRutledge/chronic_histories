@@ -39,7 +39,7 @@ Reference ranges are typical adult male ranges chosen for the teaching record; i
 ## Procedures, immunizations, and encounters
 
 - Mammography: SNOMED CT 71651007. Ultrasonography of breast: 47079000. Core needle biopsy of breast using ultrasound guidance: 432550005.
-- Excision of bilateral breasts: 27865001. Complete axillary lymphadenectomy: 79544006.
+- Excision of bilateral breasts: 27865001. Radical excision of axillary lymph nodes: 79544006 (the earlier display, "Complete axillary lymphadenectomy", is an inactive description in the international edition).
 - Advance care planning: 713603004.
 - Encounter types: SNOMED CT 390906007 (follow-up encounter) for the three focused chronic-care visits and 281038008 (geriatric annual health check) for the annual wellness visit. The services are named in plain text as HCPCS G0439 and CPT 99497; neither is used as a coded value.
 - Immunizations: CVX 135 (influenza, high-dose, trivalent, the 2025-2026 and 2026-2027 doses), 115 (Tdap), 216 (PCV20), and 187 (recombinant zoster, dose 1).

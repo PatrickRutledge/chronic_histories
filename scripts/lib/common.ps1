@@ -11,7 +11,7 @@ function Get-NormalizedSha256([string]$Path) {
 # Generated files that the build manifest covers, relative to the case directory.
 function Get-GeneratedFiles([string]$CaseDirectory) {
     $generated = Join-Path $CaseDirectory 'generated'
-    $fixed = 'index.html', 'review.html', 'fhir-bundle.json', 'ccda.xml', 'ccda.html', 'provenance.csv' | ForEach-Object { "generated/$_" }
+    $fixed = 'index.html', 'review.html', 'fhir-bundle.json', 'ips-bundle.json', 'ips.html', 'ccda.xml', 'ccda.html', 'provenance.csv' | ForEach-Object { "generated/$_" }
     $listed = {
         param([string]$Folder, [string]$Filter)
         @(Get-ChildItem -LiteralPath (Join-Path $CaseDirectory $Folder) -Filter $Filter -File -ErrorAction SilentlyContinue |
@@ -20,7 +20,7 @@ function Get-GeneratedFiles([string]$CaseDirectory) {
     # True-date variant, derived from the modern case (docs/date-shifting.md). A patient born
     # before 1 CE has none, because C-CDA and FHIR dates cannot carry the year.
     $trueDate = if (Test-TrueDateFrameSupported (Join-Path $CaseDirectory 'case.json')) {
-        @('case.json', 'index.html', 'fhir-bundle.json', 'ccda.xml', 'ccda.html', 'provenance.csv' | ForEach-Object { "generated/true-date/$_" }) +
+        @('case.json', 'index.html', 'fhir-bundle.json', 'ips-bundle.json', 'ips.html', 'ccda.xml', 'ccda.html', 'provenance.csv' | ForEach-Object { "generated/true-date/$_" }) +
             (& $listed 'generated/true-date/notes' '*.md') + (& $listed 'generated/true-date/ccda' '*.xml') + (& $listed 'generated/true-date/ccda' '*.html')
     } else { @() }
     return @($fixed) +

@@ -27,6 +27,7 @@ All versions are pinned, and `install_validators.ps1` checks each download again
 | Schematron compiler | ISO Schematron reference XSLT on Saxon-HE | commit `77dcd36`, Saxon 9.9.1-8 |
 | FHIR R4 and US Core | HL7 FHIR Validator | 7.0.3 |
 | US Core | `hl7.fhir.us.core` | 6.1.0 |
+| International Patient Summary | `hl7.fhir.uv.ips` | 2.0.1 |
 
 The FHIR Validator sends codes to the public terminology server `tx.fhir.org`. Results can shift as that server's content changes, and the run needs network access.
 
@@ -55,12 +56,22 @@ The installer builds `ccda-2.1.patched.sch` from the downloaded file, which it l
 - **Rules only test content that exists.** Most records now have medications and family history; paths no record uses yet, such as allergies with reactions, run only on the code-path test record. A pass means the record is valid, not that it is complete.
 - **Warnings are not gated.** They are mostly SHOULD-level items such as author participation, reference ranges, and interpretation codes.
 - **US Core applies only to declared profiles.** The validator ignores a profile a resource does not claim, so the runner fails if no resource declares one. Social, functional, mental-status, and safety Observations declare no US Core profile until they are coded.
+- **The IPS is validated on its own** against `hl7.fhir.uv.ips#2.0.1` only (`generated/conformance/fhir-ips.json`). Its result is `IpsErrors` in the summary. Reports written before the IPS existed have no IPS result; `validate_case.ps1` shows `IpsConformance: NOT RUN` and the index shows `IPS not run` for them, without marking the C-CDA and US Core result stale.
 - **Base R4 runs on a temporary copy** with US Core profile references replaced, so that result is independent of US Core.
 - **Validator results need controls.** `scripts/run_controls.ps1 -Conformance` breaks copies of the code-path fixture and requires the XSD, Schematron, and US Core stages to report errors. Run it after any toolchain change.
 
 ## Generator conventions required by validation
 
 - FHIR `fullUrl` values are deterministic UUIDs. Local identifiers remain in `Resource.id`.
+- The International Patient Summary (`scripts/lib/ips.mjs`) reuses the collection bundle's resources and fullUrls and declares IPS profiles instead of US Core ones. It is a snapshot at the last visit:
+  - Active problems go in Problems (`11450-4`), resolved ones in History of Past Illness (`11348-0`).
+  - Allergies (`48765-2`) and Medication Summary (`10160-0`, MedicationRequest) list every entry with its status. An empty required section carries `emptyReason` `nilknown`, as `ips-comp-1` requires.
+  - Immunizations, Results (all observations), Procedures, Social History, Vital Signs (the most recent set only, in the base FHIR vital-sign profiles) and Plan of Care (the CarePlan and its Goals) appear when the record has content for them.
+  - Functional Status is narrative only, because IPS takes Condition or ClinicalImpression entries there.
+  - Laboratory and imaging results use the IPS result profiles, which require a performer: the fictional facility, as an IPS Organization that is also the custodian.
+  - Left out: encounters, the referral order and consultant, health concerns, mental-status and safety observations, and family history (IPS has no section for it). The Patient omits the US Social Security number.
+  - The Composition is `preliminary` until the record is approved.
+- Section codes use the current LOINC display names ("History of Immunization note", not "Narrative"), which the validator checks.
 - FHIR blood pressure is one `85354-9` panel per visit. C-CDA keeps separate systolic and diastolic observations.
 - FHIR pulse oximetry carries both `59408-5` and `2708-6`.
 - FHIR codings omit `version`, so the terminology server can check them against its current release. Versions remain in the canonical case.

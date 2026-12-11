@@ -12,6 +12,7 @@ A case ID is never reused for a different person.
 
 ### Added
 
+- International Patient Summary for every record ([#103](https://github.com/PatrickRutledge/chronic_histories/issues/103)): `generated/ips-bundle.json`, a FHIR R4 document conforming to HL7 IPS 2.0.1 (ISO 27269), and `generated/ips.html`, a readable page built from its section narratives. Both are written for the true-date variant too. The record page and the index link to it. `validate_case.ps1` checks the document structure, the required sections and that references resolve. `run_conformance.ps1` validates it against `hl7.fhir.uv.ips#2.0.1`. Two new controls test these checks. See docs/validation.md for what the summary includes.
 - Public site at https://patrickrutledge.github.io/chronic_histories/, published by `.github/workflows/pages.yml` on every push to `main`. On the site, sources and terminology open in GitHub's formatted view.
 - Reader feedback with only a GitHub account: a "Report a problem" button on every record and review page and in the index opens the issue form `.github/ISSUE_TEMPLATE/record-feedback.yml` with the case ID filled in (label `record-feedback`), and every record page has a comment thread stored in the repository's Discussions. `.github/CODEOWNERS` routes every pull request to the maintainer.
 - Chronos Archive logo (`assets/`) on the index, record and review pages and in the README.
@@ -61,6 +62,7 @@ A case ID is never reused for a different person.
 
 ### Fixed
 
+- Three SNOMED CT procedure codes carried a display that is an inactive description in the international edition, which IPS validation reports as an error. US Core validation had accepted them. Each now uses the current preferred term: 79544006 "Radical excision of axillary lymph nodes" (Edward Brooke, `HR-ML014`), 443271005 "Positron emission tomography with computed tomography of whole body using fluorodeoxyglucose (18-F)" (Yul Brynner, `HR-ML020`, and Jesse Owens, `HR-ML042`), and 83735008 "Endoscopic retrograde cholangiopancreatography with insertion of biliary stent" (Lorraine Hansberry, `HR-ML034`). Every SNOMED code and display in the dataset was then checked against tx.fhir.org, and no others were found.
 - The NPI scan no longer flags ten-digit SNOMED CT codes that pass the NPI check digit by chance (about one in ten do): numbers a record uses as a coded `code` value are skipped, and a new control proves it. Free-text numbers are still checked.
 - The intake H&P, the first progress note, and the referral listed every care-plan step, including steps decided at later visits (for example chemotherapy chosen after surgery). Care-plan steps now take an optional `recorded_date`, the visit that decided them; documents dated earlier leave them out, and the patient care plan still lists every step. 74 steps across 29 records are dated. Validation requires the date to be a visit date, and two new controls prove the check and the omission.
 - The intake H&P's guideline basis cited guidelines used only by steps decided later.
