@@ -1,0 +1,61 @@
+# Cardiology Referral
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+- Patient: Miriam Makeba (real historical name used in a fictional teaching record)
+- Synthetic MRN: HR-ML057-SYN
+- Date: 2026-06-01
+- Fictional facility: St. Posthumous Health Center
+- Fictional author: Rosalyn Mthembu-Calloway, MD
+- Calendar frame: modern shifted
+
+- To: Ignatius Kettleby-Nwachukwu, MD, Cardiology
+- Urgency: Routine, within two weeks; regadenoson stress perfusion study booked for the same morning
+
+## Referral question
+
+Two months of exertional breathlessness and unusual tiredness, with one episode of throat and jaw tightness relieved by rest, in a 76-year-old woman who still tours as a singer; suspected stable angina presenting as an angina equivalent. Please assess for coronary disease, advise on treatment, and advise on safe touring. **S**
+
+## Questions for the consultant
+
+1. Does the stress study show ischemia that explains her breathlessness and throat tightness as an angina equivalent, and how large is it?
+2. Is an initial strategy of medical therapy reasonable, or does she need coronary angiography?
+3. Which antiplatelet, lipid-lowering, and antianginal medicines and doses do you recommend at 76, and what monitoring?
+4. Is cardiac rehabilitation appropriate, and can it be delivered while she tours?
+5. Is it safe for her to keep performing and flying, and with what precautions?
+6. How should her knee osteoarthritis be treated now that she has stopped ibuprofen?
+
+## Pertinent history
+
+Breathlessness and heavy tiredness halfway up stage stairs and on long airport walkways for two months, and once a tightness in the throat and jaw carrying a bag upstairs that eased within five minutes of sitting down; no symptoms at rest. She put it down to age and her knees. Never smoker; no diabetes. ECG: sinus rhythm at 78, slight T-wave flattening in V5 and V6, no Q waves or ST changes. High-sensitivity troponin T 8 ng/L and NT-proBNP 98 pg/mL; hemoglobin 12.9 g/dL; TSH 2.1; creatinine 0.9 mg/dL (eGFR 65); LDL cholesterol 146 mg/dL, lipoprotein(a) 48 nmol/L; hemoglobin A1c 5.5 percent. Blood pressure 128/78, pulse 78. Osteoarthritis of both knees limits walking and stairs, so exercise testing is unlikely to be adequate; over-the-counter ibuprofen most days was stopped today, and sublingual nitroglycerin with an action plan was started. History of cervical cancer treated by hysterectomy at 31. She performs several concerts a month abroad and wants to keep doing so. **S**
+
+- Zenzile Miriam Makeba was born in Prospect township, Johannesburg, South Africa, on March 4, 1932. **D**
+- When her mother was arrested in a raid for brewing and selling beer to make ends meet, Makeba, 18 days old, went to jail with her and spent her first six months there. **D**
+- Her mother, a Swazi woman, became a sangoma, a traditional healer, and also worked as a housemaid. **D**
+- She gave birth to her only child, her daughter Bongi, at the age of 17. **D**
+- An obituary reports that after her daughter's birth she was diagnosed with breast cancer, which was treated unconventionally, but successfully, by her mother. **R**
+- She left South Africa in 1959 to present a film at the Venice film festival, with no intention of going into exile. When her mother died in 1960 she was prevented from returning: the authorities stamped her passport 'invalid', and her citizenship was revoked that year. **D**
+- In 1963 she spoke at the United Nations, calling for sanctions against the apartheid government, and spoke there again the following year. **D**
+- She survived cervical cancer by having a hysterectomy at the age of 31. She said of the diagnosis: 'I was told I'd die in six months.' **D**
+- Her daughter Bongi died in 1985, aged 35, after having a stillborn child. Makeba said: 'I had only one child, and she died.' **D**
+- In 1990 she returned to South Africa, ending an exile of three decades; she said she had held nine passports. **D**
+- At 73 she began an international farewell tour with a concert in Johannesburg and said she would keep touring into the following year. She continued to perform after announcing her retirement. **D**
+- In an interview published in May 2008 she reminded the interviewer that she was 76 and had osteoarthritis. At a concert in northern Italy she had used a stick coming on stage for the soundcheck; an obituary describes her defying the limits osteoarthritis placed on her mobility. **D**
+
+2 later historical claims are omitted because they describe events after the index age. See the teaching note.
+
+Baseline: Hemoglobin: 12.9 g/dL; White cell count: 6.4 10*3/uL; Platelets: 248 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Urea nitrogen: 16 mg/dL; Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 2021): 65 mL/min/1.73 m²; Glucose, fasting: 96 mg/dL; ALT: 21 U/L; Hemoglobin A1c: 5.5%; TSH: 2.1 mIU/L; Total cholesterol: 232 mg/dL (high); HDL cholesterol: 56 mg/dL; LDL cholesterol (calculated): 146 mg/dL (high); Triglycerides: 148 mg/dL; Non-HDL cholesterol: 176 mg/dL (high); Lipoprotein(a): 48 nmol/L; NT-proBNP: 98 pg/mL; High-sensitivity troponin T: 8 ng/L; Seattle Angina Questionnaire-7 summary (0 to 100, higher is better): 58; Knee pain (0 to 10): 6; PHQ-2: 1. All results are synthetic.
+
+BP 128/78 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 68 kg; BMI 25.6 kg/m². All vital signs are synthetic.
+
+## Current medications
+
+- Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for knee pain, no more than 3000 mg a day **S**
+- Diclofenac sodium 1% topical gel, 4 g rubbed into each knee up to four times a day **S**
+- Nitroglycerin 0.4 mg sublingual tablet, one tablet under the tongue for chest, throat, or jaw tightness or sudden breathlessness on exertion, repeated once after five minutes if needed **S**
+
+## Plan so far
+
+- Intake tests today: 12-lead ECG, high-sensitivity troponin T, NT-proBNP, blood count, kidney function and electrolytes, fasting glucose and hemoglobin A1c, ALT, TSH, lipid panel, and lipoprotein(a) once. Guideline: 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain (2021); 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia (2026); CMID: Clinical Monitoring Intelligence Database, ischemic heart disease and rheumatoid arthritis/osteoarthritis monographs (2026) **S**
+- Angina action plan while testing is arranged: sublingual nitroglycerin 0.4 mg, sit down, one repeat after five minutes; call emergency services if symptoms last five minutes after the first tablet, come at rest, or come with sweating, fainting, or vomiting; women's warning symptoms (breathlessness, throat, jaw, back, or upper-abdominal discomfort, sudden exhaustion) explained; no heavy lifting until assessed. Guideline: 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain (2021); Acute Myocardial Infarction in Women: A Scientific Statement From the American Heart Association (2016) **S**
+- Knee osteoarthritis: stop the over-the-counter ibuprofen (it raises blood pressure and cardiovascular risk, and would blunt aspirin if aspirin is needed); acetaminophen up to 3 g a day, diclofenac 1% gel to the knees, and a daily strengthening and walking program; a stick in the opposite hand on stairs. Guideline: 2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease (2023); 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee (2019); CMID: Clinical Monitoring Intelligence Database, ischemic heart disease and rheumatoid arthritis/osteoarthritis monographs (2026) **S**
