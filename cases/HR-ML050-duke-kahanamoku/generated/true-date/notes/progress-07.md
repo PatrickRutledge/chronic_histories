@@ -57,7 +57,7 @@ Mr. Kahanamoku returns two weeks after his annual wellness visit; at his wish, m
 
 BP 106/66 mmHg; pulse 64 bpm; respirations 16/min; temperature 36.5 °C; oxygen saturation 98% on room air; weight 92.8 kg; BMI 27.1 kg/m². All vital signs are synthetic.
 
-NT-proBNP: 620 pg/mL (high); Sodium: 138 mmol/L; Potassium: 4.6 mmol/L; Creatinine: 1.14 mg/dL; eGFR (CKD-EPI 1952): 70 mL/min/1.73 m²; Glucose: 95 mg/dL; Magnesium: 2 mg/dL; Hemoglobin: 14.1 g/dL; Ferritin: 248 ng/mL; Transferrin saturation: 27%; LVEF by echocardiogram: 38% (low); KCCQ-12 overall summary: 80. All results are synthetic.
+NT-proBNP: 620 pg/mL (high); Sodium: 138 mmol/L; Potassium: 4.6 mmol/L; Creatinine: 1.14 mg/dL; eGFR (CKD-EPI 2021): 70 mL/min/1.73 m²; Glucose: 95 mg/dL; Magnesium: 2 mg/dL; Hemoglobin: 14.1 g/dL; Ferritin: 248 ng/mL; Transferrin saturation: 27%; LVEF by echocardiogram: 38% (low); KCCQ-12 overall summary: 80. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ NT-proBNP: 620 pg/mL (high); Sodium: 138 mmol/L; Potassium: 4.6 mmol/L; Creatini
 - Sodium: 138 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4.6 mmol/L at this visit **S**
 - Creatinine: 1.02 mg/dL at baseline, 1.14 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1952): 81 mL/min/1.73 m² at baseline, 70 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 81 mL/min/1.73 m² at baseline, 70 mL/min/1.73 m² at this visit **S**
 - Glucose: 102 mg/dL (high) at baseline, 95 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 2 mg/dL at this visit **S**
 - Hemoglobin: 13.4 g/dL at baseline, 14.1 g/dL at this visit **S**

@@ -17,7 +17,7 @@ The patient participates in this fictional visit for new patient with four weeks
 
 ## Objective
 
-White blood cells: 13.6 10*3/uL (high); Hemoglobin: 11.2 g/dL (low); Mean cell volume: 99 fL; Platelets: 412 10*3/uL (high); C-reactive protein: 92 mg/L (high); Sodium: 134 mmol/L (low); Potassium: 4.1 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 1912): 113 mL/min/1.73 m²; Alkaline phosphatase: 214 U/L (high); ALT: 46 U/L (high); AST: 38 U/L; Bilirubin, total: 0.9 mg/dL; Albumin: 3.2 g/dL (low); Hemoglobin A1c: 5.4%; Vitamin B12: 168 pg/mL (low); Folate: 12.4 ng/mL; Ferritin: 310 ng/mL; 25-hydroxyvitamin D: 9 ng/mL (low); PHQ-9: 12; GAD-7: 9. All results are synthetic.
+White blood cells: 13.6 10*3/uL (high); Hemoglobin: 11.2 g/dL (low); Mean cell volume: 99 fL; Platelets: 412 10*3/uL (high); C-reactive protein: 92 mg/L (high); Sodium: 134 mmol/L (low); Potassium: 4.1 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 2021): 113 mL/min/1.73 m²; Alkaline phosphatase: 214 U/L (high); ALT: 46 U/L (high); AST: 38 U/L; Bilirubin, total: 0.9 mg/dL; Albumin: 3.2 g/dL (low); Hemoglobin A1c: 5.4%; Vitamin B12: 168 pg/mL (low); Folate: 12.4 ng/mL; Ferritin: 310 ng/mL; 25-hydroxyvitamin D: 9 ng/mL (low); PHQ-9: 12; GAD-7: 9. All results are synthetic.
 
 BP 112/70 mmHg; pulse 104 bpm; respirations 18/min; temperature 38.4 °C; oxygen saturation 97% on room air; weight 52 kg; BMI 19.1 kg/m². All vital signs are synthetic.
 

@@ -59,7 +59,7 @@ Mr. Owens comes before his second cycle, three weeks after the first. He has not
 
 BP 126/78 mmHg; pulse 74 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 96% on room air; weight 75.8 kg; BMI 23.9 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.6 g/dL; White cell count: 6.9 10*3/uL; Absolute neutrophil count: 4.1 10*3/uL; Platelets: 214 10*3/uL; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1974): 84 mL/min/1.73 m²; Glucose: 101 mg/dL (high); ALT: 28 U/L; AST: 25 U/L; Total bilirubin: 0.5 mg/dL; TSH: 2.6 mIU/L; Free T4: 1.1 ng/dL; PHQ-2: 0. All results are synthetic.
+Hemoglobin: 13.6 g/dL; White cell count: 6.9 10*3/uL; Absolute neutrophil count: 4.1 10*3/uL; Platelets: 214 10*3/uL; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 84 mL/min/1.73 m²; Glucose: 101 mg/dL (high); ALT: 28 U/L; AST: 25 U/L; Total bilirubin: 0.5 mg/dL; TSH: 2.6 mIU/L; Free T4: 1.1 ng/dL; PHQ-2: 0. All results are synthetic.
 
 ## Change since baseline
 
@@ -67,7 +67,7 @@ Hemoglobin: 13.6 g/dL; White cell count: 6.9 10*3/uL; Absolute neutrophil count:
 - White cell count: 8.4 10*3/uL at baseline, 6.9 10*3/uL at this visit **S**
 - Platelets: 262 10*3/uL at baseline, 214 10*3/uL at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1974): 84 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 84 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 101 mg/dL (high) at this visit **S**
 - ALT: 22 U/L at baseline, 28 U/L at this visit **S**
 - AST: 21 U/L at baseline, 25 U/L at this visit **S**

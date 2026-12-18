@@ -58,12 +58,12 @@ Mr. Klee is a 56-year-old man with early diffuse cutaneous systemic sclerosis an
 
 BP 138/86 mmHg; pulse 92 bpm; respirations 18/min; temperature 37.4 °C; oxygen saturation 95% on room air; weight 57.8 kg; BMI 20.5 kg/m². All vital signs are synthetic.
 
-Creatinine: 0.93 mg/dL; eGFR (CKD-EPI 1931): 95 mL/min/1.73 m²; Potassium: 4.2 mmol/L; Hemoglobin: 12.7 g/dL (low); White cell count: 6.8 10*3/uL; Platelets: 276 10*3/uL; ALT: 24 U/L; Urine protein-to-creatinine ratio: 75 mg/g. All results are synthetic.
+Creatinine: 0.93 mg/dL; eGFR (CKD-EPI 2021): 95 mL/min/1.73 m²; Potassium: 4.2 mmol/L; Hemoglobin: 12.7 g/dL (low); White cell count: 6.8 10*3/uL; Platelets: 276 10*3/uL; ALT: 24 U/L; Urine protein-to-creatinine ratio: 75 mg/g. All results are synthetic.
 
 ## Change since baseline
 
 - Creatinine: 0.92 mg/dL at baseline, 0.93 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1931): 96 mL/min/1.73 m² at baseline, 95 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 96 mL/min/1.73 m² at baseline, 95 mL/min/1.73 m² at this visit **S**
 - Potassium: 4.3 mmol/L at baseline, 4.2 mmol/L at this visit **S**
 - Hemoglobin: 12.2 g/dL (low) at baseline, 12.7 g/dL (low) at this visit **S**
 - White cell count: 7.4 10*3/uL at baseline, 6.8 10*3/uL at this visit **S**

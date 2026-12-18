@@ -49,7 +49,7 @@ Ms. Lange is a 61-year-old photographer with post-polio syndrome and osteoporosi
 ## Current medications
 
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for muscle aching, no more than 3000 mg a day **S**
-- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (1931 units) by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (2000 units) by mouth once daily **S**
 - Calcium carbonate 500 mg chewable tablet, one or two tablets by mouth as needed for heartburn, no more than six tablets a day, while off omeprazole before the endoscopy **S**
 - Zoledronic acid 5 mg in 100 mL intravenous infusion over at least 15 minutes once a year **S**
 

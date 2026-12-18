@@ -57,14 +57,14 @@ Mary Seacole, a 71-year-old woman with hypertension treated with amlodipine and 
 
 BP 118/70 mmHg; pulse 90 bpm; respirations 16/min; temperature 37.2 °C; oxygen saturation 97% on room air; weight 77 kg; BMI 31.2 kg/m². All vital signs are synthetic.
 
-Sodium: 129 mmol/L (low); Potassium: 3.3 mmol/L (low); Creatinine: 1.05 mg/dL (high); eGFR (CKD-EPI 1872): 57 mL/min/1.73 m² (low); Glucose: 102 mg/dL (high). All results are synthetic.
+Sodium: 129 mmol/L (low); Potassium: 3.3 mmol/L (low); Creatinine: 1.05 mg/dL (high); eGFR (CKD-EPI 2021): 57 mL/min/1.73 m² (low); Glucose: 102 mg/dL (high). All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 129 mmol/L (low) at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 3.3 mmol/L (low) at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 1.05 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1872): 67 mL/min/1.73 m² at baseline, 57 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 67 mL/min/1.73 m² at baseline, 57 mL/min/1.73 m² (low) at this visit **S**
 - Glucose: 96 mg/dL at baseline, 102 mg/dL (high) at this visit **S**
 
 ## Physical examination

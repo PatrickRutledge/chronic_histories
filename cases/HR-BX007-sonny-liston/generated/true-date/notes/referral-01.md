@@ -39,7 +39,7 @@ Professional heavyweight boxer since his twenties, still competing and training 
 
 4 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 15.1 g/dL; MCV: 98 fL; Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 1964, race-free): 89 mL/min/1.73 m²; Glucose (fasting): 92 mg/dL; Calcium: 9.6 mg/dL; Hemoglobin A1c: 5.4%; Total cholesterol: 204 mg/dL (high); HDL cholesterol: 58 mg/dL; LDL cholesterol (calculated): 122 mg/dL; Triglycerides: 120 mg/dL; Urine albumin-to-creatinine ratio: 18 mg/g; TSH: 1.6 mIU/L; AST: 46 U/L (high); ALT: 38 U/L; GGT: 88 U/L (high); AUDIT: 16; DAST-10: 0; PHQ-9: 6; PC-PTSD-5: 1. All results are synthetic.
+Baseline: Hemoglobin: 15.1 g/dL; MCV: 98 fL; Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 2021, race-free): 89 mL/min/1.73 m²; Glucose (fasting): 92 mg/dL; Calcium: 9.6 mg/dL; Hemoglobin A1c: 5.4%; Total cholesterol: 204 mg/dL (high); HDL cholesterol: 58 mg/dL; LDL cholesterol (calculated): 122 mg/dL; Triglycerides: 120 mg/dL; Urine albumin-to-creatinine ratio: 18 mg/g; TSH: 1.6 mIU/L; AST: 46 U/L (high); ALT: 38 U/L; GGT: 88 U/L (high); AUDIT: 16; DAST-10: 0; PHQ-9: 6; PC-PTSD-5: 1. All results are synthetic.
 
 BP 154/98 mmHg; pulse 58 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 99 kg; BMI 28.9 kg/m². All vital signs are synthetic.
 

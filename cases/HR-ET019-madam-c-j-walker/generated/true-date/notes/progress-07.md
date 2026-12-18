@@ -55,7 +55,7 @@ Madam Walker returns ten weeks after her preventive visit; the laboratory day wa
 
 BP 122/76 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 75.8 kg; BMI 28.5 kg/m². All vital signs are synthetic.
 
-Sodium: 140 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 25 mmol/L; Creatinine: 1.3 mg/dL (high); eGFR (CKD-EPI 1912, race-free): 50 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 128 mg/g (high); Hemoglobin: 12.6 g/dL; PHQ-9: 3. All results are synthetic.
+Sodium: 140 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 25 mmol/L; Creatinine: 1.3 mg/dL (high); eGFR (CKD-EPI 2021, race-free): 50 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 128 mg/g (high); Hemoglobin: 12.6 g/dL; PHQ-9: 3. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Sodium: 140 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 25 mmol/L; C
 - Potassium: 4.4 mmol/L at baseline, 4.8 mmol/L at this visit **S**
 - Bicarbonate (total CO2): 25 mmol/L at baseline, 25 mmol/L at this visit **S**
 - Creatinine: 1.22 mg/dL (high) at baseline, 1.3 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1912, race-free): 54 mL/min/1.73 m² (low) at baseline, 50 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 54 mL/min/1.73 m² (low) at baseline, 50 mL/min/1.73 m² (low) at this visit **S**
 - Urine albumin-to-creatinine ratio: 286 mg/g (high) at baseline, 128 mg/g (high) at this visit **S**
 - Hemoglobin: 12.4 g/dL at baseline, 12.6 g/dL at this visit **S**
 - PHQ-9: 4 at baseline, 3 at this visit **S**
@@ -86,7 +86,7 @@ All examination findings are synthetic. **S**
 
 1. **Hypertension with chronic kidney disease** (I12.9). At goal: 122/76 in the clinic, 123/77 at home, on three medicines without side effects. **S**
    - Continue losartan 100 mg, amlodipine 5 mg and home readings twice a week on the road.
-2. **Chronic kidney disease G3a A2** (N18.31). Urine albumin-to-creatinine ratio 128 mg/g, 56% below baseline but still moderately increased. Potassium 4.8 mmol/L; creatinine 1.30 mg/dL, eGFR 50 (race-free CKD-EPI 1912), stable on treatment. Hemoglobin 12.6 g/dL. 5-year kidney failure risk 1.7%. **S**
+2. **Chronic kidney disease G3a A2** (N18.31). Urine albumin-to-creatinine ratio 128 mg/g, 56% below baseline but still moderately increased. Potassium 4.8 mmol/L; creatinine 1.30 mg/dL, eGFR 50 (race-free CKD-EPI 2021), stable on treatment. Hemoglobin 12.6 g/dL. 5-year kidney failure risk 1.7%. **S**
    - Continue losartan and empagliflozin.
    - Urine albumin, kidney function and potassium every six months; calcium, phosphate and parathyroid hormone at one year.
    - Video review with Dr. Achterberg next month, as he planned.
@@ -100,7 +100,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Examination | Office blood pressure (seated, five minutes' rest, validated device, correct cuff, average of two readings) | Every visit | Completed today | 122/76 |
 | Self-management | Home blood pressure readings | Two readings morning and evening for seven days to confirm and after each change; then twice a week, travel days included | Completed today | Average 123/77 |
 | Examination | Weight and BMI | Every visit | Completed today | 75.8 kg, down 3.2 kg since intake |
-| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 1912, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Completed today | Potassium 4.8, bicarbonate 25 mmol/L; creatinine 1.30 mg/dL, eGFR 50 |
+| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 2021, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Completed today | Potassium 4.8, bicarbonate 25 mmol/L; creatinine 1.30 mg/dL, eGFR 50 |
 | Laboratory | Urine albumin-to-creatinine ratio | Repeat to confirm; about three months after a treatment change; then every six months for G3a A2 | Completed today | 128 mg/g, 56% lower than baseline |
 | Laboratory | Hemoglobin | Yearly in CKD G3 | Completed today | 12.6 g/dL |
 | Laboratory | Calcium, phosphate and parathyroid hormone | At diagnosis of G3a, then every 6 to 12 months | Due | Normal at diagnosis; repeat at one year |

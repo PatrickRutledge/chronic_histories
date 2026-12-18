@@ -42,7 +42,7 @@ Squamous cell carcinoma of the right hard and soft palate seven years ago, treat
 
 4 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 13.2 g/dL (low); MCV: 93 fL; Platelets: 252 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1925): 83 mL/min/1.73 m²; Glucose: 91 mg/dL; Albumin: 3.4 g/dL (low); ALT: 22 U/L; HbA1c: 5.5%; Total cholesterol: 204 mg/dL (high); LDL cholesterol: 126 mg/dL; HDL cholesterol: 44 mg/dL; Triglycerides: 170 mg/dL (high); Pain score (0 to 10): 6; PHQ-2: 1. All results are synthetic.
+Baseline: Hemoglobin: 13.2 g/dL (low); MCV: 93 fL; Platelets: 252 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 83 mL/min/1.73 m²; Glucose: 91 mg/dL; Albumin: 3.4 g/dL (low); ALT: 22 U/L; HbA1c: 5.5%; Total cholesterol: 204 mg/dL (high); LDL cholesterol: 126 mg/dL; HDL cholesterol: 44 mg/dL; Triglycerides: 170 mg/dL (high); Pain score (0 to 10): 6; PHQ-2: 1. All results are synthetic.
 
 BP 138/82 mmHg; pulse 80 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 95% on room air; weight 58.4 kg; BMI 19.7 kg/m². All vital signs are synthetic.
 

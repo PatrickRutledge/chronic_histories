@@ -20,13 +20,13 @@ Adult preventive visit; no new complaints. **S**
 
 ## History of present illness
 
-Ms. Richards is a 64-year-old woman who returns for her yearly preventive visit, eight weeks after her six-month bone health review. She has low bone mass with a high 10-year fracture risk and had her first yearly zoledronic acid infusion in May. She takes vitamin D3 1971 units a day and gets about 1200 mg of calcium a day from food. She keeps up the home balance program three times a week, walks most days, and lifts weights twice a week. She has had no falls. She has had no alcohol and remains in sustained remission. She completed the health risk assessment before the visit and has no new concerns. **S**
+Ms. Richards is a 64-year-old woman who returns for her yearly preventive visit, eight weeks after her six-month bone health review. She has low bone mass with a high 10-year fracture risk and had her first yearly zoledronic acid infusion in May. She takes vitamin D3 2000 units a day and gets about 1200 mg of calcium a day from food. She keeps up the home balance program three times a week, walks most days, and lifts weights twice a week. She has had no falls. She has had no alcohol and remains in sustained remission. She completed the health risk assessment before the visit and has no new concerns. **S**
 
 | Element | Detail |
 |---|---|
 | Visit | Adult preventive visit |
 | Safety events | No falls, fractures, emergency visits, or hospital stays this year |
-| Medicines | Vitamin D3 1971 units daily; zoledronic acid once a year (next dose in May); no over-the-counter sleep aids or sedatives |
+| Medicines | Vitamin D3 2000 units daily; zoledronic acid once a year (next dose in May); no over-the-counter sleep aids or sedatives |
 | Active conditions | Low bone mass with high fracture risk, on treatment; alcohol use disorder in sustained remission; history of falls, none this year |
 | Functional status | Independent; travels most weeks for work |
 
@@ -71,7 +71,7 @@ Completed by the patient before the visit and reviewed during the visit. **S**
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 50 mcg (1971 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 - Zoledronic acid 5 mg in 100 mL intravenous infusion over 30 minutes, once every 12 months **S**
 
 ## Allergies
@@ -120,7 +120,7 @@ All examination findings are synthetic. **S**
    - Next mammogram in about ten months.
    - Next preventive visit in one year.
 2. **Low bone mass with high fracture risk, on zoledronic acid** (M85.89). First yearly dose given in May; CTX fell 66 percent by August. Height unchanged, no falls or fractures, no jaw or thigh symptoms. **S**
-   - Continue vitamin D3 1971 units daily and calcium from food.
+   - Continue vitamin D3 2000 units daily and calcium from food.
    - Second dose in May after calcium, creatinine, and 25-hydroxyvitamin D.
    - DXA two years after starting.
 3. **Alcohol use disorder in sustained remission** (F10.21). No alcohol; AUDIT-C 0. Safety reviewed: no thoughts of suicide or self-harm; the 988 Suicide & Crisis Lifeline is saved in her phone. **S**

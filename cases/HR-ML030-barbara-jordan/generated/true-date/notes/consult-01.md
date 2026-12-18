@@ -40,7 +40,7 @@ Dr. Moss's intake note and results: blood count, kidney and liver tests, TSH, vi
 
 ## Assessment
 
-1. **Active primary progressive multiple sclerosis** (G35.B1). More than a year of gradually worsening disability without relapses, with T2 lesions in characteristic brain regions and two or more spinal cord lesions, meets the 1971 McDonald criteria for primary progressive multiple sclerosis without the need for spinal fluid. The enhancing lesion shows inflammatory activity, so the disease is active. B12, thyroid and HIV results and the absence of cord compression exclude the main mimics. At 44, still walking with a cane, with an enhancing lesion, she is the kind of patient most likely to benefit from therapy. **S**
+1. **Active primary progressive multiple sclerosis** (G35.B1). More than a year of gradually worsening disability without relapses, with T2 lesions in characteristic brain regions and two or more spinal cord lesions, meets the 2017 McDonald criteria for primary progressive multiple sclerosis without the need for spinal fluid. The enhancing lesion shows inflammatory activity, so the disease is active. B12, thyroid and HIV results and the absence of cord compression exclude the main mimics. At 44, still walking with a cane, with an enhancing lesion, she is the kind of patient most likely to benefit from therapy. **S**
 2. **Spastic gait and fall risk** (R26.89). Spasticity contributes to her slowness and stiffness; strength is fairly preserved, so a careful baclofen titration should not weaken her. **S**
 3. **Neurogenic bladder** (N31.9). Urgency with a low residual; safe to treat with a bladder-relaxing medicine, preferably one without anticholinergic effects on concentration. **S**
 

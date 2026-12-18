@@ -54,7 +54,7 @@ Ms. Didrikson Zaharias returns two weeks after her ninth and last dose of dostar
 
 BP 112/70 mmHg; pulse 64 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 63.4 kg; BMI 22.5 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.4 g/dL; MCV: 86 fL; White cell count: 6.1 10*3/uL; Platelets: 255 10*3/uL; Creatinine: 0.77 mg/dL; eGFR (CKD-EPI 1948): 99 mL/min/1.73 m²; ALT: 19 U/L; AST: 21 U/L; Ferritin: 41 ng/mL; TSH: 2.4 mIU/L; Free T4: 1.2 ng/dL; CEA: 1.6 ng/mL; PHQ-9: 2; GAD-7: 3. All results are synthetic.
+Hemoglobin: 13.4 g/dL; MCV: 86 fL; White cell count: 6.1 10*3/uL; Platelets: 255 10*3/uL; Creatinine: 0.77 mg/dL; eGFR (CKD-EPI 2021): 99 mL/min/1.73 m²; ALT: 19 U/L; AST: 21 U/L; Ferritin: 41 ng/mL; TSH: 2.4 mIU/L; Free T4: 1.2 ng/dL; CEA: 1.6 ng/mL; PHQ-9: 2; GAD-7: 3. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Hemoglobin: 13.4 g/dL; MCV: 86 fL; White cell count: 6.1 10*3/uL; Platelets: 255
 - White cell count: 6.8 10*3/uL at baseline, 6.1 10*3/uL at this visit **S**
 - Platelets: 412 10*3/uL (high) at baseline, 255 10*3/uL at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.77 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1948): 98 mL/min/1.73 m² at baseline, 99 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 98 mL/min/1.73 m² at baseline, 99 mL/min/1.73 m² at this visit **S**
 - ALT: 18 U/L at baseline, 19 U/L at this visit **S**
 - AST: 21 U/L at baseline, 21 U/L at this visit **S**
 - Ferritin: 9 ng/mL (low) at baseline, 41 ng/mL at this visit **S**

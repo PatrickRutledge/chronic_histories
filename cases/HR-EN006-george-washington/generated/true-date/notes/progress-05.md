@@ -59,7 +59,7 @@ Mr. Washington asked for a same-day visit. Two days ago he had a sore throat and
 
 BP 118/72 mmHg; pulse 98 bpm; respirations 20/min; temperature 38.4 °C; oxygen saturation 95% on room air; weight 93.5 kg; BMI 26.5 kg/m². All vital signs are synthetic.
 
-White blood cells: 13.2 10*3/uL (high); Hemoglobin: 14 g/dL; Sodium: 137 mmol/L; Potassium: 4.1 mmol/L; Urea nitrogen (BUN): 16 mg/dL; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1785): 85 mL/min/1.73 m²; Glucose: 104 mg/dL (high). All results are synthetic.
+White blood cells: 13.2 10*3/uL (high); Hemoglobin: 14 g/dL; Sodium: 137 mmol/L; Potassium: 4.1 mmol/L; Urea nitrogen (BUN): 16 mg/dL; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 85 mL/min/1.73 m²; Glucose: 104 mg/dL (high). All results are synthetic.
 
 ## Change since baseline
 
@@ -69,7 +69,7 @@ White blood cells: 13.2 10*3/uL (high); Hemoglobin: 14 g/dL; Sodium: 137 mmol/L;
 - Potassium: 4.3 mmol/L at baseline, 4.1 mmol/L at this visit **S**
 - Urea nitrogen (BUN): 14 mg/dL at baseline, 16 mg/dL at this visit **S**
 - Creatinine: 0.98 mg/dL at baseline, 1.02 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1785): 90 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 90 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
 - Glucose: 88 mg/dL at baseline, 104 mg/dL (high) at this visit **S**
 
 ## Physical examination

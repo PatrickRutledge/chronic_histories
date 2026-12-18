@@ -48,7 +48,7 @@ Mr. Knievel returns 13 weeks after his last dose of sofosbuvir-velpatasvir. The 
 - Diclofenac sodium 1% topical gel, 4 g to the knees up to four times a day **S**
 - Carvedilol 12.5 mg oral tablet, one tablet daily **S**
 - Atorvastatin 20 mg oral tablet, one tablet daily **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1970 units) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral capsule, one capsule daily **S**
 - Zoledronic acid 5 mg in 100 mL, intravenous infusion over at least 15 minutes, once a year **S**
 
 ## Allergies
@@ -59,7 +59,7 @@ Mr. Knievel returns 13 weeks after his last dose of sofosbuvir-velpatasvir. The 
 
 BP 120/74 mmHg; pulse 60 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 82.6 kg; BMI 26.1 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 14.4 g/dL; White cell count: 5.2 10*3/uL; Platelets: 134 10*3/uL (low); Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 1991): 100 mL/min/1.73 m²; Glucose (fasting): 112 mg/dL (high); ALT: 22 U/L; AST: 26 U/L; Alkaline phosphatase: 92 U/L; Total bilirubin: 0.8 mg/dL; Albumin: 4 g/dL; INR: 1; HCV RNA (quantitative): 0 [IU]/mL; Alpha-fetoprotein: 3.4 ng/mL; Hemoglobin A1c: 6.3% (high); Glucose management indicator (14-day CGM): 6.8%; AUDIT-C: 0; PHQ-9: 3; Pain (0 to 10): 4. All results are synthetic.
+Hemoglobin: 14.4 g/dL; White cell count: 5.2 10*3/uL; Platelets: 134 10*3/uL (low); Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 2021): 100 mL/min/1.73 m²; Glucose (fasting): 112 mg/dL (high); ALT: 22 U/L; AST: 26 U/L; Alkaline phosphatase: 92 U/L; Total bilirubin: 0.8 mg/dL; Albumin: 4 g/dL; INR: 1; HCV RNA (quantitative): 0 [IU]/mL; Alpha-fetoprotein: 3.4 ng/mL; Hemoglobin A1c: 6.3% (high); Glucose management indicator (14-day CGM): 6.8%; AUDIT-C: 0; PHQ-9: 3; Pain (0 to 10): 4. All results are synthetic.
 
 ## Change since baseline
 
@@ -67,7 +67,7 @@ Hemoglobin: 14.4 g/dL; White cell count: 5.2 10*3/uL; Platelets: 134 10*3/uL (lo
 - White cell count: 4.6 10*3/uL at baseline, 5.2 10*3/uL at this visit **S**
 - Platelets: 118 10*3/uL (low) at baseline, 134 10*3/uL (low) at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.88 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1991): 97 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 97 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
 - Glucose (fasting): 162 mg/dL (high) at baseline, 112 mg/dL (high) at this visit **S**
 - ALT: 88 U/L (high) at baseline, 22 U/L at this visit **S**
 - AST: 96 U/L (high) at baseline, 26 U/L at this visit **S**

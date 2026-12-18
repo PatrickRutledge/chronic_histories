@@ -45,7 +45,7 @@ Sheriff of Honolulu and a lifelong swimmer and surfer; never smoked or drank. He
 
 3 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: NT-proBNP: 2450 pg/mL (high); Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1952): 81 mL/min/1.73 m²; Glucose: 102 mg/dL (high); Magnesium: 2 mg/dL; Hemoglobin: 13.4 g/dL; Ferritin: 62 ng/mL (low); Transferrin saturation: 16% (low); TSH: 2.1 mIU/L; Hemoglobin A1c: 5.9% (high); Total cholesterol: 168 mg/dL; LDL cholesterol: 92 mg/dL (high); HDL cholesterol: 44 mg/dL; Triglycerides: 160 mg/dL (high); ALT: 28 U/L; PHQ-2: 1; KCCQ-12 overall summary: 38. All results are synthetic.
+Baseline: NT-proBNP: 2450 pg/mL (high); Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 81 mL/min/1.73 m²; Glucose: 102 mg/dL (high); Magnesium: 2 mg/dL; Hemoglobin: 13.4 g/dL; Ferritin: 62 ng/mL (low); Transferrin saturation: 16% (low); TSH: 2.1 mIU/L; Hemoglobin A1c: 5.9% (high); Total cholesterol: 168 mg/dL; LDL cholesterol: 92 mg/dL (high); HDL cholesterol: 44 mg/dL; Triglycerides: 160 mg/dL (high); ALT: 28 U/L; PHQ-2: 1; KCCQ-12 overall summary: 38. All results are synthetic.
 
 BP 142/86 mmHg; pulse 92 bpm; respirations 20/min; temperature 36.7 °C; oxygen saturation 94% on room air; weight 97.6 kg; BMI 28.5 kg/m². All vital signs are synthetic.
 

@@ -52,7 +52,7 @@ Intake blood tests (blood count, ESR, CRP, kidney and liver tests, calcium, vita
 2. Blood count, ALT and creatinine every two to four weeks for the first three months, every eight to twelve weeks to six months, then every twelve weeks.
 3. If CDAI is above 10 at the four-month review, increase methotrexate to 20 mg weekly; if the target is still not met at six months, discuss adding a second agent with rheumatology.
 4. No oral glucocorticoids; intra-articular triamcinolone to the right knee only if it is still swollen at six weeks.
-5. Zoledronic acid 5 mg intravenously once a year, the first dose when 25-hydroxyvitamin D is 30 ng/mL or more and calcium is normal, after a dental check; continue vitamin D3 1940 units and calcium daily.
+5. Zoledronic acid 5 mg intravenously once a year, the first dose when 25-hydroxyvitamin D is 30 ng/mL or more and calcium is normal, after a dental check; continue vitamin D3 2000 units and calcium daily.
 6. PCV20 and the first recombinant zoster dose today; second zoster dose in two to six months; inactivated influenza and COVID-19 vaccines each autumn; no live vaccines.
 7. Occupational therapy for night resting wrist splints, built-up grips for brushes and utensils, and joint protection.
 8. Chart alert: small mouth opening and stiff neck; cervical spine radiographs and an anesthetic airway assessment before any planned procedure.

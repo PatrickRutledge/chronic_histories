@@ -84,7 +84,7 @@ Mental status: Alert, decisive, and direct; impatient to return to full duties; 
 
 ## Assessment
 
-1. Anterior ST-elevation myocardial infarction about four months before intake, treated with a drug-eluting stent to the left anterior descending artery; synthetic modern episode linked to the documented 1885 anterolateral infarction; status draft. **S**
+1. Anterior ST-elevation myocardial infarction about four months before intake, treated with a drug-eluting stent to the left anterior descending artery; synthetic modern episode linked to the documented 1955 anterolateral infarction; status draft. **S**
 2. Coronary artery disease, single-vessel, after stenting; no angina; status draft. **S**
 3. Hyperlipidemia, on high-intensity statin; status draft. **S**
 4. Essential hypertension; status draft. **S**

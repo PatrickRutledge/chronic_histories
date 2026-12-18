@@ -23,7 +23,7 @@ BP 136/82 mmHg; pulse 62 bpm; respirations 14/min; temperature 36.6 °C; oxygen 
 
 ## Assessment
 
-Active problems: Anterior ST-elevation myocardial infarction about four months before intake, treated with a drug-eluting stent to the left anterior descending artery; synthetic modern episode linked to the documented 1885 anterolateral infarction; Coronary artery disease, single-vessel, after stenting; no angina; Hyperlipidemia, on high-intensity statin; Essential hypertension; Former heavy cigarette smoker, quit about seven years before intake. Strengths and supports remain part of the care plan. **S**
+Active problems: Anterior ST-elevation myocardial infarction about four months before intake, treated with a drug-eluting stent to the left anterior descending artery; synthetic modern episode linked to the documented 1955 anterolateral infarction; Coronary artery disease, single-vessel, after stenting; no angina; Hyperlipidemia, on high-intensity statin; Essential hypertension; Former heavy cigarette smoker, quit about seven years before intake. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

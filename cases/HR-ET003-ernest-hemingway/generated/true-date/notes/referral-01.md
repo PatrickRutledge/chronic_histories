@@ -41,7 +41,7 @@ Writer, about ten drinks a day for many years (AUDIT 26), no withdrawal seizures
 
 8 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 15.6 g/dL; MCV: 102 fL (high); Platelets: 208 10*3/uL; Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1950): 91 mL/min/1.73 m²; Glucose: 96 mg/dL; AST: 70 U/L (high); ALT: 78 U/L (high); GGT: 196 U/L (high); Total bilirubin: 1 mg/dL; Albumin: 4.1 g/dL; Serum iron: 214 ug/dL (high); Transferrin saturation: 76% (high); Ferritin: 1460 ng/mL (high); HbA1c: 6.1% (high); Total cholesterol: 214 mg/dL (high); LDL cholesterol: 118 mg/dL; HDL cholesterol: 52 mg/dL; Triglycerides: 236 mg/dL (high); TSH: 2.1 mIU/L; Vitamin B12: 412 pg/mL; Urine albumin-to-creatinine ratio: 14 mg/g; AUDIT: 26; PHQ-9: 16; MoCA: 25. All results are synthetic.
+Baseline: Hemoglobin: 15.6 g/dL; MCV: 102 fL (high); Platelets: 208 10*3/uL; Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 91 mL/min/1.73 m²; Glucose: 96 mg/dL; AST: 70 U/L (high); ALT: 78 U/L (high); GGT: 196 U/L (high); Total bilirubin: 1 mg/dL; Albumin: 4.1 g/dL; Serum iron: 214 ug/dL (high); Transferrin saturation: 76% (high); Ferritin: 1460 ng/mL (high); HbA1c: 6.1% (high); Total cholesterol: 214 mg/dL (high); LDL cholesterol: 118 mg/dL; HDL cholesterol: 52 mg/dL; Triglycerides: 236 mg/dL (high); TSH: 2.1 mIU/L; Vitamin B12: 412 pg/mL; Urine albumin-to-creatinine ratio: 14 mg/g; AUDIT: 26; PHQ-9: 16; MoCA: 25. All results are synthetic.
 
 BP 152/94 mmHg; pulse 88 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 97% on room air; weight 98 kg; BMI 29.3 kg/m². All vital signs are synthetic.
 

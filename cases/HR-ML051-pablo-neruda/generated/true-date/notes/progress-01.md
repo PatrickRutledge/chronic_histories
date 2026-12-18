@@ -17,7 +17,7 @@ The patient participates in this fictional visit for new patient with four month
 
 ## Objective
 
-PSA: 46.8 ng/mL (high); Total testosterone: 468 ng/dL; Hemoglobin: 13.6 g/dL; White cell count: 6.4 10*3/uL; Platelets: 248 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Glucose: 104 mg/dL (high); Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1966): 87 mL/min/1.73 m²; Calcium: 9.6 mg/dL; ALT: 22 U/L; AST: 24 U/L; Alkaline phosphatase: 168 U/L (high); Albumin: 4.1 g/dL; LDH: 208 U/L; Hemoglobin A1c: 5.9% (high); Total cholesterol: 214 mg/dL (high); HDL cholesterol: 46 mg/dL; LDL cholesterol: 140 mg/dL (high); Triglycerides: 140 mg/dL; 25-hydroxyvitamin D: 22 ng/mL (low); PHQ-9: 6; IPSS total (0 to 35): 17; Pain, 0 to 10: 6. All results are synthetic.
+PSA: 46.8 ng/mL (high); Total testosterone: 468 ng/dL; Hemoglobin: 13.6 g/dL; White cell count: 6.4 10*3/uL; Platelets: 248 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Glucose: 104 mg/dL (high); Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 87 mL/min/1.73 m²; Calcium: 9.6 mg/dL; ALT: 22 U/L; AST: 24 U/L; Alkaline phosphatase: 168 U/L (high); Albumin: 4.1 g/dL; LDH: 208 U/L; Hemoglobin A1c: 5.9% (high); Total cholesterol: 214 mg/dL (high); HDL cholesterol: 46 mg/dL; LDL cholesterol: 140 mg/dL (high); Triglycerides: 140 mg/dL; 25-hydroxyvitamin D: 22 ng/mL (low); PHQ-9: 6; IPSS total (0 to 35): 17; Pain, 0 to 10: 6. All results are synthetic.
 
 BP 146/88 mmHg; pulse 76 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 92.4 kg; BMI 29.2 kg/m². All vital signs are synthetic.
 

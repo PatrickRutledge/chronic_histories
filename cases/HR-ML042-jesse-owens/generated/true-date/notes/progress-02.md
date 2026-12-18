@@ -55,7 +55,7 @@ Mr. Owens returns two weeks after the screening CT. PET-CT three days after the 
 
 BP 130/80 mmHg; pulse 80 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 95% on room air; weight 76.6 kg; BMI 24.2 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 14.9 g/dL; White cell count: 8.1 10*3/uL; Absolute neutrophil count: 5.2 10*3/uL; Platelets: 258 10*3/uL; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1974): 84 mL/min/1.73 m²; Glucose: 97 mg/dL; ALT: 23 U/L; AST: 22 U/L; Total bilirubin: 0.6 mg/dL; TSH: 1.9 mIU/L; Free T4: 1.2 ng/dL; Morning cortisol: 13.8 ug/dL; FEV1: 2.71 L; FEV1 percent predicted: 86%; FEV1/FVC: 0.73; DLCO: 23.6 mL/min/mm[Hg]; PHQ-9: 6; GAD-7: 7. All results are synthetic.
+Hemoglobin: 14.9 g/dL; White cell count: 8.1 10*3/uL; Absolute neutrophil count: 5.2 10*3/uL; Platelets: 258 10*3/uL; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 84 mL/min/1.73 m²; Glucose: 97 mg/dL; ALT: 23 U/L; AST: 22 U/L; Total bilirubin: 0.6 mg/dL; TSH: 1.9 mIU/L; Free T4: 1.2 ng/dL; Morning cortisol: 13.8 ug/dL; FEV1: 2.71 L; FEV1 percent predicted: 86%; FEV1/FVC: 0.73; DLCO: 23.6 mL/min/mm[Hg]; PHQ-9: 6; GAD-7: 7. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Hemoglobin: 14.9 g/dL; White cell count: 8.1 10*3/uL; Absolute neutrophil count:
 - White cell count: 8.4 10*3/uL at baseline, 8.1 10*3/uL at this visit **S**
 - Platelets: 262 10*3/uL at baseline, 258 10*3/uL at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1974): 84 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 84 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 97 mg/dL at this visit **S**
 - ALT: 22 U/L at baseline, 23 U/L at this visit **S**
 - AST: 21 U/L at baseline, 22 U/L at this visit **S**

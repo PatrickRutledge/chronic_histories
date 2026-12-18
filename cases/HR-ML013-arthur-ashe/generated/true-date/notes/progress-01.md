@@ -23,7 +23,7 @@ BP 118/74 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.7 °C; oxygen 
 
 ## Assessment
 
-Active problems: HIV infection, diagnosed about four months before intake with a CD4 count of 58 cells/uL and cerebral toxoplasmosis (an AIDS-defining illness); on antiretroviral therapy since; synthetic modern episode linked to the documented transfusion-acquired infection; Cerebral toxoplasmosis, single left-sided lesion with right-hand weakness, diagnosed by stereotactic biopsy; six weeks of acute treatment completed; weakness recovered; on maintenance therapy; Coronary artery disease after two bypass operations (quadruple, then double), no angina; synthetic modern episode linked to the documented 1942 and 1946 operations; Old myocardial infarction at age 36; Hyperlipidemia, on high-intensity statin. Strengths and supports remain part of the care plan. **S**
+Active problems: HIV infection, diagnosed about four months before intake with a CD4 count of 58 cells/uL and cerebral toxoplasmosis (an AIDS-defining illness); on antiretroviral therapy since; synthetic modern episode linked to the documented transfusion-acquired infection; Cerebral toxoplasmosis, single left-sided lesion with right-hand weakness, diagnosed by stereotactic biopsy; six weeks of acute treatment completed; weakness recovered; on maintenance therapy; Coronary artery disease after two bypass operations (quadruple, then double), no angina; synthetic modern episode linked to the documented 1979 and 1983 operations; Old myocardial infarction at age 36; Hyperlipidemia, on high-intensity statin. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

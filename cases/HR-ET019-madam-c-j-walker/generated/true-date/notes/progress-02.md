@@ -54,13 +54,13 @@ Madam Walker returns two weeks after her first visit. She wore the ambulatory mo
 
 BP 160/100 mmHg; pulse 80 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 78.6 kg; BMI 29.6 kg/m². All vital signs are synthetic.
 
-Urine albumin-to-creatinine ratio: 294 mg/g (high); Creatinine: 1.21 mg/dL (high); eGFR (CKD-EPI 1912, race-free): 55 mL/min/1.73 m² (low); Calcium: 9.4 mg/dL; Phosphate: 3.6 mg/dL; Parathyroid hormone (intact): 58 pg/mL; 25-hydroxyvitamin D: 31 ng/mL. All results are synthetic.
+Urine albumin-to-creatinine ratio: 294 mg/g (high); Creatinine: 1.21 mg/dL (high); eGFR (CKD-EPI 2021, race-free): 55 mL/min/1.73 m² (low); Calcium: 9.4 mg/dL; Phosphate: 3.6 mg/dL; Parathyroid hormone (intact): 58 pg/mL; 25-hydroxyvitamin D: 31 ng/mL. All results are synthetic.
 
 ## Change since baseline
 
 - Urine albumin-to-creatinine ratio: 286 mg/g (high) at baseline, 294 mg/g (high) at this visit **S**
 - Creatinine: 1.22 mg/dL (high) at baseline, 1.21 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1912, race-free): 54 mL/min/1.73 m² (low) at baseline, 55 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 54 mL/min/1.73 m² (low) at baseline, 55 mL/min/1.73 m² (low) at this visit **S**
 
 ## Physical examination
 
@@ -79,7 +79,7 @@ All examination findings are synthetic. **S**
    - Potassium and creatinine in two weeks; increase to 100 mg then if they allow.
    - Goal below 130/80, lower toward 120 systolic if she feels well.
    - Echocardiogram at the next visit for the hypertrophy on ECG.
-2. **Chronic kidney disease G3a A2** (N18.31). Repeat albumin-to-creatinine ratio 294 mg/g and creatinine 1.21 mg/dL (eGFR 55 by the race-free CKD-EPI 1912 equation). With protein on a dipstick and a similar creatinine a year ago, the abnormality has lasted more than three months, so this is chronic kidney disease, G3a A2: high risk on the KDIGO heat map. The equation used until recently, with a race coefficient, would have reported her eGFR as about 60 and could have delayed this diagnosis. Ultrasound: kidneys 10.4 and 10.6 cm, normal cortex, mildly increased echogenicity, no obstruction or stones. Urinalysis at intake showed 1+ protein without blood and a bland sediment. Calcium 9.4 mg/dL, phosphate 3.6 mg/dL, parathyroid hormone 58 pg/mL and 25-hydroxyvitamin D 31 ng/mL are normal. 5-year kidney failure risk 1.6% (KFRE): low, and she was told so plainly. Dr. Achterberg judges hypertensive kidney disease most likely. **S**
+2. **Chronic kidney disease G3a A2** (N18.31). Repeat albumin-to-creatinine ratio 294 mg/g and creatinine 1.21 mg/dL (eGFR 55 by the race-free CKD-EPI 2021 equation). With protein on a dipstick and a similar creatinine a year ago, the abnormality has lasted more than three months, so this is chronic kidney disease, G3a A2: high risk on the KDIGO heat map. The equation used until recently, with a race coefficient, would have reported her eGFR as about 60 and could have delayed this diagnosis. Ultrasound: kidneys 10.4 and 10.6 cm, normal cortex, mildly increased echogenicity, no obstruction or stones. Urinalysis at intake showed 1+ protein without blood and a bland sediment. Calcium 9.4 mg/dL, phosphate 3.6 mg/dL, parathyroid hormone 58 pg/mL and 25-hydroxyvitamin D 31 ng/mL are normal. 5-year kidney failure risk 1.6% (KFRE): low, and she was told so plainly. Dr. Achterberg judges hypertensive kidney disease most likely. **S**
    - Empagliflozin 10 mg each morning.
    - Sick-day rules for losartan and empagliflozin written on a card for her bag.
    - Hepatitis B, hepatitis C and HIV tests today, as Dr. Achterberg advised.
@@ -99,7 +99,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Examination | 24-hour ambulatory blood pressure monitoring | At diagnosis | Completed today | 24-hour mean 149/94, daytime 154/98, night 140/88; non-dipping |
 | Self-management | Home blood pressure readings | Two readings morning and evening for seven days to confirm and after each change; then twice a week, travel days included | Completed today | Seven-day average 152/96 |
 | Examination | Weight and BMI | Every visit | Completed today | 78.6 kg, BMI 29.6 |
-| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 1912, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Completed today | Creatinine 1.21 mg/dL, eGFR 55 (CKD-EPI 1912, race-free); potassium 4.4 mmol/L two weeks ago; panel booked in two weeks after starting losartan and empagliflozin |
+| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 2021, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Completed today | Creatinine 1.21 mg/dL, eGFR 55 (CKD-EPI 2021, race-free); potassium 4.4 mmol/L two weeks ago; panel booked in two weeks after starting losartan and empagliflozin |
 | Laboratory | Urine albumin-to-creatinine ratio | Repeat to confirm; about three months after a treatment change; then every six months for G3a A2 | Completed today | 294 mg/g, confirming 286 at intake |
 | Laboratory | Calcium, phosphate and parathyroid hormone | At diagnosis of G3a, then every 6 to 12 months | Completed today | Calcium 9.4, phosphate 3.6 mg/dL; parathyroid hormone 58 pg/mL |
 | Laboratory | 25-hydroxyvitamin D | At baseline | Completed today | 31 ng/mL |

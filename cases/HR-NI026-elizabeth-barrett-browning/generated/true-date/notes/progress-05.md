@@ -26,7 +26,7 @@ Ms. Barrett Browning is a 39-year-old poet with bronchiectasis diagnosed four mo
 |---|---|
 | Visit | Periodic adult preventive visit, age 39 |
 | Lungs | Stable on airway clearance; no exacerbation since diagnosis |
-| Medicines | Morphine solution 8 mg twice daily; naloxone at home; vitamin D3 1819 units daily |
+| Medicines | Morphine solution 8 mg twice daily; naloxone at home; vitamin D3 2000 units daily |
 | Mood | PHQ-2 1; finishing the sixteenth grief therapy session this week |
 
 ## Health risk assessment
@@ -68,7 +68,7 @@ Completed by the patient on paper at home and reviewed with her by Dr. Haverford
 ## Current medications
 
 - Naloxone 4 mg nasal spray, one spray into one nostril for suspected opioid overdose, repeat in 2 to 3 minutes in the other nostril if no response; call 911 **S**
-- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (1819 units) by mouth daily **S**
+- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (2000 units) by mouth daily **S**
 - Morphine sulfate 2 mg/mL oral solution, 4 mL (8 mg) by mouth twice daily, morning and bedtime (16 mg a day) **S**
 
 ## Allergies

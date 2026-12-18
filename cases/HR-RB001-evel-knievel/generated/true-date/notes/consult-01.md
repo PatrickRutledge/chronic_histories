@@ -15,7 +15,7 @@
 
 ## Reason for consultation
 
-Raised transaminases (ALT 88, AST 96 U/L) and platelets of 118 on today's tests, with spider angiomas and palmar erythema, in a 57-year-old retired stunt performer who received many blood transfusions after crashes before 1962, drinks most evenings and has type 2 diabetes. Hepatitis C antibody with reflex RNA, hepatitis A and B serology, HIV and an abdominal ultrasound are ordered. Please see him within three weeks to confirm the cause, stage his liver disease and plan treatment. **S**
+Raised transaminases (ALT 88, AST 96 U/L) and platelets of 118 on today's tests, with spider angiomas and palmar erythema, in a 57-year-old retired stunt performer who received many blood transfusions after crashes before 1992, drinks most evenings and has type 2 diabetes. Hepatitis C antibody with reflex RNA, hepatitis A and B serology, HIV and an abdominal ultrasound are ordered. Please see him within three weeks to confirm the cause, stage his liver disease and plan treatment. **S**
 
 ## History
 

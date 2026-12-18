@@ -17,7 +17,7 @@ The patient participates in this fictional visit for new patient visit for four 
 
 ## Objective
 
-Hemoglobin: 12.9 g/dL; White cell count: 7.6 10*3/uL; Blood eosinophils: 0.42 10*3/uL; Platelets: 268 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1943): 66 mL/min/1.73 m²; Glucose: 102 mg/dL (high); Hemoglobin A1c: 5.9% (high); TSH: 2.2 mIU/L; BNP: 48 pg/mL; Total cholesterol: 228 mg/dL (high); HDL cholesterol: 56 mg/dL; Triglycerides: 140 mg/dL; LDL cholesterol: 144 mg/dL (high); Urine albumin-to-creatinine ratio: 18 mg/g; PHQ-2: 1; Asthma Control Test: 13. All results are synthetic.
+Hemoglobin: 12.9 g/dL; White cell count: 7.6 10*3/uL; Blood eosinophils: 0.42 10*3/uL; Platelets: 268 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 66 mL/min/1.73 m²; Glucose: 102 mg/dL (high); Hemoglobin A1c: 5.9% (high); TSH: 2.2 mIU/L; BNP: 48 pg/mL; Total cholesterol: 228 mg/dL (high); HDL cholesterol: 56 mg/dL; Triglycerides: 140 mg/dL; LDL cholesterol: 144 mg/dL (high); Urine albumin-to-creatinine ratio: 18 mg/g; PHQ-2: 1; Asthma Control Test: 13. All results are synthetic.
 
 BP 152/88 mmHg; pulse 82 bpm; respirations 20/min; temperature 36.7 °C; oxygen saturation 95% on room air; weight 88 kg; BMI 33.1 kg/m². All vital signs are synthetic.
 

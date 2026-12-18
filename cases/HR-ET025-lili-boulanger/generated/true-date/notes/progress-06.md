@@ -46,7 +46,7 @@ Ms. Boulanger is six months into risankizumab, with two maintenance doses given,
 
 - Acetaminophen 500 mg oral tablet, one or two tablets by mouth up to every 6 hours as needed for abdominal pain, no more than 3000 mg a day; no nonsteroidal anti-inflammatory drugs **S**
 - Risankizumab 360 mg in 2.4 mL by subcutaneous on-body injector every 8 weeks (maintenance), from week 12 **S**
-- Cholecalciferol (vitamin D3) 1889 units oral tablet, one tablet by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 2000 units oral tablet, one tablet by mouth once daily **S**
 
 ## Allergies
 

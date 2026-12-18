@@ -43,7 +43,7 @@ Ms. Jordan returns two weeks after her first visit, after MRI of the brain and s
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 1954 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 - Baclofen 5 mg oral tablet, one tablet three times a day, to be increased to 10 mg three times a day once tolerated **S**
 - Mirabegron 25 mg extended-release oral tablet, one tablet daily **S**
 
@@ -76,7 +76,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Active primary progressive multiple sclerosis** (G35.B1). MRI brain: fourteen T2 lesions, periventricular, juxtacortical and infratentorial (pons and left middle cerebellar peduncle), one enhancing right periventricular lesion. MRI spine: three cord lesions at C3, C5 and T6, each less than two segments long, with no compression. With more than a year of gradually worsening walking and no relapses, these meet the 1971 McDonald criteria for primary progressive multiple sclerosis (brain lesions in characteristic regions and two or more cord lesions), and the enhancing lesion makes it active. B12, TSH and HIV results exclude the main mimics. Dr. Watanabe advises ocrelizumab. Screening before therapy: hepatitis B surface antigen, core antibody and surface antibody all negative (not infected, not immune); immunoglobulins, liver tests and blood count normal; varicella IgG and measles, mumps and rubella IgG positive; tuberculosis blood test, HIV and hepatitis C negative; JC virus antibody index 0.14, negative. **S**
+1. **Active primary progressive multiple sclerosis** (G35.B1). MRI brain: fourteen T2 lesions, periventricular, juxtacortical and infratentorial (pons and left middle cerebellar peduncle), one enhancing right periventricular lesion. MRI spine: three cord lesions at C3, C5 and T6, each less than two segments long, with no compression. With more than a year of gradually worsening walking and no relapses, these meet the 2017 McDonald criteria for primary progressive multiple sclerosis (brain lesions in characteristic regions and two or more cord lesions), and the enhancing lesion makes it active. B12, TSH and HIV results exclude the main mimics. Dr. Watanabe advises ocrelizumab. Screening before therapy: hepatitis B surface antigen, core antibody and surface antibody all negative (not infected, not immune); immunoglobulins, liver tests and blood count normal; varicella IgG and measles, mumps and rubella IgG positive; tuberculosis blood test, HIV and hepatitis C negative; JC virus antibody index 0.14, negative. **S**
    - Vaccines today: PCV20, recombinant zoster dose 1, Tdap and hepatitis B dose 1; second zoster and hepatitis B doses in about five weeks.
    - First ocrelizumab half-dose at least two weeks after the last vaccine.
    - Reproductive plans discussed privately with Dr. Watanabe and recorded in the confidential part of the chart.

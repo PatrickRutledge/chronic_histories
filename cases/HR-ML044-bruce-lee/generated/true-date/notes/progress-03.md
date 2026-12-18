@@ -52,14 +52,14 @@ Bruce Lee returns a month after the epilepsy clinic. He has had no further event
 
 BP 114/70 mmHg; pulse 56 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 58.6 kg; BMI 20 kg/m². All vital signs are synthetic.
 
-Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1968): 108 mL/min/1.73 m²; Glucose: 90 mg/dL; Creatine kinase: 168 U/L; Low back pain (0 to 10): 3. All results are synthetic.
+Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 108 mL/min/1.73 m²; Glucose: 90 mg/dL; Creatine kinase: 168 U/L; Low back pain (0 to 10): 3. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 1.02 mg/dL at baseline, 0.96 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1968): 100 mL/min/1.73 m² at baseline, 108 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 100 mL/min/1.73 m² at baseline, 108 mL/min/1.73 m² at this visit **S**
 - Glucose: 86 mg/dL at baseline, 90 mg/dL at this visit **S**
 - Creatine kinase: 820 U/L (high) at baseline, 168 U/L at this visit **S**
 - Low back pain (0 to 10): 4 at baseline, 3 at this visit **S**

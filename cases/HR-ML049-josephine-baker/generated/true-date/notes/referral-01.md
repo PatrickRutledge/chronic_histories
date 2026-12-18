@@ -45,7 +45,7 @@ Singer and dancer, decorated veteran and civil rights activist, under heavy fina
 
 3 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 12.2 g/dL; Platelets: 264 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 1964): 81 mL/min/1.73 m²; Glucose: 94 mg/dL; Total cholesterol: 152 mg/dL; LDL cholesterol: 84 mg/dL (high); HDL cholesterol: 52 mg/dL; Triglycerides: 80 mg/dL; ALT: 24 U/L; Hemoglobin A1c: 5.6%; PHQ-2: 2; PHQ-9: 7; Seattle Angina Questionnaire-7 summary: 70. All results are synthetic.
+Baseline: Hemoglobin: 12.2 g/dL; Platelets: 264 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 2021): 81 mL/min/1.73 m²; Glucose: 94 mg/dL; Total cholesterol: 152 mg/dL; LDL cholesterol: 84 mg/dL (high); HDL cholesterol: 52 mg/dL; Triglycerides: 80 mg/dL; ALT: 24 U/L; Hemoglobin A1c: 5.6%; PHQ-2: 2; PHQ-9: 7; Seattle Angina Questionnaire-7 summary: 70. All results are synthetic.
 
 BP 138/84 mmHg; pulse 64 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 59.8 kg; BMI 21.2 kg/m². All vital signs are synthetic.
 

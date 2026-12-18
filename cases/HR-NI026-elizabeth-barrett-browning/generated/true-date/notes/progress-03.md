@@ -42,7 +42,7 @@ Ms. Barrett Browning returns four weeks after the consultation. She does airway 
 ## Current medications
 
 - Naloxone 4 mg nasal spray, one spray into one nostril for suspected opioid overdose, repeat in 2 to 3 minutes in the other nostril if no response; call 911 **S**
-- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (1819 units) by mouth daily **S**
+- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (2000 units) by mouth daily **S**
 - Morphine sulfate 2 mg/mL oral solution, 4.5 mL (9 mg) by mouth twice daily, morning and bedtime (18 mg a day) **S**
 
 ## Allergies
@@ -84,7 +84,7 @@ All examination findings are synthetic. **S**
    - Continue weekly grief therapy.
    - Safety plan reviewed.
 4. **Vitamin D deficiency and bone health** (E55.9). DXA Z-scores -1.4 at the spine and -1.1 at the femoral neck: within the expected range for age, at the low end, as expected with her low weight and indoor life. No drug treatment needed. **S**
-   - Continue vitamin D3 1819 units daily; recheck at twelve weeks.
+   - Continue vitamin D3 2000 units daily; recheck at twelve weeks.
    - Weight-bearing exercise in the home program.
    - Calcium from food, about 1000 mg a day.
 

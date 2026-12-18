@@ -72,7 +72,7 @@ Completed by the patient on the clinic's online form before the visit and review
 - Diclofenac sodium 1% topical gel, 4 g to the knees up to four times a day **S**
 - Carvedilol 12.5 mg oral tablet, one tablet daily **S**
 - Atorvastatin 20 mg oral tablet, one tablet daily **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1970 units) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral capsule, one capsule daily **S**
 - Zoledronic acid 5 mg in 100 mL, intravenous infusion over at least 15 minutes, once a year **S**
 
 ## Allergies

@@ -54,7 +54,7 @@ Ms. Didrikson Zaharias comes before her second dose of dostarlimab. The first do
 
 BP 110/68 mmHg; pulse 70 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 63.2 kg; BMI 22.4 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.1 g/dL; MCV: 80 fL; White cell count: 6.2 10*3/uL; Platelets: 352 10*3/uL; Creatinine: 0.74 mg/dL; eGFR (CKD-EPI 1948): 104 mL/min/1.73 m²; Glucose: 92 mg/dL; ALT: 22 U/L; AST: 24 U/L; TSH: 2.2 mIU/L; Free T4: 1.2 ng/dL; CEA: 3.4 ng/mL (high); PHQ-9: 4. All results are synthetic.
+Hemoglobin: 12.1 g/dL; MCV: 80 fL; White cell count: 6.2 10*3/uL; Platelets: 352 10*3/uL; Creatinine: 0.74 mg/dL; eGFR (CKD-EPI 2021): 104 mL/min/1.73 m²; Glucose: 92 mg/dL; ALT: 22 U/L; AST: 24 U/L; TSH: 2.2 mIU/L; Free T4: 1.2 ng/dL; CEA: 3.4 ng/mL (high); PHQ-9: 4. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Hemoglobin: 12.1 g/dL; MCV: 80 fL; White cell count: 6.2 10*3/uL; Platelets: 352
 - White cell count: 6.8 10*3/uL at baseline, 6.2 10*3/uL at this visit **S**
 - Platelets: 412 10*3/uL (high) at baseline, 352 10*3/uL at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.74 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1948): 98 mL/min/1.73 m² at baseline, 104 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 98 mL/min/1.73 m² at baseline, 104 mL/min/1.73 m² at this visit **S**
 - Glucose: 88 mg/dL at baseline, 92 mg/dL at this visit **S**
 - ALT: 18 U/L at baseline, 22 U/L at this visit **S**
 - AST: 21 U/L at baseline, 24 U/L at this visit **S**

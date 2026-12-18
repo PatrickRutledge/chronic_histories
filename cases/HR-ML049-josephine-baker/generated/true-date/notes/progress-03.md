@@ -56,14 +56,14 @@ Ms. Baker returns four weeks after ticagrelor was changed to clopidogrel. She to
 
 BP 126/78 mmHg; pulse 60 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 59.9 kg; BMI 21.2 kg/m². All vital signs are synthetic.
 
-Sodium: 140 mmol/L; Potassium: 4.7 mmol/L; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 1964): 74 mL/min/1.73 m²; Glucose: 92 mg/dL; Seattle Angina Questionnaire-7 summary: 84. All results are synthetic.
+Sodium: 140 mmol/L; Potassium: 4.7 mmol/L; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 2021): 74 mL/min/1.73 m²; Glucose: 92 mg/dL; Seattle Angina Questionnaire-7 summary: 84. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.4 mmol/L at baseline, 4.7 mmol/L at this visit **S**
 - Creatinine: 0.82 mg/dL at baseline, 0.88 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1964): 81 mL/min/1.73 m² at baseline, 74 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 81 mL/min/1.73 m² at baseline, 74 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 92 mg/dL at this visit **S**
 - Seattle Angina Questionnaire-7 summary: 70 at baseline, 84 at this visit **S**
 

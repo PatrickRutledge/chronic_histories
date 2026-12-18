@@ -55,14 +55,14 @@ Mr. Hughes returns three weeks after his preventive visit and twelve weeks after
 
 BP 118/76 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 76.2 kg; BMI 20.9 kg/m². All vital signs are synthetic.
 
-Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1942): 102 mL/min/1.73 m²; Glucose: 86 mg/dL; AST: 24 U/L; ALT: 27 U/L; Albumin: 4.2 g/dL; PHQ-9: 4; GAD-7: 6; PEG pain scale: 4. All results are synthetic.
+Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 102 mL/min/1.73 m²; Glucose: 86 mg/dL; AST: 24 U/L; ALT: 27 U/L; Albumin: 4.2 g/dL; PHQ-9: 4; GAD-7: 6; PEG pain scale: 4. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 0.94 mg/dL at baseline, 0.96 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1942): 104 mL/min/1.73 m² at baseline, 102 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 104 mL/min/1.73 m² at baseline, 102 mL/min/1.73 m² at this visit **S**
 - Glucose: 84 mg/dL at baseline, 86 mg/dL at this visit **S**
 - AST: 31 U/L at baseline, 24 U/L at this visit **S**
 - ALT: 38 U/L at baseline, 27 U/L at this visit **S**

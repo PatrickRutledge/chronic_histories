@@ -62,7 +62,7 @@ Mr. Robinson returns three months after his first visit. He had the third inject
 
 BP 126/76 mmHg; pulse 60 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 101.4 kg; BMI 31.3 kg/m². All vital signs are synthetic.
 
-Hemoglobin A1c: 9.2% (high); Urine albumin-to-creatinine ratio: 54 mg/g (high); Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Creatinine: 1.18 mg/dL; eGFR (CKD-EPI 1966, race-free): 74 mL/min/1.73 m² (low); Total cholesterol: 150 mg/dL; LDL cholesterol: 74 mg/dL; HDL cholesterol: 40 mg/dL; Triglycerides: 180 mg/dL (high); ALT: 30 U/L; PHQ-9: 6. All results are synthetic.
+Hemoglobin A1c: 9.2% (high); Urine albumin-to-creatinine ratio: 54 mg/g (high); Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Creatinine: 1.18 mg/dL; eGFR (CKD-EPI 2021, race-free): 74 mL/min/1.73 m² (low); Total cholesterol: 150 mg/dL; LDL cholesterol: 74 mg/dL; HDL cholesterol: 40 mg/dL; Triglycerides: 180 mg/dL (high); ALT: 30 U/L; PHQ-9: 6. All results are synthetic.
 
 ## Change since baseline
 
@@ -71,7 +71,7 @@ Hemoglobin A1c: 9.2% (high); Urine albumin-to-creatinine ratio: 54 mg/g (high); 
 - Sodium: 137 mmol/L at baseline, 139 mmol/L at this visit **S**
 - Potassium: 4.6 mmol/L at baseline, 4.7 mmol/L at this visit **S**
 - Creatinine: 1.12 mg/dL at baseline, 1.18 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1966, race-free): 79 mL/min/1.73 m² (low) at baseline, 74 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 79 mL/min/1.73 m² (low) at baseline, 74 mL/min/1.73 m² (low) at this visit **S**
 - Total cholesterol: 226 mg/dL (high) at baseline, 150 mg/dL at this visit **S**
 - LDL cholesterol: 142 mg/dL (high) at baseline, 74 mg/dL at this visit **S**
 - HDL cholesterol: 38 mg/dL (low) at baseline, 40 mg/dL at this visit **S**

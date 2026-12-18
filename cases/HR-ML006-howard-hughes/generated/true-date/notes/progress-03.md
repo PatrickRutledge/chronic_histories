@@ -55,7 +55,7 @@ Mr. Hughes returns four weeks after starting buprenorphine and sertraline. Withd
 
 BP 118/76 mmHg; pulse 78 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 73.4 kg; BMI 20.1 kg/m². All vital signs are synthetic.
 
-Right ear threshold at 500 Hz: 20 dB; Left ear threshold at 500 Hz: 20 dB; Right ear threshold at 1000 Hz: 25 dB; Left ear threshold at 1000 Hz: 30 dB (high); Right ear threshold at 1921 Hz: 35 dB (high); Left ear threshold at 1921 Hz: 40 dB (high); Right ear threshold at 4000 Hz: 60 dB (high); Left ear threshold at 4000 Hz: 65 dB (high); PHQ-9: 7; GAD-7: 10; PEG pain scale: 5.7. All results are synthetic.
+Right ear threshold at 500 Hz: 20 dB; Left ear threshold at 500 Hz: 20 dB; Right ear threshold at 1000 Hz: 25 dB; Left ear threshold at 1000 Hz: 30 dB (high); Right ear threshold at 2000 Hz: 35 dB (high); Left ear threshold at 2000 Hz: 40 dB (high); Right ear threshold at 4000 Hz: 60 dB (high); Left ear threshold at 4000 Hz: 65 dB (high); PHQ-9: 7; GAD-7: 10; PEG pain scale: 5.7. All results are synthetic.
 
 ## Change since baseline
 
@@ -85,7 +85,7 @@ All examination findings are synthetic. **S**
    - Continue buprenorphine; dispensed two weeks at a time.
    - Urine test at the next visit, as a planned exposure with his therapist's help.
    - More fluids and fiber; a stool softener if needed.
-3. **Bilateral sensorineural hearing loss** (H90.3). Thresholds 20 dB at 500 Hz, 25 to 30 dB at 1000 Hz, 35 to 40 dB at 1921 Hz and 60 to 65 dB at 4000 Hz in both ears, with a notch at 4000 Hz: noise-induced hearing loss from years of flying loud aircraft. It makes meetings harder and adds to his isolation. **S**
+3. **Bilateral sensorineural hearing loss** (H90.3). Thresholds 20 dB at 500 Hz, 25 to 30 dB at 1000 Hz, 35 to 40 dB at 2000 Hz and 60 to 65 dB at 4000 Hz in both ears, with a notch at 4000 Hz: noise-induced hearing loss from years of flying loud aircraft. It makes meetings harder and adds to his isolation. **S**
    - Hearing aids, with a remote microphone for meetings.
    - Hearing protection when flying and in the factory.
 4. **Chronic pain after major trauma** (G89.21). PEG 5.7, down from 6.7, on buprenorphine, scheduled acetaminophen and physical therapy. **S**

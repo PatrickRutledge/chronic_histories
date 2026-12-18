@@ -17,13 +17,13 @@ The patient participates in this fictional visit for new patient: chronic pain f
 
 ## Objective
 
-Hemoglobin: 13.9 g/dL; White cell count: 4.6 10*3/uL; Platelets: 118 10*3/uL (low); Sodium: 137 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1991): 97 mL/min/1.73 m²; Glucose (fasting): 162 mg/dL (high); ALT: 88 U/L (high); AST: 96 U/L (high); Alkaline phosphatase: 104 U/L; Total bilirubin: 1.1 mg/dL; Albumin: 3.6 g/dL; INR: 1.1; Hemoglobin A1c: 7.4% (high); Total cholesterol: 186 mg/dL; LDL cholesterol: 112 mg/dL (high); HDL cholesterol: 38 mg/dL (low); Triglycerides: 178 mg/dL (high); Urine albumin-creatinine ratio: 18 mg/g; AUDIT-C: 7; PHQ-2: 1; Pain (0 to 10): 7. All results are synthetic.
+Hemoglobin: 13.9 g/dL; White cell count: 4.6 10*3/uL; Platelets: 118 10*3/uL (low); Sodium: 137 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 97 mL/min/1.73 m²; Glucose (fasting): 162 mg/dL (high); ALT: 88 U/L (high); AST: 96 U/L (high); Alkaline phosphatase: 104 U/L; Total bilirubin: 1.1 mg/dL; Albumin: 3.6 g/dL; INR: 1.1; Hemoglobin A1c: 7.4% (high); Total cholesterol: 186 mg/dL; LDL cholesterol: 112 mg/dL (high); HDL cholesterol: 38 mg/dL (low); Triglycerides: 178 mg/dL (high); Urine albumin-creatinine ratio: 18 mg/g; AUDIT-C: 7; PHQ-2: 1; Pain (0 to 10): 7. All results are synthetic.
 
 BP 138/84 mmHg; pulse 80 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 86 kg; BMI 27.1 kg/m². All vital signs are synthetic.
 
 ## Assessment
 
-Active problems: Raised transaminases (ALT 88, AST 96 U/L) and low platelets (118) on today's tests, with spider angiomas and palmar erythema, in a man of 57 who received many blood transfusions after crashes before 1962 and drinks most evenings: chronic liver disease, most likely hepatitis C, must be excluded. Hepatitis C antibody with reflex RNA, hepatitis A and B serology, HIV, liver ultrasound and hepatology review ordered; Type 2 diabetes on metformin, A1c 7.4%; Chronic pain in the back, hips, pelvis and knees after dozens of fractures from stunt crashes, including a broken pelvis; ibuprofen stopped, and managed without oral NSAIDs or opioids. Strengths and supports remain part of the care plan. **S**
+Active problems: Raised transaminases (ALT 88, AST 96 U/L) and low platelets (118) on today's tests, with spider angiomas and palmar erythema, in a man of 57 who received many blood transfusions after crashes before 1992 and drinks most evenings: chronic liver disease, most likely hepatitis C, must be excluded. Hepatitis C antibody with reflex RNA, hepatitis A and B serology, HIV, liver ultrasound and hepatology review ordered; Type 2 diabetes on metformin, A1c 7.4%; Chronic pain in the back, hips, pelvis and knees after dozens of fractures from stunt crashes, including a broken pelvis; ibuprofen stopped, and managed without oral NSAIDs or opioids. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

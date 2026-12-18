@@ -23,7 +23,7 @@ BP 158/86 mmHg; pulse 84 bpm; respirations 20/min; temperature 36.7 °C; oxygen 
 
 ## Assessment
 
-Active problems: Heart failure with preserved ejection fraction, NYHA class II to III at diagnosis; synthetic modern diagnosis linked to the documented 1785 heart failure; Hypertensive heart disease with heart failure. Strengths and supports remain part of the care plan. **S**
+Active problems: Heart failure with preserved ejection fraction, NYHA class II to III at diagnosis; synthetic modern diagnosis linked to the documented 1906 heart failure; Hypertensive heart disease with heart failure. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

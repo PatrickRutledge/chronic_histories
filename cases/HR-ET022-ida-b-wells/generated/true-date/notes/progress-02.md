@@ -19,7 +19,7 @@ Two-week review of home blood pressure readings, the repeat urine test and the k
 
 ## History of present illness
 
-Mrs. Wells returns two weeks after her first visit with her home blood pressure log and the outside report she obtained: two years ago another clinic measured her creatinine at 1.05 mg/dL and reported an eGFR of 64 as normal. That report used an older equation that raised the estimate for Black patients; recalculated with the race-free CKD-EPI 1926 equation it is 59, already reduced, and no urine albumin test was done then. Her home readings over seven days average 150/88. She stopped naproxen at the first visit and uses acetaminophen for her knees, which works. Her ankles still swell a little by evening and she is still tired in the afternoons. She had her kidney ultrasound this morning and saw Dr. Lindqvist-Moore of nephrology afterwards. She asked to see each calculation and was given copies. **S**
+Mrs. Wells returns two weeks after her first visit with her home blood pressure log and the outside report she obtained: two years ago another clinic measured her creatinine at 1.05 mg/dL and reported an eGFR of 64 as normal. That report used an older equation that raised the estimate for Black patients; recalculated with the race-free CKD-EPI 2021 equation it is 59, already reduced, and no urine albumin test was done then. Her home readings over seven days average 150/88. She stopped naproxen at the first visit and uses acetaminophen for her knees, which works. Her ankles still swell a little by evening and she is still tired in the afternoons. She had her kidney ultrasound this morning and saw Dr. Lindqvist-Moore of nephrology afterwards. She asked to see each calculation and was given copies. **S**
 
 | Element | Detail |
 |---|---|

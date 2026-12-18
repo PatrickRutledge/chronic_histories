@@ -42,7 +42,7 @@ Ms. Barrett Browning returns seven months after diagnosis and ten weeks after an
 ## Current medications
 
 - Naloxone 4 mg nasal spray, one spray into one nostril for suspected opioid overdose, repeat in 2 to 3 minutes in the other nostril if no response; call 911 **S**
-- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (1819 units) by mouth daily **S**
+- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (2000 units) by mouth daily **S**
 - Morphine sulfate 2 mg/mL oral solution, 3.5 mL (7 mg) by mouth twice daily, morning and bedtime (14 mg a day) **S**
 
 ## Allergies

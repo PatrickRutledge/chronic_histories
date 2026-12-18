@@ -56,7 +56,7 @@ Mr. Clemens returns three weeks after his wellness visit, a few days before he l
 
 BP 128/76 mmHg; pulse 70 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 65.4 kg; BMI 21.9 kg/m². All vital signs are synthetic.
 
-Uric acid: 6.4 mg/dL; Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1.09 mg/dL; eGFR (CKD-EPI 1900): 73 mL/min/1.73 m²; Glucose: 96 mg/dL; PHQ-9: 5. All results are synthetic.
+Uric acid: 6.4 mg/dL; Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1.09 mg/dL; eGFR (CKD-EPI 2021): 73 mL/min/1.73 m²; Glucose: 96 mg/dL; PHQ-9: 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -64,7 +64,7 @@ Uric acid: 6.4 mg/dL; Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1.0
 - Sodium: 140 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.4 mmol/L at baseline, 4.4 mmol/L at this visit **S**
 - Creatinine: 1.08 mg/dL at baseline, 1.09 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1900): 74 mL/min/1.73 m² at baseline, 73 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 74 mL/min/1.73 m² at baseline, 73 mL/min/1.73 m² at this visit **S**
 - Glucose: 101 mg/dL (high) at baseline, 96 mg/dL at this visit **S**
 - PHQ-9: 11 at baseline, 5 at this visit **S**
 

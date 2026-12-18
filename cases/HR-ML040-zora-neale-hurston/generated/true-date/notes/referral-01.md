@@ -45,7 +45,7 @@ Writer, anthropologist and substitute teacher with a low and irregular income; O
 
 3 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: NT-proBNP: 480 pg/mL (high); Sodium: 140 mmol/L; Potassium: 3.9 mmol/L; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 1953): 72 mL/min/1.73 m²; Glucose: 96 mg/dL; Magnesium: 2 mg/dL; Hemoglobin: 12.4 g/dL; TSH: 1.9 mIU/L; Hemoglobin A1c: 5.6%; Total cholesterol: 212 mg/dL (high); LDL cholesterol: 132 mg/dL (high); HDL cholesterol: 54 mg/dL; Triglycerides: 130 mg/dL; ALT: 18 U/L; Urine albumin-to-creatinine ratio: 22 mg/g; PHQ-2: 1. All results are synthetic.
+Baseline: NT-proBNP: 480 pg/mL (high); Sodium: 140 mmol/L; Potassium: 3.9 mmol/L; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 2021): 72 mL/min/1.73 m²; Glucose: 96 mg/dL; Magnesium: 2 mg/dL; Hemoglobin: 12.4 g/dL; TSH: 1.9 mIU/L; Hemoglobin A1c: 5.6%; Total cholesterol: 212 mg/dL (high); LDL cholesterol: 132 mg/dL (high); HDL cholesterol: 54 mg/dL; Triglycerides: 130 mg/dL; ALT: 18 U/L; Urine albumin-to-creatinine ratio: 22 mg/g; PHQ-2: 1. All results are synthetic.
 
 BP 176/103 mmHg; pulse 82 bpm; respirations 18/min; temperature 36.7 °C; oxygen saturation 96% on room air; weight 84.2 kg; BMI 30.9 kg/m². All vital signs are synthetic.
 

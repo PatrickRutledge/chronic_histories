@@ -55,7 +55,7 @@ Mr. Frazier returns nine weeks after his preventive visit. He has taken semaglut
 
 BP 122/76 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 97.2 kg; BMI 29.3 kg/m². All vital signs are synthetic.
 
-Hemoglobin A1c: 6.8% (high); Sodium: 140 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 1.06 mg/dL; eGFR (CKD-EPI 2003, no race term): 78 mL/min/1.73 m²; Urine albumin-to-creatinine ratio: 14 mg/g; AST: 38 U/L; ALT: 31 U/L; Albumin: 4.1 g/dL; Total bilirubin: 0.8 mg/dL; Platelets: 140 10*3/uL (low); Alpha-fetoprotein (AFP): 4 ng/mL. All results are synthetic.
+Hemoglobin A1c: 6.8% (high); Sodium: 140 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 1.06 mg/dL; eGFR (CKD-EPI 2021, no race term): 78 mL/min/1.73 m²; Urine albumin-to-creatinine ratio: 14 mg/g; AST: 38 U/L; ALT: 31 U/L; Albumin: 4.1 g/dL; Total bilirubin: 0.8 mg/dL; Platelets: 140 10*3/uL (low); Alpha-fetoprotein (AFP): 4 ng/mL. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Hemoglobin A1c: 6.8% (high); Sodium: 140 mmol/L; Potassium: 4.5 mmol/L; Creatini
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.6 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Creatinine: 1.08 mg/dL at baseline, 1.06 mg/dL at this visit **S**
-- eGFR (CKD-EPI 2003, no race term): 77 mL/min/1.73 m² at baseline, 78 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021, no race term): 77 mL/min/1.73 m² at baseline, 78 mL/min/1.73 m² at this visit **S**
 - Urine albumin-to-creatinine ratio: 18 mg/g at baseline, 14 mg/g at this visit **S**
 - AST: 48 U/L (high) at baseline, 38 U/L at this visit **S**
 - ALT: 42 U/L at baseline, 31 U/L at this visit **S**
@@ -117,7 +117,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Referral | Variceal screening | Endoscopy when portal hypertension cannot be ruled out; repeat in 2 years if no varices and the liver injury continues | Up to date | No varices in April; repeat in two years |
 | Laboratory | Hemoglobin A1c | Every 3 months until at goal or after a change in treatment, then every 6 months | Completed today | 6.8%, at goal |
 | Examination | Blood pressure (clinic and home), weight and BMI | Every visit | Completed today | 122/76 in the clinic; home average 124/78; weight 97.2 kg |
-| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2003) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Completed today | Sodium 140, potassium 4.5, creatinine 1.06 mg/dL, eGFR 78 |
+| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2021) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Completed today | Sodium 140, potassium 4.5, creatinine 1.06 mg/dL, eGFR 78 |
 | Laboratory | Urine albumin-to-creatinine ratio | Yearly | Completed today | 14 mg/g |
 | Examination | Dilated eye examination | At the start of care, then every 1 to 2 years; promptly when A1c is falling quickly on a GLP-1 receptor agonist | Up to date | Dilated examination in June: no diabetic retinopathy |
 | Examination | Comprehensive foot examination | Yearly | Up to date | At intake; next in February |

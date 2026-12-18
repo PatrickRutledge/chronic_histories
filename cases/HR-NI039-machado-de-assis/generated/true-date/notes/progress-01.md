@@ -17,7 +17,7 @@ The patient participates in this fictional visit for new patient visit for lifel
 
 ## Objective
 
-Hemoglobin: 14.2 g/dL; White cell count: 6.1 10*3/uL; Platelets: 228 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Glucose: 92 mg/dL; Calcium: 9.4 mg/dL; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1900): 80 mL/min/1.73 m²; ALT: 19 U/L; AST: 22 U/L; Magnesium: 2 mg/dL; TSH: 1.8 mIU/L; PHQ-9: 9; GAD-7: 6; AUDIT-C: 1; Montreal Cognitive Assessment: 27. All results are synthetic.
+Hemoglobin: 14.2 g/dL; White cell count: 6.1 10*3/uL; Platelets: 228 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Glucose: 92 mg/dL; Calcium: 9.4 mg/dL; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 80 mL/min/1.73 m²; ALT: 19 U/L; AST: 22 U/L; Magnesium: 2 mg/dL; TSH: 1.8 mIU/L; PHQ-9: 9; GAD-7: 6; AUDIT-C: 1; Montreal Cognitive Assessment: 27. All results are synthetic.
 
 BP 132/80 mmHg; pulse 74 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 62 kg; BMI 22.2 kg/m². All vital signs are synthetic.
 

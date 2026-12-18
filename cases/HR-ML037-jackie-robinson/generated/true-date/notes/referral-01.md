@@ -41,7 +41,7 @@ Mr. Robinson has had type 2 diabetes for about fifteen years, treated with metfo
 
 6 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin A1c: 10.4% (high); Glucose (random): 248 mg/dL (high); Sodium: 137 mmol/L; Potassium: 4.6 mmol/L; Creatinine: 1.12 mg/dL; eGFR (CKD-EPI 1966, race-free): 79 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 86 mg/g (high); Total cholesterol: 226 mg/dL (high); LDL cholesterol: 142 mg/dL (high); HDL cholesterol: 38 mg/dL (low); Triglycerides: 230 mg/dL (high); ALT: 28 U/L; AST: 24 U/L; Hemoglobin: 13.9 g/dL; Platelets: 250 10*3/uL; Vitamin B12: 380 pg/mL; TSH: 1.8 mIU/L; PHQ-9: 9. All results are synthetic.
+Baseline: Hemoglobin A1c: 10.4% (high); Glucose (random): 248 mg/dL (high); Sodium: 137 mmol/L; Potassium: 4.6 mmol/L; Creatinine: 1.12 mg/dL; eGFR (CKD-EPI 2021, race-free): 79 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 86 mg/g (high); Total cholesterol: 226 mg/dL (high); LDL cholesterol: 142 mg/dL (high); HDL cholesterol: 38 mg/dL (low); Triglycerides: 230 mg/dL (high); ALT: 28 U/L; AST: 24 U/L; Hemoglobin: 13.9 g/dL; Platelets: 250 10*3/uL; Vitamin B12: 380 pg/mL; TSH: 1.8 mIU/L; PHQ-9: 9. All results are synthetic.
 
 BP 152/92 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 104 kg; BMI 32.1 kg/m². All vital signs are synthetic.
 

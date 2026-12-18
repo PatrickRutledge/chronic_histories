@@ -57,14 +57,14 @@ Sugar Ray Robinson came in without an appointment with his care partner because 
 
 BP 118/70 mmHg; pulse 56 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 98% on room air; weight 74.6 kg; BMI 23 kg/m². All vital signs are synthetic.
 
-Sodium: 138 mmol/L; Potassium: 4.6 mmol/L; Creatinine: 1.2 mg/dL; eGFR (CKD-EPI 1979): 68 mL/min/1.73 m²; Glucose: 112 mg/dL. All results are synthetic.
+Sodium: 138 mmol/L; Potassium: 4.6 mmol/L; Creatinine: 1.2 mg/dL; eGFR (CKD-EPI 2021): 68 mL/min/1.73 m²; Glucose: 112 mg/dL. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 4.4 mmol/L at baseline, 4.6 mmol/L at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1.2 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1979): 85 mL/min/1.73 m² at baseline, 68 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 85 mL/min/1.73 m² at baseline, 68 mL/min/1.73 m² at this visit **S**
 - Glucose: 126 mg/dL at baseline, 112 mg/dL at this visit **S**
 
 ## Physical examination

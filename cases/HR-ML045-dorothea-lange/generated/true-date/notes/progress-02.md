@@ -47,7 +47,7 @@ Ms. Lange returns 16 days after presenting with about 18 months of new fatigue, 
 
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for muscle aching, no more than 3000 mg a day **S**
 - Omeprazole 20 mg delayed-release oral capsule, one capsule by mouth 30 to 60 minutes before breakfast, an eight-week trial for heartburn **S**
-- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (1931 units) by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (2000 units) by mouth once daily **S**
 
 ## Allergies
 
@@ -80,7 +80,7 @@ All examination findings are synthetic. **S**
    - Home overnight oximetry because her sleep is unrefreshing.
    - Sedation and anesthesia precautions recorded in the chart.
 2. **Osteoporosis of the right hip, with vitamin D insufficiency** (M81.8). Right femoral neck T-score -2.7, left -1.6, lumbar spine -1.8; no vertebral fracture. Disuse of the polio-affected leg lowers bone density on that side, and with two falls her fracture risk is high (FRAX about 16 percent major and 4.5 percent hip). PTH, alkaline phosphatase, phosphate, magnesium, and calcium are normal; vitamin D is low. An oral bisphosphonate is not a good choice while she has reflux symptoms. **S**
-   - Vitamin D3 1931 units daily now.
+   - Vitamin D3 2000 units daily now.
    - Zoledronic acid 5 mg intravenously once vitamin D is replete, at the next visit.
    - 24-hour urine calcium before the infusion.
    - Calcium from food, about 1200 mg a day.
@@ -124,7 +124,7 @@ Items the monitoring protocol calls for at this visit. **S**
 
 ## Medication changes
 
-- Started: Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (1931 units) by mouth once daily **S**
+- Started: Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (2000 units) by mouth once daily **S**
 
 ## Guideline basis
 

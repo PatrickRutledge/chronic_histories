@@ -67,7 +67,7 @@ Ms. Hansberry called the oncology line on day 4 of her fifth cycle of modified F
 
 BP 98/62 mmHg; pulse 104 bpm; respirations 16/min; temperature 37.1 °C; oxygen saturation 99% on room air; weight 53.6 kg; BMI 20.2 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 11 g/dL (low); White cell count: 6.2 10*3/uL; Absolute neutrophil count: 4.1 10*3/uL; Platelets: 188 10*3/uL; Sodium: 134 mmol/L (low); Potassium: 3.2 mmol/L (low); Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 1958): 83 mL/min/1.73 m²; Glucose: 118 mg/dL (high); Magnesium: 1.6 mg/dL (low). All results are synthetic.
+Hemoglobin: 11 g/dL (low); White cell count: 6.2 10*3/uL; Absolute neutrophil count: 4.1 10*3/uL; Platelets: 188 10*3/uL; Sodium: 134 mmol/L (low); Potassium: 3.2 mmol/L (low); Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 2021): 83 mL/min/1.73 m²; Glucose: 118 mg/dL (high); Magnesium: 1.6 mg/dL (low). All results are synthetic.
 
 ## Change since baseline
 
@@ -77,7 +77,7 @@ Hemoglobin: 11 g/dL (low); White cell count: 6.2 10*3/uL; Absolute neutrophil co
 - Sodium: 138 mmol/L at baseline, 134 mmol/L (low) at this visit **S**
 - Potassium: 4 mmol/L at baseline, 3.2 mmol/L (low) at this visit **S**
 - Creatinine: 0.7 mg/dL at baseline, 0.94 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1958): 118 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 118 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
 - Glucose: 132 mg/dL (high) at baseline, 118 mg/dL (high) at this visit **S**
 
 ## Physical examination

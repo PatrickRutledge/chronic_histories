@@ -55,7 +55,7 @@ Mrs. Hamer returns five weeks after her preventive visit; she turned 50 this mon
 
 BP 124/76 mmHg; pulse 74 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 90 kg; BMI 33.9 kg/m². All vital signs are synthetic.
 
-Hemoglobin A1c: 6.9% (high); Urine albumin-to-creatinine ratio: 41 mg/g (high); Potassium: 4.5 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1962): 69 mL/min/1.73 m² (low); AHC-HRSN screen: core needs positive (0 to 5): 1. All results are synthetic.
+Hemoglobin A1c: 6.9% (high); Urine albumin-to-creatinine ratio: 41 mg/g (high); Potassium: 4.5 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 69 mL/min/1.73 m² (low); AHC-HRSN screen: core needs positive (0 to 5): 1. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Hemoglobin A1c: 6.9% (high); Urine albumin-to-creatinine ratio: 41 mg/g (high); 
 - Urine albumin-to-creatinine ratio: 88 mg/g (high) at baseline, 41 mg/g (high) at this visit **S**
 - Potassium: 4.3 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1962): 73 mL/min/1.73 m² (low) at baseline, 69 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 73 mL/min/1.73 m² (low) at baseline, 69 mL/min/1.73 m² (low) at this visit **S**
 - AHC-HRSN screen: core needs positive (0 to 5): 3 at baseline, 1 at this visit **S**
 
 ## Immunizations given today

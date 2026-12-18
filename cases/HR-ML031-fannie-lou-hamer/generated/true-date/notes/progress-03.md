@@ -55,14 +55,14 @@ Mrs. Hamer returns six weeks after starting amlodipine-benazepril and dapagliflo
 
 BP 136/84 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 91.8 kg; BMI 34.6 kg/m². All vital signs are synthetic.
 
-Sodium: 140 mmol/L; Potassium: 4.7 mmol/L; Creatinine: 1.04 mg/dL; eGFR (CKD-EPI 1962): 66 mL/min/1.73 m² (low); Total cholesterol: 154 mg/dL; LDL cholesterol: 80 mg/dL; HDL cholesterol: 46 mg/dL (low); Triglycerides: 142 mg/dL; ALT: 26 U/L. All results are synthetic.
+Sodium: 140 mmol/L; Potassium: 4.7 mmol/L; Creatinine: 1.04 mg/dL; eGFR (CKD-EPI 2021): 66 mL/min/1.73 m² (low); Total cholesterol: 154 mg/dL; LDL cholesterol: 80 mg/dL; HDL cholesterol: 46 mg/dL (low); Triglycerides: 142 mg/dL; ALT: 26 U/L. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.3 mmol/L at baseline, 4.7 mmol/L at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 1.04 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1962): 73 mL/min/1.73 m² (low) at baseline, 66 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 73 mL/min/1.73 m² (low) at baseline, 66 mL/min/1.73 m² (low) at this visit **S**
 - Total cholesterol: 228 mg/dL (high) at baseline, 154 mg/dL at this visit **S**
 - LDL cholesterol: 146 mg/dL (high) at baseline, 80 mg/dL at this visit **S**
 - HDL cholesterol: 44 mg/dL (low) at baseline, 46 mg/dL (low) at this visit **S**

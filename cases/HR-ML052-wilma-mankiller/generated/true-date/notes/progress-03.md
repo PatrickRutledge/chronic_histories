@@ -58,7 +58,7 @@ Ms. Mankiller returns six weeks after starting prednisone, which reached 40 mg e
 
 BP 128/82 mmHg; pulse 80 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 63.9 kg; BMI 24.1 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.2 g/dL; White cell count: 10.4 10*3/uL; Platelets: 284 10*3/uL; Potassium: 4 mmol/L; Glucose: 104 mg/dL (high); Creatinine: 0.76 mg/dL; eGFR (CKD-EPI 1975): 105 mL/min/1.73 m²; ALT: 20 U/L; Forced vital capacity (seated): 3.48 L; Femoral neck Z-score (DXA): -0.4; Lumbar spine Z-score (DXA): -0.7; PHQ-2: 1. All results are synthetic.
+Hemoglobin: 13.2 g/dL; White cell count: 10.4 10*3/uL; Platelets: 284 10*3/uL; Potassium: 4 mmol/L; Glucose: 104 mg/dL (high); Creatinine: 0.76 mg/dL; eGFR (CKD-EPI 2021): 105 mL/min/1.73 m²; ALT: 20 U/L; Forced vital capacity (seated): 3.48 L; Femoral neck Z-score (DXA): -0.4; Lumbar spine Z-score (DXA): -0.7; PHQ-2: 1. All results are synthetic.
 
 ## Change since baseline
 
@@ -68,7 +68,7 @@ Hemoglobin: 13.2 g/dL; White cell count: 10.4 10*3/uL; Platelets: 284 10*3/uL; P
 - Potassium: 4.2 mmol/L at baseline, 4 mmol/L at this visit **S**
 - Glucose: 88 mg/dL at baseline, 104 mg/dL (high) at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.76 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1975): 102 mL/min/1.73 m² at baseline, 105 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 102 mL/min/1.73 m² at baseline, 105 mL/min/1.73 m² at this visit **S**
 - ALT: 18 U/L at baseline, 20 U/L at this visit **S**
 - Forced vital capacity (seated): 3.3 L at baseline, 3.48 L at this visit **S**
 

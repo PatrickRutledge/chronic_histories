@@ -55,7 +55,7 @@ Mr. Klee returns four weeks after starting mycophenolate 500 mg twice a day, wit
 
 BP 120/76 mmHg; pulse 84 bpm; respirations 18/min; temperature 36.7 °C; oxygen saturation 95% on room air; weight 57.6 kg; BMI 20.4 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.5 g/dL (low); White cell count: 6.1 10*3/uL; Neutrophils: 4 10*3/uL; Lymphocytes: 1.2 10*3/uL; Platelets: 290 10*3/uL; ALT: 25 U/L; AST: 26 U/L; Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 1931): 97 mL/min/1.73 m². All results are synthetic.
+Hemoglobin: 12.5 g/dL (low); White cell count: 6.1 10*3/uL; Neutrophils: 4 10*3/uL; Lymphocytes: 1.2 10*3/uL; Platelets: 290 10*3/uL; ALT: 25 U/L; AST: 26 U/L; Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 2021): 97 mL/min/1.73 m². All results are synthetic.
 
 ## Change since baseline
 
@@ -67,7 +67,7 @@ Hemoglobin: 12.5 g/dL (low); White cell count: 6.1 10*3/uL; Neutrophils: 4 10*3/
 - ALT: 22 U/L at baseline, 25 U/L at this visit **S**
 - AST: 24 U/L at baseline, 26 U/L at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.9 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1931): 96 mL/min/1.73 m² at baseline, 97 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 96 mL/min/1.73 m² at baseline, 97 mL/min/1.73 m² at this visit **S**
 
 ## Physical examination
 

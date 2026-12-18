@@ -19,12 +19,12 @@ Four-week bone health review. **S**
 
 ## History of present illness
 
-Ms. Richards returns four weeks after her intake visit. She takes vitamin D3 1971 units every day. She has added yogurt, cheese, and calcium-fortified orange juice, and her three-day food record shows about 1200 mg of calcium a day. She keeps walking and lifting weights and has had no falls. She did not collect the 24-hour urine sample before this visit because she was traveling for three weeks. She saw the endocrinologist this morning. Her balance and strength program with the physical therapist starts next week, and she has a routine dental examination booked next month. She has had no alcohol and no cravings. **S**
+Ms. Richards returns four weeks after her intake visit. She takes vitamin D3 2000 units every day. She has added yogurt, cheese, and calcium-fortified orange juice, and her three-day food record shows about 1200 mg of calcium a day. She keeps walking and lifting weights and has had no falls. She did not collect the 24-hour urine sample before this visit because she was traveling for three weeks. She saw the endocrinologist this morning. Her balance and strength program with the physical therapist starts next week, and she has a routine dental examination booked next month. She has had no alcohol and no cravings. **S**
 
 | Element | Detail |
 |---|---|
 | Calcium intake | About 1200 mg a day from food by three-day record |
-| Vitamin D | D3 1971 units daily, no missed doses |
+| Vitamin D | D3 2000 units daily, no missed doses |
 | Falls | None |
 | Pending tests | 24-hour urine calcium not yet collected |
 | Recovery | No alcohol; no cravings |
@@ -42,7 +42,7 @@ Ms. Richards returns four weeks after her intake visit. She takes vitamin D3 197
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 50 mcg (1971 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 
 ## Allergies
 
@@ -68,7 +68,7 @@ All examination findings are synthetic. **S**
 ## Assessment and plan
 
 1. **Low bone mass with high fracture risk by FRAX** (M85.89). Lumbar spine T-score -2.3, femoral neck -2.0, and total hip -1.7: low bone mass, not osteoporosis by T-score. FRAX 22 percent for a major osteoporotic fracture and 3.6 percent for hip fracture, both above the treatment thresholds of 20 and 3 percent. Secondary-causes tests are normal apart from vitamin D of 24 ng/mL, now being repleted; the 24-hour urine calcium is outstanding. The endocrinologist agrees that treatment is indicated and recommends zoledronic acid once vitamin D is 30 ng/mL or more and the dental examination is done. **S**
-   - Continue vitamin D3 1971 units daily and about 1200 mg of calcium a day from food.
+   - Continue vitamin D3 2000 units daily and about 1200 mg of calcium a day from food.
    - Collect the 24-hour urine calcium before the three-month visit; container and written instructions given again.
    - Recheck 25-hydroxyvitamin D, calcium, and creatinine at three months; first zoledronic acid infusion that day if they are in range.
    - Routine dental examination next month.

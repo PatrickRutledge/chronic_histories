@@ -19,11 +19,11 @@ Three-month bone health review before the first zoledronic acid infusion. **S**
 
 ## History of present illness
 
-Ms. Richards returns three months after intake. She has taken vitamin D3 1971 units every day and keeps her calcium at about 1200 mg a day from food. She collected the 24-hour urine sample over the weekend, and the result came back this morning with her blood tests. Her routine dental examination three weeks ago found no problems and no dental work is planned. She finished all 16 sessions of the balance and strength program four days ago and now does the home program three times a week. She has had no falls. She has had no alcohol. She has read about the infusion and asked about the flu-like reaction that can follow a first dose. **S**
+Ms. Richards returns three months after intake. She has taken vitamin D3 2000 units every day and keeps her calcium at about 1200 mg a day from food. She collected the 24-hour urine sample over the weekend, and the result came back this morning with her blood tests. Her routine dental examination three weeks ago found no problems and no dental work is planned. She finished all 16 sessions of the balance and strength program four days ago and now does the home program three times a week. She has had no falls. She has had no alcohol. She has read about the infusion and asked about the flu-like reaction that can follow a first dose. **S**
 
 | Element | Detail |
 |---|---|
-| Vitamin D | D3 1971 units daily, no missed doses |
+| Vitamin D | D3 2000 units daily, no missed doses |
 | Dental status | Routine examination three weeks ago; no work planned |
 | Balance program | 16 of 16 sessions; home program three times a week |
 | Falls | None |
@@ -42,7 +42,7 @@ Ms. Richards returns three months after intake. She has taken vitamin D3 1971 un
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 50 mcg (1971 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 - Zoledronic acid 5 mg in 100 mL intravenous infusion over 30 minutes, once every 12 months **S**
 - Acetaminophen 500 mg oral tablet, two tablets every 6 hours as needed for aches or fever for up to three days after the infusion (no more than 3 g a day) **S**
 
@@ -79,7 +79,7 @@ All examination findings are synthetic. **S**
 1. **Low bone mass with high fracture risk by FRAX, starting treatment** (M85.89). 25-hydroxyvitamin D 38 ng/mL, now at target. Calcium 9.5 mg/dL, creatinine 0.8 mg/dL, eGFR 81, and 24-hour urine calcium 172 mg, all normal, so the secondary-causes work-up is complete and shows no cause. Dental examination done. Ready for the first dose. **S**
    - Zoledronic acid 5 mg intravenously over 30 minutes in the infusion room today, after a glass of water.
    - Acetaminophen 1000 mg every 6 hours as needed for up to three days for the aches or fever that can follow a first dose.
-   - Continue vitamin D3 1971 units daily and calcium from food.
+   - Continue vitamin D3 2000 units daily and calcium from food.
    - Fasting morning CTX and calcium at the six-month visit.
 2. **History of falls** (Z91.81). Balance much improved after the program: tandem stance 18 seconds, up from 8; Timed Up and Go 9 seconds, down from 11; no falls. **S**
    - Home balance and strength program three times a week.

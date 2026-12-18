@@ -39,7 +39,7 @@ TSH 1.6 mIU/L; sodium 139 mmol/L, potassium 4.2 mmol/L, creatinine 0.96 mg/dL (e
 
 ## Assessment
 
-1. **Essential tremor** (G25.0). An isolated tremor syndrome of bilateral upper-limb action tremor present for at least three years, without tremor elsewhere or other neurological signs: essential tremor by the MDS 1608 criteria. Thyroid and metabolic causes are excluded, and he takes no tremor-inducing drug. Alcohol rebound and caffeine add an enhanced physiological component, and the brief response to alcohol is typical of essential tremor. There are no features of Parkinson disease (no rest or re-emergent tremor, bradykinesia, or rigidity) or of dystonic tremor, so no imaging is needed. **S**
+1. **Essential tremor** (G25.0). An isolated tremor syndrome of bilateral upper-limb action tremor present for at least three years, without tremor elsewhere or other neurological signs: essential tremor by the MDS 2018 criteria. Thyroid and metabolic causes are excluded, and he takes no tremor-inducing drug. Alcohol rebound and caffeine add an enhanced physiological component, and the brief response to alcohol is typical of essential tremor. There are no features of Parkinson disease (no rest or re-emergent tremor, bradykinesia, or rigidity) or of dystonic tremor, so no imaging is needed. **S**
 2. **Hazardous drinking** (Z72.89). Alcohol steadies essential tremor for an hour or so and worsens it the next morning; using it as treatment risks escalating use, so it should be discussed openly as part of the tremor plan. **S**
 
 ## Recommendations

@@ -55,7 +55,7 @@ Ms. Didrikson Zaharias comes on the day of her fifth dose, after restaging MRI a
 
 BP 114/72 mmHg; pulse 60 bpm; respirations 14/min; temperature 36.4 °C; oxygen saturation 99% on room air; weight 63.8 kg; BMI 22.6 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13 g/dL; White cell count: 6 10*3/uL; Platelets: 268 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.75 mg/dL; eGFR (CKD-EPI 1948): 102 mL/min/1.73 m²; Glucose: 89 mg/dL; ALT: 20 U/L; AST: 22 U/L; Alkaline phosphatase: 70 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 4.4 g/dL; TSH: 12.6 mIU/L (high); Free T4: 0.6 ng/dL (low); CEA: 2.1 ng/mL; PHQ-9: 3. All results are synthetic.
+Hemoglobin: 13 g/dL; White cell count: 6 10*3/uL; Platelets: 268 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.75 mg/dL; eGFR (CKD-EPI 2021): 102 mL/min/1.73 m²; Glucose: 89 mg/dL; ALT: 20 U/L; AST: 22 U/L; Alkaline phosphatase: 70 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 4.4 g/dL; TSH: 12.6 mIU/L (high); Free T4: 0.6 ng/dL (low); CEA: 2.1 ng/mL; PHQ-9: 3. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ Hemoglobin: 13 g/dL; White cell count: 6 10*3/uL; Platelets: 268 10*3/uL; Sodium
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.2 mmol/L at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.75 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1948): 98 mL/min/1.73 m² at baseline, 102 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 98 mL/min/1.73 m² at baseline, 102 mL/min/1.73 m² at this visit **S**
 - Glucose: 88 mg/dL at baseline, 89 mg/dL at this visit **S**
 - ALT: 18 U/L at baseline, 20 U/L at this visit **S**
 - AST: 21 U/L at baseline, 22 U/L at this visit **S**

@@ -44,7 +44,7 @@ Ms. Jordan returns ten weeks after her preventive visit, with a re-baseline brai
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 1954 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 - Baclofen 10 mg oral tablet, one tablet three times a day **S**
 - Mirabegron 25 mg extended-release oral tablet, one tablet daily **S**
 - Ocrelizumab 300 mg intravenous infusion on day 1 and day 15, then 600 mg every 6 months, after methylprednisolone 100 mg intravenously, an antihistamine and acetaminophen, in the infusion center **S**
@@ -57,7 +57,7 @@ Ms. Jordan returns ten weeks after her preventive visit, with a re-baseline brai
 
 BP 120/76 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 83.2 kg; BMI 27.8 kg/m². All vital signs are synthetic.
 
-White cells: 6.1 10*3/uL; Lymphocytes (absolute): 1.5 10*3/uL; Hemoglobin: 13.5 g/dL; Platelets: 255 10*3/uL; IgG: 1010 mg/dL; IgM: 72 mg/dL; Creatinine: 0.8 mg/dL; eGFR (CKD-EPI 1975): 93 mL/min/1.73 m²; ALT: 19 U/L; AST: 21 U/L. All results are synthetic.
+White cells: 6.1 10*3/uL; Lymphocytes (absolute): 1.5 10*3/uL; Hemoglobin: 13.5 g/dL; Platelets: 255 10*3/uL; IgG: 1010 mg/dL; IgM: 72 mg/dL; Creatinine: 0.8 mg/dL; eGFR (CKD-EPI 2021): 93 mL/min/1.73 m²; ALT: 19 U/L; AST: 21 U/L. All results are synthetic.
 
 ## Change since baseline
 
@@ -68,7 +68,7 @@ White cells: 6.1 10*3/uL; Lymphocytes (absolute): 1.5 10*3/uL; Hemoglobin: 13.5 
 - IgG: 1080 mg/dL at baseline, 1010 mg/dL at this visit **S**
 - IgM: 110 mg/dL at baseline, 72 mg/dL at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.8 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1975): 96 mL/min/1.73 m² at baseline, 93 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 96 mL/min/1.73 m² at baseline, 93 mL/min/1.73 m² at this visit **S**
 - ALT: 18 U/L at baseline, 19 U/L at this visit **S**
 - AST: 20 U/L at baseline, 21 U/L at this visit **S**
 

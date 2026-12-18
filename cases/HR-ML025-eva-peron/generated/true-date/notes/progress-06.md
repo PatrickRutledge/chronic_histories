@@ -76,7 +76,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Squamous cell carcinoma of the cervix, FIGO 1943 stage IIB** (C53.9). No evidence of disease: complete metabolic response on PET-CT and no tumor on examination. A written survivorship care plan, in Spanish, was given: gynecologic oncology review every three months for two years, then every six months; no routine imaging unless symptoms arise; warning symptoms to report. **S**
+1. **Squamous cell carcinoma of the cervix, FIGO 2018 stage IIB** (C53.9). No evidence of disease: complete metabolic response on PET-CT and no tumor on examination. A written survivorship care plan, in Spanish, was given: gynecologic oncology review every three months for two years, then every six months; no routine imaging unless symptoms arise; warning symptoms to report. **S**
    - Gynecologic oncology review next month.
    - Continue the dilator.
    - Report vaginal bleeding, pelvic or back pain, leg swelling, or weight loss without waiting.

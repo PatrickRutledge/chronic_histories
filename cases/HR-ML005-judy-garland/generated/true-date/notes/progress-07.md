@@ -53,7 +53,7 @@ Ms. Garland returns four weeks after her preventive visit. She lowered phenobarb
 
 BP 112/70 mmHg; pulse 68 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 50 kg; BMI 21.9 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.9 g/dL; MCV: 87 fL; Platelets: 268 10*3/uL; Ferritin: 41 ng/mL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.68 mg/dL; eGFR (CKD-EPI 1950): 118 mL/min/1.73 m²; AST: 23 U/L; ALT: 20 U/L; GGT: 48 U/L (high); PHQ-9: 5; GAD-7: 5. All results are synthetic.
+Hemoglobin: 12.9 g/dL; MCV: 87 fL; Platelets: 268 10*3/uL; Ferritin: 41 ng/mL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.68 mg/dL; eGFR (CKD-EPI 2021): 118 mL/min/1.73 m²; AST: 23 U/L; ALT: 20 U/L; GGT: 48 U/L (high); PHQ-9: 5; GAD-7: 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -64,7 +64,7 @@ Hemoglobin: 12.9 g/dL; MCV: 87 fL; Platelets: 268 10*3/uL; Ferritin: 41 ng/mL; S
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.2 mmol/L at this visit **S**
 - Creatinine: 0.66 mg/dL at baseline, 0.68 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1950): 119 mL/min/1.73 m² at baseline, 118 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 119 mL/min/1.73 m² at baseline, 118 mL/min/1.73 m² at this visit **S**
 - AST: 21 U/L at baseline, 23 U/L at this visit **S**
 - ALT: 18 U/L at baseline, 20 U/L at this visit **S**
 - GGT: 24 U/L at baseline, 48 U/L (high) at this visit **S**

@@ -58,7 +58,7 @@ Ms. Jackson returns two weeks after the consultation with the results of her hea
 
 BP 124/78 mmHg; pulse 80 bpm; respirations 18/min; temperature 36.6 °C; oxygen saturation 95% on room air; weight 91.2 kg; BMI 31.6 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.6 g/dL; White cell count: 4.8 10*3/uL; Lymphocyte count: 0.9 10*3/uL (low); Platelets: 240 10*3/uL; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1959): 66 mL/min/1.73 m²; Glucose: 101 mg/dL (high); Calcium: 10.6 mg/dL (high); ALT: 27 U/L; AST: 29 U/L; Alkaline phosphatase: 124 U/L (high); Albumin: 4 g/dL; NT-proBNP: 240 pg/mL (high); PHQ-9: 7. All results are synthetic.
+Hemoglobin: 12.6 g/dL; White cell count: 4.8 10*3/uL; Lymphocyte count: 0.9 10*3/uL (low); Platelets: 240 10*3/uL; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 66 mL/min/1.73 m²; Glucose: 101 mg/dL (high); Calcium: 10.6 mg/dL (high); ALT: 27 U/L; AST: 29 U/L; Alkaline phosphatase: 124 U/L (high); Albumin: 4 g/dL; NT-proBNP: 240 pg/mL (high); PHQ-9: 7. All results are synthetic.
 
 ## Change since baseline
 
@@ -67,7 +67,7 @@ Hemoglobin: 12.6 g/dL; White cell count: 4.8 10*3/uL; Lymphocyte count: 0.9 10*3
 - Lymphocyte count: 0.9 10*3/uL (low) at baseline, 0.9 10*3/uL (low) at this visit **S**
 - Platelets: 232 10*3/uL at baseline, 240 10*3/uL at this visit **S**
 - Creatinine: 1.08 mg/dL (high) at baseline, 1.02 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1959): 62 mL/min/1.73 m² at baseline, 66 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 62 mL/min/1.73 m² at baseline, 66 mL/min/1.73 m² at this visit **S**
 - Glucose: 104 mg/dL (high) at baseline, 101 mg/dL (high) at this visit **S**
 - Calcium: 10.8 mg/dL (high) at baseline, 10.6 mg/dL (high) at this visit **S**
 - ALT: 28 U/L at baseline, 27 U/L at this visit **S**

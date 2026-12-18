@@ -54,7 +54,7 @@ Ms. Didrikson Zaharias returns two weeks after her first visit. Colonoscopy thre
 
 BP 116/72 mmHg; pulse 80 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 62.6 kg; BMI 22.2 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 11.1 g/dL (low); White cell count: 6.5 10*3/uL; Platelets: 405 10*3/uL (high); Creatinine: 0.76 mg/dL; eGFR (CKD-EPI 1948): 101 mL/min/1.73 m²; Glucose: 90 mg/dL; ALT: 17 U/L; AST: 20 U/L; TSH: 1.9 mIU/L; Free T4: 1.2 ng/dL; PHQ-9: 6; GAD-7: 7. All results are synthetic.
+Hemoglobin: 11.1 g/dL (low); White cell count: 6.5 10*3/uL; Platelets: 405 10*3/uL (high); Creatinine: 0.76 mg/dL; eGFR (CKD-EPI 2021): 101 mL/min/1.73 m²; Glucose: 90 mg/dL; ALT: 17 U/L; AST: 20 U/L; TSH: 1.9 mIU/L; Free T4: 1.2 ng/dL; PHQ-9: 6; GAD-7: 7. All results are synthetic.
 
 ## Change since baseline
 
@@ -62,7 +62,7 @@ Hemoglobin: 11.1 g/dL (low); White cell count: 6.5 10*3/uL; Platelets: 405 10*3/
 - White cell count: 6.8 10*3/uL at baseline, 6.5 10*3/uL at this visit **S**
 - Platelets: 412 10*3/uL (high) at baseline, 405 10*3/uL (high) at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.76 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1948): 98 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 98 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
 - Glucose: 88 mg/dL at baseline, 90 mg/dL at this visit **S**
 - ALT: 18 U/L at baseline, 17 U/L at this visit **S**
 - AST: 21 U/L at baseline, 20 U/L at this visit **S**

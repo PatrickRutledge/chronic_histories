@@ -17,7 +17,7 @@ The patient participates in this fictional visit for new patient with six weeks 
 
 ## Objective
 
-Hemoglobin: 12.8 g/dL; White cell count: 6.9 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Glucose: 88 mg/dL; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 1975): 102 mL/min/1.73 m²; Calcium: 9.4 mg/dL; ALT: 18 U/L; AST: 21 U/L; Albumin: 4.2 g/dL; TSH: 1.9 mIU/L; Hemoglobin A1c: 5.3%; Urine albumin-to-creatinine ratio: 14 mg/g; 25-hydroxyvitamin D: 31 ng/mL; Forced vital capacity (seated): 3.3 L; PHQ-9: 7. All results are synthetic.
+Hemoglobin: 12.8 g/dL; White cell count: 6.9 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Glucose: 88 mg/dL; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 2021): 102 mL/min/1.73 m²; Calcium: 9.4 mg/dL; ALT: 18 U/L; AST: 21 U/L; Albumin: 4.2 g/dL; TSH: 1.9 mIU/L; Hemoglobin A1c: 5.3%; Urine albumin-to-creatinine ratio: 14 mg/g; 25-hydroxyvitamin D: 31 ng/mL; Forced vital capacity (seated): 3.3 L; PHQ-9: 7. All results are synthetic.
 
 BP 126/82 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 61.8 kg; BMI 23.3 kg/m². All vital signs are synthetic.
 

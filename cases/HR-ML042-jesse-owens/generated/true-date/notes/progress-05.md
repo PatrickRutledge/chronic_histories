@@ -52,7 +52,7 @@ Mr. Owens returns three weeks after his third cycle. The cold he had at the sick
 
 BP 124/76 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.5 °C; oxygen saturation 97% on room air; weight 75.2 kg; BMI 23.7 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.8 g/dL (low); White cell count: 6.2 10*3/uL; Absolute neutrophil count: 3.6 10*3/uL; Platelets: 188 10*3/uL; Sodium: 138 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 1974): 74 mL/min/1.73 m²; Glucose: 95 mg/dL; Calcium: 9.3 mg/dL; Albumin: 4 g/dL; ALT: 31 U/L; AST: 27 U/L; Alkaline phosphatase: 90 U/L; Total bilirubin: 0.6 mg/dL; TSH: 6.8 mIU/L (high); Free T4: 1 ng/dL; Morning cortisol: 12.9 ug/dL; PHQ-2: 1. All results are synthetic.
+Hemoglobin: 12.8 g/dL (low); White cell count: 6.2 10*3/uL; Absolute neutrophil count: 3.6 10*3/uL; Platelets: 188 10*3/uL; Sodium: 138 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 2021): 74 mL/min/1.73 m²; Glucose: 95 mg/dL; Calcium: 9.3 mg/dL; Albumin: 4 g/dL; ALT: 31 U/L; AST: 27 U/L; Alkaline phosphatase: 90 U/L; Total bilirubin: 0.6 mg/dL; TSH: 6.8 mIU/L (high); Free T4: 1 ng/dL; Morning cortisol: 12.9 ug/dL; PHQ-2: 1. All results are synthetic.
 
 ## Change since baseline
 
@@ -62,7 +62,7 @@ Hemoglobin: 12.8 g/dL (low); White cell count: 6.2 10*3/uL; Absolute neutrophil 
 - Sodium: 139 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1.1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1974): 84 mL/min/1.73 m² at baseline, 74 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 84 mL/min/1.73 m² at baseline, 74 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 95 mg/dL at this visit **S**
 - Calcium: 9.4 mg/dL at baseline, 9.3 mg/dL at this visit **S**
 - Albumin: 4.2 g/dL at baseline, 4 g/dL at this visit **S**

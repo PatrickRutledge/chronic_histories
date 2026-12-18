@@ -57,7 +57,7 @@ Ms. Rudolph returns three weeks after an awake left frontal craniotomy. The surg
 
 BP 132/80 mmHg; pulse 76 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 69.4 kg; BMI 21.4 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.6 g/dL; White cell count: 9.6 10*3/uL; Absolute neutrophil count: 7.2 10*3/uL; Absolute lymphocyte count: 1.1 10*3/uL; Platelets: 248 10*3/uL; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 1989): 85 mL/min/1.73 m²; ALT: 28 U/L; AST: 22 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 4 g/dL; Glucose: 168 mg/dL (high); Karnofsky Performance Status: 90; PHQ-9: 6. All results are synthetic.
+Hemoglobin: 12.6 g/dL; White cell count: 9.6 10*3/uL; Absolute neutrophil count: 7.2 10*3/uL; Absolute lymphocyte count: 1.1 10*3/uL; Platelets: 248 10*3/uL; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 2021): 85 mL/min/1.73 m²; ALT: 28 U/L; AST: 22 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 4 g/dL; Glucose: 168 mg/dL (high); Karnofsky Performance Status: 90; PHQ-9: 6. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ Hemoglobin: 12.6 g/dL; White cell count: 9.6 10*3/uL; Absolute neutrophil count:
 - White cell count: 7.1 10*3/uL at baseline, 9.6 10*3/uL at this visit **S**
 - Platelets: 262 10*3/uL at baseline, 248 10*3/uL at this visit **S**
 - Creatinine: 0.86 mg/dL at baseline, 0.82 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1989): 80 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 80 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
 - Glucose: 92 mg/dL at baseline, 168 mg/dL (high) at this visit **S**
 - Karnofsky Performance Status: 80 at baseline, 90 at this visit **S**
 

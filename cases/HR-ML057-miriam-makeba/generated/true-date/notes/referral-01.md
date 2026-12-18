@@ -46,7 +46,7 @@ Breathlessness and heavy tiredness halfway up stage stairs and on long airport w
 
 2 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 12.9 g/dL; White cell count: 6.4 10*3/uL; Platelets: 248 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Urea nitrogen: 16 mg/dL; Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 2003): 65 mL/min/1.73 m²; Glucose, fasting: 96 mg/dL; ALT: 21 U/L; Hemoglobin A1c: 5.5%; TSH: 2.1 mIU/L; Total cholesterol: 232 mg/dL (high); HDL cholesterol: 56 mg/dL; LDL cholesterol (calculated): 146 mg/dL (high); Triglycerides: 148 mg/dL; Non-HDL cholesterol: 176 mg/dL (high); Lipoprotein(a): 48 nmol/L; NT-proBNP: 98 pg/mL; High-sensitivity troponin T: 8 ng/L; Seattle Angina Questionnaire-7 summary (0 to 100, higher is better): 58; Knee pain (0 to 10): 6; PHQ-2: 1. All results are synthetic.
+Baseline: Hemoglobin: 12.9 g/dL; White cell count: 6.4 10*3/uL; Platelets: 248 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Urea nitrogen: 16 mg/dL; Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 2021): 65 mL/min/1.73 m²; Glucose, fasting: 96 mg/dL; ALT: 21 U/L; Hemoglobin A1c: 5.5%; TSH: 2.1 mIU/L; Total cholesterol: 232 mg/dL (high); HDL cholesterol: 56 mg/dL; LDL cholesterol (calculated): 146 mg/dL (high); Triglycerides: 148 mg/dL; Non-HDL cholesterol: 176 mg/dL (high); Lipoprotein(a): 48 nmol/L; NT-proBNP: 98 pg/mL; High-sensitivity troponin T: 8 ng/L; Seattle Angina Questionnaire-7 summary (0 to 100, higher is better): 58; Knee pain (0 to 10): 6; PHQ-2: 1. All results are synthetic.
 
 BP 128/78 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 68 kg; BMI 25.6 kg/m². All vital signs are synthetic.
 

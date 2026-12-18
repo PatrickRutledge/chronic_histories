@@ -75,8 +75,8 @@ Mental status: Alert, precise, and cheerful; determined to keep teaching; Mood e
 
 ## Assessment
 
-1. Pernicious anemia with B12 deficiency neuropathy (reduced vibration and proprioception in the feet); synthetic modern diagnosis linked to the documented 1825 cause of death; status draft. **S**
-2. Chronic low back pain, mechanical, without radiculopathy; synthetic modern problem linked to the documented 1800 train collision and 1821 automobile accident; status draft. **S**
+1. Pernicious anemia with B12 deficiency neuropathy (reduced vibration and proprioception in the feet); synthetic modern diagnosis linked to the documented 1926 cause of death; status draft. **S**
+2. Chronic low back pain, mechanical, without radiculopathy; synthetic modern problem linked to the documented 1901 train collision and 1922 automobile accident; status draft. **S**
 
 ## Plan
 

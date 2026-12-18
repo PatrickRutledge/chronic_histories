@@ -40,7 +40,7 @@ Two months of burning, boring epigastric pain into the back, worse after meals a
 
 5 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 9.1 g/dL (low); MCV: 74 fL (low); White cell count: 7.4 10*3/uL; Platelets: 388 10*3/uL; Ferritin: 6 ng/mL (low); Sodium: 138 mmol/L; Potassium: 4 mmol/L; Creatinine: 0.7 mg/dL; eGFR (CKD-EPI 1958): 118 mL/min/1.73 m²; Glucose: 132 mg/dL (high); ALT: 48 U/L (high); AST: 41 U/L (high); Alkaline phosphatase: 236 U/L (high); Total bilirubin: 1.6 mg/dL (high); Albumin: 3.6 g/dL; Lipase: 52 U/L; Hemoglobin A1c: 6.6% (high); PHQ-2: 1; Pain score (0 to 10): 5. All results are synthetic.
+Baseline: Hemoglobin: 9.1 g/dL (low); MCV: 74 fL (low); White cell count: 7.4 10*3/uL; Platelets: 388 10*3/uL; Ferritin: 6 ng/mL (low); Sodium: 138 mmol/L; Potassium: 4 mmol/L; Creatinine: 0.7 mg/dL; eGFR (CKD-EPI 2021): 118 mL/min/1.73 m²; Glucose: 132 mg/dL (high); ALT: 48 U/L (high); AST: 41 U/L (high); Alkaline phosphatase: 236 U/L (high); Total bilirubin: 1.6 mg/dL (high); Albumin: 3.6 g/dL; Lipase: 52 U/L; Hemoglobin A1c: 6.6% (high); PHQ-2: 1; Pain score (0 to 10): 5. All results are synthetic.
 
 BP 104/66 mmHg; pulse 102 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 99% on room air; weight 56.2 kg; BMI 21.2 kg/m². All vital signs are synthetic.
 

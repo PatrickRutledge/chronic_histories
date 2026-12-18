@@ -38,7 +38,7 @@ Opioids for about five years for back and neck pain from performing, and sedativ
 
 10 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 15.1 g/dL; Sodium: 139 mmol/L; Potassium: 4 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1969): 98 mL/min/1.73 m²; Glucose: 104 mg/dL (high); Hemoglobin A1c: 5.8% (high); ALT: 72 U/L (high); AST: 52 U/L (high); GGT: 78 U/L (high); TSH: 2.1 mIU/L; Urine albumin-to-creatinine ratio: 14 mg/g{creat}; PHQ-9: 8; GAD-7: 9; DAST-10: 7; AUDIT-C: 0. All results are synthetic.
+Baseline: Hemoglobin: 15.1 g/dL; Sodium: 139 mmol/L; Potassium: 4 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 98 mL/min/1.73 m²; Glucose: 104 mg/dL (high); Hemoglobin A1c: 5.8% (high); ALT: 72 U/L (high); AST: 52 U/L (high); GGT: 78 U/L (high); TSH: 2.1 mIU/L; Urine albumin-to-creatinine ratio: 14 mg/g{creat}; PHQ-9: 8; GAD-7: 9; DAST-10: 7; AUDIT-C: 0. All results are synthetic.
 
 BP 154/98 mmHg; pulse 94 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 96% on room air; weight 109 kg; BMI 32.5 kg/m². All vital signs are synthetic.
 

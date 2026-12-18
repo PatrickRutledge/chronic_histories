@@ -39,7 +39,7 @@ Retired world champion boxer: about 200 professional bouts over 25 years after a
 
 4 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: White blood cells: 6.4 10*3/uL; Hemoglobin: 14.1 g/dL; Platelets: 231 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1979): 85 mL/min/1.73 m²; Glucose: 126 mg/dL; Hemoglobin A1c: 6.4% (high); Vitamin B12: 352 pg/mL; TSH: 1.9 mIU/L; Urine albumin-to-creatinine ratio: 14 mg/g; MoCA: 18; PHQ-9: 4. All results are synthetic.
+Baseline: White blood cells: 6.4 10*3/uL; Hemoglobin: 14.1 g/dL; Platelets: 231 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 85 mL/min/1.73 m²; Glucose: 126 mg/dL; Hemoglobin A1c: 6.4% (high); Vitamin B12: 352 pg/mL; TSH: 1.9 mIU/L; Urine albumin-to-creatinine ratio: 14 mg/g; MoCA: 18; PHQ-9: 4. All results are synthetic.
 
 BP 132/80 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 77 kg; BMI 23.8 kg/m². All vital signs are synthetic.
 

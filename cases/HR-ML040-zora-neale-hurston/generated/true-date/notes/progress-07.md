@@ -55,14 +55,14 @@ Ms. Hurston returns five weeks after her annual wellness visit. She is substitut
 
 BP 124/74 mmHg; pulse 70 bpm; respirations 16/min; temperature 36.5 °C; oxygen saturation 98% on room air; weight 81.2 kg; BMI 29.8 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1953): 68 mL/min/1.73 m²; Glucose: 96 mg/dL; Magnesium: 2 mg/dL; KCCQ-12 overall summary: 78. All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 68 mL/min/1.73 m²; Glucose: 96 mg/dL; Magnesium: 2 mg/dL; KCCQ-12 overall summary: 78. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 139 mmol/L at this visit **S**
 - Potassium: 3.9 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 0.88 mg/dL at baseline, 0.92 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1953): 72 mL/min/1.73 m² at baseline, 68 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 72 mL/min/1.73 m² at baseline, 68 mL/min/1.73 m² at this visit **S**
 - Glucose: 96 mg/dL at baseline, 96 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 2 mg/dL at this visit **S**
 

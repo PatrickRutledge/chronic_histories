@@ -55,7 +55,7 @@ Mrs. Bethune returns six weeks after the moderate exacerbation that followed a c
 
 BP 128/78 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.5 °C; oxygen saturation 97% on room air; weight 86.4 kg; BMI 32.5 kg/m². All vital signs are synthetic.
 
-Asthma Control Test: 22; FEV1 before bronchodilator: 1.72 L; FEV1 percent predicted before bronchodilator: 85%; FEV1/FVC before bronchodilator: 0.73; FeNO: 21 [ppb]; Peak expiratory flow: 330 L/min; Hemoglobin: 13 g/dL; White cell count: 7.1 10*3/uL; Blood eosinophils: 0.24 10*3/uL; Platelets: 255 10*3/uL; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1943): 62 mL/min/1.73 m²; PHQ-2: 0. All results are synthetic.
+Asthma Control Test: 22; FEV1 before bronchodilator: 1.72 L; FEV1 percent predicted before bronchodilator: 85%; FEV1/FVC before bronchodilator: 0.73; FeNO: 21 [ppb]; Peak expiratory flow: 330 L/min; Hemoglobin: 13 g/dL; White cell count: 7.1 10*3/uL; Blood eosinophils: 0.24 10*3/uL; Platelets: 255 10*3/uL; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 62 mL/min/1.73 m²; PHQ-2: 0. All results are synthetic.
 
 ## Change since baseline
 
@@ -66,7 +66,7 @@ Asthma Control Test: 22; FEV1 before bronchodilator: 1.72 L; FEV1 percent predic
 - Platelets: 268 10*3/uL at baseline, 255 10*3/uL at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.96 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1943): 66 mL/min/1.73 m² at baseline, 62 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 66 mL/min/1.73 m² at baseline, 62 mL/min/1.73 m² at this visit **S**
 - PHQ-2: 1 at baseline, 0 at this visit **S**
 
 ## Physical examination

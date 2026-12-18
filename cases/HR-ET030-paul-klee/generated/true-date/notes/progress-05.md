@@ -56,7 +56,7 @@ Mr. Klee returns three months after the consultation, with a German interpreter 
 
 BP 118/74 mmHg; pulse 82 bpm; respirations 17/min; temperature 36.6 °C; oxygen saturation 96% on room air; weight 58.4 kg; BMI 20.7 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.9 g/dL (low); White cell count: 5.6 10*3/uL; Neutrophils: 3.6 10*3/uL; Lymphocytes: 1.1 10*3/uL; Platelets: 268 10*3/uL; ALT: 28 U/L; AST: 27 U/L; Creatinine: 0.91 mg/dL; eGFR (CKD-EPI 1931): 96 mL/min/1.73 m²; ESR: 18 mm/h; C-reactive protein: 4 mg/L; Urine protein-to-creatinine ratio: 70 mg/g; Forced vital capacity, percent predicted: 79% (low); DLCO (hemoglobin-corrected), percent predicted: 65% (low); HAQ Disability Index (0 to 3, higher is worse): 0.625. All results are synthetic.
+Hemoglobin: 12.9 g/dL (low); White cell count: 5.6 10*3/uL; Neutrophils: 3.6 10*3/uL; Lymphocytes: 1.1 10*3/uL; Platelets: 268 10*3/uL; ALT: 28 U/L; AST: 27 U/L; Creatinine: 0.91 mg/dL; eGFR (CKD-EPI 2021): 96 mL/min/1.73 m²; ESR: 18 mm/h; C-reactive protein: 4 mg/L; Urine protein-to-creatinine ratio: 70 mg/g; Forced vital capacity, percent predicted: 79% (low); DLCO (hemoglobin-corrected), percent predicted: 65% (low); HAQ Disability Index (0 to 3, higher is worse): 0.625. All results are synthetic.
 
 ## Change since baseline
 
@@ -68,7 +68,7 @@ Hemoglobin: 12.9 g/dL (low); White cell count: 5.6 10*3/uL; Neutrophils: 3.6 10*
 - ALT: 22 U/L at baseline, 28 U/L at this visit **S**
 - AST: 24 U/L at baseline, 27 U/L at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.91 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1931): 96 mL/min/1.73 m² at baseline, 96 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 96 mL/min/1.73 m² at baseline, 96 mL/min/1.73 m² at this visit **S**
 - ESR: 28 mm/h (high) at baseline, 18 mm/h at this visit **S**
 - C-reactive protein: 8 mg/L (high) at baseline, 4 mg/L at this visit **S**
 - Urine protein-to-creatinine ratio: 80 mg/g at baseline, 70 mg/g at this visit **S**

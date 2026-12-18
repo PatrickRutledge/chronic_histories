@@ -50,7 +50,7 @@ This fictional modern episode addresses the presenting concerns below. **S**
 
 - Morphine sulfate 2 mg/mL oral solution, 5 mL (10 mg) by mouth twice daily, morning and bedtime (20 mg a day; long-standing prescription, continued) **S**
 - Naloxone 4 mg nasal spray, one spray into one nostril for suspected opioid overdose, repeat in 2 to 3 minutes in the other nostril if no response; call 911 **S**
-- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (1819 units) by mouth daily **S**
+- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (2000 units) by mouth daily **S**
 - No known allergy **S**
 
 ## Past medical history
@@ -101,7 +101,7 @@ Current ideation: absent; intent: absent; plan: absent; access reviewed: yes. Di
 - Long-term opioid therapy review: prescription monitoring program checked (one prescriber, one pharmacy), urine drug test consistent with morphine only, naloxone prescribed and taught, no benzodiazepines or other sedatives, DSM-5-TR assessment (no opioid use disorder), dose continued unchanged with no forced taper, benefits and harms reviewed at every visit and at least every three months, the monitoring program checked with every prescription, and buprenorphine offered if opioid use disorder ever develops. Guideline: CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States, 2022 (2022); Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR): opioid use disorder and prolonged grief disorder criteria (2022) **S**
 - Prolonged grief disorder therapy with the clinic psychologist, weekly for sixteen sessions, by video at first so she need not travel; PHQ-9 at every visit. Guideline: Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR): opioid use disorder and prolonged grief disorder criteria (2022); Shear MK, et al. Optimizing Treatment of Complicated Grief: A Randomized Clinical Trial (2016); CMID: Clinical Monitoring Intelligence Database, depression and osteoporosis monographs (2026) **S**
 - Collaborative safety plan with warning signs, coping steps, people to contact, the clinic number and the 988 Suicide & Crisis Lifeline; morphine kept in a locked box with only the current bottle out; safety reviewed at every visit. Guideline: CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States, 2022 (2022); VA/DoD Clinical Practice Guideline for Assessment and Management of Patients at Risk for Suicide (2024) **S**
-- Bone and nutrition: vitamin D3 1819 units daily with a recheck at twelve weeks; DXA for low weight, vitamin D deficiency, limited weight-bearing and long-term opioid therapy; calcium-rich foods, small frequent meals and an oral supplement drink with the clinic dietitian; weight at every visit. Guideline: CMID: Clinical Monitoring Intelligence Database, depression and osteoporosis monographs (2026) **S**
+- Bone and nutrition: vitamin D3 2000 units daily with a recheck at twelve weeks; DXA for low weight, vitamin D deficiency, limited weight-bearing and long-term opioid therapy; calcium-rich foods, small frequent meals and an oral supplement drink with the clinic dietitian; weight at every visit. Guideline: CMID: Clinical Monitoring Intelligence Database, depression and osteoporosis monographs (2026) **S**
 
 ## Guideline basis
 

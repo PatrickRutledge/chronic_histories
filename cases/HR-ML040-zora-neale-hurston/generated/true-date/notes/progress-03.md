@@ -54,14 +54,14 @@ Ms. Hurston returns two weeks after starting dapagliflozin and atorvastatin. She
 
 BP 134/82 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 82.6 kg; BMI 30.3 kg/m². All vital signs are synthetic.
 
-Sodium: 137 mmol/L; Potassium: 3.4 mmol/L (low); Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1953): 63 mL/min/1.73 m²; Glucose: 94 mg/dL; Magnesium: 1.8 mg/dL. All results are synthetic.
+Sodium: 137 mmol/L; Potassium: 3.4 mmol/L (low); Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 63 mL/min/1.73 m²; Glucose: 94 mg/dL; Magnesium: 1.8 mg/dL. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 137 mmol/L at this visit **S**
 - Potassium: 3.9 mmol/L at baseline, 3.4 mmol/L (low) at this visit **S**
 - Creatinine: 0.88 mg/dL at baseline, 0.98 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1953): 72 mL/min/1.73 m² at baseline, 63 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 72 mL/min/1.73 m² at baseline, 63 mL/min/1.73 m² at this visit **S**
 - Glucose: 96 mg/dL at baseline, 94 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 1.8 mg/dL at this visit **S**
 

@@ -40,7 +40,7 @@ Thirst and nocturia three times a night for two months; weight down from about 7
 
 10 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Glucose (random): 246 mg/dL (high); Sodium: 136 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1893): 106 mL/min/1.73 m²; Hemoglobin: 14.6 g/dL; PHQ-2: 0. All results are synthetic.
+Baseline: Glucose (random): 246 mg/dL (high); Sodium: 136 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 106 mL/min/1.73 m²; Hemoglobin: 14.6 g/dL; PHQ-2: 0. All results are synthetic.
 
 BP 138/86 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 98% on room air; weight 73 kg; BMI 24.7 kg/m². All vital signs are synthetic.
 

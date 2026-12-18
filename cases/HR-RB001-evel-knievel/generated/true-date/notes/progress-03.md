@@ -49,7 +49,7 @@ Mr. Knievel returns four weeks after the hepatology visit to start sofosbuvir-ve
 - Carvedilol 12.5 mg oral tablet, one tablet daily **S**
 - Atorvastatin 20 mg oral tablet, one tablet daily **S**
 - Sofosbuvir 400 mg and velpatasvir 100 mg oral tablet, one tablet daily for 12 weeks **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1970 units) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral capsule, one capsule daily **S**
 
 ## Allergies
 
@@ -59,7 +59,7 @@ Mr. Knievel returns four weeks after the hepatology visit to start sofosbuvir-ve
 
 BP 128/78 mmHg; pulse 68 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 84.8 kg; BMI 26.8 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 14 g/dL; White cell count: 4.8 10*3/uL; Platelets: 121 10*3/uL (low); Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 1991): 100 mL/min/1.73 m²; Glucose (fasting): 141 mg/dL (high); ALT: 81 U/L (high); AST: 90 U/L (high); Total bilirubin: 1 mg/dL; Albumin: 3.7 g/dL; Calcium: 9.1 mg/dL; 25-hydroxyvitamin D: 17 ng/mL (low); Vitamin B12: 388 pg/mL; TSH: 2.1 mIU/L; AUDIT-C: 1; PHQ-9: 5; Pain (0 to 10): 5. All results are synthetic.
+Hemoglobin: 14 g/dL; White cell count: 4.8 10*3/uL; Platelets: 121 10*3/uL (low); Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 2021): 100 mL/min/1.73 m²; Glucose (fasting): 141 mg/dL (high); ALT: 81 U/L (high); AST: 90 U/L (high); Total bilirubin: 1 mg/dL; Albumin: 3.7 g/dL; Calcium: 9.1 mg/dL; 25-hydroxyvitamin D: 17 ng/mL (low); Vitamin B12: 388 pg/mL; TSH: 2.1 mIU/L; AUDIT-C: 1; PHQ-9: 5; Pain (0 to 10): 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -67,7 +67,7 @@ Hemoglobin: 14 g/dL; White cell count: 4.8 10*3/uL; Platelets: 121 10*3/uL (low)
 - White cell count: 4.6 10*3/uL at baseline, 4.8 10*3/uL at this visit **S**
 - Platelets: 118 10*3/uL (low) at baseline, 121 10*3/uL (low) at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.9 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1991): 97 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 97 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
 - Glucose (fasting): 162 mg/dL (high) at baseline, 141 mg/dL (high) at this visit **S**
 - ALT: 88 U/L (high) at baseline, 81 U/L (high) at this visit **S**
 - AST: 96 U/L (high) at baseline, 90 U/L (high) at this visit **S**
@@ -102,7 +102,7 @@ All examination findings are synthetic. **S**
    - Carvedilol 12.5 mg daily from today.
    - Hold a dose and call if systolic pressure falls below 90 or he feels faint.
 3. **Vitamin D deficiency** (E55.9). 25-hydroxyvitamin D 17 ng/mL, common in cirrhosis; calcium 9.1 mg/dL and TSH 2.1 are normal; vitamin B12 388 pg/mL on long-term metformin is normal. **S**
-   - Vitamin D3 1970 units daily.
+   - Vitamin D3 2000 units daily.
    - Bone density scan in two weeks.
    - Recheck vitamin D at the end of treatment.
 4. **Type 2 diabetes** (E11.65). Glucose 141 mg/dL fasting; sensor started today. **S**
@@ -149,7 +149,7 @@ Items the monitoring protocol calls for at this visit. **S**
 - Stopped: Carvedilol 6.25 mg oral tablet, one tablet daily **S**
 - Started: Carvedilol 12.5 mg oral tablet, one tablet daily **S**
 - Started: Sofosbuvir 400 mg and velpatasvir 100 mg oral tablet, one tablet daily for 12 weeks **S**
-- Started: Cholecalciferol (vitamin D3) 50 mcg (1970 units) oral capsule, one capsule daily **S**
+- Started: Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral capsule, one capsule daily **S**
 
 ## Guideline basis
 

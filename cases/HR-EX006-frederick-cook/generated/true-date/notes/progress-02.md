@@ -71,7 +71,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Essential hypertension, stage 2** (I10). The raised office readings at intake (166/94) are confirmed by home readings averaging 154/90, so this is stage 2 hypertension. Baseline tests are reassuring: sodium 140 and potassium 4.2 mmol/L, creatinine 0.98 mg/dL (eGFR 86), fasting glucose 94 mg/dL, HbA1c 5.5%, urine albumin-to-creatinine ratio 18 mg/g, TSH 2.1 mIU/L, and an ECG without left ventricular hypertrophy. For stage 2 hypertension the 1929 AHA/ACC guideline recommends starting two first-line drugs of different classes. With carotid atherosclerosis the target is below 130/80. **S**
+1. **Essential hypertension, stage 2** (I10). The raised office readings at intake (166/94) are confirmed by home readings averaging 154/90, so this is stage 2 hypertension. Baseline tests are reassuring: sodium 140 and potassium 4.2 mmol/L, creatinine 0.98 mg/dL (eGFR 86), fasting glucose 94 mg/dL, HbA1c 5.5%, urine albumin-to-creatinine ratio 18 mg/g, TSH 2.1 mIU/L, and an ECG without left ventricular hypertrophy. For stage 2 hypertension the 2025 AHA/ACC guideline recommends starting two first-line drugs of different classes. With carotid atherosclerosis the target is below 130/80. **S**
    - Hydrochlorothiazide 25 mg each morning and amlodipine 5 mg daily.
    - Sodium, potassium and creatinine in about four weeks.
    - Echocardiogram for stage 2 hypertension.

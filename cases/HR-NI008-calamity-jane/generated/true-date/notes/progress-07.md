@@ -54,7 +54,7 @@ Ms. Canary returns six weeks after her ten-week review. Her third injection was 
 
 BP 116/74 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 52.6 kg; BMI 19.3 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.1 g/dL; MCV: 95 fL; Platelets: 214 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.66 mg/dL; eGFR (CKD-EPI 1896): 111 mL/min/1.73 m²; Glucose: 84 mg/dL; AST: 31 U/L; ALT: 24 U/L; GGT: 58 U/L (high); Albumin: 3.9 g/dL; PEth: 64 ng/mL (high); Liver stiffness (transient elastography): 6.8 kPa; PHQ-9: 5; GAD-7: 5. All results are synthetic.
+Hemoglobin: 13.1 g/dL; MCV: 95 fL; Platelets: 214 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.66 mg/dL; eGFR (CKD-EPI 2021): 111 mL/min/1.73 m²; Glucose: 84 mg/dL; AST: 31 U/L; ALT: 24 U/L; GGT: 58 U/L (high); Albumin: 3.9 g/dL; PEth: 64 ng/mL (high); Liver stiffness (transient elastography): 6.8 kPa; PHQ-9: 5; GAD-7: 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -64,7 +64,7 @@ Hemoglobin: 13.1 g/dL; MCV: 95 fL; Platelets: 214 10*3/uL; Sodium: 139 mmol/L; P
 - Sodium: 134 mmol/L (low) at baseline, 139 mmol/L at this visit **S**
 - Potassium: 3.3 mmol/L (low) at baseline, 4.2 mmol/L at this visit **S**
 - Creatinine: 0.62 mg/dL at baseline, 0.66 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1896): 113 mL/min/1.73 m² at baseline, 111 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 113 mL/min/1.73 m² at baseline, 111 mL/min/1.73 m² at this visit **S**
 - Glucose: 78 mg/dL at baseline, 84 mg/dL at this visit **S**
 - AST: 96 U/L (high) at baseline, 31 U/L at this visit **S**
 - ALT: 44 U/L (high) at baseline, 24 U/L at this visit **S**

@@ -56,7 +56,7 @@ Mr. Clemens returns eight weeks after his five-week review, after nearly three w
 
 BP 130/78 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 64.9 kg; BMI 21.7 kg/m². All vital signs are synthetic.
 
-Total cholesterol: 156 mg/dL; HDL cholesterol: 46 mg/dL; LDL cholesterol (calculated): 74 mg/dL; Triglycerides: 180 mg/dL (high); ALT: 28 U/L; Uric acid: 7.4 mg/dL (high); Sodium: 139 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 1900): 73 mL/min/1.73 m²; Glucose: 98 mg/dL; PHQ-9: 7. All results are synthetic.
+Total cholesterol: 156 mg/dL; HDL cholesterol: 46 mg/dL; LDL cholesterol (calculated): 74 mg/dL; Triglycerides: 180 mg/dL (high); ALT: 28 U/L; Uric acid: 7.4 mg/dL (high); Sodium: 139 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 2021): 73 mL/min/1.73 m²; Glucose: 98 mg/dL; PHQ-9: 7. All results are synthetic.
 
 ## Change since baseline
 
@@ -69,7 +69,7 @@ Total cholesterol: 156 mg/dL; HDL cholesterol: 46 mg/dL; LDL cholesterol (calcul
 - Sodium: 140 mmol/L at baseline, 139 mmol/L at this visit **S**
 - Potassium: 4.4 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Creatinine: 1.08 mg/dL at baseline, 1.1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1900): 74 mL/min/1.73 m² at baseline, 73 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 74 mL/min/1.73 m² at baseline, 73 mL/min/1.73 m² at this visit **S**
 - Glucose: 101 mg/dL (high) at baseline, 98 mg/dL at this visit **S**
 - PHQ-9: 11 at baseline, 7 at this visit **S**
 

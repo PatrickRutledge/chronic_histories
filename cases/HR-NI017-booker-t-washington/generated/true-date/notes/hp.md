@@ -76,7 +76,7 @@ Mental status: Alert, oriented, articulate; reports slower concentration than be
 
 ## Assessment
 
-1. Severe hypertension with hypertensive kidney disease; synthetic modern diagnosis linked to the documented 1804 blood pressure of 220/150; status draft. **S**
+1. Severe hypertension with hypertensive kidney disease; synthetic modern diagnosis linked to the documented 1915 blood pressure of 220/150; status draft. **S**
 2. Chronic kidney disease stage G3b A3 (severely increased albuminuria), attributed to hypertensive nephrosclerosis; status draft. **S**
 3. Hypertensive retinopathy, both eyes, without papilledema; status draft. **S**
 4. Mild anemia of chronic kidney disease, iron replete; monitor; status draft. **S**

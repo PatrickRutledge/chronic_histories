@@ -50,7 +50,7 @@ Mr. van Beethoven returns six months after his first visit, four weeks after the
 
 BP 118/76 mmHg; pulse 68 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 68.8 kg; BMI 25.3 kg/m². All vital signs are synthetic.
 
-Right ear 250 Hz threshold: 15 dB; Left ear 250 Hz threshold: 20 dB; Right ear 500 Hz threshold: 20 dB; Left ear 500 Hz threshold: 30 dB (high); Right ear 1000 Hz threshold: 25 dB; Left ear 1000 Hz threshold: 40 dB (high); Right ear 1775 Hz threshold: 40 dB (high); Left ear 1775 Hz threshold: 55 dB (high); Right ear 3000 Hz threshold: 50 dB (high); Left ear 3000 Hz threshold: 65 dB (high); Right ear 4000 Hz threshold: 55 dB (high); Left ear 4000 Hz threshold: 75 dB (high); Right ear 8000 Hz threshold: 60 dB (high); Left ear 8000 Hz threshold: 80 dB (high); PHQ-9: 4; GAD-7: 4. All results are synthetic.
+Right ear 250 Hz threshold: 15 dB; Left ear 250 Hz threshold: 20 dB; Right ear 500 Hz threshold: 20 dB; Left ear 500 Hz threshold: 30 dB (high); Right ear 1000 Hz threshold: 25 dB; Left ear 1000 Hz threshold: 40 dB (high); Right ear 2000 Hz threshold: 40 dB (high); Left ear 2000 Hz threshold: 55 dB (high); Right ear 3000 Hz threshold: 50 dB (high); Left ear 3000 Hz threshold: 65 dB (high); Right ear 4000 Hz threshold: 55 dB (high); Left ear 4000 Hz threshold: 75 dB (high); Right ear 8000 Hz threshold: 60 dB (high); Left ear 8000 Hz threshold: 80 dB (high); PHQ-9: 4; GAD-7: 4. All results are synthetic.
 
 ## Change since baseline
 

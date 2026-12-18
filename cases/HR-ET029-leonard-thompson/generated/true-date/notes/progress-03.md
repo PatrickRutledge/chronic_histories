@@ -57,7 +57,7 @@ Mr. Thompson called the nurse line this morning, as his sick-day plan says, and 
 
 BP 112/70 mmHg; pulse 104 bpm; respirations 20/min; temperature 38.4 °C; oxygen saturation 97% on room air; weight 60.2 kg; BMI 19.7 kg/m². All vital signs are synthetic.
 
-Glucose: 284 mg/dL (high); Beta-hydroxybutyrate: 1.2 mmol/L (high); Sodium: 135 mmol/L; Potassium: 4.6 mmol/L; Chloride: 100 mmol/L; Bicarbonate (total CO2): 22 mmol/L; Anion gap: 13 mmol/L (high); Urea nitrogen: 18 mg/dL; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1929): 108 mL/min/1.73 m². All results are synthetic.
+Glucose: 284 mg/dL (high); Beta-hydroxybutyrate: 1.2 mmol/L (high); Sodium: 135 mmol/L; Potassium: 4.6 mmol/L; Chloride: 100 mmol/L; Bicarbonate (total CO2): 22 mmol/L; Anion gap: 13 mmol/L (high); Urea nitrogen: 18 mg/dL; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 108 mL/min/1.73 m². All results are synthetic.
 
 ## Change since baseline
 
@@ -69,7 +69,7 @@ Glucose: 284 mg/dL (high); Beta-hydroxybutyrate: 1.2 mmol/L (high); Sodium: 135 
 - Anion gap: 10 mmol/L at baseline, 13 mmol/L (high) at this visit **S**
 - Urea nitrogen: 14 mg/dL at baseline, 18 mg/dL at this visit **S**
 - Creatinine: 0.86 mg/dL at baseline, 0.98 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1929): 122 mL/min/1.73 m² at baseline, 108 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 122 mL/min/1.73 m² at baseline, 108 mL/min/1.73 m² at this visit **S**
 
 ## Physical examination
 

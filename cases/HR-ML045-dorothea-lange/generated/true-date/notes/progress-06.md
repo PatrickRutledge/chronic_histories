@@ -44,7 +44,7 @@ Ms. Lange is six months from the diagnosis of post-polio syndrome. She finished 
 ## Current medications
 
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for muscle aching, no more than 3000 mg a day **S**
-- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (1931 units) by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (2000 units) by mouth once daily **S**
 - Zoledronic acid 5 mg in 100 mL intravenous infusion over at least 15 minutes once a year **S**
 - Omeprazole 20 mg delayed-release oral capsule, one capsule by mouth before breakfast for eight weeks to heal esophagitis, then the lowest dose that controls symptoms **S**
 
@@ -104,7 +104,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Examination | Fall review | Every visit | Completed today | No falls in six months |
 | Medication safety | Proton pump inhibitor at the lowest effective dose | At each review | Completed today | Stepped down to symptom days only |
 | Medication safety | Zoledronic acid: next dose checks | Before each infusion | Due | Calcium, vitamin D, creatinine, and dental status before the April infusion |
-| Laboratory | 25-hydroxyvitamin D | After repletion, then yearly | Up to date | 34 ng/mL four months ago on 1931 units daily |
+| Laboratory | 25-hydroxyvitamin D | After repletion, then yearly | Up to date | 34 ng/mL four months ago on 2000 units daily |
 | Imaging | Bone density (DXA) | Every 2 years on treatment | Up to date | Next two years after the first scan |
 | Laboratory | 24-hour urine calcium | At diagnosis | Due | Collection planned in the week before the yearly review |
 | Examination | Height measurement | Yearly | Due | At the yearly review |

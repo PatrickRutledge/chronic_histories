@@ -17,7 +17,7 @@ The patient participates in this fictional visit for establishing primary care f
 
 ## Objective
 
-White blood cells: 6.8 10*3/uL; Hemoglobin: 12.1 g/dL; MCV: 103 fL (high); Platelets: 162 10*3/uL; Sodium: 134 mmol/L (low); Potassium: 3.3 mmol/L (low); Creatinine: 0.62 mg/dL; eGFR (CKD-EPI 1896): 113 mL/min/1.73 m²; Glucose: 78 mg/dL; Magnesium: 1.5 mg/dL (low); Phosphate: 2.4 mg/dL (low); Albumin: 3.4 g/dL (low); Total bilirubin: 1.1 mg/dL; INR: 1; AST: 96 U/L (high); ALT: 44 U/L (high); GGT: 240 U/L (high); Folate: 3.2 ng/mL (low); Vitamin B12: 410 pg/mL; PEth: 820 ng/mL (high); AUDIT: 31; PHQ-9: 14; GAD-7: 11; PC-PTSD-5: 2. All results are synthetic.
+White blood cells: 6.8 10*3/uL; Hemoglobin: 12.1 g/dL; MCV: 103 fL (high); Platelets: 162 10*3/uL; Sodium: 134 mmol/L (low); Potassium: 3.3 mmol/L (low); Creatinine: 0.62 mg/dL; eGFR (CKD-EPI 2021): 113 mL/min/1.73 m²; Glucose: 78 mg/dL; Magnesium: 1.5 mg/dL (low); Phosphate: 2.4 mg/dL (low); Albumin: 3.4 g/dL (low); Total bilirubin: 1.1 mg/dL; INR: 1; AST: 96 U/L (high); ALT: 44 U/L (high); GGT: 240 U/L (high); Folate: 3.2 ng/mL (low); Vitamin B12: 410 pg/mL; PEth: 820 ng/mL (high); AUDIT: 31; PHQ-9: 14; GAD-7: 11; PC-PTSD-5: 2. All results are synthetic.
 
 BP 146/92 mmHg; pulse 104 bpm; respirations 18/min; temperature 37.2 °C; oxygen saturation 97% on room air; weight 50 kg; BMI 18.4 kg/m². All vital signs are synthetic.
 

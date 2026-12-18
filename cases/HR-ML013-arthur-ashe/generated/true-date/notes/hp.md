@@ -92,7 +92,7 @@ Mental status: Alert, composed, and thoughtful; asks precise questions about his
 
 1. HIV infection, diagnosed about four months before intake with a CD4 count of 58 cells/uL and cerebral toxoplasmosis (an AIDS-defining illness); on antiretroviral therapy since; synthetic modern episode linked to the documented transfusion-acquired infection; status draft. **S**
 2. Cerebral toxoplasmosis, single left-sided lesion with right-hand weakness, diagnosed by stereotactic biopsy; six weeks of acute treatment completed; weakness recovered; on maintenance therapy; status draft. **S**
-3. Coronary artery disease after two bypass operations (quadruple, then double), no angina; synthetic modern episode linked to the documented 1942 and 1946 operations; status draft. **S**
+3. Coronary artery disease after two bypass operations (quadruple, then double), no angina; synthetic modern episode linked to the documented 1979 and 1983 operations; status draft. **S**
 4. Old myocardial infarction at age 36; status draft. **S**
 5. Hyperlipidemia, on high-intensity statin; status draft. **S**
 

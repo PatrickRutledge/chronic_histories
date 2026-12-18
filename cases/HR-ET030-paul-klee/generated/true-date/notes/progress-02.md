@@ -72,7 +72,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Diffuse cutaneous systemic sclerosis, early, anti-topoisomerase I positive** (M34.0). Confirmed by the rheumatologist today. The skin score has risen from 13 to 16 in two weeks, so the skin disease is early and progressing. His fingers are spared and he has no Raynaud phenomenon, which is unusual; he meets the 1923 classification criteria with 9 points from telangiectasia, abnormal capillaries, lung disease and the antibody. Antinuclear antibody is positive at 1:640 (speckled and nucleolar) and anti-topoisomerase I antibody is positive; anti-centromere and anti-RNA polymerase III antibodies are negative. **S**
+1. **Diffuse cutaneous systemic sclerosis, early, anti-topoisomerase I positive** (M34.0). Confirmed by the rheumatologist today. The skin score has risen from 13 to 16 in two weeks, so the skin disease is early and progressing. His fingers are spared and he has no Raynaud phenomenon, which is unusual; he meets the 2013 classification criteria with 9 points from telangiectasia, abnormal capillaries, lung disease and the antibody. Antinuclear antibody is positive at 1:640 (speckled and nucleolar) and anti-topoisomerase I antibody is positive; anti-centromere and anti-RNA polymerase III antibodies are negative. **S**
    - Start mycophenolate mofetil 500 mg twice a day with food; increase to 1000 mg twice a day at four weeks and 1500 mg twice a day at three months if blood tests allow.
    - Blood count, ALT and creatinine in two weeks, then two weeks after each increase, monthly for three months and every three months after that.
    - No glucocorticoids.

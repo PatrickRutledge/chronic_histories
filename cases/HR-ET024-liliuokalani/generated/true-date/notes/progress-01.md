@@ -17,7 +17,7 @@ The patient participates in this fictional visit for urgent visit the morning af
 
 ## Objective
 
-NIH Stroke Scale: 0; Hemoglobin: 12.8 g/dL; Platelets: 232 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 1912): 73 mL/min/1.73 m²; Glucose: 98 mg/dL; INR: 1; Hemoglobin A1c: 5.5%; Total cholesterol: 214 mg/dL (high); LDL cholesterol: 132 mg/dL (high); HDL cholesterol: 58 mg/dL; Triglycerides: 120 mg/dL; ALT: 16 U/L. All results are synthetic.
+NIH Stroke Scale: 0; Hemoglobin: 12.8 g/dL; Platelets: 232 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 2021): 73 mL/min/1.73 m²; Glucose: 98 mg/dL; INR: 1; Hemoglobin A1c: 5.5%; Total cholesterol: 214 mg/dL (high); LDL cholesterol: 132 mg/dL (high); HDL cholesterol: 58 mg/dL; Triglycerides: 120 mg/dL; ALT: 16 U/L. All results are synthetic.
 
 BP 156/88 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 58 kg; BMI 22.7 kg/m². All vital signs are synthetic.
 

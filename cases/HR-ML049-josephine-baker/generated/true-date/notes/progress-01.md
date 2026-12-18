@@ -17,13 +17,13 @@ The patient participates in this fictional visit for establishing care three wee
 
 ## Objective
 
-Hemoglobin: 12.2 g/dL; Platelets: 264 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 1964): 81 mL/min/1.73 m²; Glucose: 94 mg/dL; Total cholesterol: 152 mg/dL; LDL cholesterol: 84 mg/dL (high); HDL cholesterol: 52 mg/dL; Triglycerides: 80 mg/dL; ALT: 24 U/L; Hemoglobin A1c: 5.6%; PHQ-2: 2; PHQ-9: 7; Seattle Angina Questionnaire-7 summary: 70. All results are synthetic.
+Hemoglobin: 12.2 g/dL; Platelets: 264 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 2021): 81 mL/min/1.73 m²; Glucose: 94 mg/dL; Total cholesterol: 152 mg/dL; LDL cholesterol: 84 mg/dL (high); HDL cholesterol: 52 mg/dL; Triglycerides: 80 mg/dL; ALT: 24 U/L; Hemoglobin A1c: 5.6%; PHQ-2: 2; PHQ-9: 7; Seattle Angina Questionnaire-7 summary: 70. All results are synthetic.
 
 BP 138/84 mmHg; pulse 64 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 59.8 kg; BMI 21.2 kg/m². All vital signs are synthetic.
 
 ## Assessment
 
-Active problems: Breathlessness on exertion and tiredness since discharge three weeks after the heart attack, without chest pain at rest; cause to be determined (heart function, ischemia, anemia, medicine effect or deconditioning); Coronary artery disease after a non-ST-elevation myocardial infarction three weeks before intake, treated with one drug-eluting stent to the right coronary artery; synthetic modern episode linked to the documented heart attack of March 1912; High blood pressure, found during the hospital stay for the heart attack; Absence of the uterus after an emergency hysterectomy at about 35, during a long, grave illness after the loss of a pregnancy; whether the ovaries were removed is not known; counted as a possible early menopause when weighing her cardiovascular risk; Financial strain: heavy debts after the loss of her home and estate, with income only from performing, which she has stopped while she recovers. Strengths and supports remain part of the care plan. **S**
+Active problems: Breathlessness on exertion and tiredness since discharge three weeks after the heart attack, without chest pain at rest; cause to be determined (heart function, ischemia, anemia, medicine effect or deconditioning); Coronary artery disease after a non-ST-elevation myocardial infarction three weeks before intake, treated with one drug-eluting stent to the right coronary artery; synthetic modern episode linked to the documented heart attack of March 1969; High blood pressure, found during the hospital stay for the heart attack; Absence of the uterus after an emergency hysterectomy at about 35, during a long, grave illness after the loss of a pregnancy; whether the ovaries were removed is not known; counted as a possible early menopause when weighing her cardiovascular risk; Financial strain: heavy debts after the loss of her home and estate, with income only from performing, which she has stopped while she recovers. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

@@ -85,11 +85,11 @@ Mental status: Alert, pleasant, and sociable; tells familiar stories; oriented t
 
 ## Assessment
 
-1. Alzheimer's disease with late onset, disclosed in 1969; status draft. **S**
+1. Alzheimer's disease with late onset, disclosed in 1994; status draft. **S**
 2. Dementia due to Alzheimer's disease, moderate (FAST stage 5), with evening restlessness; status draft. **S**
 3. Osteoporosis with right hip fragility fracture after a fall at home, repaired with internal fixation; subsequent care; status draft. **S**
 4. History of falling; status draft. **S**
-5. Personal history of colon cancer, operated on in 1960; status draft. **S**
+5. Personal history of colon cancer, operated on in 1985; status draft. **S**
 
 ## Plan
 

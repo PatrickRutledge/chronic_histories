@@ -57,7 +57,7 @@ Ms. Rudolph returns four weeks after the end of radiotherapy. The MRI two days a
 
 BP 120/76 mmHg; pulse 74 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 66.6 kg; BMI 20.6 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.2 g/dL; White cell count: 4.4 10*3/uL; Absolute neutrophil count: 2.9 10*3/uL; Absolute lymphocyte count: 0.6 10*3/uL (low); Platelets: 168 10*3/uL; Creatinine: 0.81 mg/dL; eGFR (CKD-EPI 1989): 86 mL/min/1.73 m²; ALT: 31 U/L; AST: 27 U/L; Total bilirubin: 0.5 mg/dL; Glucose: 91 mg/dL; Karnofsky Performance Status: 80; PHQ-9: 6. All results are synthetic.
+Hemoglobin: 12.2 g/dL; White cell count: 4.4 10*3/uL; Absolute neutrophil count: 2.9 10*3/uL; Absolute lymphocyte count: 0.6 10*3/uL (low); Platelets: 168 10*3/uL; Creatinine: 0.81 mg/dL; eGFR (CKD-EPI 2021): 86 mL/min/1.73 m²; ALT: 31 U/L; AST: 27 U/L; Total bilirubin: 0.5 mg/dL; Glucose: 91 mg/dL; Karnofsky Performance Status: 80; PHQ-9: 6. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ Hemoglobin: 12.2 g/dL; White cell count: 4.4 10*3/uL; Absolute neutrophil count:
 - White cell count: 7.1 10*3/uL at baseline, 4.4 10*3/uL at this visit **S**
 - Platelets: 262 10*3/uL at baseline, 168 10*3/uL at this visit **S**
 - Creatinine: 0.86 mg/dL at baseline, 0.81 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1989): 80 mL/min/1.73 m² at baseline, 86 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 80 mL/min/1.73 m² at baseline, 86 mL/min/1.73 m² at this visit **S**
 - Glucose: 92 mg/dL at baseline, 91 mg/dL at this visit **S**
 - Karnofsky Performance Status: 80 at baseline, 80 at this visit **S**
 

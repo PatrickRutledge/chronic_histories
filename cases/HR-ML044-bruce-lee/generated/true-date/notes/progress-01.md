@@ -17,7 +17,7 @@ The patient participates in this fictional visit for urgent follow-up four days 
 
 ## Objective
 
-Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1968): 100 mL/min/1.73 m²; Glucose: 86 mg/dL; Chloride: 103 mmol/L; Bicarbonate (total CO2): 25 mmol/L; Calcium: 9.5 mg/dL; Magnesium: 2 mg/dL; Creatine kinase: 820 U/L (high); White blood cells: 6.2 10*3/uL; Hemoglobin: 14.6 g/dL; Platelets: 238 10*3/uL; TSH: 1.6 mIU/L; QTc on ECG: 412 ms; Low back pain (0 to 10): 4; AUDIT-C: 1. All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 100 mL/min/1.73 m²; Glucose: 86 mg/dL; Chloride: 103 mmol/L; Bicarbonate (total CO2): 25 mmol/L; Calcium: 9.5 mg/dL; Magnesium: 2 mg/dL; Creatine kinase: 820 U/L (high); White blood cells: 6.2 10*3/uL; Hemoglobin: 14.6 g/dL; Platelets: 238 10*3/uL; TSH: 1.6 mIU/L; QTc on ECG: 412 ms; Low back pain (0 to 10): 4; AUDIT-C: 1. All results are synthetic.
 
 BP 116/70 mmHg; pulse 58 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 57.6 kg; BMI 19.7 kg/m². All vital signs are synthetic.
 

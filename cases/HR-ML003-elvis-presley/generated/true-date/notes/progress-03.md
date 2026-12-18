@@ -60,13 +60,13 @@ Mr. Presley returns three weeks after starting buprenorphine. Withdrawal settled
 
 BP 128/82 mmHg; pulse 76 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 108.2 kg; BMI 32.3 kg/m². All vital signs are synthetic.
 
-Potassium: 4.4 mmol/L; Creatinine: 1.04 mg/dL; eGFR (CKD-EPI 1969): 94 mL/min/1.73 m²; PHQ-9: 6; GAD-7: 8. All results are synthetic.
+Potassium: 4.4 mmol/L; Creatinine: 1.04 mg/dL; eGFR (CKD-EPI 2021): 94 mL/min/1.73 m²; PHQ-9: 6; GAD-7: 8. All results are synthetic.
 
 ## Change since baseline
 
 - Potassium: 4 mmol/L at baseline, 4.4 mmol/L at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1.04 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1969): 98 mL/min/1.73 m² at baseline, 94 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 98 mL/min/1.73 m² at baseline, 94 mL/min/1.73 m² at this visit **S**
 - PHQ-9: 8 at baseline, 6 at this visit **S**
 - GAD-7: 9 at baseline, 8 at this visit **S**
 

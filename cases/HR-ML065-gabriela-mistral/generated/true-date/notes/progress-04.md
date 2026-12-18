@@ -66,7 +66,7 @@ Ms. Mistral calls in the morning and is seen the same day, with the interpreter.
 
 BP 124/72 mmHg; pulse 90 bpm; respirations 16/min; temperature 37.3 °C; oxygen saturation 98% on room air; weight 67.9 kg; BMI 23.5 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 10.6 g/dL (low); White cell count: 3 10*3/uL (low); Absolute neutrophil count: 1.6 10*3/uL; Platelets: 132 10*3/uL (low); Glucose: 214 mg/dL (high); Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 1951): 72 mL/min/1.73 m². All results are synthetic.
+Hemoglobin: 10.6 g/dL (low); White cell count: 3 10*3/uL (low); Absolute neutrophil count: 1.6 10*3/uL; Platelets: 132 10*3/uL (low); Glucose: 214 mg/dL (high); Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 2021): 72 mL/min/1.73 m². All results are synthetic.
 
 ## Change since baseline
 
@@ -75,7 +75,7 @@ Hemoglobin: 10.6 g/dL (low); White cell count: 3 10*3/uL (low); Absolute neutrop
 - Platelets: 291 10*3/uL at baseline, 132 10*3/uL (low) at this visit **S**
 - Glucose: 262 mg/dL (high) at baseline, 214 mg/dL (high) at this visit **S**
 - Creatinine: 0.84 mg/dL at baseline, 0.86 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1951): 75 mL/min/1.73 m² at baseline, 72 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 75 mL/min/1.73 m² at baseline, 72 mL/min/1.73 m² at this visit **S**
 
 ## Physical examination
 

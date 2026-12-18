@@ -76,7 +76,7 @@ Mental status: Alert, articulate, and direct; asks for complete information and 
 
 ## Assessment
 
-1. Invasive ductal carcinoma of the upper outer quadrant of the right breast, stage IA (pT1c pN0(sn) M0), grade 2, estrogen and progesterone receptor positive, HER2 negative, recurrence score 14; treated by right total mastectomy with sentinel node biopsy and on adjuvant tamoxifen; synthetic modern counterpart of the documented 1931 breast cancer and mastectomy; status draft. **S**
+1. Invasive ductal carcinoma of the upper outer quadrant of the right breast, stage IA (pT1c pN0(sn) M0), grade 2, estrogen and progesterone receptor positive, HER2 negative, recurrence score 14; treated by right total mastectomy with sentinel node biopsy and on adjuvant tamoxifen; synthetic modern counterpart of the documented 1978 breast cancer and mastectomy; status draft. **S**
 2. Estrogen receptor positive status of the breast cancer (ER 90 percent, PR 60 percent); status draft. **S**
 3. Absence of the right breast after mastectomy with flat closure; she chose not to have reconstruction and not to wear an external prosthesis; status draft. **S**
 4. Long-term use of tamoxifen as adjuvant endocrine therapy; status draft. **S**

@@ -39,7 +39,7 @@ Seizure on a flight two and a half weeks ago, with stiffening and then jerking o
 
 1 later historical claim is omitted because it describes events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 13.4 g/dL; White cell count: 6.1 10*3/uL; Platelets: 238 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1991): 83 mL/min/1.73 m²; Glucose: 86 mg/dL; Calcium: 9.6 mg/dL; ALT: 17 U/L; Magnesium: 2 mg/dL; Creatine kinase: 168 U/L; PHQ-2: 0; GAD-7: 6. All results are synthetic.
+Baseline: Hemoglobin: 13.4 g/dL; White cell count: 6.1 10*3/uL; Platelets: 238 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 83 mL/min/1.73 m²; Glucose: 86 mg/dL; Calcium: 9.6 mg/dL; ALT: 17 U/L; Magnesium: 2 mg/dL; Creatine kinase: 168 U/L; PHQ-2: 0; GAD-7: 6. All results are synthetic.
 
 BP 112/70 mmHg; pulse 56 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 61 kg; BMI 21.1 kg/m². All vital signs are synthetic.
 

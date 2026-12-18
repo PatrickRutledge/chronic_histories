@@ -89,7 +89,7 @@ Mental status: Alert, oriented and good-humored; describes his mood as tired but
 
 ## Assessment
 
-1. Primary adrenal insufficiency (Addison's disease), diagnosed about three months ago during an adrenal crisis while traveling abroad, on hydrocortisone and fludrocortisone; synthetic modern episode linked to his documented 1869 diagnosis; status draft. **S**
+1. Primary adrenal insufficiency (Addison's disease), diagnosed about three months ago during an adrenal crisis while traveling abroad, on hydrocortisone and fludrocortisone; synthetic modern episode linked to his documented 1947 diagnosis; status draft. **S**
 2. Chronic low back pain persisting after lumbar disc surgery; began after a football injury in college and worsened during wartime naval service; uses a corset brace; synthetic modern episode linked to his documented back history; status draft. **S**
 3. Raised TSH with positive thyroid peroxidase antibodies and normal free T4 on screening for associated autoimmune disease; to be repeated before any treatment; status draft. **S**
 

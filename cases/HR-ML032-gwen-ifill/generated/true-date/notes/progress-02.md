@@ -54,7 +54,7 @@ Ms. Ifill returns two weeks after her first visit. The transvaginal ultrasound t
 
 BP 132/82 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 74.2 kg; BMI 27.3 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.1 g/dL; White cell count: 6 10*3/uL; Absolute neutrophil count: 3.6 10*3/uL; Platelets: 274 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.8 mg/dL; eGFR (CKD-EPI 2011): 84 mL/min/1.73 m²; ALT: 19 U/L; AST: 21 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 4.1 g/dL; CA-125: 28 U/mL; PHQ-9: 6; GAD-7: 7. All results are synthetic.
+Hemoglobin: 12.1 g/dL; White cell count: 6 10*3/uL; Absolute neutrophil count: 3.6 10*3/uL; Platelets: 274 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.8 mg/dL; eGFR (CKD-EPI 2021): 84 mL/min/1.73 m²; ALT: 19 U/L; AST: 21 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 4.1 g/dL; CA-125: 28 U/mL; PHQ-9: 6; GAD-7: 7. All results are synthetic.
 
 ## Change since baseline
 
@@ -62,7 +62,7 @@ Hemoglobin: 12.1 g/dL; White cell count: 6 10*3/uL; Absolute neutrophil count: 3
 - White cell count: 6.2 10*3/uL at baseline, 6 10*3/uL at this visit **S**
 - Platelets: 268 10*3/uL at baseline, 274 10*3/uL at this visit **S**
 - Creatinine: 0.82 mg/dL at baseline, 0.8 mg/dL at this visit **S**
-- eGFR (CKD-EPI 2011): 82 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 82 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
 
 ## Physical examination
 

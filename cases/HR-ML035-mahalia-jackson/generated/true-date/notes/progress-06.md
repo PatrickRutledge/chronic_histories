@@ -59,7 +59,7 @@ Ms. Jackson returns after about five and a half months of treatment. The repeat 
 
 BP 130/82 mmHg; pulse 64 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 93 kg; BMI 32.2 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13 g/dL; White cell count: 8.1 10*3/uL; Lymphocyte count: 1.4 10*3/uL; Platelets: 248 10*3/uL; Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 1959): 77 mL/min/1.73 m²; Glucose: 108 mg/dL (high); Calcium: 9.5 mg/dL; ALT: 29 U/L; AST: 27 U/L; Alkaline phosphatase: 90 U/L; Albumin: 4.1 g/dL; Hemoglobin A1c: 6.2% (high); 25-hydroxyvitamin D: 34 ng/mL; NT-proBNP: 96 pg/mL; FVC percent predicted: 90%; FEV1 percent predicted: 89%; FEV1/FVC ratio: 79%; DLCO percent predicted: 76% (low); PHQ-9: 4. All results are synthetic.
+Hemoglobin: 13 g/dL; White cell count: 8.1 10*3/uL; Lymphocyte count: 1.4 10*3/uL; Platelets: 248 10*3/uL; Creatinine: 0.9 mg/dL; eGFR (CKD-EPI 2021): 77 mL/min/1.73 m²; Glucose: 108 mg/dL (high); Calcium: 9.5 mg/dL; ALT: 29 U/L; AST: 27 U/L; Alkaline phosphatase: 90 U/L; Albumin: 4.1 g/dL; Hemoglobin A1c: 6.2% (high); 25-hydroxyvitamin D: 34 ng/mL; NT-proBNP: 96 pg/mL; FVC percent predicted: 90%; FEV1 percent predicted: 89%; FEV1/FVC ratio: 79%; DLCO percent predicted: 76% (low); PHQ-9: 4. All results are synthetic.
 
 ## Change since baseline
 
@@ -68,7 +68,7 @@ Hemoglobin: 13 g/dL; White cell count: 8.1 10*3/uL; Lymphocyte count: 1.4 10*3/u
 - Lymphocyte count: 0.9 10*3/uL (low) at baseline, 1.4 10*3/uL at this visit **S**
 - Platelets: 232 10*3/uL at baseline, 248 10*3/uL at this visit **S**
 - Creatinine: 1.08 mg/dL (high) at baseline, 0.9 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1959): 62 mL/min/1.73 m² at baseline, 77 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 62 mL/min/1.73 m² at baseline, 77 mL/min/1.73 m² at this visit **S**
 - Glucose: 104 mg/dL (high) at baseline, 108 mg/dL (high) at this visit **S**
 - Calcium: 10.8 mg/dL (high) at baseline, 9.5 mg/dL at this visit **S**
 - ALT: 28 U/L at baseline, 29 U/L at this visit **S**

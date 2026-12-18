@@ -26,7 +26,7 @@ Ms. Boulanger, now 22, returns for her yearly preventive visit. Her Crohn diseas
 |---|---|
 | Visit | Adult preventive visit, age 22 |
 | Active conditions | Ileocolonic Crohn disease in remission on risankizumab |
-| Medicines | Risankizumab 360 mg every 8 weeks; vitamin D3 1889 units daily |
+| Medicines | Risankizumab 360 mg every 8 weeks; vitamin D3 2000 units daily |
 | Recent events | Ileocolonoscopy two weeks ago: endoscopic response, SES-CD 2 |
 | Functional status | Independent; composing and rehearsing |
 
@@ -67,7 +67,7 @@ Completed by the patient before the visit and reviewed during the visit. **S**
 
 - Acetaminophen 500 mg oral tablet, one or two tablets by mouth up to every 6 hours as needed for abdominal pain, no more than 3000 mg a day; no nonsteroidal anti-inflammatory drugs **S**
 - Risankizumab 360 mg in 2.4 mL by subcutaneous on-body injector every 8 weeks (maintenance), from week 12 **S**
-- Cholecalciferol (vitamin D3) 1889 units oral tablet, one tablet by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 2000 units oral tablet, one tablet by mouth once daily **S**
 
 ## Allergies
 

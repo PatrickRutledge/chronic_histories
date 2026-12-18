@@ -44,7 +44,7 @@ Ms. Jordan returns six weeks after her second ocrelizumab half-dose. During the 
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 1954 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 - Baclofen 10 mg oral tablet, one tablet three times a day **S**
 - Mirabegron 25 mg extended-release oral tablet, one tablet daily **S**
 - Ocrelizumab 300 mg intravenous infusion on day 1 and day 15, then 600 mg every 6 months, after methylprednisolone 100 mg intravenously, an antihistamine and acetaminophen, in the infusion center **S**
@@ -86,7 +86,7 @@ All examination findings are synthetic. **S**
    - Re-baseline brain MRI before the October review.
    - Cooling vest, air conditioning and cool drinks; morning teaching where she can.
 2. **Vitamin D deficiency** (E55.9). 25-hydroxyvitamin D 34 ng/mL after four months of vitamin D3: replete. **S**
-   - Continue vitamin D3 1954 units daily; recheck yearly.
+   - Continue vitamin D3 2000 units daily; recheck yearly.
    - Bone density at the preventive visit.
 3. **Spastic gait and fall risk** (R26.89). Physical therapy under way; rollator for longer distances at home; no falls. **S**
    - Continue physical therapy and the home program.

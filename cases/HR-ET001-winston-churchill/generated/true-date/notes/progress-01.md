@@ -23,7 +23,7 @@ BP 152/86 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.7 °C; oxygen 
 
 ## Assessment
 
-Active problems: Mild left hemiparesis and dysarthria after a right-hemisphere lacunar infarct eight days before intake; synthetic modern episode linked to the documented 1880 stroke; Essential hypertension; Nicotine dependence, cigars, six to eight a day. Strengths and supports remain part of the care plan. **S**
+Active problems: Mild left hemiparesis and dysarthria after a right-hemisphere lacunar infarct eight days before intake; synthetic modern episode linked to the documented 1953 stroke; Essential hypertension; Nicotine dependence, cigars, six to eight a day. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

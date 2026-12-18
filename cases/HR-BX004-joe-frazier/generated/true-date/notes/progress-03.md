@@ -54,13 +54,13 @@ Mr. Frazier returns six weeks after the consultation. He took semaglutide 0.25 m
 
 BP 134/82 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 101.8 kg; BMI 30.7 kg/m². All vital signs are synthetic.
 
-Potassium: 4.7 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 2003, no race term): 75 mL/min/1.73 m²; Total cholesterol: 148 mg/dL; LDL cholesterol: 68 mg/dL; HDL cholesterol: 40 mg/dL; Triglycerides: 168 mg/dL (high); AST: 44 U/L (high); ALT: 40 U/L. All results are synthetic.
+Potassium: 4.7 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 2021, no race term): 75 mL/min/1.73 m²; Total cholesterol: 148 mg/dL; LDL cholesterol: 68 mg/dL; HDL cholesterol: 40 mg/dL; Triglycerides: 168 mg/dL (high); AST: 44 U/L (high); ALT: 40 U/L. All results are synthetic.
 
 ## Change since baseline
 
 - Potassium: 4.6 mmol/L at baseline, 4.7 mmol/L at this visit **S**
 - Creatinine: 1.08 mg/dL at baseline, 1.1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 2003, no race term): 77 mL/min/1.73 m² at baseline, 75 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021, no race term): 77 mL/min/1.73 m² at baseline, 75 mL/min/1.73 m² at this visit **S**
 - Total cholesterol: 212 mg/dL (high) at baseline, 148 mg/dL at this visit **S**
 - LDL cholesterol: 132 mg/dL (high) at baseline, 68 mg/dL at this visit **S**
 - HDL cholesterol: 38 mg/dL (low) at baseline, 40 mg/dL at this visit **S**
@@ -104,7 +104,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Domain | Measure | Interval | Status | Detail |
 |---|---|---|---|---|
 | Examination | Blood pressure (clinic and home), weight and BMI | Every visit | Completed today | 134/82 in the clinic; home average 136/84; weight 101.8 kg |
-| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2003) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Completed today | Potassium 4.7, creatinine 1.10 mg/dL, eGFR 75 |
+| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2021) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Completed today | Potassium 4.7, creatinine 1.10 mg/dL, eGFR 75 |
 | Laboratory | Lipid panel | 4 to 12 weeks after starting a statin, then yearly | Completed today | Total 148, LDL 68, HDL 40, triglycerides 168 mg/dL |
 | Laboratory | Liver tests with FIB-4 | With statin start and yearly | Completed today | AST 44, ALT 40 U/L |
 | Laboratory | Hemoglobin A1c | Every 3 months until at goal or after a change in treatment, then every 6 months | Due | Due at three months, in five weeks |

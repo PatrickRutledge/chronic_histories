@@ -55,7 +55,7 @@ Mrs. Hamer returns two months after her last review, brought by the health cente
 
 BP 128/78 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.9 °C; oxygen saturation 98% on room air; weight 90.9 kg; BMI 34.2 kg/m². All vital signs are synthetic.
 
-Hemoglobin A1c: 7.3% (high); Urine albumin-to-creatinine ratio: 52 mg/g (high); Potassium: 4.6 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1962): 67 mL/min/1.73 m² (low); PHQ-9: 3; AHC-HRSN screen: core needs positive (0 to 5): 1. All results are synthetic.
+Hemoglobin A1c: 7.3% (high); Urine albumin-to-creatinine ratio: 52 mg/g (high); Potassium: 4.6 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 67 mL/min/1.73 m² (low); PHQ-9: 3; AHC-HRSN screen: core needs positive (0 to 5): 1. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Hemoglobin A1c: 7.3% (high); Urine albumin-to-creatinine ratio: 52 mg/g (high); 
 - Urine albumin-to-creatinine ratio: 88 mg/g (high) at baseline, 52 mg/g (high) at this visit **S**
 - Potassium: 4.3 mmol/L at baseline, 4.6 mmol/L at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 1.02 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1962): 73 mL/min/1.73 m² (low) at baseline, 67 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 73 mL/min/1.73 m² (low) at baseline, 67 mL/min/1.73 m² (low) at this visit **S**
 - PHQ-9: 4 at baseline, 3 at this visit **S**
 - AHC-HRSN screen: core needs positive (0 to 5): 3 at baseline, 1 at this visit **S**
 

@@ -56,7 +56,7 @@ Mr. Freud returns about five months after intake and four weeks after his wellne
 
 BP 130/78 mmHg; pulse 68 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 60.6 kg; BMI 20.5 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.8 g/dL; MCV: 92 fL; Albumin: 3.9 g/dL; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1925): 81 mL/min/1.73 m²; ALT: 25 U/L; Pain score (0 to 10): 2. All results are synthetic.
+Hemoglobin: 13.8 g/dL; MCV: 92 fL; Albumin: 3.9 g/dL; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 81 mL/min/1.73 m²; ALT: 25 U/L; Pain score (0 to 10): 2. All results are synthetic.
 
 ## Change since baseline
 
@@ -64,7 +64,7 @@ Hemoglobin: 13.8 g/dL; MCV: 92 fL; Albumin: 3.9 g/dL; Creatinine: 0.98 mg/dL; eG
 - MCV: 93 fL at baseline, 92 fL at this visit **S**
 - Albumin: 3.4 g/dL (low) at baseline, 3.9 g/dL at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 0.98 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1925): 83 mL/min/1.73 m² at baseline, 81 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 83 mL/min/1.73 m² at baseline, 81 mL/min/1.73 m² at this visit **S**
 - ALT: 22 U/L at baseline, 25 U/L at this visit **S**
 - Pain score (0 to 10): 6 at baseline, 2 at this visit **S**
 

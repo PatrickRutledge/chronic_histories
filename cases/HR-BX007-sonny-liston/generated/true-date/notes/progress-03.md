@@ -52,13 +52,13 @@ Sonny Liston returns four weeks after starting amlodipine 5 mg and valsartan 160
 
 BP 136/86 mmHg; pulse 58 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 98 kg; BMI 28.6 kg/m². All vital signs are synthetic.
 
-Potassium: 4.4 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 1964, race-free): 89 mL/min/1.73 m²; AUDIT-C: 7. All results are synthetic.
+Potassium: 4.4 mmol/L; Creatinine: 1.1 mg/dL; eGFR (CKD-EPI 2021, race-free): 89 mL/min/1.73 m²; AUDIT-C: 7. All results are synthetic.
 
 ## Change since baseline
 
 - Potassium: 4.1 mmol/L at baseline, 4.4 mmol/L at this visit **S**
 - Creatinine: 1.1 mg/dL at baseline, 1.1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1964, race-free): 89 mL/min/1.73 m² at baseline, 89 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 89 mL/min/1.73 m² at baseline, 89 mL/min/1.73 m² at this visit **S**
 
 ## Physical examination
 

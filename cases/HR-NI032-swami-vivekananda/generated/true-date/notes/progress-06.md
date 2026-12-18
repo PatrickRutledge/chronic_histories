@@ -19,7 +19,7 @@ Review after seven months away, a week after an asthma attack. **S**
 
 ## History of present illness
 
-Swami Vivekananda returns a week after the sick visit for a moderate asthma attack, and nine days after coming home from seven months of travel in the mountains. He finished five days of prednisone three days ago; his glucose rose to 210 to 268 mg/dL before the evening meal during the course and came back to 120 to 140 fasting within two days, without other treatment. The nurse telephoned on the second day. He has used the budesonide-formoterol inhaler two to four times a day; he has woken twice in the week with tightness, and the attacks are milder. While away he took metformin 1872 mg, losartan and atorvastatin, messaged his fasting readings (110 to 135 mg/dL), and kept his fortnightly fasts with fruit and milk. He could not find a laboratory for the three-month blood tests, so they were not done. He completed four of six video sessions for insomnia and falls asleep within about 45 minutes on most nights. The festival of the goddess is in two weeks and he intends to keep its fast. **S**
+Swami Vivekananda returns a week after the sick visit for a moderate asthma attack, and nine days after coming home from seven months of travel in the mountains. He finished five days of prednisone three days ago; his glucose rose to 210 to 268 mg/dL before the evening meal during the course and came back to 120 to 140 fasting within two days, without other treatment. The nurse telephoned on the second day. He has used the budesonide-formoterol inhaler two to four times a day; he has woken twice in the week with tightness, and the attacks are milder. While away he took metformin 2000 mg, losartan and atorvastatin, messaged his fasting readings (110 to 135 mg/dL), and kept his fortnightly fasts with fruit and milk. He could not find a laboratory for the three-month blood tests, so they were not done. He completed four of six video sessions for insomnia and falls asleep within about 45 minutes on most nights. The festival of the goddess is in two weeks and he intends to keep its fast. **S**
 
 | Element | Detail |
 |---|---|
@@ -43,7 +43,7 @@ Swami Vivekananda returns a week after the sick visit for a moderate asthma atta
 
 ## Current medications
 
-- Metformin extended-release 500 mg tablets: four tablets (1872 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
+- Metformin extended-release 500 mg tablets: four tablets (2000 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
 - Losartan 25 mg oral tablet, one tablet daily **S**
 - Atorvastatin 10 mg oral tablet, one tablet daily **S**
 - Empagliflozin 10 mg oral tablet, one tablet each morning; skip it on any day of fasting without water, and stop it when unable to eat or drink **S**
@@ -57,14 +57,14 @@ Swami Vivekananda returns a week after the sick visit for a moderate asthma atta
 
 BP 126/78 mmHg; pulse 82 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 74.8 kg; BMI 25.3 kg/m². All vital signs are synthetic.
 
-Hemoglobin A1c: 6.9% (high); Glucose (fasting): 124 mg/dL (high); Urine albumin-to-creatinine ratio: 34 mg/g (high); Potassium: 4.5 mmol/L; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1893): 103 mL/min/1.73 m²; Total cholesterol: 152 mg/dL; HDL cholesterol: 39 mg/dL (low); Triglycerides: 146 mg/dL; LDL cholesterol: 84 mg/dL; FEV1 before bronchodilator: 2.95 L (low); FEV1 after bronchodilator: 3.42 L; FEV1 percent predicted before bronchodilator: 77% (low); FEV1/FVC before bronchodilator: 0.66 (low); FEV1/FVC after bronchodilator: 0.75; FeNO: 44 [ppb] (high); Asthma Control Test: 15; PHQ-2: 1. All results are synthetic.
+Hemoglobin A1c: 6.9% (high); Glucose (fasting): 124 mg/dL (high); Urine albumin-to-creatinine ratio: 34 mg/g (high); Potassium: 4.5 mmol/L; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 103 mL/min/1.73 m²; Total cholesterol: 152 mg/dL; HDL cholesterol: 39 mg/dL (low); Triglycerides: 146 mg/dL; LDL cholesterol: 84 mg/dL; FEV1 before bronchodilator: 2.95 L (low); FEV1 after bronchodilator: 3.42 L; FEV1 percent predicted before bronchodilator: 77% (low); FEV1/FVC before bronchodilator: 0.66 (low); FEV1/FVC after bronchodilator: 0.75; FeNO: 44 [ppb] (high); Asthma Control Test: 15; PHQ-2: 1. All results are synthetic.
 
 ## Change since baseline
 
 - Glucose (fasting): 246 mg/dL (high) at baseline, 124 mg/dL (high) at this visit **S**
 - Potassium: 4.3 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 0.98 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1893): 106 mL/min/1.73 m² at baseline, 103 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 106 mL/min/1.73 m² at baseline, 103 mL/min/1.73 m² at this visit **S**
 - PHQ-2: 0 at baseline, 1 at this visit **S**
 
 ## Immunizations given today
@@ -97,7 +97,7 @@ All examination findings are synthetic. **S**
    - Watch for genital itching or soreness; keep the area clean.
    - Potassium, creatinine and urine albumin in three months, then every six months.
 3. **Type 2 diabetes, at target** (E11.65). A1c 6.9 percent on metformin, down from 9.4; prednisone raised his evening glucose briefly, as expected. The A1c due at three months was missed while he travelled. **S**
-   - Continue metformin 1872 mg and add empagliflozin as above.
+   - Continue metformin 2000 mg and add empagliflozin as above.
    - For the festival fast: metformin with the meal that ends the fast; empagliflozin taken on fruit-and-milk fast days but skipped on a waterless day; glucose at midday and before breaking the fast; break it if below 70 or above 300 mg/dL, or if dizzy or unwell.
    - A1c in three months.
 4. **Hypertension** (I10). 126/78 on losartan; at target. **S**

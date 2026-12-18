@@ -54,14 +54,14 @@ Liliʻuokalani returns five weeks after the stroke, with a member of her ʻohana
 
 BP 130/78 mmHg; pulse 74 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 57.8 kg; BMI 22.6 kg/m². All vital signs are synthetic.
 
-Sodium: 138 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 1912): 69 mL/min/1.73 m²; Glucose: 96 mg/dL; Hemoglobin: 12.7 g/dL; Platelets: 228 10*3/uL; Total cholesterol: 138 mg/dL; LDL cholesterol: 64 mg/dL; HDL cholesterol: 56 mg/dL; Triglycerides: 92 mg/dL; ALT: 22 U/L. All results are synthetic.
+Sodium: 138 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 2021): 69 mL/min/1.73 m²; Glucose: 96 mg/dL; Hemoglobin: 12.7 g/dL; Platelets: 228 10*3/uL; Total cholesterol: 138 mg/dL; LDL cholesterol: 64 mg/dL; HDL cholesterol: 56 mg/dL; Triglycerides: 92 mg/dL; ALT: 22 U/L. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 139 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Creatinine: 0.82 mg/dL at baseline, 0.86 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1912): 73 mL/min/1.73 m² at baseline, 69 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 73 mL/min/1.73 m² at baseline, 69 mL/min/1.73 m² at this visit **S**
 - Glucose: 98 mg/dL at baseline, 96 mg/dL at this visit **S**
 - Hemoglobin: 12.8 g/dL at baseline, 12.7 g/dL at this visit **S**
 - Platelets: 232 10*3/uL at baseline, 228 10*3/uL at this visit **S**

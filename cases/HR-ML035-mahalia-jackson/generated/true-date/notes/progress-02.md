@@ -54,13 +54,13 @@ Ms. Jackson returns two weeks after her first visit. The CT of the chest two day
 
 BP 126/78 mmHg; pulse 82 bpm; respirations 18/min; temperature 36.7 °C; oxygen saturation 95% on room air; weight 91.6 kg; BMI 31.7 kg/m². All vital signs are synthetic.
 
-FVC percent predicted: 74% (low); FEV1 percent predicted: 76% (low); FEV1/FVC ratio: 80%; DLCO percent predicted: 62% (low); Calcium: 10.7 mg/dL (high); Creatinine: 1.04 mg/dL; eGFR (CKD-EPI 1959): 65 mL/min/1.73 m²; PHQ-9: 6. All results are synthetic.
+FVC percent predicted: 74% (low); FEV1 percent predicted: 76% (low); FEV1/FVC ratio: 80%; DLCO percent predicted: 62% (low); Calcium: 10.7 mg/dL (high); Creatinine: 1.04 mg/dL; eGFR (CKD-EPI 2021): 65 mL/min/1.73 m²; PHQ-9: 6. All results are synthetic.
 
 ## Change since baseline
 
 - Calcium: 10.8 mg/dL (high) at baseline, 10.7 mg/dL (high) at this visit **S**
 - Creatinine: 1.08 mg/dL (high) at baseline, 1.04 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1959): 62 mL/min/1.73 m² at baseline, 65 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 62 mL/min/1.73 m² at baseline, 65 mL/min/1.73 m² at this visit **S**
 
 ## Physical examination
 

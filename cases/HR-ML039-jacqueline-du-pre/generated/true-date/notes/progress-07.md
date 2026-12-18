@@ -54,7 +54,7 @@ Ms. du Pré comes on the day of her first 600 mg dose of ocrelizumab, six months
 
 BP 112/70 mmHg; pulse 68 bpm; respirations 14/min; temperature 36.5 °C; oxygen saturation 99% on room air; weight 63.8 kg; BMI 21.3 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.7 g/dL; White cell count: 6 10*3/uL; Lymphocytes: 1.4 10*3/uL; Platelets: 238 10*3/uL; Creatinine: 0.7 mg/dL; eGFR (CKD-EPI 1968): 121 mL/min/1.73 m²; ALT: 18 U/L; AST: 20 U/L; IgG: 930 mg/dL; IgM: 46 mg/dL; 25-hydroxyvitamin D: 38 ng/mL; Hepatitis B surface antibody: 6 m[IU]/mL (low); PHQ-9: 3; GAD-7: 3; Nine-hole peg test, right hand: 18.5 s; Nine-hole peg test, left hand: 19.5 s. All results are synthetic.
+Hemoglobin: 13.7 g/dL; White cell count: 6 10*3/uL; Lymphocytes: 1.4 10*3/uL; Platelets: 238 10*3/uL; Creatinine: 0.7 mg/dL; eGFR (CKD-EPI 2021): 121 mL/min/1.73 m²; ALT: 18 U/L; AST: 20 U/L; IgG: 930 mg/dL; IgM: 46 mg/dL; 25-hydroxyvitamin D: 38 ng/mL; Hepatitis B surface antibody: 6 m[IU]/mL (low); PHQ-9: 3; GAD-7: 3; Nine-hole peg test, right hand: 18.5 s; Nine-hole peg test, left hand: 19.5 s. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Hemoglobin: 13.7 g/dL; White cell count: 6 10*3/uL; Lymphocytes: 1.4 10*3/uL; Pl
 - Lymphocytes: 1.9 10*3/uL at baseline, 1.4 10*3/uL at this visit **S**
 - Platelets: 246 10*3/uL at baseline, 238 10*3/uL at this visit **S**
 - Creatinine: 0.72 mg/dL at baseline, 0.7 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1968): 117 mL/min/1.73 m² at baseline, 121 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 117 mL/min/1.73 m² at baseline, 121 mL/min/1.73 m² at this visit **S**
 - ALT: 16 U/L at baseline, 18 U/L at this visit **S**
 - AST: 19 U/L at baseline, 20 U/L at this visit **S**
 - Nine-hole peg test, right hand: 26 s at baseline, 18.5 s at this visit **S**

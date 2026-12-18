@@ -18,7 +18,18 @@ const DATE_KEYS = new Set(["date", "date_of_birth", "index_date", "start_date", 
 const METADATA_KEYS = new Set(["created", "validated_on", "version", "guideline_ids", "mrn", "ssn"]);
 const ISO_DATE = /^(\d{4})(-\d{2}-\d{2}.*)?$/;
 const EMBEDDED_DATE = /\d{4}-\d{2}-\d{2}/;
+// A year in free text moves only when it reads as a date in the synthetic episode: it falls
+// within YEAR_WINDOW years of the index year, and it follows a month name or a time word
+// ("since", "early", ...) or is half of a season such as 2026-2027. Guideline and equation
+// years ("KDIGO 2024", "CKD-EPI 2021"), doses ("2000 units") and historical years stay.
 const TEXT_YEAR = /\b((?:19|20)\d{2})\b/g;
+const YEAR_WINDOW = { before: 5, after: 2 };
+const MONTH = "(?:January|February|March|April|May|June|July|August|September|October|November|December)";
+const DATE_CONTEXT = new RegExp(`(?:${MONTH}(?:\\s\\d{1,2})?,?\\s|\\b(?:in|since|from|until|through|during|before|after|by|early|late|mid-?|spring|summer|autumn|fall|winter)\\s)$`, "i");
+const SEASON_AFTER = /^[-\u2013/](?:19|20)\d{2}\b/;
+const SEASON_BEFORE = /\b(?:19|20)\d{2}[-\u2013/]$/;
+// In an object that carries a code, display and system are code-system wording, never episode prose.
+const CODE_TEXT_KEYS = new Set(["display", "system"]);
 
 const isLeap = (year) => (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
 
@@ -45,6 +56,7 @@ function shiftTree(node, shift, where, originals) {
   for (const [key, value] of Object.entries(node)) {
     const at = `${where}.${key}`;
     if (METADATA_KEYS.has(key) || key === "coding" || key === "provenance") continue;
+    if (CODE_TEXT_KEYS.has(key) && "code" in node) continue;
     if (value && typeof value === "object") { shiftTree(value, shift, at, originals); continue; }
     if (typeof value !== "string") continue;
     if (DATE_KEYS.has(key) && ISO_DATE.test(value)) {
@@ -56,9 +68,18 @@ function shiftTree(node, shift, where, originals) {
   }
 }
 
+let episodeYears = null;
+
 function shiftText(value, shift, at) {
   if (EMBEDDED_DATE.test(value)) throw new Error(`Unrecognized date field at ${at}: ${value}. Add its key to DATE_KEYS or METADATA_KEYS.`);
-  return value.replace(TEXT_YEAR, year => String(Number(year) - shift));
+  return value.replace(TEXT_YEAR, (year, _group, offset) => {
+    const n = Number(year);
+    if (n < episodeYears.from || n > episodeYears.to) return year;
+    const before = value.slice(0, offset);
+    const after = value.slice(offset + 4);
+    const dated = DATE_CONTEXT.test(before) || SEASON_AFTER.test(after) || SEASON_BEFORE.test(before);
+    return dated ? String(n - shift) : year;
+  });
 }
 
 export function deriveTrueDateCase(source) {
@@ -70,6 +91,8 @@ export function deriveTrueDateCase(source) {
   const shift = isoYear(syntheticDob) - isoYear(trueBirth.iso);
   if (!(shift > 0)) throw new Error(`Shift must be positive, got ${shift}.`);
 
+  const indexYear = isoYear(data.synthetic_episode.index_date);
+  episodeYears = { from: indexYear - YEAR_WINDOW.before, to: indexYear + YEAR_WINDOW.after };
   const originals = new Set();
   const synthetic = data.identity.synthetic_identity;
   synthetic.date_of_birth = shiftIso(synthetic.date_of_birth, shift);

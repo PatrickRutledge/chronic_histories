@@ -21,7 +21,7 @@ A 30-year-old woman with four months of bleeding after intercourse and between p
 ## Questions for the consultant
 
 1. Does the biopsy confirm invasive cervical cancer, and what are the histologic type and HPV status?
-2. What is the FIGO 1943 stage after MRI and PET-CT, and is she a candidate for surgery or for definitive chemoradiation?
+2. What is the FIGO 2018 stage after MRI and PET-CT, and is she a candidate for surgery or for definitive chemoradiation?
 3. Should pembrolizumab or induction chemotherapy be added to her treatment?
 4. What will treatment do to her fertility and ovarian function, and should ovarian transposition or egg freezing be offered?
 5. How should research use of her tissue and data be handled so that her consent is separate, specific and her own?

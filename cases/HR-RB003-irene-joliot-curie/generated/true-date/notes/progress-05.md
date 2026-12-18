@@ -114,7 +114,7 @@ Items the monitoring protocol calls for at this visit. **S**
 
 - Diagnosis, classification and a treatment decision within two weeks of the first visit. Outcome by 1955-09-28: Marrow two days after the first visit; genetics back and treatment started on day 14. **S**
 - Complete cycle 1 without tumor lysis, invasive fungal infection, or bleeding. In progress; target 1955-10-30. **S**
-- Remission on the response assessment after cycle 1 (ELN 1951 complete remission, or complete remission with partial hematologic recovery). In progress; target 1955-10-30. **S**
+- Remission on the response assessment after cycle 1 (ELN 2022 complete remission, or complete remission with partial hematologic recovery). In progress; target 1955-10-30. **S**
 - Her own goals and values recorded and her symptoms controlled with the palliative care team from the first cycle. Outcome by 1955-09-28: Seen by the palliative care team on day 1; goals recorded; symptoms reviewed at every visit. **S**
 - Her occupational dose records obtained and the exposure history documented. In progress; target 1955-10-30. **S**
 
