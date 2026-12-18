@@ -1,0 +1,31 @@
+# Teaching Note — Édith Piaf pilot
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+## Why this case matters
+
+This case shows how historical evidence can support a transparent fictional modern episode without presenting interpretation or generated content as documented fact.
+
+## Learning objectives
+
+1. Distinguish documented (**D**), retrospective (**R**), and synthetic (**S**) content.
+2. Keep historical and active problems distinct.
+3. Connect measurable goals and interventions to guidelines.
+4. Preserve strengths, function, identity, and agency.
+
+## Destigmatization message
+
+A health condition is one part of a person’s life and does not erase achievement, relationships, purpose, or agency.
+
+## Discussion questions
+
+- Which facts support concern without establishing a modern diagnosis?
+- Which entries belong in active problems, historical problems, or both?
+- What additional evidence would change an evidence grade?
+- How should an EHR distinguish synthetic and historical content?
+
+## Evidence-grade summary
+
+- **D:** Édith Piaf was born Édith Giovanna Gassion in Paris on 19 December 1915. Her birth certificate, cited by the French and English Wikipedia articles, records the birth at the Hôpital Tenon; the account of a birth on the pavement of the rue de Belleville is a legend. Her father, Louis Alphonse Gassion, was a street acrobat and contortionist, and her mother, Annetta Giovanna Maillard, a singer under the name Line Marsa. The Universalis biography describes her mother as alcoholic and unable to care for her, and says that as an infant she was given bottles of red wine by a grandmother. As a young child she lost her sight for several years from keratitis (biographers give ages from three to eight); her sight returned after she was taken to pray at the tomb of Thérèse of Lisieux, which she regarded as a miracle. Her daughter Marcelle was born at the Hôpital Tenon on 11 February 1933 and died on 7 July 1935, aged two, of meningitis; the French Wikipedia article specifies tuberculous meningitis, and the Universalis biography calls it a fulminant meningitis. She sang in the streets as a teenager, travelling with her father's acrobatic act. In 1935 the cabaret owner Louis Leplée discovered her and named her La Môme Piaf, Paris slang for the sparrow kid, after her small stature (the English Wikipedia article gives her height as 142 cm). She became France's best-known popular singer; she wrote and first performed La Vie en rose in 1945. In October 1949 the boxer Marcel Cerdan, with whom she was in a relationship, was killed when his plane crashed in the Azores. The French Wikipedia article says that afterwards she suffered from acute polyarthritis and took high doses of morphine for the pain; the English article says that her doctor prescribed morphine for arthritis. In 1951 she was in two road accidents; in the second she broke an arm and several ribs (two ribs, in the English Wikipedia account). She became dependent on the morphine she was given after the accidents. She underwent repeated treatment for withdrawal: the French Wikipedia article dates a first cure de désintoxication to July 1951, after a road accident; Connexion reports a stay in 1953 for morphine and alcohol; the English article says she attended a detox clinic on three occasions; and by 1955, after several cures, she had stopped morphine. She drank heavily for much of her adult life: Women in World History describes a longstanding addiction to alcohol, and the French Wikipedia article says that after stopping morphine she turned again to alcohol. A photographer who knew her, Hugues Vassal, said in a 2013 interview that she was neither a drug addict nor an alcoholic, and that late in life she could not drink at all because of her many medicines. She had rheumatoid arthritis, as her biographers call it, treated with high doses of cortisone: the French Wikipedia article and Connexion both say so. Euronews describes polyarthritis that was eating away at her wrists and ankles, and the French Wikipedia article says that by 1961 it was so disabling that she could sing only after an injection of morphine. She had further road accidents: a serious one on 6 September 1958 at Coignières on the N10, which the French Wikipedia article says worsened her health and her morphine dependence, and another in 1960 that broke ribs. From 1959 her health failed: she collapsed on stage in New York (at the Waldorf-Astoria, in February) and at Dreux (in December 1959) and had operations for ulcers and bleeding from the digestive tract. Women in World History lists hospital stays for cirrhosis, hepatitis, bleeding stomach ulcers, pancreatitis and detoxification, injections before every performance and periodic transfusions. She married the singer Jacques Pills in New York on 20 September 1952 (they divorced in 1957) and the singer Théo Sarapo on 9 October 1962. She died on 10 October 1963, aged 47, at her house at Plascassier, near Grasse. Her body was taken to her apartment in Paris and her death was announced on 11 October; she was buried in the Père-Lachaise cemetery without a religious ceremony. The sources agree that liver disease ended her life but name it differently: Women in World History gives cirrhosis and hepatitis; the English Wikipedia article says she slipped into a coma due to liver cancer in early 1963; the French Wikipedia article gives a ruptured aneurysm due to liver failure. No autopsy report or medical record was found.
+- **R:** Retrospective interpretation: years of heavy drinking, repeated admissions described as cirrhosis and hepatitis, and death from liver failure at 47 fit alcohol-associated cirrhosis. Whether she also had liver cancer, and what the ruptured aneurysm was (a bleeding varix is one possibility), cannot be settled from the published record. Retrospective interpretation: morphine dependence that began with medical prescriptions for pain, persisted through repeated withdrawal treatments and was later replaced by alcohol fits what is now called opioid use disorder with a co-occurring alcohol use disorder. These terms were not used in her lifetime.
+- **S:** Shifted identity, fictional care team, modern encounters, results, plans, and outcomes.
