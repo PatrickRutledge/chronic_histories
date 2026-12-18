@@ -46,7 +46,7 @@ BP 148/96 mmHg; pulse 56 bpm; respirations 14/min; temperature 36.6 °C; oxygen 
 
 ## Recommendations
 
-1. Start a single-pill combination of amlodipine 5 mg and valsartan 160 mg each morning: two first-line drugs, as the 1968 guideline recommends for stage 2 hypertension, with a calcium channel blocker as part of the first combination, and an angiotensin receptor blocker rather than an ACE inhibitor because angioedema is more common with ACE inhibitors in Black patients.
+1. Start a single-pill combination of amlodipine 5 mg and valsartan 160 mg each morning: two first-line drugs, as the 2025 guideline recommends for stage 2 hypertension, with a calcium channel blocker as part of the first combination, and an angiotensin receptor blocker rather than an ACE inhibitor because angioedema is more common with ACE inhibitors in Black patients.
 2. Check potassium and creatinine in two to four weeks; if his pressure is still above 130/80 mmHg at four weeks, raise amlodipine to 10 mg in the same combination.
 3. Home monitoring with a validated upper-arm monitor with a large cuff and a talking, large-number display, two readings each morning sent to the clinic in whatever way works for him.
 4. Avoid diuretics for now, as boxers often dehydrate to make weight; avoid beta-blockers, which blunt exercise capacity and are not first-line; avoid decongestants, anti-inflammatory pain pills and stimulant or weight-cutting supplements.

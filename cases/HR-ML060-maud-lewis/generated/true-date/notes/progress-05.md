@@ -44,7 +44,7 @@ Mrs. Lewis returns four months after starting methotrexate. Morning stiffness la
 
 - Ibuprofen 200 mg oral tablet (over the counter), two tablets (400 mg) by mouth with food up to three times a day as needed for joint pain, no more than 1200 mg a day **S**
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for pain, no more than 3000 mg a day **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1940 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 - Calcium carbonate 1250 mg (500 mg elemental calcium) oral tablet, one tablet daily with the evening meal, to bring total calcium from food and tablet to about 1200 mg a day **S**
 - Methotrexate 2.5 mg oral tablet, six tablets (15 mg) by mouth once a week on the same evening, dispensed in weekly easy-open packs **S**
 - Folic acid 1 mg oral tablet, one tablet daily **S**
@@ -57,7 +57,7 @@ Mrs. Lewis returns four months after starting methotrexate. Morning stiffness la
 
 BP 116/70 mmHg; pulse 76 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 37.6 kg; BMI 19.2 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.1 g/dL; White cell count: 5.8 10*3/uL; Platelets: 298 10*3/uL; ALT: 21 U/L; Creatinine: 0.6 mg/dL; eGFR (CKD-EPI 1961): 100 mL/min/1.73 m²; ESR: 22 mm/h; C-reactive protein: 4 mg/L; Clinical Disease Activity Index (0 to 76; 2.8 or less remission, 10 or less low, above 22 high): 8; HAQ Disability Index (0 to 3, higher is worse): 1.5; Joint pain (0 to 10): 4. All results are synthetic.
+Hemoglobin: 12.1 g/dL; White cell count: 5.8 10*3/uL; Platelets: 298 10*3/uL; ALT: 21 U/L; Creatinine: 0.6 mg/dL; eGFR (CKD-EPI 2021): 100 mL/min/1.73 m²; ESR: 22 mm/h; C-reactive protein: 4 mg/L; Clinical Disease Activity Index (0 to 76; 2.8 or less remission, 10 or less low, above 22 high): 8; HAQ Disability Index (0 to 3, higher is worse): 1.5; Joint pain (0 to 10): 4. All results are synthetic.
 
 ## Change since baseline
 
@@ -66,7 +66,7 @@ Hemoglobin: 12.1 g/dL; White cell count: 5.8 10*3/uL; Platelets: 298 10*3/uL; AL
 - Platelets: 402 10*3/uL (high) at baseline, 298 10*3/uL at this visit **S**
 - ALT: 12 U/L at baseline, 21 U/L at this visit **S**
 - Creatinine: 0.55 mg/dL at baseline, 0.6 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1961): 102 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 102 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
 - ESR: 44 mm/h (high) at baseline, 22 mm/h at this visit **S**
 - C-reactive protein: 21 mg/L (high) at baseline, 4 mg/L at this visit **S**
 - Clinical Disease Activity Index (0 to 76; 2.8 or less remission, 10 or less low, above 22 high): 25 at baseline, 8 at this visit **S**

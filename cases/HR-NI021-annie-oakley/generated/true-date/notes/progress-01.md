@@ -23,7 +23,7 @@ BP 118/64 mmHg; pulse 98 bpm; respirations 18/min; temperature 36.6 °C; oxygen 
 
 ## Assessment
 
-Active problems: Pernicious anemia with B12 deficiency neuropathy (reduced vibration and proprioception in the feet); synthetic modern diagnosis linked to the documented 1825 cause of death; Chronic low back pain, mechanical, without radiculopathy; synthetic modern problem linked to the documented 1800 train collision and 1821 automobile accident. Strengths and supports remain part of the care plan. **S**
+Active problems: Pernicious anemia with B12 deficiency neuropathy (reduced vibration and proprioception in the feet); synthetic modern diagnosis linked to the documented 1926 cause of death; Chronic low back pain, mechanical, without radiculopathy; synthetic modern problem linked to the documented 1901 train collision and 1922 automobile accident. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

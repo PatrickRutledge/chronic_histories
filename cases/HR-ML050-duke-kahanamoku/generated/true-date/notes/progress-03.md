@@ -56,14 +56,14 @@ Mr. Kahanamoku returns two weeks after starting carvedilol and empagliflozin and
 
 BP 118/72 mmHg; pulse 74 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 93.6 kg; BMI 27.3 kg/m². All vital signs are synthetic.
 
-Sodium: 137 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 1.16 mg/dL; eGFR (CKD-EPI 1952): 69 mL/min/1.73 m²; Glucose: 96 mg/dL; Magnesium: 2 mg/dL; KCCQ-12 overall summary: 56. All results are synthetic.
+Sodium: 137 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 1.16 mg/dL; eGFR (CKD-EPI 2021): 69 mL/min/1.73 m²; Glucose: 96 mg/dL; Magnesium: 2 mg/dL; KCCQ-12 overall summary: 56. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 138 mmol/L at baseline, 137 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Creatinine: 1.02 mg/dL at baseline, 1.16 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1952): 81 mL/min/1.73 m² at baseline, 69 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 81 mL/min/1.73 m² at baseline, 69 mL/min/1.73 m² at this visit **S**
 - Glucose: 102 mg/dL (high) at baseline, 96 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 2 mg/dL at this visit **S**
 - KCCQ-12 overall summary: 38 at baseline, 56 at this visit **S**

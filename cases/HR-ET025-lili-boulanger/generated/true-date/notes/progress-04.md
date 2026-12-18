@@ -49,7 +49,7 @@ Ms. Boulanger is a 21-year-old woman with ileocolonic Crohn disease, ten weeks i
 
 - Acetaminophen 500 mg oral tablet, one or two tablets by mouth up to every 6 hours as needed for abdominal pain, no more than 3000 mg a day; no nonsteroidal anti-inflammatory drugs **S**
 - Risankizumab 600 mg in 10 mL intravenous infusion over at least one hour at weeks 0, 4, and 8 (induction) **S**
-- Cholecalciferol (vitamin D3) 1889 units oral tablet, one tablet by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 2000 units oral tablet, one tablet by mouth once daily **S**
 
 ## Allergies
 

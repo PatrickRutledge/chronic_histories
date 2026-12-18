@@ -44,7 +44,7 @@ Ms. Lange had an upper endoscopy two and a half weeks ago, three and a half week
 ## Current medications
 
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for muscle aching, no more than 3000 mg a day **S**
-- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (1931 units) by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 1000 units oral tablet, two tablets (2000 units) by mouth once daily **S**
 - Zoledronic acid 5 mg in 100 mL intravenous infusion over at least 15 minutes once a year **S**
 - Omeprazole 20 mg delayed-release oral capsule, one capsule by mouth before breakfast for eight weeks to heal esophagitis, then the lowest dose that controls symptoms **S**
 

@@ -17,7 +17,7 @@ The patient participates in this fictional visit for new patient visit five days
 
 ## Objective
 
-Hemoglobin: 15.1 g/dL; White cell count: 6.8 10*3/uL; Platelets: 242 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Glucose: 88 mg/dL; Calcium: 9.5 mg/dL; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 1855): 108 mL/min/1.73 m²; ALT: 22 U/L; AST: 24 U/L; Magnesium: 2 mg/dL; PHQ-2: 1; AUDIT-C: 2. All results are synthetic.
+Hemoglobin: 15.1 g/dL; White cell count: 6.8 10*3/uL; Platelets: 242 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Glucose: 88 mg/dL; Calcium: 9.5 mg/dL; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 2021): 108 mL/min/1.73 m²; ALT: 22 U/L; AST: 24 U/L; Magnesium: 2 mg/dL; PHQ-2: 1; AUDIT-C: 2. All results are synthetic.
 
 BP 128/80 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 68 kg; BMI 24.1 kg/m². All vital signs are synthetic.
 

@@ -50,7 +50,7 @@ Ileocolonoscopy images and report; biopsy histology with acid-fast stain and TB 
 2. Prednisone 40 mg daily, tapered by 5 mg each week to stop at eight weeks; no further steroid courses without a review of the plan.
 3. Review the final mycobacterial culture before the third infusion.
 4. Before the first infusion: PCV20, recombinant zoster vaccine dose 1, and a hepatitis B booster, with anti-HBs checked one to two months later; zoster dose 2 two to six months later; inactivated influenza and COVID-19 vaccines each season; no live vaccines.
-5. Ferric derisomaltose 1000 mg intravenously with the first infusion; vitamin D3 1889 units daily; calcium while on prednisone; dietitian support with oral supplements; baseline DXA.
+5. Ferric derisomaltose 1000 mg intravenously with the first infusion; vitamin D3 2000 units daily; calcium while on prednisone; dietitian support with oral supplements; baseline DXA.
 6. Treat to target: symptoms and CRP at each visit, fecal calprotectin at about 12 weeks and six months, and ileocolonoscopy at six to twelve months.
 7. Contraception while the disease is active; plan any pregnancy after three to six months of steroid-free remission, with a preconception review and folic acid.
 8. IBD psychology if her mood or anxiety does not improve, and practical support so she can rehearse and perform.

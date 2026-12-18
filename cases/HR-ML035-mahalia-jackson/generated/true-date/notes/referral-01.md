@@ -39,7 +39,7 @@ Three months of breathlessness on one flight of stairs and on stage, a dry cough
 
 7 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 12.4 g/dL; White cell count: 4.6 10*3/uL; Lymphocyte count: 0.9 10*3/uL (low); Platelets: 232 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.08 mg/dL (high); eGFR (CKD-EPI 1959): 62 mL/min/1.73 m²; Glucose: 104 mg/dL (high); Calcium: 10.8 mg/dL (high); ALT: 28 U/L; AST: 30 U/L; Alkaline phosphatase: 128 U/L (high); Albumin: 4 g/dL; Hemoglobin A1c: 5.9% (high); 25-hydroxyvitamin D: 22 ng/mL (low); 1,25-dihydroxyvitamin D: 84 pg/mL (high); NT-proBNP: 210 pg/mL (high); TSH: 1.8 mIU/L; PHQ-2: 1. All results are synthetic.
+Baseline: Hemoglobin: 12.4 g/dL; White cell count: 4.6 10*3/uL; Lymphocyte count: 0.9 10*3/uL (low); Platelets: 232 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.08 mg/dL (high); eGFR (CKD-EPI 2021): 62 mL/min/1.73 m²; Glucose: 104 mg/dL (high); Calcium: 10.8 mg/dL (high); ALT: 28 U/L; AST: 30 U/L; Alkaline phosphatase: 128 U/L (high); Albumin: 4 g/dL; Hemoglobin A1c: 5.9% (high); 25-hydroxyvitamin D: 22 ng/mL (low); 1,25-dihydroxyvitamin D: 84 pg/mL (high); NT-proBNP: 210 pg/mL (high); TSH: 1.8 mIU/L; PHQ-2: 1. All results are synthetic.
 
 BP 128/80 mmHg; pulse 86 bpm; respirations 18/min; temperature 36.8 °C; oxygen saturation 95% on room air; weight 92 kg; BMI 31.8 kg/m². All vital signs are synthetic.
 

@@ -73,7 +73,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Stage 2 hypertension, confirmed** (I10). Home readings confirm stage 2 hypertension. No albuminuria, normal kidney function, ECG voltage for left ventricular hypertrophy, and a 10-year cardiovascular risk of about 14%. The 1876 guideline advises two first-line medicines of different classes at this level; for a Black woman a calcium channel blocker and a thiazide-type diuretic are effective choices. No single tablet combines these two, so two tablets. Dr. Osei-Hargreaves agrees, and advises watching sodium and standing blood pressure closely, since she is 71 and lives alone. **S**
+1. **Stage 2 hypertension, confirmed** (I10). Home readings confirm stage 2 hypertension. No albuminuria, normal kidney function, ECG voltage for left ventricular hypertrophy, and a 10-year cardiovascular risk of about 14%. The 2025 guideline advises two first-line medicines of different classes at this level; for a Black woman a calcium channel blocker and a thiazide-type diuretic are effective choices. No single tablet combines these two, so two tablets. Dr. Osei-Hargreaves agrees, and advises watching sodium and standing blood pressure closely, since she is 71 and lives alone. **S**
    - Amlodipine 5 mg and chlorthalidone 12.5 mg each morning.
    - Sodium, potassium and creatinine in about four weeks.
    - Sick-day rule: stop chlorthalidone and call if she cannot eat or drink normally.

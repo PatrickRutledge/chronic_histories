@@ -55,14 +55,14 @@ Mr. Thompson returns three months after starting automated insulin delivery. He 
 
 BP 118/74 mmHg; pulse 70 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 64.6 kg; BMI 21.1 kg/m². All vital signs are synthetic.
 
-Hemoglobin A1c: 7.6% (high); Time in range 70 to 180 mg/dL (14-day CGM): 66% (low); Time below 70 mg/dL (14-day CGM): 2.1%; Time below 54 mg/dL (14-day CGM): 0.2%; Glucose management indicator (14-day CGM): 7.3% (high); Urine albumin-to-creatinine ratio: 16 mg/g; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 1929): 123 mL/min/1.73 m². All results are synthetic.
+Hemoglobin A1c: 7.6% (high); Time in range 70 to 180 mg/dL (14-day CGM): 66% (low); Time below 70 mg/dL (14-day CGM): 2.1%; Time below 54 mg/dL (14-day CGM): 0.2%; Glucose management indicator (14-day CGM): 7.3% (high); Urine albumin-to-creatinine ratio: 16 mg/g; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 2021): 123 mL/min/1.73 m². All results are synthetic.
 
 ## Change since baseline
 
 - Hemoglobin A1c: 9.8% (high) at baseline, 7.6% (high) at this visit **S**
 - Urine albumin-to-creatinine ratio: 44 mg/g (high) at baseline, 16 mg/g at this visit **S**
 - Creatinine: 0.86 mg/dL at baseline, 0.84 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1929): 122 mL/min/1.73 m² at baseline, 123 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 122 mL/min/1.73 m² at baseline, 123 mL/min/1.73 m² at this visit **S**
 
 ## Immunizations given today
 

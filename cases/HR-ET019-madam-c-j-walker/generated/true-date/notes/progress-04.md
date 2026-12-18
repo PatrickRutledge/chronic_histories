@@ -59,7 +59,7 @@ Madam Walker called this morning and was seen the same day. She came home two da
 
 BP 112/72 mmHg; pulse 96 bpm; respirations 16/min; temperature 37.4 °C; oxygen saturation 98% on room air; weight 76.4 kg; BMI 28.8 kg/m². All vital signs are synthetic.
 
-Sodium: 137 mmol/L; Potassium: 4.9 mmol/L; Bicarbonate (total CO2): 21 mmol/L (low); Creatinine: 1.46 mg/dL (high); Glucose: 88 mg/dL; eGFR (CKD-EPI 1912, race-free): 44 mL/min/1.73 m² (low). All results are synthetic.
+Sodium: 137 mmol/L; Potassium: 4.9 mmol/L; Bicarbonate (total CO2): 21 mmol/L (low); Creatinine: 1.46 mg/dL (high); Glucose: 88 mg/dL; eGFR (CKD-EPI 2021, race-free): 44 mL/min/1.73 m² (low). All results are synthetic.
 
 ## Change since baseline
 
@@ -68,7 +68,7 @@ Sodium: 137 mmol/L; Potassium: 4.9 mmol/L; Bicarbonate (total CO2): 21 mmol/L (l
 - Bicarbonate (total CO2): 25 mmol/L at baseline, 21 mmol/L (low) at this visit **S**
 - Creatinine: 1.22 mg/dL (high) at baseline, 1.46 mg/dL (high) at this visit **S**
 - Glucose: 94 mg/dL at baseline, 88 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1912, race-free): 54 mL/min/1.73 m² (low) at baseline, 44 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 54 mL/min/1.73 m² (low) at baseline, 44 mL/min/1.73 m² (low) at this visit **S**
 
 ## Physical examination
 

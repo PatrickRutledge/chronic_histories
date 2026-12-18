@@ -55,13 +55,13 @@ Sugar Ray Robinson returns sixteen weeks after intake with his care partner, fou
 
 BP 126/76 mmHg; pulse 66 bpm; respirations 14/min; temperature 36.5 °C; oxygen saturation 98% on room air; weight 75.8 kg; BMI 23.4 kg/m². All vital signs are synthetic.
 
-Potassium: 4.4 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1979): 85 mL/min/1.73 m²; PHQ-9: 3. All results are synthetic.
+Potassium: 4.4 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 85 mL/min/1.73 m²; PHQ-9: 3. All results are synthetic.
 
 ## Change since baseline
 
 - Potassium: 4.4 mmol/L at baseline, 4.4 mmol/L at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1979): 85 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 85 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
 - PHQ-9: 4 at baseline, 3 at this visit **S**
 
 ## Physical examination

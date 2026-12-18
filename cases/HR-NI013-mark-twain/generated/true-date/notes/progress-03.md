@@ -75,7 +75,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Nonobstructive coronary artery disease** (I25.10). CAD-RADS 2 with a calcium score of 410: coronary atherosclerosis without a narrowing that limits blood flow, which fits his brief, infrequent exertional tightness. The 1902 chronic coronary disease guideline calls for a high-intensity statin, low-dose aspirin, blood pressure below 130/80 mmHg and stopping smoking; no functional testing is needed while symptoms stay infrequent. **S**
+1. **Nonobstructive coronary artery disease** (I25.10). CAD-RADS 2 with a calcium score of 410: coronary atherosclerosis without a narrowing that limits blood flow, which fits his brief, infrequent exertional tightness. The 2023 chronic coronary disease guideline calls for a high-intensity statin, low-dose aspirin, blood pressure below 130/80 mmHg and stopping smoking; no functional testing is needed while symptoms stay infrequent. **S**
    - Atorvastatin 40 mg daily, with a lipid panel and ALT in about eight weeks.
    - Aspirin 81 mg daily.
    - Walk daily at a pace that allows talking; call 911 for chest pain at rest or lasting more than fifteen minutes.
@@ -83,7 +83,7 @@ All examination findings are synthetic. **S**
    - Varenicline 0.5 mg daily for three days, then twice daily, then 1 mg twice daily from day eight, for twelve weeks.
    - Quit date in the second week.
    - Counseling at each visit and the state quitline.
-3. **Gout** (M10.9). Urate 8.6 mg/dL with two flares in the past year: urate-lowering therapy is strongly recommended by ACR 1899. eGFR 74. HLA-B*58:01 testing is not indicated by his ancestry. **S**
+3. **Gout** (M10.9). Urate 8.6 mg/dL with two flares in the past year: urate-lowering therapy is strongly recommended by ACR 2020. eGFR 74. HLA-B*58:01 testing is not indicated by his ancestry. **S**
    - Allopurinol 100 mg daily, raised by 100 mg every two to five weeks to a urate below 6 mg/dL.
    - Colchicine 0.6 mg daily for three to six months to prevent flares.
    - Urate in three to four weeks.

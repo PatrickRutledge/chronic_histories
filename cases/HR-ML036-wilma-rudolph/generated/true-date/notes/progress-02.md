@@ -56,7 +56,7 @@ Ms. Rudolph returns three days after her first visit. The MRI the next morning s
 
 BP 134/82 mmHg; pulse 78 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 67.8 kg; BMI 20.9 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13 g/dL; White cell count: 11.8 10*3/uL (high); Platelets: 270 10*3/uL; Sodium: 140 mmol/L; Potassium: 4 mmol/L; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 1989): 83 mL/min/1.73 m²; Glucose: 138 mg/dL (high); INR: 1; aPTT: 29 s; Karnofsky Performance Status: 80; PHQ-9: 7; GAD-7: 9. All results are synthetic.
+Hemoglobin: 13 g/dL; White cell count: 11.8 10*3/uL (high); Platelets: 270 10*3/uL; Sodium: 140 mmol/L; Potassium: 4 mmol/L; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 2021): 83 mL/min/1.73 m²; Glucose: 138 mg/dL (high); INR: 1; aPTT: 29 s; Karnofsky Performance Status: 80; PHQ-9: 7; GAD-7: 9. All results are synthetic.
 
 ## Change since baseline
 
@@ -66,7 +66,7 @@ Hemoglobin: 13 g/dL; White cell count: 11.8 10*3/uL (high); Platelets: 270 10*3/
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4 mmol/L at this visit **S**
 - Creatinine: 0.86 mg/dL at baseline, 0.84 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1989): 80 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 80 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
 - Glucose: 92 mg/dL at baseline, 138 mg/dL (high) at this visit **S**
 - Karnofsky Performance Status: 80 at baseline, 80 at this visit **S**
 

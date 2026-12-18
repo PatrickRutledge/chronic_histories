@@ -43,7 +43,7 @@ Widowed a year ago after 34 years of marriage; his wife died after 22 months of 
 
 7 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: White blood cells: 8.1 10*3/uL; Hemoglobin: 15.6 g/dL; Platelets: 232 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1.08 mg/dL; eGFR (CKD-EPI 1900): 74 mL/min/1.73 m²; Glucose: 101 mg/dL (high); ALT: 24 U/L; Uric acid: 8.6 mg/dL (high); Hemoglobin A1c: 5.8% (high); Total cholesterol: 228 mg/dL (high); HDL cholesterol: 44 mg/dL; LDL cholesterol (calculated): 150 mg/dL (high); Triglycerides: 170 mg/dL (high); TSH: 2.2 mIU/L; Vitamin B12: 410 pg/mL; PHQ-9: 11; AUDIT-C: 3. All results are synthetic.
+Baseline: White blood cells: 8.1 10*3/uL; Hemoglobin: 15.6 g/dL; Platelets: 232 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1.08 mg/dL; eGFR (CKD-EPI 2021): 74 mL/min/1.73 m²; Glucose: 101 mg/dL (high); ALT: 24 U/L; Uric acid: 8.6 mg/dL (high); Hemoglobin A1c: 5.8% (high); Total cholesterol: 228 mg/dL (high); HDL cholesterol: 44 mg/dL; LDL cholesterol (calculated): 150 mg/dL (high); Triglycerides: 170 mg/dL (high); TSH: 2.2 mIU/L; Vitamin B12: 410 pg/mL; PHQ-9: 11; AUDIT-C: 3. All results are synthetic.
 
 BP 142/84 mmHg; pulse 82 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 95% on room air; weight 64 kg; BMI 21.4 kg/m². All vital signs are synthetic.
 

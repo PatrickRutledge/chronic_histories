@@ -68,7 +68,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Essential tremor** (G25.0). An isolated, bilateral action tremor of the upper limbs, present for at least three years by history and worse over six months, without head, voice, or leg tremor or any other neurological sign: essential tremor by the MDS 1608 criteria. TSH 1.6 mIU/L, glucose 92 mg/dL, calcium 9.4 mg/dL, sodium 139 mmol/L, and creatinine 0.96 mg/dL exclude thyroid and metabolic causes, and he takes no tremor-inducing medicine. Alcohol rebound and caffeine add an enhanced physiological component, and the brief improvement after a drink is typical of essential tremor. There are no signs of Parkinson disease. Dr. Osei-Carrow agrees. TETRAS performance 22 and activities of daily living 18; writing item 3. **S**
+1. **Essential tremor** (G25.0). An isolated, bilateral action tremor of the upper limbs, present for at least three years by history and worse over six months, without head, voice, or leg tremor or any other neurological sign: essential tremor by the MDS 2018 criteria. TSH 1.6 mIU/L, glucose 92 mg/dL, calcium 9.4 mg/dL, sodium 139 mmol/L, and creatinine 0.96 mg/dL exclude thyroid and metabolic causes, and he takes no tremor-inducing medicine. Alcohol rebound and caffeine add an enhanced physiological component, and the brief improvement after a drink is typical of essential tremor. There are no signs of Parkinson disease. Dr. Osei-Carrow agrees. TETRAS performance 22 and activities of daily living 18; writing item 3. **S**
    - Propranolol extended-release 60 mg each morning, starting today; increase by response at four weeks.
    - Occupational therapy for writing.
    - Do not use alcohol to treat the tremor; keep to the agreed limits.

@@ -20,7 +20,7 @@ Attacks of breathlessness and wheeze, the worst last night, two days after retur
 
 ## History of present illness
 
-Swami Vivekananda returned two days ago from seven months of travel in the mountains. He was well in the dry, cool hills. For about three weeks, since coming down to the damp plains, he has had attacks of wheeze, cough and tightness lasting hours, mostly at night, and last night he sat up for most of the night feeling that he was suffocating. Smoke from the kitchen fires and incense make it worse. He has never had asthma diagnosed and has no inhaler. He has no fever, chest pain, ankle swelling or orthopnea between attacks, and no green sputum. He has taken metformin 1872 mg, losartan and atorvastatin throughout his travels; his fasting readings were 110 to 135 mg/dL, and 196 mg/dL this morning after a sleepless night. **S**
+Swami Vivekananda returned two days ago from seven months of travel in the mountains. He was well in the dry, cool hills. For about three weeks, since coming down to the damp plains, he has had attacks of wheeze, cough and tightness lasting hours, mostly at night, and last night he sat up for most of the night feeling that he was suffocating. Smoke from the kitchen fires and incense make it worse. He has never had asthma diagnosed and has no inhaler. He has no fever, chest pain, ankle swelling or orthopnea between attacks, and no green sputum. He has taken metformin 2000 mg, losartan and atorvastatin throughout his travels; his fasting readings were 110 to 135 mg/dL, and 196 mg/dL this morning after a sleepless night. **S**
 
 | Element | Detail |
 |---|---|
@@ -43,7 +43,7 @@ Swami Vivekananda returned two days ago from seven months of travel in the mount
 
 ## Current medications
 
-- Metformin extended-release 500 mg tablets: four tablets (1872 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
+- Metformin extended-release 500 mg tablets: four tablets (2000 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
 - Losartan 25 mg oral tablet, one tablet daily **S**
 - Atorvastatin 10 mg oral tablet, one tablet daily **S**
 - Prednisone 20 mg oral tablet, two tablets (40 mg) each morning for five days **S**

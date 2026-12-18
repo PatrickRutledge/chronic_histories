@@ -37,7 +37,7 @@ Seminole community spokesman who works outdoors near wetlands at dusk; no travel
 
 8 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: White blood cells: 5.8 10*3/uL; Hemoglobin: 11.6 g/dL (low); Platelets: 162 10*3/uL; Reticulocytes: 3.2% (high); LDH: 268 U/L (high); Total bilirubin: 1.4 mg/dL (high); Haptoglobin: 18 mg/dL (low); Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1832): 113 mL/min/1.73 m²; ALT: 38 U/L; G6PD (quantitative): 9.8 U/g{Hb}; PHQ-2: 0. All results are synthetic.
+Baseline: White blood cells: 5.8 10*3/uL; Hemoglobin: 11.6 g/dL (low); Platelets: 162 10*3/uL; Reticulocytes: 3.2% (high); LDH: 268 U/L (high); Total bilirubin: 1.4 mg/dL (high); Haptoglobin: 18 mg/dL (low); Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 113 mL/min/1.73 m²; ALT: 38 U/L; G6PD (quantitative): 9.8 U/g{Hb}; PHQ-2: 0. All results are synthetic.
 
 BP 118/72 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.9 °C; oxygen saturation 98% on room air; weight 84 kg; BMI 27.4 kg/m². All vital signs are synthetic.
 

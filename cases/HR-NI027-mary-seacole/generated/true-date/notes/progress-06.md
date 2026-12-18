@@ -81,14 +81,14 @@ Completed by the patient before the visit and reviewed during the visit. **S**
 
 BP 132/78 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 76.8 kg; BMI 31.2 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1872): 62 mL/min/1.73 m²; Glucose: 93 mg/dL; PHQ-2: 1; Mini-Cog: 5; AUDIT-C: 1. All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 62 mL/min/1.73 m²; Glucose: 93 mg/dL; PHQ-2: 1; Mini-Cog: 5; AUDIT-C: 1. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 139 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.4 mmol/L at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.98 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1872): 67 mL/min/1.73 m² at baseline, 62 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 67 mL/min/1.73 m² at baseline, 62 mL/min/1.73 m² at this visit **S**
 - Glucose: 96 mg/dL at baseline, 93 mg/dL at this visit **S**
 
 ## Immunizations given today

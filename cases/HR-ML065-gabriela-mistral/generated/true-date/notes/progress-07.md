@@ -63,7 +63,7 @@ Ms. Mistral is seen with the interpreter the day after day 8 of cycle 5. The res
 
 BP 120/70 mmHg; pulse 88 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 68.2 kg; BMI 23.6 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 9.9 g/dL (low); White cell count: 3.8 10*3/uL (low); Absolute neutrophil count: 2.2 10*3/uL; Platelets: 156 10*3/uL; Glucose: 142 mg/dL (high); Creatinine: 0.83 mg/dL; eGFR (CKD-EPI 1951): 75 mL/min/1.73 m²; ALT: 30 U/L; AST: 29 U/L; Alkaline phosphatase: 99 U/L; Total bilirubin: 0.6 mg/dL; Albumin: 3.4 g/dL (low); CA 19-9: 151 U/mL (high); PHQ-2: 1; Pain score (0 to 10): 2. All results are synthetic.
+Hemoglobin: 9.9 g/dL (low); White cell count: 3.8 10*3/uL (low); Absolute neutrophil count: 2.2 10*3/uL; Platelets: 156 10*3/uL; Glucose: 142 mg/dL (high); Creatinine: 0.83 mg/dL; eGFR (CKD-EPI 2021): 75 mL/min/1.73 m²; ALT: 30 U/L; AST: 29 U/L; Alkaline phosphatase: 99 U/L; Total bilirubin: 0.6 mg/dL; Albumin: 3.4 g/dL (low); CA 19-9: 151 U/mL (high); PHQ-2: 1; Pain score (0 to 10): 2. All results are synthetic.
 
 ## Change since baseline
 
@@ -72,7 +72,7 @@ Hemoglobin: 9.9 g/dL (low); White cell count: 3.8 10*3/uL (low); Absolute neutro
 - Platelets: 291 10*3/uL at baseline, 156 10*3/uL at this visit **S**
 - Glucose: 262 mg/dL (high) at baseline, 142 mg/dL (high) at this visit **S**
 - Creatinine: 0.84 mg/dL at baseline, 0.83 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1951): 75 mL/min/1.73 m² at baseline, 75 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 75 mL/min/1.73 m² at baseline, 75 mL/min/1.73 m² at this visit **S**
 - ALT: 26 U/L at baseline, 30 U/L at this visit **S**
 - AST: 22 U/L at baseline, 29 U/L at this visit **S**
 - Alkaline phosphatase: 96 U/L at baseline, 99 U/L at this visit **S**

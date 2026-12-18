@@ -16,7 +16,7 @@
 
 ## Referral question
 
-Raised transaminases (ALT 88, AST 96 U/L) and platelets of 118 on today's tests, with spider angiomas and palmar erythema, in a 57-year-old retired stunt performer who received many blood transfusions after crashes before 1962, drinks most evenings and has type 2 diabetes. Hepatitis C antibody with reflex RNA, hepatitis A and B serology, HIV and an abdominal ultrasound are ordered. Please see him within three weeks to confirm the cause, stage his liver disease and plan treatment. **S**
+Raised transaminases (ALT 88, AST 96 U/L) and platelets of 118 on today's tests, with spider angiomas and palmar erythema, in a 57-year-old retired stunt performer who received many blood transfusions after crashes before 1992, drinks most evenings and has type 2 diabetes. Hepatitis C antibody with reflex RNA, hepatitis A and B serology, HIV and an abdominal ultrasound are ordered. Please see him within three weeks to confirm the cause, stage his liver disease and plan treatment. **S**
 
 ## Questions for the consultant
 
@@ -37,7 +37,7 @@ Dozens of fractures from stunt crashes, including a broken pelvis, with many blo
 
 5 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 13.9 g/dL; White cell count: 4.6 10*3/uL; Platelets: 118 10*3/uL (low); Sodium: 137 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1991): 97 mL/min/1.73 m²; Glucose (fasting): 162 mg/dL (high); ALT: 88 U/L (high); AST: 96 U/L (high); Alkaline phosphatase: 104 U/L; Total bilirubin: 1.1 mg/dL; Albumin: 3.6 g/dL; INR: 1.1; Hemoglobin A1c: 7.4% (high); Total cholesterol: 186 mg/dL; LDL cholesterol: 112 mg/dL (high); HDL cholesterol: 38 mg/dL (low); Triglycerides: 178 mg/dL (high); Urine albumin-creatinine ratio: 18 mg/g; AUDIT-C: 7; PHQ-2: 1; Pain (0 to 10): 7. All results are synthetic.
+Baseline: Hemoglobin: 13.9 g/dL; White cell count: 4.6 10*3/uL; Platelets: 118 10*3/uL (low); Sodium: 137 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 97 mL/min/1.73 m²; Glucose (fasting): 162 mg/dL (high); ALT: 88 U/L (high); AST: 96 U/L (high); Alkaline phosphatase: 104 U/L; Total bilirubin: 1.1 mg/dL; Albumin: 3.6 g/dL; INR: 1.1; Hemoglobin A1c: 7.4% (high); Total cholesterol: 186 mg/dL; LDL cholesterol: 112 mg/dL (high); HDL cholesterol: 38 mg/dL (low); Triglycerides: 178 mg/dL (high); Urine albumin-creatinine ratio: 18 mg/g; AUDIT-C: 7; PHQ-2: 1; Pain (0 to 10): 7. All results are synthetic.
 
 BP 138/84 mmHg; pulse 80 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 86 kg; BMI 27.1 kg/m². All vital signs are synthetic.
 

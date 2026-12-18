@@ -57,13 +57,13 @@ Mr. London stopped drinking on the morning after his intake visit and took the f
 
 BP 146/92 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 83.6 kg; BMI 27.9 kg/m². All vital signs are synthetic.
 
-Potassium: 4.9 mmol/L; Creatinine: 2.04 mg/dL (high); eGFR (CKD-EPI 1910): 42 mL/min/1.73 m² (low); AST: 49 U/L (high); ALT: 36 U/L; GGT: 141 U/L (high). All results are synthetic.
+Potassium: 4.9 mmol/L; Creatinine: 2.04 mg/dL (high); eGFR (CKD-EPI 2021): 42 mL/min/1.73 m² (low); AST: 49 U/L (high); ALT: 36 U/L; GGT: 141 U/L (high). All results are synthetic.
 
 ## Change since baseline
 
 - Potassium: 4.6 mmol/L at baseline, 4.9 mmol/L at this visit **S**
 - Creatinine: 1.98 mg/dL (high) at baseline, 2.04 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1910): 43 mL/min/1.73 m² (low) at baseline, 42 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 43 mL/min/1.73 m² (low) at baseline, 42 mL/min/1.73 m² (low) at this visit **S**
 - AST: 68 U/L (high) at baseline, 49 U/L (high) at this visit **S**
 - ALT: 41 U/L at baseline, 36 U/L at this visit **S**
 - GGT: 186 U/L (high) at baseline, 141 U/L (high) at this visit **S**

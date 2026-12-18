@@ -54,14 +54,14 @@ Mary Seacole returns four weeks after starting amlodipine and chlorthalidone. He
 
 BP 138/82 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 77.6 kg; BMI 31.5 kg/m². All vital signs are synthetic.
 
-Sodium: 136 mmol/L; Potassium: 3.7 mmol/L; Creatinine: 0.95 mg/dL; eGFR (CKD-EPI 1872): 64 mL/min/1.73 m²; Glucose: 94 mg/dL; LVEF by echocardiogram: 64%; Knee pain (0 to 10): 5; KOOS JR (0 worst to 100 best): 56.6. All results are synthetic.
+Sodium: 136 mmol/L; Potassium: 3.7 mmol/L; Creatinine: 0.95 mg/dL; eGFR (CKD-EPI 2021): 64 mL/min/1.73 m²; Glucose: 94 mg/dL; LVEF by echocardiogram: 64%; Knee pain (0 to 10): 5; KOOS JR (0 worst to 100 best): 56.6. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 136 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 3.7 mmol/L at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.95 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1872): 67 mL/min/1.73 m² at baseline, 64 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 67 mL/min/1.73 m² at baseline, 64 mL/min/1.73 m² at this visit **S**
 - Glucose: 96 mg/dL at baseline, 94 mg/dL at this visit **S**
 - Knee pain (0 to 10): 6 at baseline, 5 at this visit **S**
 - KOOS JR (0 worst to 100 best): 52.5 at baseline, 56.6 at this visit **S**

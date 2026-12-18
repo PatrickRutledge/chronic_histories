@@ -37,7 +37,7 @@ Spotting, then light bleeding on and off for about three weeks, without pain; la
 
 3 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 11.8 g/dL (low); White cell count: 6.2 10*3/uL; Platelets: 268 10*3/uL; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 2011): 82 mL/min/1.73 m²; Glucose: 94 mg/dL; Hemoglobin A1c: 5.5%; PHQ-2: 1. All results are synthetic.
+Baseline: Hemoglobin: 11.8 g/dL (low); White cell count: 6.2 10*3/uL; Platelets: 268 10*3/uL; Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 2021): 82 mL/min/1.73 m²; Glucose: 94 mg/dL; Hemoglobin A1c: 5.5%; PHQ-2: 1. All results are synthetic.
 
 BP 128/80 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 74.6 kg; BMI 27.4 kg/m². All vital signs are synthetic.
 

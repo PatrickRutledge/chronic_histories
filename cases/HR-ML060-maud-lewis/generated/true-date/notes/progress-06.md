@@ -51,7 +51,7 @@ Mrs. Lewis is a 63-year-old woman with juvenile idiopathic arthritis in low dise
 
 - Ibuprofen 200 mg oral tablet (over the counter), two tablets (400 mg) by mouth with food up to three times a day as needed for joint pain, no more than 1200 mg a day **S**
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for pain, no more than 3000 mg a day **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1940 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 - Calcium carbonate 1250 mg (500 mg elemental calcium) oral tablet, one tablet daily with the evening meal, to bring total calcium from food and tablet to about 1200 mg a day **S**
 - Methotrexate 2.5 mg oral tablet, six tablets (15 mg) by mouth once a week on the same evening, dispensed in weekly easy-open packs **S**
 - Folic acid 1 mg oral tablet, one tablet daily **S**

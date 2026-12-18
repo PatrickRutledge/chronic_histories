@@ -113,7 +113,7 @@ All examination findings are synthetic. **S**
    - Influenza vaccine today.
    - Calcium-rich diet and weight-bearing exercise; estrogen therapy protects bone.
    - Next preventive visit in one year.
-2. **Squamous cell carcinoma of the cervix, FIGO 1943 stage IIB** (C53.9). No evidence of disease four and a half months after treatment. **S**
+2. **Squamous cell carcinoma of the cervix, FIGO 2018 stage IIB** (C53.9). No evidence of disease four and a half months after treatment. **S**
    - Gynecologic oncology review every three months for two years.
    - Report vaginal bleeding, pelvic or back pain, leg swelling, or weight loss without waiting.
 3. **Ovarian failure after pelvic radiation** (E89.41). Symptoms controlled on estradiol 0.1 mg patch twice weekly with progesterone 100 mg nightly; blood pressure normal; no clot symptoms. **S**

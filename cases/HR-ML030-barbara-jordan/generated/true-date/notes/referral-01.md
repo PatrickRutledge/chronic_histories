@@ -20,7 +20,7 @@ Multiple sclerosis diagnosed elsewhere in a 44-year-old professor and public spe
 
 ## Questions for the consultant
 
-1. Does she meet the 1971 McDonald criteria, and is her course relapsing or progressive, active or not active?
+1. Does she meet the 2017 McDonald criteria, and is her course relapsing or progressive, active or not active?
 2. Which disease-modifying therapy, if any, do you advise, and why?
 3. What screening and vaccination are needed before the first dose, and how long before?
 4. What monitoring will the therapy need?
@@ -41,17 +41,17 @@ By her account multiple sclerosis was diagnosed elsewhere some years ago; she ha
 
 4 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: White cells: 6.4 10*3/uL; Lymphocytes (absolute): 1.9 10*3/uL; Hemoglobin: 13.2 g/dL; Platelets: 262 10*3/uL; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 1975): 96 mL/min/1.73 m²; ALT: 18 U/L; AST: 20 U/L; Alkaline phosphatase: 72 U/L; Total bilirubin: 0.5 mg/dL; TSH: 1.8 mIU/L; Vitamin B12: 520 pg/mL; 25-hydroxyvitamin D: 17 ng/mL (low); IgG: 1080 mg/dL; IgM: 110 mg/dL; IgA: 210 mg/dL; JC virus antibody index: 0.14; PHQ-9: 6. All results are synthetic.
+Baseline: White cells: 6.4 10*3/uL; Lymphocytes (absolute): 1.9 10*3/uL; Hemoglobin: 13.2 g/dL; Platelets: 262 10*3/uL; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 2021): 96 mL/min/1.73 m²; ALT: 18 U/L; AST: 20 U/L; Alkaline phosphatase: 72 U/L; Total bilirubin: 0.5 mg/dL; TSH: 1.8 mIU/L; Vitamin B12: 520 pg/mL; 25-hydroxyvitamin D: 17 ng/mL (low); IgG: 1080 mg/dL; IgM: 110 mg/dL; IgA: 210 mg/dL; JC virus antibody index: 0.14; PHQ-9: 6. All results are synthetic.
 
 BP 124/78 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 84 kg; BMI 28.1 kg/m². All vital signs are synthetic.
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 1954 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 
 ## Plan so far
 
-- Confirm and classify the diagnosis: MRI of the brain and the cervical and thoracic spine with gadolinium to the MAGNIMS-CMSC-NAIMS protocol, read against the 1971 McDonald criteria; exclude mimics with vitamin B12, TSH and HIV; request the records of the original evaluation. Guideline: Diagnosis of multiple sclerosis: 2017 revisions of the McDonald criteria (Thompson AJ, et al.; PMID 29275977) (2017); 2021 MAGNIMS-CMSC-NAIMS consensus recommendations on the use of MRI in patients with multiple sclerosis (Wattjes MP, et al.; PMID 34139157) (2021) **S**
+- Confirm and classify the diagnosis: MRI of the brain and the cervical and thoracic spine with gadolinium to the MAGNIMS-CMSC-NAIMS protocol, read against the 2017 McDonald criteria; exclude mimics with vitamin B12, TSH and HIV; request the records of the original evaluation. Guideline: Diagnosis of multiple sclerosis: 2017 revisions of the McDonald criteria (Thompson AJ, et al.; PMID 29275977) (2017); 2021 MAGNIMS-CMSC-NAIMS consensus recommendations on the use of MRI in patients with multiple sclerosis (Wattjes MP, et al.; PMID 34139157) (2021) **S**
 - Screening before any disease-modifying therapy: hepatitis B surface antigen, core antibody and surface antibody; quantitative immunoglobulins; liver tests; blood count with lymphocytes; varicella and measles immunity; tuberculosis blood test; HIV and hepatitis C; JC virus antibody; and vaccines brought up to date, inactivated vaccines at least two weeks and live vaccines at least four weeks before the first dose. Guideline: Practice guideline recommendations summary: Disease-modifying therapies for adults with multiple sclerosis (Rae-Grant A, et al.; PMID 29686116) (2018); Practice guideline update summary: Vaccine-preventable infections and immunization in multiple sclerosis (Farez MF, et al.; PMID 31462584) (2019); Adult Immunization Schedule by Age (2026) **S**
 - Relapse and pseudo-relapse plan: new or worsening symptoms lasting more than 24 hours without fever or heat mean a same-day call; check for urinary infection and fever first, because infection and heat can bring back old symptoms; written card for her bag. Guideline: Practice guideline recommendations summary: Disease-modifying therapies for adults with multiple sclerosis (Rae-Grant A, et al.; PMID 29686116) (2018); Multiple sclerosis in adults: management (NG220) (2022) **S**
 - Mobility, spasticity and falls: physical therapy evaluation for gait, strengthening, stretching, balance and a home exercise program; review of walking aids, with forearm crutches or a rollator and a scooter for long distances when she wants them; home safety review; daily stretching. Guideline: Multiple sclerosis in adults: management (NG220) (2022); CMID: Clinical Monitoring Intelligence Database, osteoporosis and depression monographs (2026) **S**

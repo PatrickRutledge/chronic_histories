@@ -68,7 +68,7 @@ True biography with historical dates; these events are not part of the synthetic
 
 ## Measurements
 
-Hemoglobin: 13.1 g/dL; White cell count: 7.1 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 1989): 80 mL/min/1.73 m²; Glucose: 92 mg/dL; Hemoglobin A1c: 5.6%; Karnofsky Performance Status: 80; PHQ-2: 1. All results are synthetic.
+Hemoglobin: 13.1 g/dL; White cell count: 7.1 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 2021): 80 mL/min/1.73 m²; Glucose: 92 mg/dL; Hemoglobin A1c: 5.6%; Karnofsky Performance Status: 80; PHQ-2: 1. All results are synthetic.
 
 BP 126/78 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 68 kg; BMI 21 kg/m². All vital signs are synthetic.
 

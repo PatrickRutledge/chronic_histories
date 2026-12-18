@@ -44,7 +44,7 @@ Mrs. Lewis returns two weeks after her first visit. Her bone density scan, verte
 
 - Ibuprofen 200 mg oral tablet (over the counter), two tablets (400 mg) by mouth with food up to three times a day as needed for joint pain, no more than 1200 mg a day **S**
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for pain, no more than 3000 mg a day **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1940 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 - Calcium carbonate 1250 mg (500 mg elemental calcium) oral tablet, one tablet daily with the evening meal, to bring total calcium from food and tablet to about 1200 mg a day **S**
 - Methotrexate 2.5 mg oral tablet, six tablets (15 mg) by mouth once a week on the same evening, dispensed in weekly easy-open packs **S**
 - Folic acid 1 mg oral tablet, one tablet daily **S**
@@ -91,8 +91,8 @@ All examination findings are synthetic. **S**
 2. **Osteoporosis, newly diagnosed** (M81.8). Femoral neck T-score -3.4 and total hip -3.1; the lumbar spine (-2.2) is likely read high because of the curvature. No vertebral fracture on assessment. FRAX with rheumatoid arthritis entered: major osteoporotic fracture 21 percent and hip 8.4 percent over ten years, both above treatment thresholds. Causes are long-standing inflammation, low weight and vitamin D deficiency. **S**
    - Zoledronic acid 5 mg intravenously once a year, the first dose at six weeks once vitamin D is replete.
    - Dental check at the community dental clinic before the infusion.
-   - Continue vitamin D3 1940 units and calcium carbonate daily.
-3. **Vitamin D deficiency with secondary hyperparathyroidism** (E55.9). On vitamin D3 1940 units daily for two weeks. **S**
+   - Continue vitamin D3 2000 units and calcium carbonate daily.
+3. **Vitamin D deficiency with secondary hyperparathyroidism** (E55.9). On vitamin D3 2000 units daily for two weeks. **S**
    - Recheck 25-hydroxyvitamin D, calcium and PTH at six weeks.
 4. **Vaccines before immunosuppression**. No adult vaccines on record. **S**
    - PCV20 and the first recombinant zoster dose today.

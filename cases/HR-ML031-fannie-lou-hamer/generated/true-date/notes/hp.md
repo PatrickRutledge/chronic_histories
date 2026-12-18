@@ -66,7 +66,7 @@ True biography with historical dates; these events are not part of the synthetic
 
 ## Measurements
 
-Hemoglobin A1c: 8.6% (high); Glucose (random): 238 mg/dL (high); Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1962): 73 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 88 mg/g (high); Total cholesterol: 228 mg/dL (high); LDL cholesterol: 146 mg/dL (high); HDL cholesterol: 44 mg/dL (low); Triglycerides: 190 mg/dL (high); ALT: 24 U/L; AST: 22 U/L; Hemoglobin: 12.6 g/dL; Platelets: 268 10*3/uL; TSH: 2.1 mIU/L; PHQ-9: 4; AHC-HRSN screen: core needs positive (0 to 5): 3. All results are synthetic.
+Hemoglobin A1c: 8.6% (high); Glucose (random): 238 mg/dL (high); Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 73 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 88 mg/g (high); Total cholesterol: 228 mg/dL (high); LDL cholesterol: 146 mg/dL (high); HDL cholesterol: 44 mg/dL (low); Triglycerides: 190 mg/dL (high); ALT: 24 U/L; AST: 22 U/L; Hemoglobin: 12.6 g/dL; Platelets: 268 10*3/uL; TSH: 2.1 mIU/L; PHQ-9: 4; AHC-HRSN screen: core needs positive (0 to 5): 3. All results are synthetic.
 
 BP 164/98 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 98% on room air; weight 93 kg; BMI 35 kg/m². All vital signs are synthetic.
 

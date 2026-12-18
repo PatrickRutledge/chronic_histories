@@ -19,13 +19,13 @@ Six-month bone health review, three months after the first zoledronic acid infus
 
 ## History of present illness
 
-Ms. Richards returns three months after her first zoledronic acid infusion. The evening after the infusion she had aching muscles and a temperature of 37.9 °C, which settled with acetaminophen and were gone on the third day; she has had no symptoms since. She has had no muscle cramps, tingling, jaw pain, or thigh or groin pain. She takes vitamin D3 1971 units a day and keeps her calcium at about 1200 mg a day from food. She does the home balance program three times a week, walks most days, and has had no falls. She came fasting this morning for her blood tests. She has had no alcohol. **S**
+Ms. Richards returns three months after her first zoledronic acid infusion. The evening after the infusion she had aching muscles and a temperature of 37.9 °C, which settled with acetaminophen and were gone on the third day; she has had no symptoms since. She has had no muscle cramps, tingling, jaw pain, or thigh or groin pain. She takes vitamin D3 2000 units a day and keeps her calcium at about 1200 mg a day from food. She does the home balance program three times a week, walks most days, and has had no falls. She came fasting this morning for her blood tests. She has had no alcohol. **S**
 
 | Element | Detail |
 |---|---|
 | Infusion reaction | Aches and 37.9 °C for two days after the dose, settled with acetaminophen |
 | Drug safety | No cramps, tingling, jaw pain, or thigh or groin pain |
-| Supplements and diet | D3 1971 units daily; calcium about 1200 mg a day from food |
+| Supplements and diet | D3 2000 units daily; calcium about 1200 mg a day from food |
 | Falls | None; home balance program three times a week |
 | Recovery | No alcohol; no cravings |
 
@@ -43,7 +43,7 @@ Ms. Richards returns three months after her first zoledronic acid infusion. The 
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 50 mcg (1971 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 - Zoledronic acid 5 mg in 100 mL intravenous infusion over 30 minutes, once every 12 months **S**
 
 ## Allergies
@@ -75,7 +75,7 @@ All examination findings are synthetic. **S**
 ## Assessment and plan
 
 1. **Low bone mass with high fracture risk, on zoledronic acid** (M85.89). Fasting CTX 190 pg/mL, 66 percent lower than the baseline of 560, showing the expected response. Calcium 9.3 mg/dL. The acute-phase reaction after the first dose was mild and brief and usually does not recur with later doses. No signs of osteonecrosis of the jaw or atypical femoral fracture. **S**
-   - Continue vitamin D3 1971 units daily and calcium from food.
+   - Continue vitamin D3 2000 units daily and calcium from food.
    - Second yearly dose in May after calcium, creatinine, and 25-hydroxyvitamin D.
    - DXA two years after starting; reassess for a drug holiday after the third yearly dose.
 2. **History of falls** (Z91.81). No falls in six months; balance gains kept up with the home program. **S**

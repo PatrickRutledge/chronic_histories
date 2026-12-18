@@ -66,7 +66,7 @@ True biography with historical dates; these events are not part of the synthetic
 
 ## Measurements
 
-White blood cells: 7.6 10*3/uL; Hemoglobin: 14.8 g/dL; MCV: 90 fL; Platelets: 236 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.16 mg/dL; eGFR (CKD-EPI 1964): 74 mL/min/1.73 m²; Glucose: 94 mg/dL; AST: 29 U/L; ALT: 33 U/L; Creatine kinase: 262 U/L; TSH: 1.9 mIU/L; Vitamin B12: 486 pg/mL; Hemoglobin A1c: 5.5%; DAST-10: 7; AUDIT-C: 3; PHQ-9: 8; GAD-7: 9; MoCA: 25. All results are synthetic.
+White blood cells: 7.6 10*3/uL; Hemoglobin: 14.8 g/dL; MCV: 90 fL; Platelets: 236 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 1.16 mg/dL; eGFR (CKD-EPI 2021): 74 mL/min/1.73 m²; Glucose: 94 mg/dL; AST: 29 U/L; ALT: 33 U/L; Creatine kinase: 262 U/L; TSH: 1.9 mIU/L; Vitamin B12: 486 pg/mL; Hemoglobin A1c: 5.5%; DAST-10: 7; AUDIT-C: 3; PHQ-9: 8; GAD-7: 9; MoCA: 25. All results are synthetic.
 
 BP 154/98 mmHg; pulse 102 bpm; respirations 16/min; temperature 36.9 °C; oxygen saturation 98% on room air; weight 101.2 kg; BMI 28.9 kg/m². All vital signs are synthetic.
 

@@ -72,7 +72,7 @@ True biography with historical dates; these events are not part of the synthetic
 
 ## Measurements
 
-Hemoglobin: 12.3 g/dL; MCV: 86 fL; Platelets: 284 10*3/uL; Ferritin: 24 ng/mL; Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.66 mg/dL; eGFR (CKD-EPI 1950): 119 mL/min/1.73 m²; Glucose: 82 mg/dL; AST: 21 U/L; ALT: 18 U/L; GGT: 24 U/L; TSH: 1.9 mIU/L; DAST-10: 6; AUDIT-C: 2; PHQ-9: 14; GAD-7: 13. All results are synthetic.
+Hemoglobin: 12.3 g/dL; MCV: 86 fL; Platelets: 284 10*3/uL; Ferritin: 24 ng/mL; Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.66 mg/dL; eGFR (CKD-EPI 2021): 119 mL/min/1.73 m²; Glucose: 82 mg/dL; AST: 21 U/L; ALT: 18 U/L; GGT: 24 U/L; TSH: 1.9 mIU/L; DAST-10: 6; AUDIT-C: 2; PHQ-9: 14; GAD-7: 13. All results are synthetic.
 
 BP 128/84 mmHg; pulse 98 bpm; respirations 16/min; temperature 36.8 °C; oxygen saturation 99% on room air; weight 46.5 kg; BMI 20.4 kg/m². All vital signs are synthetic.
 

@@ -66,7 +66,7 @@ Ms. Hansberry returns on the first day of her fourth cycle; cycles 1 to 3 were g
 
 BP 110/70 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 54.8 kg; BMI 20.6 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 11.2 g/dL (low); White cell count: 8.9 10*3/uL; Absolute neutrophil count: 5.8 10*3/uL; Platelets: 214 10*3/uL; Creatinine: 0.72 mg/dL; eGFR (CKD-EPI 1958): 114 mL/min/1.73 m²; Glucose: 128 mg/dL (high); ALT: 26 U/L; AST: 27 U/L; Alkaline phosphatase: 120 U/L (high); Total bilirubin: 0.6 mg/dL; Albumin: 3.5 g/dL; Magnesium: 1.9 mg/dL; Ferritin: 88 ng/mL; CA 19-9: 210 U/mL (high); PHQ-9: 8; GAD-7: 9; Pain score (0 to 10): 2. All results are synthetic.
+Hemoglobin: 11.2 g/dL (low); White cell count: 8.9 10*3/uL; Absolute neutrophil count: 5.8 10*3/uL; Platelets: 214 10*3/uL; Creatinine: 0.72 mg/dL; eGFR (CKD-EPI 2021): 114 mL/min/1.73 m²; Glucose: 128 mg/dL (high); ALT: 26 U/L; AST: 27 U/L; Alkaline phosphatase: 120 U/L (high); Total bilirubin: 0.6 mg/dL; Albumin: 3.5 g/dL; Magnesium: 1.9 mg/dL; Ferritin: 88 ng/mL; CA 19-9: 210 U/mL (high); PHQ-9: 8; GAD-7: 9; Pain score (0 to 10): 2. All results are synthetic.
 
 ## Change since baseline
 
@@ -74,7 +74,7 @@ Hemoglobin: 11.2 g/dL (low); White cell count: 8.9 10*3/uL; Absolute neutrophil 
 - White cell count: 7.4 10*3/uL at baseline, 8.9 10*3/uL at this visit **S**
 - Platelets: 388 10*3/uL at baseline, 214 10*3/uL at this visit **S**
 - Creatinine: 0.7 mg/dL at baseline, 0.72 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1958): 118 mL/min/1.73 m² at baseline, 114 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 118 mL/min/1.73 m² at baseline, 114 mL/min/1.73 m² at this visit **S**
 - Glucose: 132 mg/dL (high) at baseline, 128 mg/dL (high) at this visit **S**
 - ALT: 48 U/L (high) at baseline, 26 U/L at this visit **S**
 - AST: 41 U/L (high) at baseline, 27 U/L at this visit **S**

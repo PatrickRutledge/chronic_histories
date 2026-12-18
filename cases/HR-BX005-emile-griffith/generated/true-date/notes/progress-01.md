@@ -17,7 +17,7 @@ The patient participates in this fictional visit for establishing care with his 
 
 ## Objective
 
-White blood cells: 6.1 10*3/uL; Hemoglobin: 14.2 g/dL; Platelets: 228 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2000): 82 mL/min/1.73 m²; Glucose: 94 mg/dL; Calcium: 9.4 mg/dL; Vitamin B12: 418 pg/mL; TSH: 2.1 mIU/L; MoCA: 22; PHQ-9: 9; PC-PTSD-5: 4; PCL-5: 41. All results are synthetic.
+White blood cells: 6.1 10*3/uL; Hemoglobin: 14.2 g/dL; Platelets: 228 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 82 mL/min/1.73 m²; Glucose: 94 mg/dL; Calcium: 9.4 mg/dL; Vitamin B12: 418 pg/mL; TSH: 2.1 mIU/L; MoCA: 22; PHQ-9: 9; PC-PTSD-5: 4; PCL-5: 41. All results are synthetic.
 
 BP 134/80 mmHg; pulse 70 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 74 kg; BMI 25.6 kg/m². All vital signs are synthetic.
 

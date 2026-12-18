@@ -57,7 +57,7 @@ Ms. Hansberry returns two weeks after her first visit. Upper endoscopy two days 
 
 BP 108/68 mmHg; pulse 92 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 55.4 kg; BMI 20.9 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 10.4 g/dL (low); White cell count: 7 10*3/uL; Absolute neutrophil count: 4.6 10*3/uL; Platelets: 366 10*3/uL; Creatinine: 0.68 mg/dL; eGFR (CKD-EPI 1958): 119 mL/min/1.73 m²; Glucose: 141 mg/dL (high); ALT: 30 U/L; AST: 28 U/L; Alkaline phosphatase: 168 U/L (high); Total bilirubin: 0.9 mg/dL; Albumin: 3.5 g/dL; CA 19-9: 486 U/mL (high); CEA: 3.9 ng/mL (high); INR: 1; PHQ-9: 7; GAD-7: 8; Pain score (0 to 10): 6. All results are synthetic.
+Hemoglobin: 10.4 g/dL (low); White cell count: 7 10*3/uL; Absolute neutrophil count: 4.6 10*3/uL; Platelets: 366 10*3/uL; Creatinine: 0.68 mg/dL; eGFR (CKD-EPI 2021): 119 mL/min/1.73 m²; Glucose: 141 mg/dL (high); ALT: 30 U/L; AST: 28 U/L; Alkaline phosphatase: 168 U/L (high); Total bilirubin: 0.9 mg/dL; Albumin: 3.5 g/dL; CA 19-9: 486 U/mL (high); CEA: 3.9 ng/mL (high); INR: 1; PHQ-9: 7; GAD-7: 8; Pain score (0 to 10): 6. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ Hemoglobin: 10.4 g/dL (low); White cell count: 7 10*3/uL; Absolute neutrophil co
 - White cell count: 7.4 10*3/uL at baseline, 7 10*3/uL at this visit **S**
 - Platelets: 388 10*3/uL at baseline, 366 10*3/uL at this visit **S**
 - Creatinine: 0.7 mg/dL at baseline, 0.68 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1958): 118 mL/min/1.73 m² at baseline, 119 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 118 mL/min/1.73 m² at baseline, 119 mL/min/1.73 m² at this visit **S**
 - Glucose: 132 mg/dL (high) at baseline, 141 mg/dL (high) at this visit **S**
 - ALT: 48 U/L (high) at baseline, 30 U/L at this visit **S**
 - AST: 41 U/L (high) at baseline, 28 U/L at this visit **S**

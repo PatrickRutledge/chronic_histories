@@ -64,7 +64,7 @@ Ms. Mistral is seen with the interpreter in the rest week after cycle 3. The res
 
 BP 116/68 mmHg; pulse 92 bpm; respirations 18/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 67.5 kg; BMI 23.4 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 9.6 g/dL (low); White cell count: 3.6 10*3/uL (low); Absolute neutrophil count: 1.9 10*3/uL; Platelets: 141 10*3/uL (low); Glucose: 148 mg/dL (high); Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 1951): 76 mL/min/1.73 m²; ALT: 29 U/L; AST: 27 U/L; Alkaline phosphatase: 94 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 3.4 g/dL (low); Reticulocyte count: 32 10*3/uL (low); Ferritin: 286 ng/mL (high); Transferrin saturation: 24%; Vitamin B12: 398 pg/mL; Folate: 9.8 ng/mL; HbA1c: 7.4% (high); CA 19-9: 188 U/mL (high); PHQ-2: 1; Pain score (0 to 10): 2. All results are synthetic.
+Hemoglobin: 9.6 g/dL (low); White cell count: 3.6 10*3/uL (low); Absolute neutrophil count: 1.9 10*3/uL; Platelets: 141 10*3/uL (low); Glucose: 148 mg/dL (high); Creatinine: 0.82 mg/dL; eGFR (CKD-EPI 2021): 76 mL/min/1.73 m²; ALT: 29 U/L; AST: 27 U/L; Alkaline phosphatase: 94 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 3.4 g/dL (low); Reticulocyte count: 32 10*3/uL (low); Ferritin: 286 ng/mL (high); Transferrin saturation: 24%; Vitamin B12: 398 pg/mL; Folate: 9.8 ng/mL; HbA1c: 7.4% (high); CA 19-9: 188 U/mL (high); PHQ-2: 1; Pain score (0 to 10): 2. All results are synthetic.
 
 ## Change since baseline
 
@@ -73,7 +73,7 @@ Hemoglobin: 9.6 g/dL (low); White cell count: 3.6 10*3/uL (low); Absolute neutro
 - Platelets: 291 10*3/uL at baseline, 141 10*3/uL (low) at this visit **S**
 - Glucose: 262 mg/dL (high) at baseline, 148 mg/dL (high) at this visit **S**
 - Creatinine: 0.84 mg/dL at baseline, 0.82 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1951): 75 mL/min/1.73 m² at baseline, 76 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 75 mL/min/1.73 m² at baseline, 76 mL/min/1.73 m² at this visit **S**
 - ALT: 26 U/L at baseline, 29 U/L at this visit **S**
 - AST: 22 U/L at baseline, 27 U/L at this visit **S**
 - Alkaline phosphatase: 96 U/L at baseline, 94 U/L at this visit **S**

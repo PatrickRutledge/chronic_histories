@@ -57,7 +57,7 @@ Mr. London has not had a drink since the evening two weeks ago when he sprained 
 
 BP 138/86 mmHg; pulse 78 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 82.6 kg; BMI 27.6 kg/m². All vital signs are synthetic.
 
-Sodium: 140 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Creatinine: 1.96 mg/dL (high); eGFR (CKD-EPI 1910): 44 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 128 mg/g (high); AST: 34 U/L; ALT: 29 U/L; GGT: 82 U/L (high); PEth (alcohol marker): 36 ng/mL (high); 25-hydroxyvitamin D: 24 ng/mL (low); PHQ-9: 5. All results are synthetic.
+Sodium: 140 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Creatinine: 1.96 mg/dL (high); eGFR (CKD-EPI 2021): 44 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 128 mg/g (high); AST: 34 U/L; ALT: 29 U/L; GGT: 82 U/L (high); PEth (alcohol marker): 36 ng/mL (high); 25-hydroxyvitamin D: 24 ng/mL (low); PHQ-9: 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ Sodium: 140 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 23 mmol/L; C
 - Potassium: 4.6 mmol/L at baseline, 4.8 mmol/L at this visit **S**
 - Bicarbonate (total CO2): 22 mmol/L at baseline, 23 mmol/L at this visit **S**
 - Creatinine: 1.98 mg/dL (high) at baseline, 1.96 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1910): 43 mL/min/1.73 m² (low) at baseline, 44 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 43 mL/min/1.73 m² (low) at baseline, 44 mL/min/1.73 m² (low) at this visit **S**
 - Urine albumin-to-creatinine ratio: 240 mg/g (high) at baseline, 128 mg/g (high) at this visit **S**
 - AST: 68 U/L (high) at baseline, 34 U/L at this visit **S**
 - ALT: 41 U/L at baseline, 29 U/L at this visit **S**

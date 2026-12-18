@@ -61,7 +61,7 @@ Ms. Hansberry returns six weeks after a pylorus-preserving pancreaticoduodenecto
 
 BP 106/68 mmHg; pulse 86 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 51.8 kg; BMI 19.5 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 10.6 g/dL (low); White cell count: 8.2 10*3/uL; Absolute neutrophil count: 5.1 10*3/uL; Platelets: 302 10*3/uL; Sodium: 137 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.71 mg/dL; eGFR (CKD-EPI 1958): 116 mL/min/1.73 m²; Glucose: 156 mg/dL (high); ALT: 22 U/L; AST: 24 U/L; Alkaline phosphatase: 110 U/L (high); Total bilirubin: 0.5 mg/dL; Albumin: 3.4 g/dL (low); CA 19-9: 18 U/mL; PHQ-9: 7; GAD-7: 6; Pain score (0 to 10): 2; Urine albumin-to-creatinine ratio: 12 mg/g. All results are synthetic.
+Hemoglobin: 10.6 g/dL (low); White cell count: 8.2 10*3/uL; Absolute neutrophil count: 5.1 10*3/uL; Platelets: 302 10*3/uL; Sodium: 137 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.71 mg/dL; eGFR (CKD-EPI 2021): 116 mL/min/1.73 m²; Glucose: 156 mg/dL (high); ALT: 22 U/L; AST: 24 U/L; Alkaline phosphatase: 110 U/L (high); Total bilirubin: 0.5 mg/dL; Albumin: 3.4 g/dL (low); CA 19-9: 18 U/mL; PHQ-9: 7; GAD-7: 6; Pain score (0 to 10): 2; Urine albumin-to-creatinine ratio: 12 mg/g. All results are synthetic.
 
 ## Change since baseline
 
@@ -71,7 +71,7 @@ Hemoglobin: 10.6 g/dL (low); White cell count: 8.2 10*3/uL; Absolute neutrophil 
 - Sodium: 138 mmol/L at baseline, 137 mmol/L at this visit **S**
 - Potassium: 4 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 0.7 mg/dL at baseline, 0.71 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1958): 118 mL/min/1.73 m² at baseline, 116 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 118 mL/min/1.73 m² at baseline, 116 mL/min/1.73 m² at this visit **S**
 - Glucose: 132 mg/dL (high) at baseline, 156 mg/dL (high) at this visit **S**
 - ALT: 48 U/L (high) at baseline, 22 U/L at this visit **S**
 - AST: 41 U/L (high) at baseline, 24 U/L at this visit **S**

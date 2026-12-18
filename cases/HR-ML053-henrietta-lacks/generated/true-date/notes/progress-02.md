@@ -79,7 +79,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Adenocarcinoma of the endocervix, HPV 18 positive, FIGO 1943 stage IIB** (C53.0). The biopsy shows invasive adenocarcinoma of usual, HPV-associated type, with HPV 18 detected. MRI shows a 4.4 cm tumor with left parametrial invasion short of the pelvic sidewall and no hydronephrosis; PET-CT shows no nodal or distant spread. Dr. Ilunga confirms stage IIB, for which definitive chemoradiation is the standard treatment, and surgery is not advised. **S**
+1. **Adenocarcinoma of the endocervix, HPV 18 positive, FIGO 2018 stage IIB** (C53.0). The biopsy shows invasive adenocarcinoma of usual, HPV-associated type, with HPV 18 detected. MRI shows a 4.4 cm tumor with left parametrial invasion short of the pelvic sidewall and no hydronephrosis; PET-CT shows no nodal or distant spread. Dr. Ilunga confirms stage IIB, for which definitive chemoradiation is the standard treatment, and surgery is not advised. **S**
    - Pelvic radiation 45 Gy in 25 fractions with weekly cisplatin 40 mg/m2 for five doses, starting in eleven days after radiation planning in five days, then MRI-guided brachytherapy 28 Gy in 4 fractions, all within seven weeks.
    - No pembrolizumab: node-negative stage IIB is outside its approved use with chemoradiation.
    - Induction chemotherapy was offered; she chose to start chemoradiation without it.
@@ -109,7 +109,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Laboratory | Pregnancy test | Before imaging and before radiation planning | Up to date | Serum hCG 1 mIU/mL at intake; urine test at radiation planning |
 | Imaging | Pelvic MRI for local extent | At diagnosis | Up to date | Done last week: 4.4 cm tumor, left parametrial invasion, no hydronephrosis, no enlarged nodes |
 | Imaging | PET-CT for nodes and distant disease | Before chemoradiation with curative intent | Up to date | Done last week: avid cervical tumor only; no nodal or distant disease |
-| Examination | Pelvic examination by gynecologic oncology | At diagnosis | Completed today | By Dr. Ilunga this morning: left parametrium involved, vagina free; FIGO 1943 stage IIB |
+| Examination | Pelvic examination by gynecologic oncology | At diagnosis | Completed today | By Dr. Ilunga this morning: left parametrium involved, vagina free; FIGO 2018 stage IIB |
 | Examination | Vaginal bleeding and need for transfusion | Every visit | Completed today | Light daily spotting; no transfusion needed |
 | Survey | Pain intensity (0 to 10) | Every visit | Completed today | Average 2 of 10 on acetaminophen |
 | Survey | Depression screen (PHQ-9) and distress | At diagnosis and after treatment | Up to date | PHQ-9 6 at intake; distress discussed today; repeat after treatment |

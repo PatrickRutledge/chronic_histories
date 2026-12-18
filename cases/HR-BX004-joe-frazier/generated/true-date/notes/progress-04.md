@@ -91,7 +91,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Medication safety | Semaglutide dose steps, nausea, abdominal pain, gallbladder and pancreatitis symptoms | At each dose step | Completed today | 0.5 mg for seven weeks without side effects; increased to 1 mg |
 | Medication safety | Low blood sugar review and medicine tolerability | Every visit | Completed today | No low blood sugar |
 | Examination | Dilated eye examination | At the start of care, then every 1 to 2 years; promptly when A1c is falling quickly on a GLP-1 receptor agonist | Deferred | Planned at intake but not done three months later: he missed the appointment, and it was not rebooked. No harm is known: he has no new eye symptoms, and the later examination found no retinopathy. Corrective action: the clinic rebooked it on a day he chose, with a reminder call, before the A1c falls further |
-| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2003) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Up to date | Stable five weeks ago; next at seven months |
+| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2021) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Up to date | Stable five weeks ago; next at seven months |
 | Imaging | Liver ultrasound with AFP for hepatocellular carcinoma surveillance | Every 6 months in cirrhosis | Up to date | Next in September |
 | Self-management | Weight loss of 7 to 10% | Each visit | Completed today | 4% so far |
 | Self-management | Alcohol abstinence | Every visit | Completed today | No alcohol |

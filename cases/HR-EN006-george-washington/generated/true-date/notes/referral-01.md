@@ -48,7 +48,7 @@ Teeth lost progressively from his twenties; complete upper and lower dentures fo
 
 6 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 14.2 g/dL; White blood cells: 6.1 10*3/uL; Albumin: 3.7 g/dL; Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Urea nitrogen (BUN): 14 mg/dL; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1785): 90 mL/min/1.73 m²; Glucose: 88 mg/dL; Hemoglobin A1c: 5.4%; TSH: 1.9 mIU/L; Vitamin B12: 412 pg/mL; PHQ-2: 1; AUDIT-C: 3. All results are synthetic.
+Baseline: Hemoglobin: 14.2 g/dL; White blood cells: 6.1 10*3/uL; Albumin: 3.7 g/dL; Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Urea nitrogen (BUN): 14 mg/dL; Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 90 mL/min/1.73 m²; Glucose: 88 mg/dL; Hemoglobin A1c: 5.4%; TSH: 1.9 mIU/L; Vitamin B12: 412 pg/mL; PHQ-2: 1; AUDIT-C: 3. All results are synthetic.
 
 BP 128/78 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 92.4 kg; BMI 26.1 kg/m². All vital signs are synthetic.
 

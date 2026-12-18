@@ -23,7 +23,7 @@ BP 124/78 mmHg; pulse 74 bpm; respirations 14/min; temperature 36.7 °C; oxygen 
 
 ## Assessment
 
-Active problems: Invasive ductal carcinoma of the upper outer quadrant of the right breast, stage IA (pT1c pN0(sn) M0), grade 2, estrogen and progesterone receptor positive, HER2 negative, recurrence score 14; treated by right total mastectomy with sentinel node biopsy and on adjuvant tamoxifen; synthetic modern counterpart of the documented 1931 breast cancer and mastectomy; Estrogen receptor positive status of the breast cancer (ER 90 percent, PR 60 percent); Absence of the right breast after mastectomy with flat closure; she chose not to have reconstruction and not to wear an external prosthesis; Long-term use of tamoxifen as adjuvant endocrine therapy. Strengths and supports remain part of the care plan. **S**
+Active problems: Invasive ductal carcinoma of the upper outer quadrant of the right breast, stage IA (pT1c pN0(sn) M0), grade 2, estrogen and progesterone receptor positive, HER2 negative, recurrence score 14; treated by right total mastectomy with sentinel node biopsy and on adjuvant tamoxifen; synthetic modern counterpart of the documented 1978 breast cancer and mastectomy; Estrogen receptor positive status of the breast cancer (ER 90 percent, PR 60 percent); Absence of the right breast after mastectomy with flat closure; she chose not to have reconstruction and not to wear an external prosthesis; Long-term use of tamoxifen as adjuvant endocrine therapy. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

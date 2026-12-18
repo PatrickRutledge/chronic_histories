@@ -53,14 +53,14 @@ Liliʻuokalani returns six weeks after her annual wellness visit, five months af
 
 BP 124/74 mmHg; pulse 70 bpm; respirations 16/min; temperature 36.5 °C; oxygen saturation 98% on room air; weight 57.8 kg; BMI 22.6 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 1912): 67 mL/min/1.73 m²; Glucose: 94 mg/dL; Hemoglobin: 12.7 g/dL; Platelets: 226 10*3/uL; Total cholesterol: 134 mg/dL; LDL cholesterol: 62 mg/dL; HDL cholesterol: 57 mg/dL; Triglycerides: 90 mg/dL; MoCA: 27. All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 2021): 67 mL/min/1.73 m²; Glucose: 94 mg/dL; Hemoglobin: 12.7 g/dL; Platelets: 226 10*3/uL; Total cholesterol: 134 mg/dL; LDL cholesterol: 62 mg/dL; HDL cholesterol: 57 mg/dL; Triglycerides: 90 mg/dL; MoCA: 27. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 139 mmol/L at baseline, 139 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 0.82 mg/dL at baseline, 0.88 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1912): 73 mL/min/1.73 m² at baseline, 67 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 73 mL/min/1.73 m² at baseline, 67 mL/min/1.73 m² at this visit **S**
 - Glucose: 98 mg/dL at baseline, 94 mg/dL at this visit **S**
 - Hemoglobin: 12.8 g/dL at baseline, 12.7 g/dL at this visit **S**
 - Platelets: 232 10*3/uL at baseline, 226 10*3/uL at this visit **S**

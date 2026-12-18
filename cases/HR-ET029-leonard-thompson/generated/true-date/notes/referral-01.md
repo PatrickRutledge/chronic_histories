@@ -41,7 +41,7 @@ Type 1 diabetes since age 11; about three years without diabetes follow-up after
 
 4 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin A1c: 9.8% (high); Glucose: 236 mg/dL (high); Sodium: 137 mmol/L; Potassium: 4.4 mmol/L; Chloride: 102 mmol/L; Bicarbonate (total CO2): 25 mmol/L; Anion gap: 10 mmol/L; Urea nitrogen: 14 mg/dL; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 1929): 122 mL/min/1.73 m²; Urine albumin-to-creatinine ratio: 44 mg/g (high); Total cholesterol: 182 mg/dL; HDL cholesterol: 58 mg/dL; Triglycerides: 96 mg/dL; LDL cholesterol: 105 mg/dL (high); TSH: 2.1 mIU/L; Tissue transglutaminase IgA antibody: 1.2 U/mL; Total IgA: 210 mg/dL; PHQ-9: 6; GAD-7: 5. All results are synthetic.
+Baseline: Hemoglobin A1c: 9.8% (high); Glucose: 236 mg/dL (high); Sodium: 137 mmol/L; Potassium: 4.4 mmol/L; Chloride: 102 mmol/L; Bicarbonate (total CO2): 25 mmol/L; Anion gap: 10 mmol/L; Urea nitrogen: 14 mg/dL; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 2021): 122 mL/min/1.73 m²; Urine albumin-to-creatinine ratio: 44 mg/g (high); Total cholesterol: 182 mg/dL; HDL cholesterol: 58 mg/dL; Triglycerides: 96 mg/dL; LDL cholesterol: 105 mg/dL (high); TSH: 2.1 mIU/L; Tissue transglutaminase IgA antibody: 1.2 U/mL; Total IgA: 210 mg/dL; PHQ-9: 6; GAD-7: 5. All results are synthetic.
 
 BP 118/74 mmHg; pulse 82 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 61 kg; BMI 19.9 kg/m². All vital signs are synthetic.
 

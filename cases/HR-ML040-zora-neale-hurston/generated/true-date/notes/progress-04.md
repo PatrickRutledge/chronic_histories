@@ -60,14 +60,14 @@ Ms. Hurston, a 67-year-old woman with hypertensive heart disease and heart failu
 
 BP 112/68 mmHg; pulse 94 bpm; respirations 16/min; temperature 36.9 °C; oxygen saturation 97% on room air; weight 80.6 kg; BMI 29.6 kg/m². All vital signs are synthetic.
 
-Sodium: 136 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1.1 mg/dL (high); eGFR (CKD-EPI 1953): 55 mL/min/1.73 m² (low); Glucose: 92 mg/dL. All results are synthetic.
+Sodium: 136 mmol/L; Potassium: 4.4 mmol/L; Creatinine: 1.1 mg/dL (high); eGFR (CKD-EPI 2021): 55 mL/min/1.73 m² (low); Glucose: 92 mg/dL. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 136 mmol/L at this visit **S**
 - Potassium: 3.9 mmol/L at baseline, 4.4 mmol/L at this visit **S**
 - Creatinine: 0.88 mg/dL at baseline, 1.1 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1953): 72 mL/min/1.73 m² at baseline, 55 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 72 mL/min/1.73 m² at baseline, 55 mL/min/1.73 m² (low) at this visit **S**
 - Glucose: 96 mg/dL at baseline, 92 mg/dL at this visit **S**
 
 ## Physical examination

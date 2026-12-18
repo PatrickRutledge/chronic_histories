@@ -42,7 +42,7 @@ Last summer a febrile illness with cough, a rash first thought to be measles, th
 
 10 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 12.2 g/dL (low); Mean cell volume: 88 fL; White cell count: 7.4 10*3/uL; Neutrophils: 4.9 10*3/uL; Lymphocytes: 1.6 10*3/uL; Platelets: 312 10*3/uL; Ferritin: 240 ng/mL; Transferrin saturation: 22%; ESR: 28 mm/h (high); C-reactive protein: 8 mg/L (high); Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1931): 96 mL/min/1.73 m²; Potassium: 4.3 mmol/L; ALT: 22 U/L; AST: 24 U/L; Albumin: 3.8 g/dL; Creatine kinase: 145 U/L; TSH: 2.1 mIU/L; NT-proBNP: 168 pg/mL (high); High-sensitivity troponin T: 11 ng/L; Urine protein-to-creatinine ratio: 80 mg/g; HAQ Disability Index (0 to 3, higher is worse): 0.875; PHQ-2: 1. All results are synthetic.
+Baseline: Hemoglobin: 12.2 g/dL (low); Mean cell volume: 88 fL; White cell count: 7.4 10*3/uL; Neutrophils: 4.9 10*3/uL; Lymphocytes: 1.6 10*3/uL; Platelets: 312 10*3/uL; Ferritin: 240 ng/mL; Transferrin saturation: 22%; ESR: 28 mm/h (high); C-reactive protein: 8 mg/L (high); Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 96 mL/min/1.73 m²; Potassium: 4.3 mmol/L; ALT: 22 U/L; AST: 24 U/L; Albumin: 3.8 g/dL; Creatine kinase: 145 U/L; TSH: 2.1 mIU/L; NT-proBNP: 168 pg/mL (high); High-sensitivity troponin T: 11 ng/L; Urine protein-to-creatinine ratio: 80 mg/g; HAQ Disability Index (0 to 3, higher is worse): 0.875; PHQ-2: 1. All results are synthetic.
 
 BP 118/74 mmHg; pulse 88 bpm; respirations 18/min; temperature 36.7 °C; oxygen saturation 95% on room air; weight 57 kg; BMI 20.2 kg/m². All vital signs are synthetic.
 

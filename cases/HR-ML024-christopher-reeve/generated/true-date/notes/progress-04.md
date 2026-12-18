@@ -45,7 +45,7 @@ Mr. Reeve returns two months after his last review. He now uses the pacer for th
 - Sennosides 8.6 mg oral tablet, two tablets at bedtime **S**
 - Nitroglycerin 2% ointment, one inch to the skin of the chest only if systolic blood pressure stays at 150 mmHg or higher after the first steps of the autonomic dysreflexia plan; wipe off when pressure falls **S**
 - Acetaminophen 500 mg oral tablet, two tablets up to three times a day as needed for neck and shoulder aching **S**
-- Cholecalciferol (vitamin D3) 1977 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 
 ## Allergies
 

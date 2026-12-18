@@ -47,7 +47,7 @@ Mary Seacole, a nurse and healer of long experience who asked to be called Mrs. 
 
 3 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1872): 67 mL/min/1.73 m²; Glucose: 96 mg/dL; Hemoglobin A1c: 5.6%; Total cholesterol: 228 mg/dL (high); LDL cholesterol: 146 mg/dL (high); HDL cholesterol: 54 mg/dL; Triglycerides: 140 mg/dL; TSH: 2.1 mIU/L; Urine albumin-to-creatinine ratio: 18 mg/g{creat}; Hemoglobin: 12.8 g/dL; Knee pain (0 to 10): 6; KOOS JR (0 worst to 100 best): 52.5. All results are synthetic.
+Baseline: Sodium: 140 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 67 mL/min/1.73 m²; Glucose: 96 mg/dL; Hemoglobin A1c: 5.6%; Total cholesterol: 228 mg/dL (high); LDL cholesterol: 146 mg/dL (high); HDL cholesterol: 54 mg/dL; Triglycerides: 140 mg/dL; TSH: 2.1 mIU/L; Urine albumin-to-creatinine ratio: 18 mg/g{creat}; Hemoglobin: 12.8 g/dL; Knee pain (0 to 10): 6; KOOS JR (0 worst to 100 best): 52.5. All results are synthetic.
 
 BP 184/102 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 78 kg; BMI 31.6 kg/m². All vital signs are synthetic.
 

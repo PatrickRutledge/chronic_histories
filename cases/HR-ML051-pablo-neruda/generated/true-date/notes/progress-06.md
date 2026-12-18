@@ -26,7 +26,7 @@ Mr. Neruda returns for his subsequent annual wellness visit, with a professional
 |---|---|
 | Visit | Subsequent annual wellness visit |
 | Safety events | No falls, emergency visits or hospital stays in the past year; one sick visit for a drug rash |
-| Medicines | Leuprolide 22.5 mg every twelve weeks; apalutamide 240 mg daily; amlodipine 10 mg daily; cholecalciferol 1945 units daily; denosumab 60 mg every six months |
+| Medicines | Leuprolide 22.5 mg every twelve weeks; apalutamide 240 mg daily; amlodipine 10 mg daily; cholecalciferol 2000 units daily; denosumab 60 mg every six months |
 | Active conditions | Metastatic hormone-sensitive prostate cancer on androgen deprivation with apalutamide; hypertension; prediabetes; low bone mass |
 | Functional status | Independent in all activities and instrumental activities of daily living |
 
@@ -75,7 +75,7 @@ Completed by the patient before the visit and reviewed during the visit. **S**
 - Amlodipine 10 mg oral tablet, one tablet daily **S**
 - Apalutamide 240 mg oral tablet, one tablet once daily, swallowed whole, with or without food **S**
 - Leuprolide acetate 22.5 mg injection (three-month depot), intramuscular, every twelve weeks **S**
-- Cholecalciferol (vitamin D3) 1945 units (0.05 mg) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (0.05 mg) oral tablet, one tablet daily **S**
 - Denosumab 60 mg/mL prefilled syringe, 60 mg subcutaneously every six months, for high fracture risk on androgen deprivation **S**
 - Atorvastatin 20 mg oral tablet, one tablet daily **S**
 

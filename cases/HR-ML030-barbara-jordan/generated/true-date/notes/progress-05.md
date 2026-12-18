@@ -68,7 +68,7 @@ Completed by the patient on the clinic's online form before the visit and review
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 1954 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 - Baclofen 10 mg oral tablet, one tablet three times a day **S**
 - Mirabegron 25 mg extended-release oral tablet, one tablet daily **S**
 - Ocrelizumab 300 mg intravenous infusion on day 1 and day 15, then 600 mg every 6 months, after methylprednisolone 100 mg intravenously, an antihistamine and acetaminophen, in the infusion center **S**
@@ -111,7 +111,7 @@ All examination findings are synthetic. **S**
    - Continue cooling measures and morning teaching.
    - Re-baseline brain MRI before the October review.
 3. **Vitamin D deficiency** (E55.9). Replete on vitamin D3; bone density normal for age. **S**
-   - Continue vitamin D3 1954 units daily and calcium from food.
+   - Continue vitamin D3 2000 units daily and calcium from food.
    - Repeat bone density only if steroid courses accumulate, a fracture occurs, or at menopause.
 
 ## Personalized prevention plan

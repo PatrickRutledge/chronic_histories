@@ -20,7 +20,7 @@ A friable, exophytic cervical mass about 4 cm across in a 31-year-old woman who 
 
 ## Questions for the consultant
 
-1. If the biopsy confirms cancer, what is its type, and what is its FIGO 1943 stage, and which imaging is needed to stage it?
+1. If the biopsy confirms cancer, what is its type, and what is its FIGO 2018 stage, and which imaging is needed to stage it?
 2. What treatment do you recommend for that stage, and is she a candidate for surgery or for chemoradiation?
 3. What are her options to preserve fertility or ovarian function before treatment, and how much time do they need?
 4. How should her bleeding, pain and anemia be managed before and during treatment?

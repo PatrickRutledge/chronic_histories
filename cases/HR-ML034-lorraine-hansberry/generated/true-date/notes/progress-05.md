@@ -61,7 +61,7 @@ Ms. Hansberry returns two weeks after her sixth and last cycle before surgery. T
 
 BP 112/72 mmHg; pulse 80 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 54.2 kg; BMI 20.4 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 10.9 g/dL (low); White cell count: 7.8 10*3/uL; Absolute neutrophil count: 4.9 10*3/uL; Platelets: 176 10*3/uL; Sodium: 138 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.76 mg/dL; eGFR (CKD-EPI 1958): 107 mL/min/1.73 m²; Glucose: 124 mg/dL (high); ALT: 24 U/L; AST: 26 U/L; Alkaline phosphatase: 98 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 3.6 g/dL; Hemoglobin A1c: 7% (high); CA 19-9: 41 U/mL (high); INR: 1; PHQ-9: 6; Pain score (0 to 10): 1. All results are synthetic.
+Hemoglobin: 10.9 g/dL (low); White cell count: 7.8 10*3/uL; Absolute neutrophil count: 4.9 10*3/uL; Platelets: 176 10*3/uL; Sodium: 138 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.76 mg/dL; eGFR (CKD-EPI 2021): 107 mL/min/1.73 m²; Glucose: 124 mg/dL (high); ALT: 24 U/L; AST: 26 U/L; Alkaline phosphatase: 98 U/L; Total bilirubin: 0.5 mg/dL; Albumin: 3.6 g/dL; Hemoglobin A1c: 7% (high); CA 19-9: 41 U/mL (high); INR: 1; PHQ-9: 6; Pain score (0 to 10): 1. All results are synthetic.
 
 ## Change since baseline
 
@@ -71,7 +71,7 @@ Hemoglobin: 10.9 g/dL (low); White cell count: 7.8 10*3/uL; Absolute neutrophil 
 - Sodium: 138 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 4 mmol/L at baseline, 4.1 mmol/L at this visit **S**
 - Creatinine: 0.7 mg/dL at baseline, 0.76 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1958): 118 mL/min/1.73 m² at baseline, 107 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 118 mL/min/1.73 m² at baseline, 107 mL/min/1.73 m² at this visit **S**
 - Glucose: 132 mg/dL (high) at baseline, 124 mg/dL (high) at this visit **S**
 - ALT: 48 U/L (high) at baseline, 24 U/L at this visit **S**
 - AST: 41 U/L (high) at baseline, 26 U/L at this visit **S**

@@ -68,7 +68,7 @@ True biography with historical dates; these events are not part of the synthetic
 
 ## Measurements
 
-Hemoglobin: 15.1 g/dL; White cell count: 8.4 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1974): 84 mL/min/1.73 m²; Glucose: 94 mg/dL; Calcium: 9.4 mg/dL; Albumin: 4.2 g/dL; ALT: 22 U/L; AST: 21 U/L; Alkaline phosphatase: 84 U/L; Total bilirubin: 0.6 mg/dL; PHQ-2: 1. All results are synthetic.
+Hemoglobin: 15.1 g/dL; White cell count: 8.4 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 84 mL/min/1.73 m²; Glucose: 94 mg/dL; Calcium: 9.4 mg/dL; Albumin: 4.2 g/dL; ALT: 22 U/L; AST: 21 U/L; Alkaline phosphatase: 84 U/L; Total bilirubin: 0.6 mg/dL; PHQ-2: 1. All results are synthetic.
 
 BP 134/82 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 95% on room air; weight 77 kg; BMI 24.3 kg/m². All vital signs are synthetic.
 

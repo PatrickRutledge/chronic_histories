@@ -40,7 +40,7 @@ Three weeks of numbness and tingling in the fingers of both hands, worse on the 
 
 5 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 13.4 g/dL; White cell count: 6.4 10*3/uL; Lymphocytes: 1.9 10*3/uL; Platelets: 246 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.72 mg/dL; eGFR (CKD-EPI 1968): 117 mL/min/1.73 m²; Glucose: 86 mg/dL; ALT: 16 U/L; AST: 19 U/L; Vitamin B12: 468 pg/mL; TSH: 1.6 mIU/L; PHQ-2: 1; Nine-hole peg test, right hand: 26 s; Nine-hole peg test, left hand: 33.5 s. All results are synthetic.
+Baseline: Hemoglobin: 13.4 g/dL; White cell count: 6.4 10*3/uL; Lymphocytes: 1.9 10*3/uL; Platelets: 246 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.72 mg/dL; eGFR (CKD-EPI 2021): 117 mL/min/1.73 m²; Glucose: 86 mg/dL; ALT: 16 U/L; AST: 19 U/L; Vitamin B12: 468 pg/mL; TSH: 1.6 mIU/L; PHQ-2: 1; Nine-hole peg test, right hand: 26 s; Nine-hole peg test, left hand: 33.5 s. All results are synthetic.
 
 BP 112/70 mmHg; pulse 74 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 63.5 kg; BMI 21.2 kg/m². All vital signs are synthetic.
 

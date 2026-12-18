@@ -59,13 +59,13 @@ Mr. Presley returns two weeks after finishing a three-week tour. He kept every w
 
 BP 122/78 mmHg; pulse 70 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 102.6 kg; BMI 30.6 kg/m². All vital signs are synthetic.
 
-Potassium: 4.3 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1969): 96 mL/min/1.73 m²; Hemoglobin A1c: 5.5%; ALT: 44 U/L; AST: 33 U/L; GGT: 55 U/L; PHQ-9: 4; GAD-7: 5. All results are synthetic.
+Potassium: 4.3 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 96 mL/min/1.73 m²; Hemoglobin A1c: 5.5%; ALT: 44 U/L; AST: 33 U/L; GGT: 55 U/L; PHQ-9: 4; GAD-7: 5. All results are synthetic.
 
 ## Change since baseline
 
 - Potassium: 4 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1.02 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1969): 98 mL/min/1.73 m² at baseline, 96 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 98 mL/min/1.73 m² at baseline, 96 mL/min/1.73 m² at this visit **S**
 - Hemoglobin A1c: 5.8% (high) at baseline, 5.5% at this visit **S**
 - ALT: 72 U/L (high) at baseline, 44 U/L at this visit **S**
 - AST: 52 U/L (high) at baseline, 33 U/L at this visit **S**

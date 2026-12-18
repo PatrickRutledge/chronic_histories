@@ -60,14 +60,14 @@ Mr. Robinson returns four weeks after the lisinopril increase and empagliflozin,
 
 BP 134/80 mmHg; pulse 60 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 102.8 kg; BMI 31.7 kg/m². All vital signs are synthetic.
 
-Sodium: 138 mmol/L; Potassium: 4.8 mmol/L; Creatinine: 1.22 mg/dL; eGFR (CKD-EPI 1966, race-free): 71 mL/min/1.73 m² (low); Ankle-brachial index, right: 0.68 (low); Ankle-brachial index, left: 0.74 (low). All results are synthetic.
+Sodium: 138 mmol/L; Potassium: 4.8 mmol/L; Creatinine: 1.22 mg/dL; eGFR (CKD-EPI 2021, race-free): 71 mL/min/1.73 m² (low); Ankle-brachial index, right: 0.68 (low); Ankle-brachial index, left: 0.74 (low). All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 137 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 4.6 mmol/L at baseline, 4.8 mmol/L at this visit **S**
 - Creatinine: 1.12 mg/dL at baseline, 1.22 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1966, race-free): 79 mL/min/1.73 m² (low) at baseline, 71 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 79 mL/min/1.73 m² (low) at baseline, 71 mL/min/1.73 m² (low) at this visit **S**
 
 ## Physical examination
 

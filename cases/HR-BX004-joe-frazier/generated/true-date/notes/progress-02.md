@@ -98,7 +98,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Laboratory | Hemoglobin A1c | Every 3 months until at goal or after a change in treatment, then every 6 months | Up to date | 8.4% two weeks ago; next in three months |
 | Medication safety | Low blood sugar review and medicine tolerability | Every visit | Completed today | No low blood sugar; metformin tolerated |
 | Laboratory | Lipid panel | 4 to 12 weeks after starting a statin, then yearly | Up to date | Atorvastatin started two weeks ago; lipids at eight weeks |
-| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2003) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Up to date | Potassium 4.6, creatinine 1.08 mg/dL, eGFR 77 two weeks ago |
+| Laboratory | Potassium, creatinine and eGFR (CKD-EPI 2021) on lisinopril | Every 6 months on an ACE inhibitor, and after changes | Up to date | Potassium 4.6, creatinine 1.08 mg/dL, eGFR 77 two weeks ago |
 | Laboratory | Urine albumin-to-creatinine ratio | Yearly | Up to date | 18 mg/g two weeks ago |
 | Laboratory | Liver tests with FIB-4 | Yearly with diabetes; FIB-4 1.3 or higher leads to elastography | Up to date | FIB-4 3.43 two weeks ago (age 64, AST 48, ALT 42, platelets 138): high risk |
 | Imaging | Transient elastography | When FIB-4 is 1.3 or higher; repeat in 1 to 2 years | Completed today | Liver stiffness 17.6 kPa; controlled attenuation parameter 318 dB/m |

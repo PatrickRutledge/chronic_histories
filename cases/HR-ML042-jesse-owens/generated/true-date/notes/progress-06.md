@@ -52,7 +52,7 @@ Mr. Owens returns six weeks after his thoracoscopic left upper lobectomy. He wen
 
 BP 122/76 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 96% on room air; weight 74.6 kg; BMI 23.5 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.4 g/dL (low); White cell count: 7 10*3/uL; Absolute neutrophil count: 4.3 10*3/uL; Platelets: 246 10*3/uL; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1974): 84 mL/min/1.73 m²; Glucose: 92 mg/dL; ALT: 24 U/L; AST: 22 U/L; Total bilirubin: 0.5 mg/dL; TSH: 4.6 mIU/L (high); Free T4: 1.1 ng/dL; PHQ-2: 0. All results are synthetic.
+Hemoglobin: 13.4 g/dL (low); White cell count: 7 10*3/uL; Absolute neutrophil count: 4.3 10*3/uL; Platelets: 246 10*3/uL; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 84 mL/min/1.73 m²; Glucose: 92 mg/dL; ALT: 24 U/L; AST: 22 U/L; Total bilirubin: 0.5 mg/dL; TSH: 4.6 mIU/L (high); Free T4: 1.1 ng/dL; PHQ-2: 0. All results are synthetic.
 
 ## Change since baseline
 
@@ -60,7 +60,7 @@ Hemoglobin: 13.4 g/dL (low); White cell count: 7 10*3/uL; Absolute neutrophil co
 - White cell count: 8.4 10*3/uL at baseline, 7 10*3/uL at this visit **S**
 - Platelets: 262 10*3/uL at baseline, 246 10*3/uL at this visit **S**
 - Creatinine: 1 mg/dL at baseline, 1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1974): 84 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 84 mL/min/1.73 m² at baseline, 84 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 92 mg/dL at this visit **S**
 - ALT: 22 U/L at baseline, 24 U/L at this visit **S**
 - AST: 21 U/L at baseline, 22 U/L at this visit **S**

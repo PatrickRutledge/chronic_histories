@@ -26,7 +26,7 @@ Mr. Neruda returns two weeks after his first visit, with a professional Spanish 
 | Diagnosis | Prostate adenocarcinoma, Gleason 4+4 (Grade Group 4), 9 of 14 cores |
 | Staging | Two pelvic lymph nodes and two bone metastases (right ilium, L5); no visceral disease: low volume |
 | Decision | Apalutamide from today, leuprolide in one week, radiotherapy to the prostate; no docetaxel |
-| Starting today | Apalutamide 240 mg daily; cholecalciferol 1945 units daily |
+| Starting today | Apalutamide 240 mg daily; cholecalciferol 2000 units daily |
 
 ## Review of systems
 
@@ -45,7 +45,7 @@ Mr. Neruda returns two weeks after his first visit, with a professional Spanish 
 - Amlodipine 5 mg oral tablet, one tablet daily **S**
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) up to three times daily as needed for bone pain **S**
 - Apalutamide 240 mg oral tablet, one tablet once daily, swallowed whole, with or without food **S**
-- Cholecalciferol (vitamin D3) 1945 units (0.05 mg) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (0.05 mg) oral tablet, one tablet daily **S**
 
 ## Allergies
 
@@ -87,7 +87,7 @@ All examination findings are synthetic. **S**
    - Denosumab 60 mg every six months, the osteoporosis dose, once calcium is confirmed normal and vitamin D is being replaced.
    - Calcium 1000 to 1200 mg a day from food; walking and resistance exercise.
 4. **Vitamin D insufficiency** (E55.9). 25-hydroxyvitamin D 22 ng/mL. **S**
-   - Cholecalciferol 1945 units daily from today; recheck in four weeks before denosumab.
+   - Cholecalciferol 2000 units daily from today; recheck in four weeks before denosumab.
 5. **Hypertension** (I10). 142/86 mm Hg, above goal. Apalutamide is a strong CYP3A4 inducer and is expected to lower amlodipine levels. **S**
    - Blood pressure at the four-week visit; amlodipine dose to be adjusted then.
 
@@ -132,7 +132,7 @@ Items the monitoring protocol calls for at this visit. **S**
 ## Medication changes
 
 - Started: Apalutamide 240 mg oral tablet, one tablet once daily, swallowed whole, with or without food **S**
-- Started: Cholecalciferol (vitamin D3) 1945 units (0.05 mg) oral tablet, one tablet daily **S**
+- Started: Cholecalciferol (vitamin D3) 2000 units (0.05 mg) oral tablet, one tablet daily **S**
 
 ## Guideline basis
 

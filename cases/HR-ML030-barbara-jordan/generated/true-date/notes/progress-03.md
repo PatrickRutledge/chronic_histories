@@ -41,7 +41,7 @@ Ms. Jordan returns five weeks after the consultation. Baclofen 5 mg three times 
 
 ## Current medications
 
-- Cholecalciferol (vitamin D3) 1954 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 - Baclofen 10 mg oral tablet, one tablet three times a day **S**
 - Mirabegron 25 mg extended-release oral tablet, one tablet daily **S**
 

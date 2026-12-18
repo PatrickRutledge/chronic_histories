@@ -23,7 +23,7 @@ BP 118/74 mmHg; pulse 82 bpm; respirations 14/min; temperature 36.7 °C; oxygen 
 
 ## Assessment
 
-Active problems: Chronic low back and pelvic pain after remote spinal and pelvic fractures and spinal surgery, with neuropathic features in the right leg; linked to the documented 1843 injuries; Post-traumatic osteoarthritis of the right ankle and foot after multiple leg fractures and a foot dislocation; Right leg weakness, atrophy, and shortening after childhood poliomyelitis; a congenital spinal anomaly has been proposed retrospectively; Long-term opioid therapy for chronic pain, 60 MME a day at intake; Vitamin D deficiency. Strengths and supports remain part of the care plan. **S**
+Active problems: Chronic low back and pelvic pain after remote spinal and pelvic fractures and spinal surgery, with neuropathic features in the right leg; linked to the documented 1925 injuries; Post-traumatic osteoarthritis of the right ankle and foot after multiple leg fractures and a foot dislocation; Right leg weakness, atrophy, and shortening after childhood poliomyelitis; a congenital spinal anomaly has been proposed retrospectively; Long-term opioid therapy for chronic pain, 60 MME a day at intake; Vitamin D deficiency. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

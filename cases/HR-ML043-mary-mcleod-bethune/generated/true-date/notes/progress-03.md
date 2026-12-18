@@ -57,14 +57,14 @@ Mrs. Bethune returns six weeks after starting budesonide-formoterol. Her nights 
 
 BP 134/80 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 87 kg; BMI 32.7 kg/m². All vital signs are synthetic.
 
-Asthma Control Test: 18; Potassium: 4.2 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 1943): 64 mL/min/1.73 m²; Total cholesterol: 170 mg/dL; HDL cholesterol: 57 mg/dL; Triglycerides: 126 mg/dL; LDL cholesterol: 88 mg/dL. All results are synthetic.
+Asthma Control Test: 18; Potassium: 4.2 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 2021): 64 mL/min/1.73 m²; Total cholesterol: 170 mg/dL; HDL cholesterol: 57 mg/dL; Triglycerides: 126 mg/dL; LDL cholesterol: 88 mg/dL. All results are synthetic.
 
 ## Change since baseline
 
 - Asthma Control Test: 13 at baseline, 18 at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.2 mmol/L at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.94 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1943): 66 mL/min/1.73 m² at baseline, 64 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 66 mL/min/1.73 m² at baseline, 64 mL/min/1.73 m² at this visit **S**
 - Total cholesterol: 228 mg/dL (high) at baseline, 170 mg/dL at this visit **S**
 - HDL cholesterol: 56 mg/dL at baseline, 57 mg/dL at this visit **S**
 - Triglycerides: 140 mg/dL at baseline, 126 mg/dL at this visit **S**

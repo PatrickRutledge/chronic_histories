@@ -80,7 +80,7 @@ Mental status: Alert, oriented, quick, and forthright; impatient with being ill;
 
 ## Assessment
 
-1. Heart failure with preserved ejection fraction, NYHA class II to III at diagnosis; synthetic modern diagnosis linked to the documented 1785 heart failure; status draft. **S**
+1. Heart failure with preserved ejection fraction, NYHA class II to III at diagnosis; synthetic modern diagnosis linked to the documented 1906 heart failure; status draft. **S**
 2. Hypertensive heart disease with heart failure; status draft. **S**
 
 ## Plan

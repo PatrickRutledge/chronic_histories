@@ -86,7 +86,7 @@ All examination findings are synthetic. **S**
    - Same-day call for fever of 38 °C or more, rigors, flank pain, or vomiting, because she is receiving chemotherapy.
    - Radiation oncology team informed; treatment continues without a break.
    - Culture result by phone.
-2. **Squamous cell carcinoma of the cervix, FIGO 1943 stage IIB** (C53.9). On schedule: week three of radiation, three of five cisplatin doses. Blood count adequate for the next dose (hemoglobin 10.4 g/dL, platelets 168). Diarrhea grade 1 on loperamide; nausea controlled. **S**
+2. **Squamous cell carcinoma of the cervix, FIGO 2018 stage IIB** (C53.9). On schedule: week three of radiation, three of five cisplatin doses. Blood count adequate for the next dose (hemoglobin 10.4 g/dL, platelets 168). Diarrhea grade 1 on loperamide; nausea controlled. **S**
    - Continue chemoradiation as planned.
    - Continue loperamide and ondansetron as needed.
 3. **Iron deficiency anemia** (D50.0). Hemoglobin 10.4 g/dL, holding above 10 during radiation. **S**

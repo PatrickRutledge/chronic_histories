@@ -57,14 +57,14 @@ Mr. Kahanamoku returns two weeks after spironolactone was added and five days af
 
 BP 112/70 mmHg; pulse 68 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 93 kg; BMI 27.2 kg/m². All vital signs are synthetic.
 
-Sodium: 137 mmol/L; Potassium: 4.8 mmol/L; Creatinine: 1.2 mg/dL; eGFR (CKD-EPI 1952): 67 mL/min/1.73 m²; Glucose: 97 mg/dL; Magnesium: 2 mg/dL; Total cholesterol: 130 mg/dL; LDL cholesterol: 62 mg/dL; HDL cholesterol: 45 mg/dL; Triglycerides: 115 mg/dL; ALT: 31 U/L; KCCQ-12 overall summary: 66. All results are synthetic.
+Sodium: 137 mmol/L; Potassium: 4.8 mmol/L; Creatinine: 1.2 mg/dL; eGFR (CKD-EPI 2021): 67 mL/min/1.73 m²; Glucose: 97 mg/dL; Magnesium: 2 mg/dL; Total cholesterol: 130 mg/dL; LDL cholesterol: 62 mg/dL; HDL cholesterol: 45 mg/dL; Triglycerides: 115 mg/dL; ALT: 31 U/L; KCCQ-12 overall summary: 66. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 138 mmol/L at baseline, 137 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 4.8 mmol/L at this visit **S**
 - Creatinine: 1.02 mg/dL at baseline, 1.2 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1952): 81 mL/min/1.73 m² at baseline, 67 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 81 mL/min/1.73 m² at baseline, 67 mL/min/1.73 m² at this visit **S**
 - Glucose: 102 mg/dL (high) at baseline, 97 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 2 mg/dL at this visit **S**
 - Total cholesterol: 168 mg/dL at baseline, 130 mg/dL at this visit **S**

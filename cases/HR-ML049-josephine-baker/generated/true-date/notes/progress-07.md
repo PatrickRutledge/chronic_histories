@@ -56,7 +56,7 @@ Ms. Baker returns five weeks after her preventive visit. She has sung and danced
 
 BP 122/74 mmHg; pulse 58 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 60.6 kg; BMI 21.5 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.4 g/dL; Sodium: 139 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 1964): 78 mL/min/1.73 m²; Glucose: 93 mg/dL; Seattle Angina Questionnaire-7 summary: 96. All results are synthetic.
+Hemoglobin: 12.4 g/dL; Sodium: 139 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 2021): 78 mL/min/1.73 m²; Glucose: 93 mg/dL; Seattle Angina Questionnaire-7 summary: 96. All results are synthetic.
 
 ## Change since baseline
 
@@ -64,7 +64,7 @@ Hemoglobin: 12.4 g/dL; Sodium: 139 mmol/L; Potassium: 4.5 mmol/L; Creatinine: 0.
 - Sodium: 139 mmol/L at baseline, 139 mmol/L at this visit **S**
 - Potassium: 4.4 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Creatinine: 0.82 mg/dL at baseline, 0.84 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1964): 81 mL/min/1.73 m² at baseline, 78 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 81 mL/min/1.73 m² at baseline, 78 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 93 mg/dL at this visit **S**
 - Seattle Angina Questionnaire-7 summary: 70 at baseline, 96 at this visit **S**
 

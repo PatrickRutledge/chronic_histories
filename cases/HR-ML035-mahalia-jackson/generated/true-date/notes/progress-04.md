@@ -60,7 +60,7 @@ Ms. Jackson returns nine weeks after starting prednisone and methotrexate. The e
 
 BP 138/86 mmHg; pulse 66 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 94 kg; BMI 32.5 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 13.1 g/dL; White cell count: 9.8 10*3/uL; Lymphocyte count: 1.2 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 3.9 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 1959): 75 mL/min/1.73 m²; Glucose: 118 mg/dL (high); Calcium: 9.6 mg/dL; ALT: 31 U/L; AST: 28 U/L; Alkaline phosphatase: 96 U/L; Albumin: 4.1 g/dL; Hemoglobin A1c: 6.3% (high); 25-hydroxyvitamin D: 24 ng/mL (low); NT-proBNP: 140 pg/mL (high); FVC percent predicted: 84%; FEV1 percent predicted: 85%; FEV1/FVC ratio: 80%; DLCO percent predicted: 70% (low); PHQ-9: 5. All results are synthetic.
+Hemoglobin: 13.1 g/dL; White cell count: 9.8 10*3/uL; Lymphocyte count: 1.2 10*3/uL; Platelets: 262 10*3/uL; Sodium: 139 mmol/L; Potassium: 3.9 mmol/L; Creatinine: 0.92 mg/dL; eGFR (CKD-EPI 2021): 75 mL/min/1.73 m²; Glucose: 118 mg/dL (high); Calcium: 9.6 mg/dL; ALT: 31 U/L; AST: 28 U/L; Alkaline phosphatase: 96 U/L; Albumin: 4.1 g/dL; Hemoglobin A1c: 6.3% (high); 25-hydroxyvitamin D: 24 ng/mL (low); NT-proBNP: 140 pg/mL (high); FVC percent predicted: 84%; FEV1 percent predicted: 85%; FEV1/FVC ratio: 80%; DLCO percent predicted: 70% (low); PHQ-9: 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -71,7 +71,7 @@ Hemoglobin: 13.1 g/dL; White cell count: 9.8 10*3/uL; Lymphocyte count: 1.2 10*3
 - Sodium: 140 mmol/L at baseline, 139 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 3.9 mmol/L at this visit **S**
 - Creatinine: 1.08 mg/dL (high) at baseline, 0.92 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1959): 62 mL/min/1.73 m² at baseline, 75 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 62 mL/min/1.73 m² at baseline, 75 mL/min/1.73 m² at this visit **S**
 - Glucose: 104 mg/dL (high) at baseline, 118 mg/dL (high) at this visit **S**
 - Calcium: 10.8 mg/dL (high) at baseline, 9.6 mg/dL at this visit **S**
 - ALT: 28 U/L at baseline, 31 U/L at this visit **S**

@@ -54,7 +54,7 @@ Madam Walker returns two weeks after starting losartan 50 mg, empagliflozin 10 m
 
 BP 148/92 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 78.2 kg; BMI 29.4 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4.6 mmol/L; Bicarbonate (total CO2): 24 mmol/L; Creatinine: 1.29 mg/dL (high); eGFR (CKD-EPI 1912, race-free): 51 mL/min/1.73 m² (low). All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.6 mmol/L; Bicarbonate (total CO2): 24 mmol/L; Creatinine: 1.29 mg/dL (high); eGFR (CKD-EPI 2021, race-free): 51 mL/min/1.73 m² (low). All results are synthetic.
 
 ## Change since baseline
 
@@ -62,7 +62,7 @@ Sodium: 139 mmol/L; Potassium: 4.6 mmol/L; Bicarbonate (total CO2): 24 mmol/L; C
 - Potassium: 4.4 mmol/L at baseline, 4.6 mmol/L at this visit **S**
 - Bicarbonate (total CO2): 25 mmol/L at baseline, 24 mmol/L at this visit **S**
 - Creatinine: 1.22 mg/dL (high) at baseline, 1.29 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1912, race-free): 54 mL/min/1.73 m² (low) at baseline, 51 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 54 mL/min/1.73 m² (low) at baseline, 51 mL/min/1.73 m² (low) at this visit **S**
 
 ## Physical examination
 
@@ -94,7 +94,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Examination | Office blood pressure (seated, five minutes' rest, validated device, correct cuff, average of two readings) | Every visit | Completed today | 148/92 |
 | Self-management | Home blood pressure readings | Two readings morning and evening for seven days to confirm and after each change; then twice a week, travel days included | Completed today | Average 144/90 |
 | Examination | Weight and BMI | Every visit | Completed today | 78.2 kg |
-| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 1912, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Completed today | Two weeks after starting: potassium 4.6, bicarbonate 24 mmol/L; creatinine 1.29 mg/dL, eGFR 51, a 7% rise; repeat two to four weeks after today's increase |
+| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 2021, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Completed today | Two weeks after starting: potassium 4.6, bicarbonate 24 mmol/L; creatinine 1.29 mg/dL, eGFR 51, a 7% rise; repeat two to four weeks after today's increase |
 | Laboratory | Urine albumin-to-creatinine ratio | Repeat to confirm; about three months after a treatment change; then every six months for G3a A2 | Up to date | 294 mg/g two weeks ago; next at about three months |
 | Imaging | Echocardiogram | At diagnosis of stage 2 hypertension or LVH on ECG | Completed today | Mild concentric LVH; ejection fraction 60% |
 | Laboratory | Lipid panel and ALT | 4 to 12 weeks after starting a statin, then yearly | Up to date | Atorvastatin started two weeks ago; panel at the next visit |

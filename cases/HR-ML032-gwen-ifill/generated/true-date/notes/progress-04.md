@@ -58,7 +58,7 @@ Ms. Ifill returns on the day of her fourth cycle. Cycles 2 and 3 were given on s
 
 BP 120/76 mmHg; pulse 82 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 71.8 kg; BMI 26.4 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 10.6 g/dL (low); White cell count: 4.3 10*3/uL; Absolute neutrophil count: 2.1 10*3/uL; Platelets: 196 10*3/uL; Creatinine: 0.81 mg/dL; eGFR (CKD-EPI 2011): 83 mL/min/1.73 m²; Glucose: 97 mg/dL; ALT: 24 U/L; AST: 26 U/L; Total bilirubin: 0.5 mg/dL; Magnesium: 1.8 mg/dL; TSH: 4.8 mIU/L (high); Free T4: 1.1 ng/dL; Cortisol (morning): 12.6 ug/dL; PHQ-9: 5. All results are synthetic.
+Hemoglobin: 10.6 g/dL (low); White cell count: 4.3 10*3/uL; Absolute neutrophil count: 2.1 10*3/uL; Platelets: 196 10*3/uL; Creatinine: 0.81 mg/dL; eGFR (CKD-EPI 2021): 83 mL/min/1.73 m²; Glucose: 97 mg/dL; ALT: 24 U/L; AST: 26 U/L; Total bilirubin: 0.5 mg/dL; Magnesium: 1.8 mg/dL; TSH: 4.8 mIU/L (high); Free T4: 1.1 ng/dL; Cortisol (morning): 12.6 ug/dL; PHQ-9: 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -66,7 +66,7 @@ Hemoglobin: 10.6 g/dL (low); White cell count: 4.3 10*3/uL; Absolute neutrophil 
 - White cell count: 6.2 10*3/uL at baseline, 4.3 10*3/uL at this visit **S**
 - Platelets: 268 10*3/uL at baseline, 196 10*3/uL at this visit **S**
 - Creatinine: 0.82 mg/dL at baseline, 0.81 mg/dL at this visit **S**
-- eGFR (CKD-EPI 2011): 82 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 82 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 97 mg/dL at this visit **S**
 
 ## Physical examination

@@ -89,7 +89,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Acute myeloid leukemia after cycle 1** (C92.00). Neutrophils 0.9 and platelets 88 x10^3/uL with no circulating blasts, after a day-22 marrow with 3 percent blasts: complete remission with partial hematologic recovery (ELN 1951), with measurable residual disease still detectable. This is a good first response, but TP53-mutated leukemia often relapses, so the plan is to continue azacitidine with venetoclax and move to a reduced-intensity allogeneic transplant from a matched unrelated donor after two to three more cycles if remission holds. We discussed this plainly, with the numbers she asked for. **S**
+1. **Acute myeloid leukemia after cycle 1** (C92.00). Neutrophils 0.9 and platelets 88 x10^3/uL with no circulating blasts, after a day-22 marrow with 3 percent blasts: complete remission with partial hematologic recovery (ELN 2022), with measurable residual disease still detectable. This is a good first response, but TP53-mutated leukemia often relapses, so the plan is to continue azacitidine with venetoclax and move to a reduced-intensity allogeneic transplant from a matched unrelated donor after two to three more cycles if remission holds. We discussed this plainly, with the numbers she asked for. **S**
    - Cycle 2 from today: azacitidine days 1 to 7 and venetoclax 70 mg on days 1 to 21.
    - Stop levofloxacin now that neutrophils are above 0.5; continue posaconazole and acyclovir.
    - Measurable residual disease marrow after cycle 2.
@@ -103,7 +103,7 @@ Items the monitoring protocol calls for at this visit. **S**
 
 | Domain | Measure | Interval | Status | Detail |
 |---|---|---|---|---|
-| Laboratory | Blood count with differential and smear | At diagnosis; two to three times a week during induction; before each cycle | Completed today | White cells 2.2, neutrophils 0.9, hemoglobin 9.6 g/dL, platelets 88 x10^3/uL; no blasts: ELN 1951 complete remission with partial hematologic recovery |
+| Laboratory | Blood count with differential and smear | At diagnosis; two to three times a week during induction; before each cycle | Completed today | White cells 2.2, neutrophils 0.9, hemoglobin 9.6 g/dL, platelets 88 x10^3/uL; no blasts: ELN 2022 complete remission with partial hematologic recovery |
 | Laboratory | Bone marrow: morphology, flow cytometry, cytogenetics, molecular panel | At diagnosis; day 21 to 28 of cycle 1; then as response and transplant planning require | Due | Measurable residual disease marrow after cycle 2 |
 | Laboratory | Chemistry: electrolytes, creatinine, calcium, phosphate, uric acid, LDH, liver tests | At diagnosis; during venetoclax ramp-up for tumor lysis; then weekly in cycle 1 and before each cycle | Completed today | Sodium 139, potassium 4.2 mmol/L; creatinine 0.81 mg/dL, eGFR 84; ALT 28 U/L |
 | Medication safety | Azole safety: posaconazole interactions (venetoclax dose), liver tests, QTc, trough level | At start; liver tests weekly; trough level after about a week of dosing; QTc with any added QT-prolonging drug | Completed today | Trough level in the target range three days ago; liver tests normal; venetoclax kept at 70 mg |
@@ -119,7 +119,7 @@ Items the monitoring protocol calls for at this visit. **S**
 
 - Diagnosis, classification and a treatment decision within two weeks of the first visit. Outcome by 1955-09-28: Marrow two days after the first visit; genetics back and treatment started on day 14. **S**
 - Complete cycle 1 without tumor lysis, invasive fungal infection, or bleeding. Outcome by 1955-10-30: No tumor lysis; no fever or fungal infection; no bleeding beyond bruising; one outpatient visit for nausea. **S**
-- Remission on the response assessment after cycle 1 (ELN 1951 complete remission, or complete remission with partial hematologic recovery). Outcome by 1955-10-30: Day-22 marrow blasts 3%; at day 33 neutrophils 0.9 and platelets 88: complete remission with partial hematologic recovery, measurable residual disease positive. **S**
+- Remission on the response assessment after cycle 1 (ELN 2022 complete remission, or complete remission with partial hematologic recovery). Outcome by 1955-10-30: Day-22 marrow blasts 3%; at day 33 neutrophils 0.9 and platelets 88: complete remission with partial hematologic recovery, measurable residual disease positive. **S**
 - Her own goals and values recorded and her symptoms controlled with the palliative care team from the first cycle. Outcome by 1955-09-28: Seen by the palliative care team on day 1; goals recorded; symptoms reviewed at every visit. **S**
 - Her occupational dose records obtained and the exposure history documented. Outcome by 1955-10-30: Records requested in writing from the employer's radiation safety office; history documented. **S**
 

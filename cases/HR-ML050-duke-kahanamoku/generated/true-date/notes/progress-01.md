@@ -17,13 +17,13 @@ The patient participates in this fictional visit for establishing care for six w
 
 ## Objective
 
-NT-proBNP: 2450 pg/mL (high); Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 1952): 81 mL/min/1.73 m²; Glucose: 102 mg/dL (high); Magnesium: 2 mg/dL; Hemoglobin: 13.4 g/dL; Ferritin: 62 ng/mL (low); Transferrin saturation: 16% (low); TSH: 2.1 mIU/L; Hemoglobin A1c: 5.9% (high); Total cholesterol: 168 mg/dL; LDL cholesterol: 92 mg/dL (high); HDL cholesterol: 44 mg/dL; Triglycerides: 160 mg/dL (high); ALT: 28 U/L; PHQ-2: 1; KCCQ-12 overall summary: 38. All results are synthetic.
+NT-proBNP: 2450 pg/mL (high); Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1.02 mg/dL; eGFR (CKD-EPI 2021): 81 mL/min/1.73 m²; Glucose: 102 mg/dL (high); Magnesium: 2 mg/dL; Hemoglobin: 13.4 g/dL; Ferritin: 62 ng/mL (low); Transferrin saturation: 16% (low); TSH: 2.1 mIU/L; Hemoglobin A1c: 5.9% (high); Total cholesterol: 168 mg/dL; LDL cholesterol: 92 mg/dL (high); HDL cholesterol: 44 mg/dL; Triglycerides: 160 mg/dL (high); ALT: 28 U/L; PHQ-2: 1; KCCQ-12 overall summary: 38. All results are synthetic.
 
 BP 142/86 mmHg; pulse 92 bpm; respirations 20/min; temperature 36.7 °C; oxygen saturation 94% on room air; weight 97.6 kg; BMI 28.5 kg/m². All vital signs are synthetic.
 
 ## Assessment
 
-Active problems: Breathlessness on exertion for six weeks (paddling out, walking uphill, finishing his morning swim), with ankle swelling by evening and tiredness, five years after a heart attack; cause to be determined; Coronary artery disease with an old anterior myocardial infarction five years ago, treated with medicines; synthetic modern episode linked to the documented heart attack of 1883; Iron deficiency without anemia (ferritin 62 ng/mL, transferrin saturation 16%). Strengths and supports remain part of the care plan. **S**
+Active problems: Breathlessness on exertion for six weeks (paddling out, walking uphill, finishing his morning swim), with ankle swelling by evening and tiredness, five years after a heart attack; cause to be determined; Coronary artery disease with an old anterior myocardial infarction five years ago, treated with medicines; synthetic modern episode linked to the documented heart attack of 1952; Iron deficiency without anemia (ferritin 62 ng/mL, transferrin saturation 16%). Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

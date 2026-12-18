@@ -54,7 +54,7 @@ Mr. Merrick returns for his four-month review. He finished eight weeks of home p
 
 BP 120/76 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 70.4 kg; BMI 28.6 kg/m². All vital signs are synthetic.
 
-Left hip pain (0 to 10): 4; HOOS JR hip interval score (0 to 100, higher is better): 63; Hemoglobin: 14.8 g/dL; Platelets: 247 10*3/uL; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 1884): 121 mL/min/1.73 m²; ALT: 24 U/L; D-dimer (FEU): 0.7 mg/L (high). All results are synthetic.
+Left hip pain (0 to 10): 4; HOOS JR hip interval score (0 to 100, higher is better): 63; Hemoglobin: 14.8 g/dL; Platelets: 247 10*3/uL; Creatinine: 0.88 mg/dL; eGFR (CKD-EPI 2021): 121 mL/min/1.73 m²; ALT: 24 U/L; D-dimer (FEU): 0.7 mg/L (high). All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Left hip pain (0 to 10): 4; HOOS JR hip interval score (0 to 100, higher is bett
 - Hemoglobin: 14.6 g/dL at baseline, 14.8 g/dL at this visit **S**
 - Platelets: 252 10*3/uL at baseline, 247 10*3/uL at this visit **S**
 - Creatinine: 0.86 mg/dL at baseline, 0.88 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1884): 122 mL/min/1.73 m² at baseline, 121 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 122 mL/min/1.73 m² at baseline, 121 mL/min/1.73 m² at this visit **S**
 - ALT: 21 U/L at baseline, 24 U/L at this visit **S**
 - D-dimer (FEU): 0.74 mg/L (high) at baseline, 0.7 mg/L (high) at this visit **S**
 

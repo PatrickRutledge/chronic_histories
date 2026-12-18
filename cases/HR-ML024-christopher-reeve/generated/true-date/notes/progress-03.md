@@ -45,7 +45,7 @@ Mr. Reeve returns eight weeks after the consultation. He now uses the pacer for 
 - Sennosides 8.6 mg oral tablet, two tablets at bedtime **S**
 - Nitroglycerin 2% ointment, one inch to the skin of the chest only if systolic blood pressure stays at 150 mmHg or higher after the first steps of the autonomic dysreflexia plan; wipe off when pressure falls **S**
 - Acetaminophen 500 mg oral tablet, two tablets up to three times a day as needed for neck and shoulder aching **S**
-- Cholecalciferol (vitamin D3) 1977 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 
 ## Allergies
 
@@ -79,7 +79,7 @@ All examination findings are synthetic. **S**
 1. **Ventilator dependence with diaphragm pacing** (Z99.11). Steady progress: two and a half hours twice a day with good saturation. **S**
    - Continue the weekly step-up as tolerated.
 2. **Chronic incomplete C2 tetraplegia** (G82.52). 25-hydroxyvitamin D 34 ng/mL after eight weeks of vitamin D3: replete. Skin intact; no autonomic dysreflexia. The seating review advised at the consultation has not happened. **S**
-   - Continue vitamin D3 1977 units daily; recheck yearly.
+   - Continue vitamin D3 2000 units daily; recheck yearly.
    - Clinic to call the seating service today for the first available appointment, with another provider if it cannot be offered within a month.
    - Nurses to continue skin checks morning and night.
 

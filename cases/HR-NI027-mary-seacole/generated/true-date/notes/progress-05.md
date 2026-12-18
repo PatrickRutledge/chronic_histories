@@ -54,14 +54,14 @@ Mary Seacole returns five weeks after the sick visit, when chlorthalidone was st
 
 BP 144/84 mmHg; pulse 74 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 77.2 kg; BMI 31.3 kg/m². All vital signs are synthetic.
 
-Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 1872): 65 mL/min/1.73 m²; Glucose: 95 mg/dL; Total cholesterol: 160 mg/dL; LDL cholesterol: 82 mg/dL; HDL cholesterol: 56 mg/dL; Triglycerides: 110 mg/dL; Knee pain (0 to 10): 4; KOOS JR (0 worst to 100 best): 61.6. All results are synthetic.
+Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 2021): 65 mL/min/1.73 m²; Glucose: 95 mg/dL; Total cholesterol: 160 mg/dL; LDL cholesterol: 82 mg/dL; HDL cholesterol: 56 mg/dL; Triglycerides: 110 mg/dL; Knee pain (0 to 10): 4; KOOS JR (0 worst to 100 best): 61.6. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.2 mmol/L at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.94 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1872): 67 mL/min/1.73 m² at baseline, 65 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 67 mL/min/1.73 m² at baseline, 65 mL/min/1.73 m² at this visit **S**
 - Glucose: 96 mg/dL at baseline, 95 mg/dL at this visit **S**
 - Total cholesterol: 228 mg/dL (high) at baseline, 160 mg/dL at this visit **S**
 - LDL cholesterol: 146 mg/dL (high) at baseline, 82 mg/dL at this visit **S**

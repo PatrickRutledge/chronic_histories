@@ -56,7 +56,7 @@ Mr. London has had no alcohol for eight weeks. He has taken dapagliflozin for tw
 
 BP 122/78 mmHg; pulse 70 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 80.9 kg; BMI 27 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Urea nitrogen: 24 mg/dL (high); Creatinine: 2.13 mg/dL (high); eGFR (CKD-EPI 1910): 40 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 96 mg/g (high); AST: 29 U/L; ALT: 26 U/L; GGT: 54 U/L; MCV: 96 fL; PEth (alcohol marker): 6 ng/mL; AUDIT: 9; PHQ-9: 4; GAD-7: 4. All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Urea nitrogen: 24 mg/dL (high); Creatinine: 2.13 mg/dL (high); eGFR (CKD-EPI 2021): 40 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 96 mg/g (high); AST: 29 U/L; ALT: 26 U/L; GGT: 54 U/L; MCV: 96 fL; PEth (alcohol marker): 6 ng/mL; AUDIT: 9; PHQ-9: 4; GAD-7: 4. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Bicarbonate (total CO2): 23 mmol/L; U
 - Bicarbonate (total CO2): 22 mmol/L at baseline, 23 mmol/L at this visit **S**
 - Urea nitrogen: 28 mg/dL (high) at baseline, 24 mg/dL (high) at this visit **S**
 - Creatinine: 1.98 mg/dL (high) at baseline, 2.13 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1910): 43 mL/min/1.73 m² (low) at baseline, 40 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 43 mL/min/1.73 m² (low) at baseline, 40 mL/min/1.73 m² (low) at this visit **S**
 - Urine albumin-to-creatinine ratio: 240 mg/g (high) at baseline, 96 mg/g (high) at this visit **S**
 - AST: 68 U/L (high) at baseline, 29 U/L at this visit **S**
 - ALT: 41 U/L at baseline, 26 U/L at this visit **S**

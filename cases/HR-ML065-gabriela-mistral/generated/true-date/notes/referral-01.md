@@ -43,7 +43,7 @@ Dull epigastric pain for six weeks, 4 out of 10, radiating to the mid-back, wors
 
 2 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 12.6 g/dL; White cell count: 7.2 10*3/uL; Platelets: 291 10*3/uL; Sodium: 136 mmol/L; Potassium: 4.5 mmol/L; Glucose: 262 mg/dL (high); Calcium: 9.3 mg/dL; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 1951): 75 mL/min/1.73 m²; ALT: 26 U/L; AST: 22 U/L; Alkaline phosphatase: 96 U/L; Total bilirubin: 0.6 mg/dL; Albumin: 3.8 g/dL; Lipase: 52 U/L; HbA1c: 9.6% (high); Total cholesterol: 168 mg/dL; HDL cholesterol: 52 mg/dL; LDL cholesterol: 86 mg/dL; Triglycerides: 148 mg/dL; Urine albumin-to-creatinine ratio: 14 mg/g; PHQ-2: 1; Pain score (0 to 10): 4. All results are synthetic.
+Baseline: Hemoglobin: 12.6 g/dL; White cell count: 7.2 10*3/uL; Platelets: 291 10*3/uL; Sodium: 136 mmol/L; Potassium: 4.5 mmol/L; Glucose: 262 mg/dL (high); Calcium: 9.3 mg/dL; Creatinine: 0.84 mg/dL; eGFR (CKD-EPI 2021): 75 mL/min/1.73 m²; ALT: 26 U/L; AST: 22 U/L; Alkaline phosphatase: 96 U/L; Total bilirubin: 0.6 mg/dL; Albumin: 3.8 g/dL; Lipase: 52 U/L; HbA1c: 9.6% (high); Total cholesterol: 168 mg/dL; HDL cholesterol: 52 mg/dL; LDL cholesterol: 86 mg/dL; Triglycerides: 148 mg/dL; Urine albumin-to-creatinine ratio: 14 mg/g; PHQ-2: 1; Pain score (0 to 10): 4. All results are synthetic.
 
 BP 128/74 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 97% on room air; weight 70.4 kg; BMI 24.4 kg/m². All vital signs are synthetic.
 

@@ -74,7 +74,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Stage 1 hypertension** (I10). The raised clinic readings are confirmed at home: a seven-day average of 136/86 is stage 1 hypertension by the 1956 ACC/AHA guideline. No end-organ damage: ECG normal at intake, urine albumin-to-creatinine ratio 8 mg/g, eGFR 95 and normal fundi. At 36, without diabetes, kidney disease or vascular disease, his estimated 10-year risk is low, so lifestyle treatment comes first. The PREVENT equations were used for the estimate; the Pooled Cohort Equations do not apply under 40. Stopping smoking, which he has just done, is the most important change for his heart. **S**
+1. **Stage 1 hypertension** (I10). The raised clinic readings are confirmed at home: a seven-day average of 136/86 is stage 1 hypertension by the 2017 ACC/AHA guideline. No end-organ damage: ECG normal at intake, urine albumin-to-creatinine ratio 8 mg/g, eGFR 95 and normal fundi. At 36, without diabetes, kidney disease or vascular disease, his estimated 10-year risk is low, so lifestyle treatment comes first. The PREVENT equations were used for the estimate; the Pooled Cohort Equations do not apply under 40. Stopping smoking, which he has just done, is the most important change for his heart. **S**
    - Sodium below 2,300 mg a day, aiming for 1,500 mg; DASH-style meals, including on the road.
    - Brisk walking for 30 minutes on five days a week.
    - Aim for 5 percent weight loss.

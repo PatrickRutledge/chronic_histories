@@ -17,7 +17,7 @@ The patient participates in this fictional visit for three months of rectal blee
 
 ## Objective
 
-Hemoglobin: 11 g/dL (low); MCV: 77 fL (low); White cell count: 6.8 10*3/uL; Platelets: 412 10*3/uL (high); Ferritin: 9 ng/mL (low); Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 1948): 98 mL/min/1.73 m²; Glucose: 88 mg/dL; ALT: 18 U/L; AST: 21 U/L; Alkaline phosphatase: 72 U/L; Total bilirubin: 0.6 mg/dL; Albumin: 4.3 g/dL; CEA: 5.8 ng/mL (high); PHQ-2: 1. All results are synthetic.
+Hemoglobin: 11 g/dL (low); MCV: 77 fL (low); White cell count: 6.8 10*3/uL; Platelets: 412 10*3/uL (high); Ferritin: 9 ng/mL (low); Sodium: 139 mmol/L; Potassium: 4.1 mmol/L; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 2021): 98 mL/min/1.73 m²; Glucose: 88 mg/dL; ALT: 18 U/L; AST: 21 U/L; Alkaline phosphatase: 72 U/L; Total bilirubin: 0.6 mg/dL; Albumin: 4.3 g/dL; CEA: 5.8 ng/mL (high); PHQ-2: 1. All results are synthetic.
 
 BP 112/70 mmHg; pulse 86 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 62.8 kg; BMI 22.3 kg/m². All vital signs are synthetic.
 

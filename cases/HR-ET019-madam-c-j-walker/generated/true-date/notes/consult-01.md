@@ -15,7 +15,7 @@
 
 ## Reason for consultation
 
-Albumin in the urine (286 mg/g) and an eGFR of 54 by the race-free CKD-EPI 1912 equation in a 49-year-old woman with high blood pressure readings awaiting ambulatory confirmation, left ventricular hypertrophy on ECG and protein on a dipstick a year ago. Please advise on the cause, any further tests, kidney-protective treatment and her blood pressure target, APOL1 testing, and a monitoring plan that fits a schedule of travel most weeks. **S**
+Albumin in the urine (286 mg/g) and an eGFR of 54 by the race-free CKD-EPI 2021 equation in a 49-year-old woman with high blood pressure readings awaiting ambulatory confirmation, left ventricular hypertrophy on ECG and protein on a dipstick a year ago. Please advise on the cause, any further tests, kidney-protective treatment and her blood pressure target, APOL1 testing, and a monitoring plan that fits a schedule of travel most weeks. **S**
 
 ## History
 
@@ -34,7 +34,7 @@ BP 160/100 mmHg; pulse 80 bpm; respirations 16/min; temperature 36.6 °C; oxygen
 
 ## Data reviewed
 
-Dr. Okonjo-Bell's intake note and results: creatinine 1.22 mg/dL, eGFR 54 at intake and 1.21 mg/dL, eGFR 55 today (CKD-EPI 1912, race-free); potassium 4.4 mmol/L; urine albumin-to-creatinine ratio 286 mg/g at intake and 294 mg/g today; urinalysis 1+ protein without blood, bland sediment; calcium 9.4 mg/dL, phosphate 3.6 mg/dL, parathyroid hormone 58 pg/mL, 25-hydroxyvitamin D 31 ng/mL; A1c 5.4%; LDL 174 mg/dL; hemoglobin 12.4 g/dL. ECG: left ventricular hypertrophy by voltage. Kidney ultrasound this morning: right kidney 10.4 cm, left 10.6 cm, normal cortical thickness, mildly increased echogenicity, no hydronephrosis, stones or cysts. Ambulatory and home readings as above; clinic 160/100 today. Urine albumin-to-creatinine ratio: 294 mg/g (high); Creatinine: 1.21 mg/dL (high); eGFR (CKD-EPI 1912, race-free): 55 mL/min/1.73 m² (low); Calcium: 9.4 mg/dL; Phosphate: 3.6 mg/dL; Parathyroid hormone (intact): 58 pg/mL; 25-hydroxyvitamin D: 31 ng/mL. All results are synthetic.
+Dr. Okonjo-Bell's intake note and results: creatinine 1.22 mg/dL, eGFR 54 at intake and 1.21 mg/dL, eGFR 55 today (CKD-EPI 2021, race-free); potassium 4.4 mmol/L; urine albumin-to-creatinine ratio 286 mg/g at intake and 294 mg/g today; urinalysis 1+ protein without blood, bland sediment; calcium 9.4 mg/dL, phosphate 3.6 mg/dL, parathyroid hormone 58 pg/mL, 25-hydroxyvitamin D 31 ng/mL; A1c 5.4%; LDL 174 mg/dL; hemoglobin 12.4 g/dL. ECG: left ventricular hypertrophy by voltage. Kidney ultrasound this morning: right kidney 10.4 cm, left 10.6 cm, normal cortical thickness, mildly increased echogenicity, no hydronephrosis, stones or cysts. Ambulatory and home readings as above; clinic 160/100 today. Urine albumin-to-creatinine ratio: 294 mg/g (high); Creatinine: 1.21 mg/dL (high); eGFR (CKD-EPI 2021, race-free): 55 mL/min/1.73 m² (low); Calcium: 9.4 mg/dL; Phosphate: 3.6 mg/dL; Parathyroid hormone (intact): 58 pg/mL; 25-hydroxyvitamin D: 31 ng/mL. All results are synthetic.
 
 ## Assessment
 

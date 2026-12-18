@@ -58,7 +58,7 @@ Ms. Mankiller returns five weeks after a robotic thymectomy, with two nights in 
 
 BP 124/80 mmHg; pulse 74 bpm; respirations 14/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 64.8 kg; BMI 24.4 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.6 g/dL; White cell count: 6.2 10*3/uL; Platelets: 250 10*3/uL; Potassium: 4.3 mmol/L; Glucose: 96 mg/dL; Creatinine: 0.79 mg/dL; eGFR (CKD-EPI 1975): 101 mL/min/1.73 m²; ALT: 26 U/L; AST: 24 U/L; Forced vital capacity (seated): 3.4 L; PHQ-2: 0. All results are synthetic.
+Hemoglobin: 12.6 g/dL; White cell count: 6.2 10*3/uL; Platelets: 250 10*3/uL; Potassium: 4.3 mmol/L; Glucose: 96 mg/dL; Creatinine: 0.79 mg/dL; eGFR (CKD-EPI 2021): 101 mL/min/1.73 m²; ALT: 26 U/L; AST: 24 U/L; Forced vital capacity (seated): 3.4 L; PHQ-2: 0. All results are synthetic.
 
 ## Change since baseline
 
@@ -68,7 +68,7 @@ Hemoglobin: 12.6 g/dL; White cell count: 6.2 10*3/uL; Platelets: 250 10*3/uL; Po
 - Potassium: 4.2 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Glucose: 88 mg/dL at baseline, 96 mg/dL at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.79 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1975): 102 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 102 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
 - ALT: 18 U/L at baseline, 26 U/L at this visit **S**
 - AST: 21 U/L at baseline, 24 U/L at this visit **S**
 - Forced vital capacity (seated): 3.3 L at baseline, 3.4 L at this visit **S**

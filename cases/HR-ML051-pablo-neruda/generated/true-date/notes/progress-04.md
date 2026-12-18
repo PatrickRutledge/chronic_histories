@@ -48,7 +48,7 @@ Mr. Neruda, a 67-year-old man with metastatic hormone-sensitive prostate cancer 
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) up to three times daily as needed for bone pain **S**
 - Apalutamide 240 mg oral tablet, one tablet once daily, swallowed whole, with or without food **S**
 - Leuprolide acetate 22.5 mg injection (three-month depot), intramuscular, every twelve weeks **S**
-- Cholecalciferol (vitamin D3) 1945 units (0.05 mg) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (0.05 mg) oral tablet, one tablet daily **S**
 - Denosumab 60 mg/mL prefilled syringe, 60 mg subcutaneously every six months, for high fracture risk on androgen deprivation **S**
 - Triamcinolone acetonide 0.1% cream, apply a thin layer to the rash twice daily for two weeks (not the face or groin) **S**
 - Cetirizine 10 mg oral tablet, one tablet daily for itch **S**
@@ -61,13 +61,13 @@ Mr. Neruda, a 67-year-old man with metastatic hormone-sensitive prostate cancer 
 
 BP 136/82 mmHg; pulse 80 bpm; respirations 14/min; temperature 36.8 °C; oxygen saturation 97% on room air; weight 93 kg; BMI 29.4 kg/m². All vital signs are synthetic.
 
-White cell count: 6.8 10*3/uL; Eosinophils: 0.3 10*3/uL; Creatinine: 0.97 mg/dL; eGFR (CKD-EPI 1966): 86 mL/min/1.73 m²; ALT: 27 U/L; AST: 26 U/L. All results are synthetic.
+White cell count: 6.8 10*3/uL; Eosinophils: 0.3 10*3/uL; Creatinine: 0.97 mg/dL; eGFR (CKD-EPI 2021): 86 mL/min/1.73 m²; ALT: 27 U/L; AST: 26 U/L. All results are synthetic.
 
 ## Change since baseline
 
 - White cell count: 6.4 10*3/uL at baseline, 6.8 10*3/uL at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 0.97 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1966): 87 mL/min/1.73 m² at baseline, 86 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 87 mL/min/1.73 m² at baseline, 86 mL/min/1.73 m² at this visit **S**
 - ALT: 22 U/L at baseline, 27 U/L at this visit **S**
 - AST: 24 U/L at baseline, 26 U/L at this visit **S**
 

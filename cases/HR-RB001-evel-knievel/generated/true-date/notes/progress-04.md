@@ -49,7 +49,7 @@ Mr. Knievel finished sofosbuvir-velpatasvir yesterday without missing a dose. He
 - Diclofenac sodium 1% topical gel, 4 g to the knees up to four times a day **S**
 - Carvedilol 12.5 mg oral tablet, one tablet daily **S**
 - Atorvastatin 20 mg oral tablet, one tablet daily **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1970 units) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral capsule, one capsule daily **S**
 
 ## Allergies
 
@@ -59,7 +59,7 @@ Mr. Knievel finished sofosbuvir-velpatasvir yesterday without missing a dose. He
 
 BP 118/72 mmHg; pulse 62 bpm; respirations 14/min; temperature 36.5 °C; oxygen saturation 98% on room air; weight 83.2 kg; BMI 26.3 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 14.2 g/dL; White cell count: 5 10*3/uL; Platelets: 129 10*3/uL (low); Creatinine: 0.89 mg/dL; eGFR (CKD-EPI 1991): 100 mL/min/1.73 m²; Glucose (fasting): 118 mg/dL (high); ALT: 24 U/L; AST: 29 U/L; Total bilirubin: 0.8 mg/dL; Albumin: 3.9 g/dL; Calcium: 9.3 mg/dL; HCV RNA (quantitative): 0 [IU]/mL; Hemoglobin A1c: 6.4% (high); Glucose management indicator (14-day CGM): 6.9%; 25-hydroxyvitamin D: 34 ng/mL; Parathyroid hormone (intact): 48 pg/mL; Testosterone (morning): 455 ng/dL; AUDIT-C: 0; PHQ-9: 4; Pain (0 to 10): 4. All results are synthetic.
+Hemoglobin: 14.2 g/dL; White cell count: 5 10*3/uL; Platelets: 129 10*3/uL (low); Creatinine: 0.89 mg/dL; eGFR (CKD-EPI 2021): 100 mL/min/1.73 m²; Glucose (fasting): 118 mg/dL (high); ALT: 24 U/L; AST: 29 U/L; Total bilirubin: 0.8 mg/dL; Albumin: 3.9 g/dL; Calcium: 9.3 mg/dL; HCV RNA (quantitative): 0 [IU]/mL; Hemoglobin A1c: 6.4% (high); Glucose management indicator (14-day CGM): 6.9%; 25-hydroxyvitamin D: 34 ng/mL; Parathyroid hormone (intact): 48 pg/mL; Testosterone (morning): 455 ng/dL; AUDIT-C: 0; PHQ-9: 4; Pain (0 to 10): 4. All results are synthetic.
 
 ## Change since baseline
 
@@ -67,7 +67,7 @@ Hemoglobin: 14.2 g/dL; White cell count: 5 10*3/uL; Platelets: 129 10*3/uL (low)
 - White cell count: 4.6 10*3/uL at baseline, 5 10*3/uL at this visit **S**
 - Platelets: 118 10*3/uL (low) at baseline, 129 10*3/uL (low) at this visit **S**
 - Creatinine: 0.92 mg/dL at baseline, 0.89 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1991): 97 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 97 mL/min/1.73 m² at baseline, 100 mL/min/1.73 m² at this visit **S**
 - Glucose (fasting): 162 mg/dL (high) at baseline, 118 mg/dL (high) at this visit **S**
 - ALT: 88 U/L (high) at baseline, 24 U/L at this visit **S**
 - AST: 96 U/L (high) at baseline, 29 U/L at this visit **S**
@@ -103,7 +103,7 @@ All examination findings are synthetic. **S**
 4. **Clinically significant portal hypertension** (K76.6). Pulse 62 and blood pressure 118/72 on carvedilol 12.5 mg. **S**
    - Continue carvedilol.
 5. **Vitamin D deficiency** (E55.9). Vitamin D 34 ng/mL after replacement; resolved. **S**
-   - Continue vitamin D3 1970 units daily.
+   - Continue vitamin D3 2000 units daily.
 6. **Chronic pain from old fractures** (G89.29). 4 of 10; walking 20 minutes; no NSAIDs or opioids. **S**
    - Continue aquatic therapy and the home program.
 

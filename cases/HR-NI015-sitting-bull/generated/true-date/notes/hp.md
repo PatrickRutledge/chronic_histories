@@ -70,7 +70,7 @@ True biography with historical dates; these events are not part of the synthetic
 
 ## Measurements
 
-White blood cells: 6.4 10*3/uL; Hemoglobin: 14.6 g/dL; Platelets: 228 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1881): 93 mL/min/1.73 m²; Glucose: 108 mg/dL (high); Hemoglobin A1c: 6% (high); C-reactive protein: 2.1 mg/L; ESR (Westergren): 10 mm/h; Pain (0-10): 7; PHQ-2: 2; PHQ-9: 6. All results are synthetic.
+White blood cells: 6.4 10*3/uL; Hemoglobin: 14.6 g/dL; Platelets: 228 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 93 mL/min/1.73 m²; Glucose: 108 mg/dL (high); Hemoglobin A1c: 6% (high); C-reactive protein: 2.1 mg/L; ESR (Westergren): 10 mm/h; Pain (0-10): 7; PHQ-2: 2; PHQ-9: 6. All results are synthetic.
 
 BP 136/86 mmHg; pulse 74 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 82 kg; BMI 25.9 kg/m². All vital signs are synthetic.
 

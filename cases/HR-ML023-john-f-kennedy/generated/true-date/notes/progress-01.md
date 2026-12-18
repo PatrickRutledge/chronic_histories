@@ -23,7 +23,7 @@ BP 104/66 mmHg; pulse 88 bpm; respirations 16/min; temperature 36.6 °C; oxygen 
 
 ## Assessment
 
-Active problems: Primary adrenal insufficiency (Addison's disease), diagnosed about three months ago during an adrenal crisis while traveling abroad, on hydrocortisone and fludrocortisone; synthetic modern episode linked to his documented 1869 diagnosis; Chronic low back pain persisting after lumbar disc surgery; began after a football injury in college and worsened during wartime naval service; uses a corset brace; synthetic modern episode linked to his documented back history; Raised TSH with positive thyroid peroxidase antibodies and normal free T4 on screening for associated autoimmune disease; to be repeated before any treatment. Strengths and supports remain part of the care plan. **S**
+Active problems: Primary adrenal insufficiency (Addison's disease), diagnosed about three months ago during an adrenal crisis while traveling abroad, on hydrocortisone and fludrocortisone; synthetic modern episode linked to his documented 1947 diagnosis; Chronic low back pain persisting after lumbar disc surgery; began after a football injury in college and worsened during wartime naval service; uses a corset brace; synthetic modern episode linked to his documented back history; Raised TSH with positive thyroid peroxidase antibodies and normal free T4 on screening for associated autoimmune disease; to be repeated before any treatment. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

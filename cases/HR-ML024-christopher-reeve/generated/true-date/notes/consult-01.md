@@ -48,7 +48,7 @@ Dr. Galloway's intake note and the written autonomic dysreflexia plan. Intake re
 1. Step up each pacer session by about 15 minutes a week as tolerated, logged by his nurses; stop early for fatigue, breathlessness, or saturation below 94%; keep the ventilator ready at all times.
 2. Keep the written autonomic dysreflexia plan with nitroglycerin ointment as the as-needed medicine, train any new nurse before a first shift, and keep the wallet card in his chair bag.
 3. Continue the indwelling catheter with monthly changes; do not treat bacteria in the urine without symptoms; kidney and bladder ultrasound yearly; cystatin C every 6 to 12 months.
-4. Vitamin D3 1977 units daily with a recheck in about eight weeks; no bone-protective medicine now; continue stimulated cycling; careful transfers and ranging; repeat DXA in two years.
+4. Vitamin D3 2000 units daily with a recheck in about eight weeks; no bone-protective medicine now; continue stimulated cycling; careful transfers and ranging; repeat DXA in two years.
 5. No medicine for spasticity; daily ranging. For the neck and shoulder aching: head-support adjustment, heat and stretching, and acetaminophen as needed.
 6. Seating pressure mapping and cushion and head-support review with a seating clinic within a month.
 7. Keep the backup ventilator, suction, cough-assist device and generator checked monthly, and his power company and emergency services registration current.

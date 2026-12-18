@@ -17,7 +17,7 @@ The patient participates in this fictional visit for establishing primary care f
 
 ## Objective
 
-Hemoglobin: 15.2 g/dL; White blood cells: 7.1 10*3/uL; Eosinophils (absolute): 0.08 10*3/uL; Alpha-1 antitrypsin: 142 mg/dL; Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 1.08 mg/dL; eGFR (CKD-EPI 1974, race-free): 71 mL/min/1.73 m²; Glucose: 96 mg/dL; HbA1c: 5.6%; ALT: 21 U/L; Total cholesterol: 224 mg/dL (high); HDL cholesterol: 44 mg/dL; LDL cholesterol (calculated): 148 mg/dL (high); Triglycerides: 160 mg/dL (high); NT-proBNP: 92 pg/mL; PHQ-9: 5; AUDIT-C: 1. All results are synthetic.
+Hemoglobin: 15.2 g/dL; White blood cells: 7.1 10*3/uL; Eosinophils (absolute): 0.08 10*3/uL; Alpha-1 antitrypsin: 142 mg/dL; Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 1.08 mg/dL; eGFR (CKD-EPI 2021, race-free): 71 mL/min/1.73 m²; Glucose: 96 mg/dL; HbA1c: 5.6%; ALT: 21 U/L; Total cholesterol: 224 mg/dL (high); HDL cholesterol: 44 mg/dL; LDL cholesterol (calculated): 148 mg/dL (high); Triglycerides: 160 mg/dL (high); NT-proBNP: 92 pg/mL; PHQ-9: 5; AUDIT-C: 1. All results are synthetic.
 
 BP 136/82 mmHg; pulse 84 bpm; respirations 18/min; temperature 36.7 °C; oxygen saturation 94% on room air; weight 82.6 kg; BMI 22.6 kg/m². All vital signs are synthetic.
 

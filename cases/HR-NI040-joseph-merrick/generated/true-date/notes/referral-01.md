@@ -45,7 +45,7 @@ Asymmetric overgrowth since early childhood: bony overgrowth of the skull, foreh
 
 7 later historical claims are omitted because they describe events after the index age. See the teaching note.
 
-Baseline: Hemoglobin: 14.6 g/dL; White cell count: 6.8 10*3/uL; Platelets: 252 10*3/uL; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 1884): 122 mL/min/1.73 m²; ALT: 21 U/L; Albumin: 4.3 g/dL; D-dimer (FEU): 0.74 mg/L (high); Left hip pain (0 to 10): 6; HOOS JR hip interval score (0 to 100, higher is better): 48.2; PHQ-2: 1. All results are synthetic.
+Baseline: Hemoglobin: 14.6 g/dL; White cell count: 6.8 10*3/uL; Platelets: 252 10*3/uL; Creatinine: 0.86 mg/dL; eGFR (CKD-EPI 2021): 122 mL/min/1.73 m²; ALT: 21 U/L; Albumin: 4.3 g/dL; D-dimer (FEU): 0.74 mg/L (high); Left hip pain (0 to 10): 6; HOOS JR hip interval score (0 to 100, higher is better): 48.2; PHQ-2: 1. All results are synthetic.
 
 BP 124/78 mmHg; pulse 82 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 96% on room air; weight 71 kg; BMI 28.8 kg/m². All vital signs are synthetic.
 

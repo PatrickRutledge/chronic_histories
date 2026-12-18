@@ -47,7 +47,7 @@ Mr. Neruda returns four weeks after starting apalutamide and three weeks after h
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) up to three times daily as needed for bone pain **S**
 - Apalutamide 240 mg oral tablet, one tablet once daily, swallowed whole, with or without food **S**
 - Leuprolide acetate 22.5 mg injection (three-month depot), intramuscular, every twelve weeks **S**
-- Cholecalciferol (vitamin D3) 1945 units (0.05 mg) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (0.05 mg) oral tablet, one tablet daily **S**
 - Denosumab 60 mg/mL prefilled syringe, 60 mg subcutaneously every six months, for high fracture risk on androgen deprivation **S**
 
 ## Allergies
@@ -58,7 +58,7 @@ Mr. Neruda returns four weeks after starting apalutamide and three weeks after h
 
 BP 152/90 mmHg; pulse 76 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 92.8 kg; BMI 29.3 kg/m². All vital signs are synthetic.
 
-PSA: 6.2 ng/mL (high); Total testosterone: 22 ng/dL (low); Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Glucose: 101 mg/dL (high); Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 1966): 85 mL/min/1.73 m²; Calcium: 9.3 mg/dL; ALT: 25 U/L; AST: 23 U/L; Alkaline phosphatase: 141 U/L (high); Albumin: 4.1 g/dL; 25-hydroxyvitamin D: 28 ng/mL (low); TSH: 2.4 mIU/L; PHQ-2: 1; IPSS total (0 to 35): 14; Pain, 0 to 10: 2. All results are synthetic.
+PSA: 6.2 ng/mL (high); Total testosterone: 22 ng/dL (low); Sodium: 140 mmol/L; Potassium: 4.4 mmol/L; Glucose: 101 mg/dL (high); Creatinine: 0.98 mg/dL; eGFR (CKD-EPI 2021): 85 mL/min/1.73 m²; Calcium: 9.3 mg/dL; ALT: 25 U/L; AST: 23 U/L; Alkaline phosphatase: 141 U/L (high); Albumin: 4.1 g/dL; 25-hydroxyvitamin D: 28 ng/mL (low); TSH: 2.4 mIU/L; PHQ-2: 1; IPSS total (0 to 35): 14; Pain, 0 to 10: 2. All results are synthetic.
 
 ## Change since baseline
 
@@ -68,7 +68,7 @@ PSA: 6.2 ng/mL (high); Total testosterone: 22 ng/dL (low); Sodium: 140 mmol/L; P
 - Potassium: 4.3 mmol/L at baseline, 4.4 mmol/L at this visit **S**
 - Glucose: 104 mg/dL (high) at baseline, 101 mg/dL (high) at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 0.98 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1966): 87 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 87 mL/min/1.73 m² at baseline, 85 mL/min/1.73 m² at this visit **S**
 - Calcium: 9.6 mg/dL at baseline, 9.3 mg/dL at this visit **S**
 - ALT: 22 U/L at baseline, 25 U/L at this visit **S**
 - AST: 24 U/L at baseline, 23 U/L at this visit **S**
@@ -100,7 +100,7 @@ All examination findings are synthetic. **S**
    - Home blood pressure readings sent through the portal in two weeks.
 3. **Low bone mass with high fracture risk** (M85.89). Calcium 9.3 mg/dL; vitamin D 28 ng/mL and rising; dental examination clear. **S**
    - Denosumab 60 mg subcutaneously today, then every six months.
-   - Continue cholecalciferol 1945 units daily; report numbness around the mouth or muscle cramps.
+   - Continue cholecalciferol 2000 units daily; report numbness around the mouth or muscle cramps.
 4. **Androgen deprivation with apalutamide** (Z79.899). Mild hot flashes and fatigue. TSH 2.4 mIU/L today; the baseline before apalutamide was not drawn. **S**
    - TSH every four months on apalutamide.
    - Report any rash early.

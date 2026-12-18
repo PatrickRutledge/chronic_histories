@@ -77,7 +77,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Squamous cell carcinoma of the cervix, FIGO 1943 stage IIB** (C53.9). Treatment completed as planned within eight weeks. Acute side effects have settled; no hearing loss or neuropathy after cisplatin; kidney function and magnesium normal (creatinine 0.8 mg/dL, eGFR 101, magnesium 1.9 mg/dL). The tumor already looks smaller. Response is judged by PET-CT and examination about three months after treatment. **S**
+1. **Squamous cell carcinoma of the cervix, FIGO 2018 stage IIB** (C53.9). Treatment completed as planned within eight weeks. Acute side effects have settled; no hearing loss or neuropathy after cisplatin; kidney function and magnesium normal (creatinine 0.8 mg/dL, eGFR 101, magnesium 1.9 mg/dL). The tumor already looks smaller. Response is judged by PET-CT and examination about three months after treatment. **S**
    - PET-CT about three months after treatment.
    - Vaginal dilator three times a week from now, with a water-based lubricant.
    - Gynecologic oncology review every three months for two years.

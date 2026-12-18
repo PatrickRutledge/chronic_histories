@@ -80,7 +80,7 @@ All examination findings are synthetic. **S**
    - Safety plan reviewed and unchanged; 988 Suicide & Crisis Lifeline and the clinic number confirmed.
 2. **Stage 1 hypertension, improving** (I10). Home average 128/82, at goal on the systolic and just above on the diastolic, without medicine. **S**
    - Continue lifestyle treatment; home readings monthly; review in three months.
-3. **Lipids**. Total cholesterol 196, triglycerides 120, HDL 45 and calculated LDL 127 mg/dL, improved from an LDL of 142. With low estimated risk at 36 and LDL below 190 mg/dL, a statin is not indicated under the 1957 AHA/ACC guideline. **S**
+3. **Lipids**. Total cholesterol 196, triglycerides 120, HDL 45 and calculated LDL 127 mg/dL, improved from an LDL of 142. With low estimated risk at 36 and LDL below 190 mg/dL, a statin is not indicated under the 2018 AHA/ACC guideline. **S**
    - Continue the diet and walking; lipids again in a year.
 4. **Nicotine dependence, in early remission** (F17.210). Smoke-free since June. **S**
    - Finish the second twelve weeks of varenicline.

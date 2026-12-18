@@ -46,7 +46,7 @@ Mr. Neruda returns three months after starting treatment, with a professional Sp
 - Amlodipine 10 mg oral tablet, one tablet daily **S**
 - Apalutamide 240 mg oral tablet, one tablet once daily, swallowed whole, with or without food **S**
 - Leuprolide acetate 22.5 mg injection (three-month depot), intramuscular, every twelve weeks **S**
-- Cholecalciferol (vitamin D3) 1945 units (0.05 mg) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (0.05 mg) oral tablet, one tablet daily **S**
 - Denosumab 60 mg/mL prefilled syringe, 60 mg subcutaneously every six months, for high fracture risk on androgen deprivation **S**
 
 ## Allergies
@@ -57,7 +57,7 @@ Mr. Neruda returns three months after starting treatment, with a professional Sp
 
 BP 132/80 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 94.2 kg; BMI 29.7 kg/m². All vital signs are synthetic.
 
-PSA: 0.18 ng/mL; Total testosterone: 14 ng/dL (low); Hemoglobin: 12.9 g/dL (low); White cell count: 5.9 10*3/uL; Platelets: 231 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.5 mmol/L; Glucose: 102 mg/dL (high); Creatinine: 0.99 mg/dL; eGFR (CKD-EPI 1966): 83 mL/min/1.73 m²; Calcium: 9.2 mg/dL; ALT: 24 U/L; AST: 22 U/L; Alkaline phosphatase: 96 U/L; Albumin: 4 g/dL; TSH: 5.4 mIU/L (high); Free T4: 1 ng/dL; Hemoglobin A1c: 6.1% (high); PHQ-2: 1; IPSS total (0 to 35): 9; Pain, 0 to 10: 1. All results are synthetic.
+PSA: 0.18 ng/mL; Total testosterone: 14 ng/dL (low); Hemoglobin: 12.9 g/dL (low); White cell count: 5.9 10*3/uL; Platelets: 231 10*3/uL; Sodium: 140 mmol/L; Potassium: 4.5 mmol/L; Glucose: 102 mg/dL (high); Creatinine: 0.99 mg/dL; eGFR (CKD-EPI 2021): 83 mL/min/1.73 m²; Calcium: 9.2 mg/dL; ALT: 24 U/L; AST: 22 U/L; Alkaline phosphatase: 96 U/L; Albumin: 4 g/dL; TSH: 5.4 mIU/L (high); Free T4: 1 ng/dL; Hemoglobin A1c: 6.1% (high); PHQ-2: 1; IPSS total (0 to 35): 9; Pain, 0 to 10: 1. All results are synthetic.
 
 ## Change since baseline
 
@@ -70,7 +70,7 @@ PSA: 0.18 ng/mL; Total testosterone: 14 ng/dL (low); Hemoglobin: 12.9 g/dL (low)
 - Potassium: 4.3 mmol/L at baseline, 4.5 mmol/L at this visit **S**
 - Glucose: 104 mg/dL (high) at baseline, 102 mg/dL (high) at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 0.99 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1966): 87 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 87 mL/min/1.73 m² at baseline, 83 mL/min/1.73 m² at this visit **S**
 - Calcium: 9.6 mg/dL at baseline, 9.2 mg/dL at this visit **S**
 - ALT: 22 U/L at baseline, 24 U/L at this visit **S**
 - AST: 24 U/L at baseline, 22 U/L at this visit **S**

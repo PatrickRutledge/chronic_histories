@@ -54,7 +54,7 @@ Mrs. Wells returns two weeks after starting losartan 50 mg, atorvastatin and vit
 
 BP 142/84 mmHg; pulse 74 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 69.6 kg; BMI 28.2 kg/m². All vital signs are synthetic.
 
-Sodium: 138 mmol/L; Potassium: 4.9 mmol/L; Bicarbonate (total CO2): 22 mmol/L; Urea nitrogen: 30 mg/dL (high); Creatinine: 1.5 mg/dL (high); eGFR, creatinine (CKD-EPI 1926, race-free): 38 mL/min/1.73 m² (low). All results are synthetic.
+Sodium: 138 mmol/L; Potassium: 4.9 mmol/L; Bicarbonate (total CO2): 22 mmol/L; Urea nitrogen: 30 mg/dL (high); Creatinine: 1.5 mg/dL (high); eGFR, creatinine (CKD-EPI 2021, race-free): 38 mL/min/1.73 m² (low). All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Sodium: 138 mmol/L; Potassium: 4.9 mmol/L; Bicarbonate (total CO2): 22 mmol/L; U
 - Bicarbonate (total CO2): 22 mmol/L at baseline, 22 mmol/L at this visit **S**
 - Urea nitrogen: 28 mg/dL (high) at baseline, 30 mg/dL (high) at this visit **S**
 - Creatinine: 1.42 mg/dL (high) at baseline, 1.5 mg/dL (high) at this visit **S**
-- eGFR, creatinine (CKD-EPI 1926, race-free): 40 mL/min/1.73 m² (low) at baseline, 38 mL/min/1.73 m² (low) at this visit **S**
+- eGFR, creatinine (CKD-EPI 2021, race-free): 40 mL/min/1.73 m² (low) at baseline, 38 mL/min/1.73 m² (low) at this visit **S**
 
 ## Physical examination
 

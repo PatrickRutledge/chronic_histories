@@ -47,7 +47,7 @@ Mr. Reeve returns two weeks after his first visit and is seen by Dr. Kovac of ph
 - Sennosides 8.6 mg oral tablet, two tablets at bedtime **S**
 - Nitroglycerin 2% ointment, one inch to the skin of the chest only if systolic blood pressure stays at 150 mmHg or higher after the first steps of the autonomic dysreflexia plan; wipe off when pressure falls **S**
 - Acetaminophen 500 mg oral tablet, two tablets up to three times a day as needed for neck and shoulder aching **S**
-- Cholecalciferol (vitamin D3) 1977 units (50 mcg) oral capsule, one capsule daily **S**
+- Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 
 ## Allergies
 
@@ -82,7 +82,7 @@ All examination findings are synthetic. **S**
    - Weekly step-up of pacer time as tolerated, logged by his nurses.
    - Continue daily cough assist and suctioning as needed.
 2. **Chronic incomplete C2 tetraplegia** (G82.52). No autonomic dysreflexia; plan in place. Bone density scan: total hip T-score -1.6, low bone mass, with low distal femur and proximal tibia densities, as expected below the injury; no fragility fracture. Calcium 9.0 mg/dL and PTH 52 pg/mL normal, but 25-hydroxyvitamin D 22 ng/mL is insufficient. Neck and shoulder aching is muscular, from head support and long sitting. **S**
-   - Start vitamin D3 1977 units daily; recheck in about eight weeks.
+   - Start vitamin D3 2000 units daily; recheck in about eight weeks.
    - No bone-protective medicine now; continue stimulated cycling; careful transfers and ranging.
    - Repeat DXA in two years.
    - Seating pressure mapping and cushion and head-support review with the seating clinic.
@@ -125,7 +125,7 @@ Items the monitoring protocol calls for at this visit. **S**
 
 ## Medication changes
 
-- Started: Cholecalciferol (vitamin D3) 1977 units (50 mcg) oral capsule, one capsule daily **S**
+- Started: Cholecalciferol (vitamin D3) 2000 units (50 mcg) oral capsule, one capsule daily **S**
 
 ## Guideline basis
 

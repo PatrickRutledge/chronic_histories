@@ -55,14 +55,14 @@ Ms. Hurston returns two weeks after intake and is seen the same day by Dr. Okafo
 
 BP 150/90 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 83.4 kg; BMI 30.6 kg/m². All vital signs are synthetic.
 
-Sodium: 138 mmol/L; Potassium: 3.6 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 1953): 67 mL/min/1.73 m²; Glucose: 98 mg/dL; Magnesium: 1.9 mg/dL; LVEF by echocardiogram: 62%; Left atrial volume index: 38 mL/m² (high); Mitral E/e' ratio (average): 15 (high); KCCQ-12 overall summary: 54. All results are synthetic.
+Sodium: 138 mmol/L; Potassium: 3.6 mmol/L; Creatinine: 0.94 mg/dL; eGFR (CKD-EPI 2021): 67 mL/min/1.73 m²; Glucose: 98 mg/dL; Magnesium: 1.9 mg/dL; LVEF by echocardiogram: 62%; Left atrial volume index: 38 mL/m² (high); Mitral E/e' ratio (average): 15 (high); KCCQ-12 overall summary: 54. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 3.9 mmol/L at baseline, 3.6 mmol/L at this visit **S**
 - Creatinine: 0.88 mg/dL at baseline, 0.94 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1953): 72 mL/min/1.73 m² at baseline, 67 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 72 mL/min/1.73 m² at baseline, 67 mL/min/1.73 m² at this visit **S**
 - Glucose: 96 mg/dL at baseline, 98 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 1.9 mg/dL at this visit **S**
 

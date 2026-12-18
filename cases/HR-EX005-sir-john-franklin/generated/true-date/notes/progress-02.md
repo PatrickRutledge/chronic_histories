@@ -67,7 +67,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Essential hypertension, stage 2** (I10). Home average 144/90 confirms stage 2 hypertension. No target-organ damage on the ECG or fundi; kidney function normal. PREVENT 10-year cardiovascular risk about 6 percent and Pooled Cohort Equations about 8 percent. Under the 1844 guideline, stage 2 hypertension calls for medicine with lifestyle change, with a goal below 130/80. With Dr. Okafor-Lindqvist he chose amlodipine, which needs no laboratory monitoring and does not cause low sodium or kidney injury with the dehydration and cold diuresis of polar travel. A statin was discussed at a borderline risk; he chose lifestyle change for now. **S**
+1. **Essential hypertension, stage 2** (I10). Home average 144/90 confirms stage 2 hypertension. No target-organ damage on the ECG or fundi; kidney function normal. PREVENT 10-year cardiovascular risk about 6 percent and Pooled Cohort Equations about 8 percent. Under the 2025 guideline, stage 2 hypertension calls for medicine with lifestyle change, with a goal below 130/80. With Dr. Okafor-Lindqvist he chose amlodipine, which needs no laboratory monitoring and does not cause low sodium or kidney injury with the dehydration and cold diuresis of polar travel. A statin was discussed at a borderline risk; he chose lifestyle change for now. **S**
    - Amlodipine 5 mg every morning from today.
    - Home readings twice a day for a week before the four-week review, then weekly.
    - Echocardiogram for stage 2 hypertension.

@@ -52,7 +52,7 @@ Multiparametric MRI of the prostate (52 mL gland; 24 mm PI-RADS 5 right peripher
 3. No docetaxel for low-volume disease.
 4. Radiotherapy to the prostate, 55 Gy in 20 daily fractions, about six weeks after starting androgen deprivation; radiation oncology planning in about four weeks.
 5. Germline testing sent today after counseling; somatic testing on the biopsy tissue.
-6. Bone health: cholecalciferol 1945 units daily, calcium 1000 to 1200 mg a day from food, weight-bearing and resistance exercise, a dental examination, then denosumab 60 mg every six months; DXA every one to two years.
+6. Bone health: cholecalciferol 2000 units daily, calcium 1000 to 1200 mg a day from food, weight-bearing and resistance exercise, a dental examination, then denosumab 60 mg every six months; DXA every one to two years.
 7. Acetaminophen for pain; same-day assessment for new leg weakness or numbness or loss of bladder or bowel control.
 8. Primary care monitoring: blood pressure at every visit, with the amlodipine dose adjusted as needed; PSA and testosterone at about four weeks and three months, then every three months; blood count and chemistry; TSH before apalutamide and every four months; hemoglobin A1c and lipids at baseline and yearly; rash, falls, hot flashes, fatigue, sexual health, mood and cognition at each visit.
 9. Report any rash early: grade 1 or 2 rash is treated with a topical steroid and an antihistamine while apalutamide continues; apalutamide is held for grade 3 rash or any blistering or mucosal involvement.

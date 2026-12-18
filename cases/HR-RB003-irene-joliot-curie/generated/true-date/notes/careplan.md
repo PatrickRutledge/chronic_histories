@@ -20,7 +20,7 @@
 
 - Diagnosis, classification and a treatment decision within two weeks of the first visit. Target: 1955-09-28. Recorded outcome: Marrow two days after the first visit; genetics back and treatment started on day 14. **S**
 - Complete cycle 1 without tumor lysis, invasive fungal infection, or bleeding. Target: 1955-10-30. Recorded outcome: No tumor lysis; no fever or fungal infection; no bleeding beyond bruising; one outpatient visit for nausea. **S**
-- Remission on the response assessment after cycle 1 (ELN 1951 complete remission, or complete remission with partial hematologic recovery). Target: 1955-10-30. Recorded outcome: Day-22 marrow blasts 3%; at day 33 neutrophils 0.9 and platelets 88: complete remission with partial hematologic recovery, measurable residual disease positive. **S**
+- Remission on the response assessment after cycle 1 (ELN 2022 complete remission, or complete remission with partial hematologic recovery). Target: 1955-10-30. Recorded outcome: Day-22 marrow blasts 3%; at day 33 neutrophils 0.9 and platelets 88: complete remission with partial hematologic recovery, measurable residual disease positive. **S**
 - Her own goals and values recorded and her symptoms controlled with the palliative care team from the first cycle. Target: 1955-09-28. Recorded outcome: Seen by the palliative care team on day 1; goals recorded; symptoms reviewed at every visit. **S**
 - Her occupational dose records obtained and the exposure history documented. Target: 1955-10-30. Recorded outcome: Records requested in writing from the employer's radiation safety office; history documented. **S**
 

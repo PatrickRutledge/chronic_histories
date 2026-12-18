@@ -84,7 +84,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Drug-induced gout, first flare, resolved** (M10.271). Serum urate 8.4 mg/dL three weeks after the flare, on hydrochlorothiazide. The 1924 ACR guideline advises switching hydrochlorothiazide to another blood pressure drug when feasible, and losartan, which lowers urate, is a good choice. After a single flare, without kidney disease, tophi, kidney stones or a urate above 9 mg/dL, urate-lowering drugs are not started. **S**
+1. **Drug-induced gout, first flare, resolved** (M10.271). Serum urate 8.4 mg/dL three weeks after the flare, on hydrochlorothiazide. The 2020 ACR guideline advises switching hydrochlorothiazide to another blood pressure drug when feasible, and losartan, which lowers urate, is a good choice. After a single flare, without kidney disease, tophi, kidney stones or a urate above 9 mg/dL, urate-lowering drugs are not started. **S**
    - Stop hydrochlorothiazide.
    - No urate-lowering drug now; reconsider if flares recur.
    - Fewer sugary drinks and less red meat and shellfish; no alcohol.

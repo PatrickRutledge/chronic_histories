@@ -45,7 +45,7 @@ Ms. Boulanger had her third infusion at week 8 and starts maintenance today with
 
 - Acetaminophen 500 mg oral tablet, one or two tablets by mouth up to every 6 hours as needed for abdominal pain, no more than 3000 mg a day; no nonsteroidal anti-inflammatory drugs **S**
 - Risankizumab 360 mg in 2.4 mL by subcutaneous on-body injector every 8 weeks (maintenance), from week 12 **S**
-- Cholecalciferol (vitamin D3) 1889 units oral tablet, one tablet by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 2000 units oral tablet, one tablet by mouth once daily **S**
 
 ## Allergies
 
@@ -93,7 +93,7 @@ All examination findings are synthetic. **S**
 2. **Iron deficiency anemia, resolved** (D50.0). Hemoglobin 12.6 g/dL, MCV 83, ferritin 86. **S**
    - Hemoglobin and ferritin every six months while the disease is controlled.
 3. **Vitamin D deficiency, resolved** (E55.9). 25-hydroxyvitamin D 34 ng/mL on replacement; calcium stopped with the prednisone. **S**
-   - Continue vitamin D3 1889 units daily.
+   - Continue vitamin D3 2000 units daily.
 
 ## Protocol monitoring
 

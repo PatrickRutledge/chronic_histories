@@ -81,7 +81,7 @@ Mental status: Alert, fully oriented, and good-humored; tends to minimize sympto
 
 ## Assessment
 
-1. Hypertensive heart disease with heart failure; synthetic modern diagnosis linked to the documented 1862 findings; status draft. **S**
+1. Hypertensive heart disease with heart failure; synthetic modern diagnosis linked to the documented 1944 findings; status draft. **S**
 2. Heart failure with reduced ejection fraction, NYHA class III at diagnosis; status draft. **S**
 3. Nicotine dependence, cigarettes; status draft. **S**
 4. Paraplegia from a paralytic illness at age 39, historically diagnosed as poliomyelitis; cause retrospectively disputed; status draft. **S**

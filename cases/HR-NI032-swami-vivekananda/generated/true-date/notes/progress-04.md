@@ -41,7 +41,7 @@ Swami Vivekananda returns five weeks after starting metformin and two weeks afte
 
 ## Current medications
 
-- Metformin extended-release 500 mg tablets: four tablets (1872 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
+- Metformin extended-release 500 mg tablets: four tablets (2000 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
 - Losartan 25 mg oral tablet, one tablet daily **S**
 - Atorvastatin 10 mg oral tablet, one tablet daily **S**
 
@@ -53,13 +53,13 @@ Swami Vivekananda returns five weeks after starting metformin and two weeks afte
 
 BP 128/80 mmHg; pulse 74 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 73.8 kg; BMI 24.9 kg/m². All vital signs are synthetic.
 
-Potassium: 4.6 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1893): 101 mL/min/1.73 m²; Urine albumin-to-creatinine ratio: 41 mg/g (high). All results are synthetic.
+Potassium: 4.6 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 101 mL/min/1.73 m²; Urine albumin-to-creatinine ratio: 41 mg/g (high). All results are synthetic.
 
 ## Change since baseline
 
 - Potassium: 4.3 mmol/L at baseline, 4.6 mmol/L at this visit **S**
 - Creatinine: 0.96 mg/dL at baseline, 1 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1893): 106 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 106 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
 
 ## Physical examination
 
@@ -74,7 +74,7 @@ All examination findings are synthetic. **S**
 ## Assessment and plan
 
 1. **Type 2 diabetes, improving** (E11.65). Improving on metformin 1000 mg and his changed diet, with fasting readings still above 130. He chose to increase metformin to the full dose. A second medicine (an SGLT2 inhibitor) was discussed; because his albuminuria is not yet confirmed, and because a new medicine that adds fluid loss is unwise at the start of months of travel with fasting, he chose to wait and decide on his return. **S**
-   - Metformin extended-release 1872 mg with the evening meal.
+   - Metformin extended-release 2000 mg with the evening meal.
    - A1c in three months: at a laboratory where he is staying, or a home kit, with results sent to the clinic.
    - Sick-day rules: hold metformin and losartan if vomiting, diarrhea or unable to drink, and restart when eating.
    - Enough medicine, test strips and a printed summary for the journey; message the clinic with readings monthly.
@@ -120,7 +120,7 @@ Items the monitoring protocol calls for at this visit. **S**
 ## Medication changes
 
 - Stopped: Metformin extended-release 500 mg tablets: two tablets (1000 mg) with the evening meal, starting with one for the first week **S**
-- Started: Metformin extended-release 500 mg tablets: four tablets (1872 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
+- Started: Metformin extended-release 500 mg tablets: four tablets (2000 mg) with the evening meal; on fast days with the meal that ends the fast; hold if vomiting, diarrhea or unable to drink **S**
 - Started: Atorvastatin 10 mg oral tablet, one tablet daily **S**
 
 ## Guideline basis

@@ -25,7 +25,7 @@ Ms. Ifill returns three weeks after robotic-assisted hysterectomy with removal o
 |---|---|
 | Operation | Minimally invasive; home the next day; port sites healed |
 | Pathology | Endometrioid adenocarcinoma, grade 2, 65% myometrial invasion; right pelvic sentinel node and one para-aortic node involved |
-| Stage and molecular class | FIGO 2013 stage IIIC2ii; POLE wild-type, MMRd, p53 wild-type |
+| Stage and molecular class | FIGO 2023 stage IIIC2ii; POLE wild-type, MMRd, p53 wild-type |
 | Lynch syndrome screen | MLH1 promoter hypermethylated: acquired, not inherited |
 | Today | Cycle 1 of dostarlimab, carboplatin and paclitaxel |
 
@@ -58,7 +58,7 @@ Ms. Ifill returns three weeks after robotic-assisted hysterectomy with removal o
 
 BP 124/78 mmHg; pulse 80 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 99% on room air; weight 72.6 kg; BMI 26.7 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 11.6 g/dL (low); White cell count: 6.4 10*3/uL; Absolute neutrophil count: 3.9 10*3/uL; Platelets: 301 10*3/uL; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 2011): 87 mL/min/1.73 m²; Glucose: 92 mg/dL; ALT: 18 U/L; AST: 20 U/L; Total bilirubin: 0.4 mg/dL; Albumin: 4 g/dL; Magnesium: 2 mg/dL; TSH: 1.9 mIU/L; Free T4: 1.2 ng/dL; PHQ-9: 5. All results are synthetic.
+Hemoglobin: 11.6 g/dL (low); White cell count: 6.4 10*3/uL; Absolute neutrophil count: 3.9 10*3/uL; Platelets: 301 10*3/uL; Creatinine: 0.78 mg/dL; eGFR (CKD-EPI 2021): 87 mL/min/1.73 m²; Glucose: 92 mg/dL; ALT: 18 U/L; AST: 20 U/L; Total bilirubin: 0.4 mg/dL; Albumin: 4 g/dL; Magnesium: 2 mg/dL; TSH: 1.9 mIU/L; Free T4: 1.2 ng/dL; PHQ-9: 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -66,7 +66,7 @@ Hemoglobin: 11.6 g/dL (low); White cell count: 6.4 10*3/uL; Absolute neutrophil 
 - White cell count: 6.2 10*3/uL at baseline, 6.4 10*3/uL at this visit **S**
 - Platelets: 268 10*3/uL at baseline, 301 10*3/uL at this visit **S**
 - Creatinine: 0.82 mg/dL at baseline, 0.78 mg/dL at this visit **S**
-- eGFR (CKD-EPI 2011): 82 mL/min/1.73 m² at baseline, 87 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 82 mL/min/1.73 m² at baseline, 87 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 92 mg/dL at this visit **S**
 
 ## Physical examination
@@ -84,7 +84,7 @@ All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Endometrioid endometrial cancer, FIGO 2013 stage IIIC2ii, molecular class MMRd** (C54.1). Surgery confirmed nodal spread to the pelvis and the para-aortic region, stage IIIC2ii; the molecular class does not change the stage at stage III but chooses the treatment. For mismatch repair deficient advanced disease, adding a PD-1 inhibitor to carboplatin and paclitaxel greatly lowers the risk of progression, so the tumor board recommends dostarlimab with chemotherapy for six cycles, then dostarlimab alone. Radiation is not planned now and will be reconsidered only if the end-of-treatment CT shows residual nodal disease. Hepatitis B, hepatitis C and HIV tests were negative. Counts, kidney and liver function, magnesium, TSH and free T4 allow full-dose treatment: creatinine 0.78 mg/dL, estimated creatinine clearance about 90 mL/min. **S**
+1. **Endometrioid endometrial cancer, FIGO 2023 stage IIIC2ii, molecular class MMRd** (C54.1). Surgery confirmed nodal spread to the pelvis and the para-aortic region, stage IIIC2ii; the molecular class does not change the stage at stage III but chooses the treatment. For mismatch repair deficient advanced disease, adding a PD-1 inhibitor to carboplatin and paclitaxel greatly lowers the risk of progression, so the tumor board recommends dostarlimab with chemotherapy for six cycles, then dostarlimab alone. Radiation is not planned now and will be reconsidered only if the end-of-treatment CT shows residual nodal disease. Hepatitis B, hepatitis C and HIV tests were negative. Counts, kidney and liver function, magnesium, TSH and free T4 allow full-dose treatment: creatinine 0.78 mg/dL, estimated creatinine clearance about 90 mL/min. **S**
    - Cycle 1 today: dostarlimab 500 mg, then carboplatin AUC 5 (575 mg) and paclitaxel 175 mg/m2 (320 mg), every 21 days for six cycles.
    - Fosaprepitant, palonosetron and dexamethasone before each cycle; ondansetron at home as needed.
    - Temperature twice a day for a week after each cycle; call at once for 38.0 °C or more.
@@ -98,7 +98,7 @@ Items the monitoring protocol calls for at this visit. **S**
 
 | Domain | Measure | Interval | Status | Detail |
 |---|---|---|---|---|
-| Laboratory | Surgical pathology, stage and molecular class | After surgery | Up to date | FIGO 2013 stage IIIC2ii; POLE wild-type, MMRd, p53 wild-type; estrogen receptor positive |
+| Laboratory | Surgical pathology, stage and molecular class | After surgery | Up to date | FIGO 2023 stage IIIC2ii; POLE wild-type, MMRd, p53 wild-type; estrogen receptor positive |
 | Laboratory | MLH1 promoter methylation | Reflex when MLH1 is lost | Up to date | Hypermethylated: the mismatch repair loss is acquired in the tumor |
 | Referral | Genetic counseling | When the tumor screen is abnormal | Completed today | Seen this morning; the result was explained |
 | Laboratory | Germline testing for Lynch syndrome and cascade testing of relatives | If MMR loss is not explained by MLH1 methylation, or with a strong family history | Not indicated | MLH1 loss is explained by promoter methylation; she knows that a new family history of colorectal or endometrial cancer at a young age would be a reason to revisit this |

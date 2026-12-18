@@ -53,14 +53,14 @@ Mr. Louis returns five weeks after his ten-week review. He finished the aripipra
 
 BP 126/78 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.7 °C; oxygen saturation 98% on room air; weight 101.6 kg; BMI 29.1 kg/m². All vital signs are synthetic.
 
-Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 1.12 mg/dL; eGFR (CKD-EPI 1964): 78 mL/min/1.73 m²; Glucose: 92 mg/dL; PHQ-9: 3; GAD-7: 4. All results are synthetic.
+Sodium: 140 mmol/L; Potassium: 4.3 mmol/L; Creatinine: 1.12 mg/dL; eGFR (CKD-EPI 2021): 78 mL/min/1.73 m²; Glucose: 92 mg/dL; PHQ-9: 3; GAD-7: 4. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 139 mmol/L at baseline, 140 mmol/L at this visit **S**
 - Potassium: 4.1 mmol/L at baseline, 4.3 mmol/L at this visit **S**
 - Creatinine: 1.16 mg/dL at baseline, 1.12 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1964): 74 mL/min/1.73 m² at baseline, 78 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 74 mL/min/1.73 m² at baseline, 78 mL/min/1.73 m² at this visit **S**
 - Glucose: 94 mg/dL at baseline, 92 mg/dL at this visit **S**
 - PHQ-9: 8 at baseline, 3 at this visit **S**
 - GAD-7: 9 at baseline, 4 at this visit **S**

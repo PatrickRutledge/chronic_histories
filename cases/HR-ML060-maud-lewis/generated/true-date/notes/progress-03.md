@@ -45,7 +45,7 @@ Mrs. Lewis returns six weeks after starting methotrexate 15 mg weekly. Her morni
 
 - Ibuprofen 200 mg oral tablet (over the counter), two tablets (400 mg) by mouth with food up to three times a day as needed for joint pain, no more than 1200 mg a day **S**
 - Acetaminophen 500 mg oral tablet, two tablets (1000 mg) by mouth up to three times a day as needed for pain, no more than 3000 mg a day **S**
-- Cholecalciferol (vitamin D3) 50 mcg (1940 units) oral tablet, one tablet daily **S**
+- Cholecalciferol (vitamin D3) 50 mcg (2000 units) oral tablet, one tablet daily **S**
 - Calcium carbonate 1250 mg (500 mg elemental calcium) oral tablet, one tablet daily with the evening meal, to bring total calcium from food and tablet to about 1200 mg a day **S**
 - Methotrexate 2.5 mg oral tablet, six tablets (15 mg) by mouth once a week on the same evening, dispensed in weekly easy-open packs **S**
 - Folic acid 1 mg oral tablet, one tablet daily **S**
@@ -58,7 +58,7 @@ Mrs. Lewis returns six weeks after starting methotrexate 15 mg weekly. Her morni
 
 BP 116/70 mmHg; pulse 78 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 36.8 kg; BMI 18.8 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 11.6 g/dL (low); White cell count: 6.1 10*3/uL; Platelets: 341 10*3/uL; ALT: 19 U/L; Creatinine: 0.58 mg/dL; eGFR (CKD-EPI 1961): 101 mL/min/1.73 m²; Calcium: 9.3 mg/dL; 25-hydroxyvitamin D: 31 ng/mL; Parathyroid hormone, intact: 58 pg/mL; ESR: 28 mm/h; C-reactive protein: 8 mg/L; Clinical Disease Activity Index (0 to 76; 2.8 or less remission, 10 or less low, above 22 high): 15; Joint pain (0 to 10): 5. All results are synthetic.
+Hemoglobin: 11.6 g/dL (low); White cell count: 6.1 10*3/uL; Platelets: 341 10*3/uL; ALT: 19 U/L; Creatinine: 0.58 mg/dL; eGFR (CKD-EPI 2021): 101 mL/min/1.73 m²; Calcium: 9.3 mg/dL; 25-hydroxyvitamin D: 31 ng/mL; Parathyroid hormone, intact: 58 pg/mL; ESR: 28 mm/h; C-reactive protein: 8 mg/L; Clinical Disease Activity Index (0 to 76; 2.8 or less remission, 10 or less low, above 22 high): 15; Joint pain (0 to 10): 5. All results are synthetic.
 
 ## Change since baseline
 
@@ -67,7 +67,7 @@ Hemoglobin: 11.6 g/dL (low); White cell count: 6.1 10*3/uL; Platelets: 341 10*3/
 - Platelets: 402 10*3/uL (high) at baseline, 341 10*3/uL at this visit **S**
 - ALT: 12 U/L at baseline, 19 U/L at this visit **S**
 - Creatinine: 0.55 mg/dL at baseline, 0.58 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1961): 102 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 102 mL/min/1.73 m² at baseline, 101 mL/min/1.73 m² at this visit **S**
 - Calcium: 8.9 mg/dL at baseline, 9.3 mg/dL at this visit **S**
 - 25-hydroxyvitamin D: 13 ng/mL (low) at baseline, 31 ng/mL at this visit **S**
 - Parathyroid hormone, intact: 78 pg/mL (high) at baseline, 58 pg/mL at this visit **S**
@@ -99,7 +99,7 @@ All examination findings are synthetic. **S**
    - Acetaminophen for aching or fever in the next three days; drink extra water today.
    - Next infusion in one year after a calcium and kidney check.
 3. **Vitamin D deficiency, corrected** (E55.9). 25-hydroxyvitamin D 31 ng/mL and PTH 58 pg/mL, both now normal. **S**
-   - Continue vitamin D3 1940 units daily; recheck in one year.
+   - Continue vitamin D3 2000 units daily; recheck in one year.
 4. **Anemia of chronic inflammation, improving** (D63.8). Hemoglobin 11.6 g/dL, up from 11.1, as inflammation settles. **S**
    - Recheck with the next blood count.
 

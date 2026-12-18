@@ -54,7 +54,7 @@ Mrs. Wells returns two weeks after her annual wellness visit and four weeks afte
 
 BP 132/80 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 68.9 kg; BMI 28 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Urea nitrogen: 31 mg/dL (high); Creatinine: 1.56 mg/dL (high); eGFR, creatinine (CKD-EPI 1926, race-free): 36 mL/min/1.73 m² (low). All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Urea nitrogen: 31 mg/dL (high); Creatinine: 1.56 mg/dL (high); eGFR, creatinine (CKD-EPI 2021, race-free): 36 mL/min/1.73 m² (low). All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Sodium: 139 mmol/L; Potassium: 4.8 mmol/L; Bicarbonate (total CO2): 23 mmol/L; U
 - Bicarbonate (total CO2): 22 mmol/L at baseline, 23 mmol/L at this visit **S**
 - Urea nitrogen: 28 mg/dL (high) at baseline, 31 mg/dL (high) at this visit **S**
 - Creatinine: 1.42 mg/dL (high) at baseline, 1.56 mg/dL (high) at this visit **S**
-- eGFR, creatinine (CKD-EPI 1926, race-free): 40 mL/min/1.73 m² (low) at baseline, 36 mL/min/1.73 m² (low) at this visit **S**
+- eGFR, creatinine (CKD-EPI 2021, race-free): 40 mL/min/1.73 m² (low) at baseline, 36 mL/min/1.73 m² (low) at this visit **S**
 
 ## Immunizations given today
 

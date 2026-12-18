@@ -59,14 +59,14 @@ Mr. Kahanamoku, a 66-year-old man with heart failure with reduced ejection fract
 
 BP 102/62 mmHg; pulse 96 bpm; respirations 16/min; temperature 37.6 °C; oxygen saturation 97% on room air; weight 91.4 kg; BMI 26.7 kg/m². All vital signs are synthetic.
 
-Sodium: 133 mmol/L (low); Potassium: 5.5 mmol/L (high); Creatinine: 1.52 mg/dL (high); eGFR (CKD-EPI 1952): 50 mL/min/1.73 m² (low); Glucose: 88 mg/dL; Magnesium: 2.1 mg/dL. All results are synthetic.
+Sodium: 133 mmol/L (low); Potassium: 5.5 mmol/L (high); Creatinine: 1.52 mg/dL (high); eGFR (CKD-EPI 2021): 50 mL/min/1.73 m² (low); Glucose: 88 mg/dL; Magnesium: 2.1 mg/dL. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 138 mmol/L at baseline, 133 mmol/L (low) at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 5.5 mmol/L (high) at this visit **S**
 - Creatinine: 1.02 mg/dL at baseline, 1.52 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1952): 81 mL/min/1.73 m² at baseline, 50 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 81 mL/min/1.73 m² at baseline, 50 mL/min/1.73 m² (low) at this visit **S**
 - Glucose: 102 mg/dL (high) at baseline, 88 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 2.1 mg/dL at this visit **S**
 

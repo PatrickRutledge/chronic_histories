@@ -56,7 +56,7 @@ Mr. London has had no alcohol for six weeks, since the evening of the ankle spra
 
 BP 126/80 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 81.4 kg; BMI 27.2 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 5 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Creatinine: 1.95 mg/dL (high); eGFR (CKD-EPI 1910): 44 mL/min/1.73 m² (low); PEth (alcohol marker): 8 ng/mL. All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 5 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Creatinine: 1.95 mg/dL (high); eGFR (CKD-EPI 2021): 44 mL/min/1.73 m² (low); PEth (alcohol marker): 8 ng/mL. All results are synthetic.
 
 ## Change since baseline
 
@@ -64,7 +64,7 @@ Sodium: 139 mmol/L; Potassium: 5 mmol/L; Bicarbonate (total CO2): 23 mmol/L; Cre
 - Potassium: 4.6 mmol/L at baseline, 5 mmol/L at this visit **S**
 - Bicarbonate (total CO2): 22 mmol/L at baseline, 23 mmol/L at this visit **S**
 - Creatinine: 1.98 mg/dL (high) at baseline, 1.95 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1910): 43 mL/min/1.73 m² (low) at baseline, 44 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021): 43 mL/min/1.73 m² (low) at baseline, 44 mL/min/1.73 m² (low) at this visit **S**
 - PEth (alcohol marker): 410 ng/mL (high) at baseline, 8 ng/mL at this visit **S**
 
 ## Physical examination

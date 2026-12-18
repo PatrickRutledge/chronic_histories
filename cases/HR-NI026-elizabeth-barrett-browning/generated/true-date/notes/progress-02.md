@@ -42,7 +42,7 @@ Ms. Barrett Browning returns one week after her first visit and was seen this mo
 
 - Morphine sulfate 2 mg/mL oral solution, 5 mL (10 mg) by mouth twice daily, morning and bedtime (20 mg a day; long-standing prescription, continued) **S**
 - Naloxone 4 mg nasal spray, one spray into one nostril for suspected opioid overdose, repeat in 2 to 3 minutes in the other nostril if no response; call 911 **S**
-- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (1819 units) by mouth daily **S**
+- Cholecalciferol (vitamin D3) 1000 unit (25 mcg) oral tablet, two tablets (2000 units) by mouth daily **S**
 
 ## Allergies
 

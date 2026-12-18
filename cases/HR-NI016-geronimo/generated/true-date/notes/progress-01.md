@@ -17,7 +17,7 @@ The patient participates in this fictional visit for establishing care at the cl
 
 ## Objective
 
-White blood cells: 6.1 10*3/uL; Hemoglobin: 13.9 g/dL; Mean corpuscular volume: 101 fL (high); Platelets: 182 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 1901): 78 mL/min/1.73 m²; Glucose: 94 mg/dL; AST: 58 U/L (high); ALT: 36 U/L; GGT: 112 U/L (high); Albumin: 3.8 g/dL; Total bilirubin: 0.9 mg/dL; Vitamin B12: 388 pg/mL; TSH: 2.1 mIU/L; PEth (alcohol marker): 236 ng/mL (high); PC-PTSD-5: 5; PCL-5: 56; AUDIT: 19; PHQ-2: 3; PHQ-9: 11; Mini-Cog: 4. All results are synthetic.
+White blood cells: 6.1 10*3/uL; Hemoglobin: 13.9 g/dL; Mean corpuscular volume: 101 fL (high); Platelets: 182 10*3/uL; Sodium: 139 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 1 mg/dL; eGFR (CKD-EPI 2021): 78 mL/min/1.73 m²; Glucose: 94 mg/dL; AST: 58 U/L (high); ALT: 36 U/L; GGT: 112 U/L (high); Albumin: 3.8 g/dL; Total bilirubin: 0.9 mg/dL; Vitamin B12: 388 pg/mL; TSH: 2.1 mIU/L; PEth (alcohol marker): 236 ng/mL (high); PC-PTSD-5: 5; PCL-5: 56; AUDIT: 19; PHQ-2: 3; PHQ-9: 11; Mini-Cog: 4. All results are synthetic.
 
 BP 136/80 mmHg; pulse 84 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 97% on room air; weight 66 kg; BMI 22.1 kg/m². All vital signs are synthetic.
 

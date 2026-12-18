@@ -23,7 +23,7 @@ BP 128/70 mmHg; pulse 64 bpm; respirations 16/min; temperature 36.6 °C; oxygen 
 
 ## Assessment
 
-Active problems: Alzheimer's disease with late onset, disclosed in 1969; Dementia due to Alzheimer's disease, moderate (FAST stage 5), with evening restlessness; Osteoporosis with right hip fragility fracture after a fall at home, repaired with internal fixation; subsequent care; History of falling; Personal history of colon cancer, operated on in 1960. Strengths and supports remain part of the care plan. **S**
+Active problems: Alzheimer's disease with late onset, disclosed in 1994; Dementia due to Alzheimer's disease, moderate (FAST stage 5), with evening restlessness; Osteoporosis with right hip fragility fracture after a fall at home, repaired with internal fixation; subsequent care; History of falling; Personal history of colon cancer, operated on in 1985. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

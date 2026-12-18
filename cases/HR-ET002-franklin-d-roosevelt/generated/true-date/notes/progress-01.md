@@ -23,7 +23,7 @@ BP 186/108 mmHg; pulse 96 bpm; respirations 22/min; temperature 36.9 °C; oxygen
 
 ## Assessment
 
-Active problems: Hypertensive heart disease with heart failure; synthetic modern diagnosis linked to the documented 1862 findings; Heart failure with reduced ejection fraction, NYHA class III at diagnosis; Nicotine dependence, cigarettes; Paraplegia from a paralytic illness at age 39, historically diagnosed as poliomyelitis; cause retrospectively disputed; Prediabetes; Hyperlipidemia. Strengths and supports remain part of the care plan. **S**
+Active problems: Hypertensive heart disease with heart failure; synthetic modern diagnosis linked to the documented 1944 findings; Heart failure with reduced ejection fraction, NYHA class III at diagnosis; Nicotine dependence, cigarettes; Paraplegia from a paralytic illness at age 39, historically diagnosed as poliomyelitis; cause retrospectively disputed; Prediabetes; Hyperlipidemia. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

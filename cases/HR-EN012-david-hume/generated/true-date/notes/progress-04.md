@@ -51,7 +51,7 @@ Mr. Hume is a 64-year-old man with stage IIIB sigmoid colon cancer, resected in 
 
 ## Current medications
 
-- Capecitabine 500 mg oral tablet, four tablets (1749 mg, 1000 mg/m²) by mouth twice daily on days 1 to 14 of each 21-day cycle, four cycles **S**
+- Capecitabine 500 mg oral tablet, four tablets (2000 mg, 1000 mg/m²) by mouth twice daily on days 1 to 14 of each 21-day cycle, four cycles **S**
 - Oxaliplatin 130 mg/m² (260 mg) intravenous infusion on day 1 of each 21-day cycle, four cycles **S**
 - Ondansetron 8 mg oral tablet, one tablet by mouth every 8 hours as needed for nausea during chemotherapy **S**
 - Loperamide 2 mg oral capsule, two capsules after the first loose stool, then one after each loose stool, no more than eight a day **S**

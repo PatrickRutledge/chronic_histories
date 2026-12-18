@@ -55,7 +55,7 @@ Madam Walker returns two weeks after her sick visit for gastroenteritis. The vom
 
 BP 136/86 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 77.2 kg; BMI 29.1 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Bicarbonate (total CO2): 24 mmol/L; Creatinine: 1.31 mg/dL (high); eGFR (CKD-EPI 1912, race-free): 50 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 176 mg/g (high); Total cholesterol: 172 mg/dL; LDL cholesterol: 98 mg/dL; HDL cholesterol: 48 mg/dL (low); Triglycerides: 130 mg/dL; ALT: 22 U/L. All results are synthetic.
+Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Bicarbonate (total CO2): 24 mmol/L; Creatinine: 1.31 mg/dL (high); eGFR (CKD-EPI 2021, race-free): 50 mL/min/1.73 m² (low); Urine albumin-to-creatinine ratio: 176 mg/g (high); Total cholesterol: 172 mg/dL; LDL cholesterol: 98 mg/dL; HDL cholesterol: 48 mg/dL (low); Triglycerides: 130 mg/dL; ALT: 22 U/L. All results are synthetic.
 
 ## Change since baseline
 
@@ -63,7 +63,7 @@ Sodium: 139 mmol/L; Potassium: 4.7 mmol/L; Bicarbonate (total CO2): 24 mmol/L; C
 - Potassium: 4.4 mmol/L at baseline, 4.7 mmol/L at this visit **S**
 - Bicarbonate (total CO2): 25 mmol/L at baseline, 24 mmol/L at this visit **S**
 - Creatinine: 1.22 mg/dL (high) at baseline, 1.31 mg/dL (high) at this visit **S**
-- eGFR (CKD-EPI 1912, race-free): 54 mL/min/1.73 m² (low) at baseline, 50 mL/min/1.73 m² (low) at this visit **S**
+- eGFR (CKD-EPI 2021, race-free): 54 mL/min/1.73 m² (low) at baseline, 50 mL/min/1.73 m² (low) at this visit **S**
 - Urine albumin-to-creatinine ratio: 286 mg/g (high) at baseline, 176 mg/g (high) at this visit **S**
 - Total cholesterol: 250 mg/dL (high) at baseline, 172 mg/dL at this visit **S**
 - LDL cholesterol: 174 mg/dL (high) at baseline, 98 mg/dL at this visit **S**
@@ -104,7 +104,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Examination | Office blood pressure (seated, five minutes' rest, validated device, correct cuff, average of two readings) | Every visit | Completed today | 136/86 |
 | Self-management | Home blood pressure readings | Two readings morning and evening for seven days to confirm and after each change; then twice a week, travel days included | Completed today | Average 134/84 |
 | Examination | Weight and BMI | Every visit | Completed today | 77.2 kg |
-| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 1912, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Deferred | Missed: the panel due two to four weeks after the losartan increase was not done because she was on a three-week tour with no laboratory day booked, and the panel planned a week after the gastroenteritis was missed for another trip. No harm judging by the sick-visit panel (potassium 4.9 mmol/L, creatinine 1.46 mg/dL while volume depleted) and today's results (potassium 4.7 mmol/L, bicarbonate 24 mmol/L, creatinine 1.31 mg/dL, eGFR 50). Corrective action: her office books each laboratory check on a home day before trips are scheduled (INT-012) |
+| Laboratory | Potassium, bicarbonate, creatinine and eGFR (CKD-EPI 2021, race-free) | Two to four weeks after starting or increasing losartan or empagliflozin; then every six months | Deferred | Missed: the panel due two to four weeks after the losartan increase was not done because she was on a three-week tour with no laboratory day booked, and the panel planned a week after the gastroenteritis was missed for another trip. No harm judging by the sick-visit panel (potassium 4.9 mmol/L, creatinine 1.46 mg/dL while volume depleted) and today's results (potassium 4.7 mmol/L, bicarbonate 24 mmol/L, creatinine 1.31 mg/dL, eGFR 50). Corrective action: her office books each laboratory check on a home day before trips are scheduled (INT-012) |
 | Laboratory | Urine albumin-to-creatinine ratio | Repeat to confirm; about three months after a treatment change; then every six months for G3a A2 | Completed today | 176 mg/g, 39% lower |
 | Laboratory | Lipid panel and ALT | 4 to 12 weeks after starting a statin, then yearly | Completed today | LDL 98, total cholesterol 172, HDL 48, triglycerides 130 mg/dL; ALT 22 U/L |
 | Medication safety | Medicine safety and reconciliation: no NSAIDs, sick-day rules, dizziness, ankle swelling, genital infection, cough, adherence across time zones | Every visit | Completed today | Sick-day rules applied correctly during the gastroenteritis; no side effects; amlodipine added |

@@ -90,7 +90,7 @@ Mental status: Alert, articulate, and quick-witted; speech mildly slurred in lon
 
 ## Assessment
 
-1. Mild left hemiparesis and dysarthria after a right-hemisphere lacunar infarct eight days before intake; synthetic modern episode linked to the documented 1880 stroke; status draft. **S**
+1. Mild left hemiparesis and dysarthria after a right-hemisphere lacunar infarct eight days before intake; synthetic modern episode linked to the documented 1953 stroke; status draft. **S**
 2. Essential hypertension; status draft. **S**
 3. Nicotine dependence, cigars, six to eight a day; status draft. **S**
 

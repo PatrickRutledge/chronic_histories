@@ -57,7 +57,7 @@ Ms. Mankiller returns seven months after her diagnosis. She has had no drooping 
 
 BP 118/76 mmHg; pulse 72 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 63.6 kg; BMI 23.9 kg/m². All vital signs are synthetic.
 
-Hemoglobin: 12.9 g/dL; White cell count: 5.4 10*3/uL; Platelets: 238 10*3/uL; Creatinine: 0.8 mg/dL; eGFR (CKD-EPI 1975): 99 mL/min/1.73 m²; ALT: 23 U/L; Hemoglobin A1c: 5.6%; Urine albumin-to-creatinine ratio: 16 mg/g; Forced vital capacity (seated): 3.62 L; PHQ-2: 0. All results are synthetic.
+Hemoglobin: 12.9 g/dL; White cell count: 5.4 10*3/uL; Platelets: 238 10*3/uL; Creatinine: 0.8 mg/dL; eGFR (CKD-EPI 2021): 99 mL/min/1.73 m²; ALT: 23 U/L; Hemoglobin A1c: 5.6%; Urine albumin-to-creatinine ratio: 16 mg/g; Forced vital capacity (seated): 3.62 L; PHQ-2: 0. All results are synthetic.
 
 ## Change since baseline
 
@@ -65,7 +65,7 @@ Hemoglobin: 12.9 g/dL; White cell count: 5.4 10*3/uL; Platelets: 238 10*3/uL; Cr
 - White cell count: 6.9 10*3/uL at baseline, 5.4 10*3/uL at this visit **S**
 - Platelets: 262 10*3/uL at baseline, 238 10*3/uL at this visit **S**
 - Creatinine: 0.78 mg/dL at baseline, 0.8 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1975): 102 mL/min/1.73 m² at baseline, 99 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 102 mL/min/1.73 m² at baseline, 99 mL/min/1.73 m² at this visit **S**
 - ALT: 18 U/L at baseline, 23 U/L at this visit **S**
 - Hemoglobin A1c: 5.3% at baseline, 5.6% at this visit **S**
 - Urine albumin-to-creatinine ratio: 14 mg/g at baseline, 16 mg/g at this visit **S**

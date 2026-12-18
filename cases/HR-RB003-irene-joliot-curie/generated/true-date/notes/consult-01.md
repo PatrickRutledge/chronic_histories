@@ -46,7 +46,7 @@ Dr. Marchand-Ellis's intake note and results. Today: white cells 1.9 with neutro
 
 ## Recommendations
 
-1. Cytogenetics, a myeloid sequencing panel (including FLT3, NPM1, IDH1, IDH2, TP53 and CEBPA) and FISH from today's marrow; classify by both WHO 1951 and ICC 1951 and assign ELN 1951 genetic risk when results are back, in about ten days.
+1. Cytogenetics, a myeloid sequencing panel (including FLT3, NPM1, IDH1, IDH2, TP53 and CEBPA) and FISH from today's marrow; classify by both WHO 2022 and ICC 2022 and assign ELN 2022 genetic risk when results are back, in about ten days.
 2. Echocardiogram, ECG and lung function tests with diffusing capacity on the day of the results review.
 3. If the genetics are adverse (for example TP53-mutated or complex karyotype) or she is unfit for intensive induction, azacitidine 75 mg/m2 on days 1 to 7 with venetoclax in 28-day cycles; if she is fit and the genetics are favorable or intermediate, intensive induction would be offered. Either way, discuss clinical trials.
 4. With venetoclax, admit for the ramp-up with tumor lysis monitoring, allopurinol and fluids; with posaconazole, give venetoclax 70 mg daily after the ramp-up; marrow on day 21 to 28, holding venetoclax until counts recover if the marrow is clear.

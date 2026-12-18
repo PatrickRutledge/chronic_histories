@@ -56,14 +56,14 @@ Ms. Hurston returns eight weeks after spironolactone was added and two weeks aft
 
 BP 126/76 mmHg; pulse 72 bpm; respirations 16/min; temperature 36.6 °C; oxygen saturation 98% on room air; weight 81.8 kg; BMI 30 kg/m². All vital signs are synthetic.
 
-Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 1953): 65 mL/min/1.73 m²; Glucose: 95 mg/dL; Magnesium: 2 mg/dL; Total cholesterol: 152 mg/dL; LDL cholesterol: 76 mg/dL; HDL cholesterol: 53 mg/dL; Triglycerides: 115 mg/dL; ALT: 19 U/L; KCCQ-12 overall summary: 72. All results are synthetic.
+Sodium: 138 mmol/L; Potassium: 4.2 mmol/L; Creatinine: 0.96 mg/dL; eGFR (CKD-EPI 2021): 65 mL/min/1.73 m²; Glucose: 95 mg/dL; Magnesium: 2 mg/dL; Total cholesterol: 152 mg/dL; LDL cholesterol: 76 mg/dL; HDL cholesterol: 53 mg/dL; Triglycerides: 115 mg/dL; ALT: 19 U/L; KCCQ-12 overall summary: 72. All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 140 mmol/L at baseline, 138 mmol/L at this visit **S**
 - Potassium: 3.9 mmol/L at baseline, 4.2 mmol/L at this visit **S**
 - Creatinine: 0.88 mg/dL at baseline, 0.96 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1953): 72 mL/min/1.73 m² at baseline, 65 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 72 mL/min/1.73 m² at baseline, 65 mL/min/1.73 m² at this visit **S**
 - Glucose: 96 mg/dL at baseline, 95 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 2 mg/dL at this visit **S**
 - Total cholesterol: 212 mg/dL (high) at baseline, 152 mg/dL at this visit **S**

@@ -46,7 +46,7 @@ Ms. Boulanger returns nine days after presenting with four months of right lower
 
 - Acetaminophen 500 mg oral tablet, one or two tablets by mouth up to every 6 hours as needed for abdominal pain, no more than 3000 mg a day; no nonsteroidal anti-inflammatory drugs **S**
 - Prednisone 20 mg oral tablet: 40 mg by mouth each morning, reduced by 5 mg each week over eight weeks, as a bridge until risankizumab takes effect **S**
-- Cholecalciferol (vitamin D3) 1889 units oral tablet, one tablet by mouth once daily **S**
+- Cholecalciferol (vitamin D3) 2000 units oral tablet, one tablet by mouth once daily **S**
 - Calcium carbonate 1250 mg (500 mg elemental calcium) oral tablet, one tablet by mouth once daily with food while on prednisone **S**
 
 ## Allergies
@@ -95,7 +95,7 @@ All examination findings are synthetic. **S**
    - Dietitian seen today: small frequent meals and two oral nutritional supplements a day.
    - Weight at every visit.
 4. **Vitamin D deficiency, with a course of prednisone ahead** (E55.9). Vitamin D 18 ng/mL; DXA today within the expected range for age (Z-scores -1.4 and -1.1). **S**
-   - Vitamin D3 1889 units daily; calcium carbonate 1250 mg daily while on prednisone.
+   - Vitamin D3 2000 units daily; calcium carbonate 1250 mg daily while on prednisone.
    - No repeat DXA unless steroids are needed again.
 
 ## Protocol monitoring
@@ -131,7 +131,7 @@ Items the monitoring protocol calls for at this visit. **S**
 ## Medication changes
 
 - Started: Prednisone 20 mg oral tablet: 40 mg by mouth each morning, reduced by 5 mg each week over eight weeks, as a bridge until risankizumab takes effect **S**
-- Started: Cholecalciferol (vitamin D3) 1889 units oral tablet, one tablet by mouth once daily **S**
+- Started: Cholecalciferol (vitamin D3) 2000 units oral tablet, one tablet by mouth once daily **S**
 - Started: Calcium carbonate 1250 mg (500 mg elemental calcium) oral tablet, one tablet by mouth once daily with food while on prednisone **S**
 
 ## Guideline basis

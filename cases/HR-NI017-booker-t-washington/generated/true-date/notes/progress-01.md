@@ -23,7 +23,7 @@ BP 212/128 mmHg; pulse 88 bpm; respirations 16/min; temperature 36.8 °C; oxygen
 
 ## Assessment
 
-Active problems: Severe hypertension with hypertensive kidney disease; synthetic modern diagnosis linked to the documented 1804 blood pressure of 220/150; Chronic kidney disease stage G3b A3 (severely increased albuminuria), attributed to hypertensive nephrosclerosis; Hypertensive retinopathy, both eyes, without papilledema; Mild anemia of chronic kidney disease, iron replete; monitor; Hyperlipidemia. Strengths and supports remain part of the care plan. **S**
+Active problems: Severe hypertension with hypertensive kidney disease; synthetic modern diagnosis linked to the documented 1915 blood pressure of 220/150; Chronic kidney disease stage G3b A3 (severely increased albuminuria), attributed to hypertensive nephrosclerosis; Hypertensive retinopathy, both eyes, without papilledema; Mild anemia of chronic kidney disease, iron replete; monitor; Hyperlipidemia. Strengths and supports remain part of the care plan. **S**
 
 ## Medication changes
 

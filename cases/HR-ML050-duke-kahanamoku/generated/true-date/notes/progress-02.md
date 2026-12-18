@@ -57,14 +57,14 @@ Mr. Kahanamoku returns two weeks after intake and is seen the same day by Dr. Ab
 
 BP 134/82 mmHg; pulse 86 bpm; respirations 18/min; temperature 36.6 °C; oxygen saturation 96% on room air; weight 95 kg; BMI 27.8 kg/m². All vital signs are synthetic.
 
-Sodium: 137 mmol/L; Potassium: 3.9 mmol/L; Creatinine: 1.08 mg/dL; eGFR (CKD-EPI 1952): 76 mL/min/1.73 m²; Glucose: 98 mg/dL; Magnesium: 1.9 mg/dL; LVEF by echocardiogram: 30% (low). All results are synthetic.
+Sodium: 137 mmol/L; Potassium: 3.9 mmol/L; Creatinine: 1.08 mg/dL; eGFR (CKD-EPI 2021): 76 mL/min/1.73 m²; Glucose: 98 mg/dL; Magnesium: 1.9 mg/dL; LVEF by echocardiogram: 30% (low). All results are synthetic.
 
 ## Change since baseline
 
 - Sodium: 138 mmol/L at baseline, 137 mmol/L at this visit **S**
 - Potassium: 4.2 mmol/L at baseline, 3.9 mmol/L at this visit **S**
 - Creatinine: 1.02 mg/dL at baseline, 1.08 mg/dL at this visit **S**
-- eGFR (CKD-EPI 1952): 81 mL/min/1.73 m² at baseline, 76 mL/min/1.73 m² at this visit **S**
+- eGFR (CKD-EPI 2021): 81 mL/min/1.73 m² at baseline, 76 mL/min/1.73 m² at this visit **S**
 - Glucose: 102 mg/dL (high) at baseline, 98 mg/dL at this visit **S**
 - Magnesium: 2 mg/dL at baseline, 1.9 mg/dL at this visit **S**
 
