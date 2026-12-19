@@ -45,6 +45,7 @@ Dona Tarsila is an 80-year-old woman with complete T10 paraplegia and a suprapub
 ## Current medications
 
 - Sennosides 8.6 mg oral tablet, two tablets at bedtime **S**
+- Bisacodyl 10 mg rectal suppository, one every morning after breakfast, followed by digital stimulation **S**
 - Acetaminophen 500 mg oral tablet, two tablets up to three times daily as needed for shoulder pain (no more than 3 g a day) **S**
 - Cholecalciferol (vitamin D3) 2,000 units (50 mcg) oral capsule, one capsule daily **S**
 - Cefpodoxime 200 mg oral tablet, one tablet twice daily with food for seven days **S**

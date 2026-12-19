@@ -22,6 +22,7 @@ No behavioral-health code is used and every depression screen is below threshold
 | Code | Display |
 |---|---|
 | 312935 | sennosides, USP 8.6 MG Oral Tablet |
+| 198509 | bisacodyl 10 MG Rectal Suppository |
 | 198440 | acetaminophen 500 MG Oral Tablet (as needed) |
 | 804146 | cholecalciferol 0.05 MG Oral Capsule |
 | 1300791 | 24 HR mirabegron 25 MG Extended Release Oral Tablet |
@@ -29,7 +30,7 @@ No behavioral-health code is used and every depression screen is below threshold
 | 705824 | 100 ML zoledronic acid 0.05 MG/ML Injection |
 | 309078 | cefpodoxime 200 MG Oral Tablet (seven days) |
 
-The bisacodyl 10 mg rectal suppository of her bowel program (RxNorm 198509, bisacodyl 10 MG Rectal Suppository) is in note and care-plan text only, because the schema's route list has no rectal route.
+The bisacodyl 10 mg rectal suppository of her bowel program is two medication entries with the rectal route (SNOMED CT 37161004, NCI Thesaurus C38295): every other morning before intake (MED-002) and every morning from intake (MED-003). RxNorm 198509 was rechecked with RxNav on 18 December 2026.
 
 ## Results (LOINC 2.81)
 

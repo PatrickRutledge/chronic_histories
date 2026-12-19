@@ -26,6 +26,7 @@ Active problems: Chronic complete paraplegia, neurological level T10, AIS A, sin
 ## Medication changes
 
 - Continued without change: Sennosides 8.6 mg oral tablet, two tablets at bedtime **S**
+- Started: Bisacodyl 10 mg rectal suppository, one every morning after breakfast, followed by digital stimulation **S**
 - Started: Acetaminophen 500 mg oral tablet, two tablets up to three times daily as needed for shoulder pain (no more than 3 g a day) **S**
 - Started: Cholecalciferol (vitamin D3) 2,000 units (50 mcg) oral capsule, one capsule daily **S**
 
