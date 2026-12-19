@@ -126,7 +126,8 @@ export const ROUTES = {
   inhalation: { snomed: "447694001", nci: "C38216", display: "Respiratory tract route" },
   nasal: { snomed: "46713006", nci: "C38284", display: "Nasal route" },
   ophthalmic: { snomed: "54485002", nci: "C38287", display: "Ophthalmic route" },
-  intravitreal: { snomed: "418401004", nci: "C38280", display: "Intravitreal route" }
+  intravitreal: { snomed: "418401004", nci: "C38280", display: "Intravitreal route" },
+  rectal: { snomed: "37161004", nci: "C38295", display: "Rectal route" }
 };
 
 export const ADMINISTRATIVE_GENDER = {

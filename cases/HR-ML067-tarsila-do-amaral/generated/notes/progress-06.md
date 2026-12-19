@@ -67,6 +67,7 @@ Completed by the patient before the visit and reviewed during the visit. **S**
 ## Current medications
 
 - Sennosides 8.6 mg oral tablet, two tablets at bedtime **S**
+- Bisacodyl 10 mg rectal suppository, one every morning after breakfast, followed by digital stimulation **S**
 - Acetaminophen 500 mg oral tablet, two tablets up to three times daily as needed for shoulder pain (no more than 3 g a day) **S**
 - Cholecalciferol (vitamin D3) 2,000 units (50 mcg) oral capsule, one capsule daily **S**
 - Mirabegron 25 mg extended-release oral tablet, one tablet daily, for bladder spasms and leakage **S**

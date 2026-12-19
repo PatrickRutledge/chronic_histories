@@ -48,6 +48,7 @@ BP 118/70 mmHg; pulse 76 bpm; respirations 16/min; temperature 36.6 °C; oxygen 
 ## Current medications
 
 - Sennosides 8.6 mg oral tablet, two tablets at bedtime **S**
+- Bisacodyl 10 mg rectal suppository, one every morning after breakfast, followed by digital stimulation **S**
 - Acetaminophen 500 mg oral tablet, two tablets up to three times daily as needed for shoulder pain (no more than 3 g a day) **S**
 - Cholecalciferol (vitamin D3) 2,000 units (50 mcg) oral capsule, one capsule daily **S**
 
