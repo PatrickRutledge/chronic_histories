@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emily Carr — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Emily Carr</h1>
+    <div>Case HR-ET037 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>13 December 1871 – 2 March 1945</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1960-12-13</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-02 at age 65</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET037-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Primary care, with cardiology, of a 65-year-old painter and writer in the first year after a non-ST-elevation myocardial infarction treated with a drug-eluting stent: dual antiplatelet therapy with ticagrelor and aspirin kept without interruption for twelve months, with a proton pump inhibitor; high-intensity statin with a lipid panel four to eight weeks later and ezetimibe added to reach an LDL below 55 mg/dL; beta-blocker and ACE inhibitor titrated to a blood pressure below 130/80; a mildly reduced ejection fraction reassessed after 90 days and found recovered; cardiac rehabilitation and a graded return to outdoor painting; depression screening after a heart attack, with low mood that lifts as she recovers; a missed repeat echocardiogram recorded as a protocol deviation; a sick visit for viral gastroenteritis that teaches sick-day rules (pause the ACE inhibitor, never stop the antiplatelet drugs); and a Welcome to Medicare preventive examination at 65. Her documented history, including a sanatorium stay recorded at the time as &quot;hysteria&quot;, is handled factually and without a modern label.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET037&amp;title=%5BHR-ET037%5D%20Emily%20Carr%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>13 December 1871</td><td>Born in the family home on Government Street, Victoria, British Columbia.</td><td>CLM-0001</td></tr>
+  <tr><td>1898</td><td>First visit to a First Nations village, at Ucluelet, the beginning of decades of work painting coastal villages.</td><td>CLM-0004</td></tr>
+  <tr><td>1899</td><td>Left for art school in London; her brother died of tuberculosis in a California sanatorium. Her mother had died of tuberculosis years before.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>12 January 1903</td><td>Admitted to the East Anglian Sanatorium, Suffolk, after nervous strain and severe headaches; the diagnosis recorded was &quot;hysteria&quot;.</td><td>CLM-0005</td></tr>
+  <tr><td>17 March 1904</td><td>Discharged from the sanatorium after just over 14 months, recorded as &quot;cured&quot;.</td><td>CLM-0005</td></tr>
+  <tr><td>1910</td><td>A breakdown from nervous exhaustion in Paris, with a slow recovery.</td><td>CLM-0006</td></tr>
+  <tr><td>1927</td><td>Work shown at the National Gallery of Canada.</td><td>CLM-0007</td></tr>
+  <tr><td>January 1937</td><td>First of several heart attacks; while recuperating she began to write.</td><td>CLM-0008</td></tr>
+  <tr><td>March 1939</td><td>A stroke, after or around a further heart attack.</td><td>CLM-0009</td></tr>
+  <tr><td>1941</td><td>Klee Wyck published; it won the Governor General&#39;s Literary Award.</td><td>CLM-0011</td></tr>
+  <tr><td>1942</td><td>Another heart attack; growing breathlessness and disability.</td><td>CLM-0010</td></tr>
+  <tr><td>1944</td><td>Another stroke.</td><td>CLM-0010</td></tr>
+  <tr><td>2 March 1945</td><td>Died in Victoria, at St. Mary&#39;s Priory.</td><td>CLM-0012</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Emily Carr was born on 13 December 1871 in the family home on Government Street in Victoria, British Columbia, the daughter of Richard Carr, a wholesale merchant, and Emily Saunders.</strong><div class="muted">Gregorian date. The synthetic date of birth keeps 13 December.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span><br><a href="https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=942" target="_blank" rel="noreferrer">Carr, Emily National Historic Person (Directory of Federal Heritage Designations)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother, Emily Saunders Carr, died after a long illness with tuberculosis; her father, Richard Carr, died a few years later, having retired from business; and her only brother, Richard, died of tuberculosis in a California sanatorium in 1899, shortly after she left for England.</strong><div class="muted">Family history before the modern episode. The father&#39;s cause of death is not recorded in the cited source.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She trained as a painter at the California School of Design in San Francisco in the early 1890s and at the Westminster School of Art in London from 1899, and later studied in France.</strong><div class="muted">Anchors the modern occupation: a painter who also writes.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 1898 she visited First Nations villages on the coast of British Columbia, first at Ucluelet, where the Nuu-chah-nulth people gave her the name Klee Wyck, and later at Alert Bay and other Kwak&#39;wala-speaking villages, on the Skeena and Nass rivers and on Haida Gwaii (then the Queen Charlotte Islands), notably in 1912 and 1928, painting the villages, houses and totem poles in their settings.</strong><div class="muted">Context for her life&#39;s work only; the modern episode makes no claim about these communities.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span><br><a href="https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=942" target="_blank" rel="noreferrer">Carr, Emily National Historic Person (Directory of Federal Heritage Designations)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In January 1903, while studying in England, she was admitted to the East Anglian Sanatorium at Stoke-by-Nayland, Suffolk, after nervous strain and severe headaches, and stayed just over 14 months. The Suffolk Record Office has confirmed that the hospital recorded her diagnosis as &quot;hysteria&quot; and her stay as 12 January 1903 to 17 March 1904, discharged &quot;cured&quot;. The sanatorium was a newly opened tuberculosis institution. She later wrote that her treatment consisted of a great deal of massage, a great deal of electricity and very heavy feeding.</strong><div class="muted">Past medical history. &quot;Hysteria&quot; is the diagnosis recorded at the time; it is no longer a diagnosis, and no modern psychiatric or other diagnosis is assigned. One chronology places the sanatorium in Kent; the biography and the record office place it in Suffolk.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://canadianwritersabroad.com/2024/05/31/carrs-curse/" target="_blank" rel="noreferrer">Martens D. Carr&#39;s curse</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In Paris in 1910 nervous exhaustion led to a complete breakdown; she recovered slowly in the infirmary of the American Student Hostel and travelled to Sweden to regain her health.</strong><div class="muted">Past medical history recorded without a modern diagnosis.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1927 her work was included in an exhibition at the National Gallery of Canada in Ottawa, where she met members of the Group of Seven; she held solo shows in the 1930s.</strong><div class="muted">Anchors the modern social history: an established painter.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In January 1937 she had the first of several heart attacks; while recuperating she began writing stories about her experiences in First Nations villages, and turned to writing memoirs.</strong><div class="muted">Anchor for the modern episode: coronary artery disease presenting with a myocardial infarction at 65. The sources use the lay term &quot;heart attack&quot;; no test result from her life is known, and the modern diagnosis, tests and treatment are synthetic.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/carr-emily-1871-1945" target="_blank" rel="noreferrer">Carr, Emily (1871-1945). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A further heart attack in 1939 or 1940 led her to move in with her sister Alice, and a stroke followed; one biography dates a slight stroke to March 1939, another a major stroke to 1940.</strong><div class="muted">Later history, after the modern episode; not modelled. The sources differ on the date and severity of the first stroke.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/carr-emily-1871-1945" target="_blank" rel="noreferrer">Carr, Emily (1871-1945). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Another heart attack followed in 1942 and another stroke in 1944; at times she was so short of breath that she had to sit up in bed for long periods, and from 1937 to 1945 her disability gradually increased.</strong><div class="muted">Later history; the breathlessness suggests heart failure, but that is a retrospective interpretation and is not recorded as a diagnosis.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/carr-emily-1871-1945" target="_blank" rel="noreferrer">Carr, Emily (1871-1945). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her first book, Klee Wyck (1941), won the Governor General&#39;s Literary Award for non-fiction; The Book of Small (1942) and The House of All Sorts (1944) followed, and her autobiography Growing Pains was published after her death.</strong><div class="muted">Later history. The sources give 1941 or 1942 for the award, which was made for the 1941 book.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span><br><a href="https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=942" target="_blank" rel="noreferrer">Carr, Emily National Historic Person (Directory of Federal Heritage Designations)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died, unmarried, in Victoria on 2 March 1945, while living at St. Mary&#39;s Priory (now the James Bay Inn).</strong><div class="muted">Later history. The cause of death is not recorded in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a> <span class="relationship">supports</span><br><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Coronary artery disease, single-vessel: a 90 percent stenosis of the left anterior descending artery treated with a drug-eluting stent three weeks ago; mild disease elsewhere. No angina since</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Non-ST-elevation myocardial infarction three weeks ago, within the four-week acute period: chest pressure while carrying painting gear, peak high-sensitivity troponin T 1,240 ng/L, stent to the left anterior descending artery the next day</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Mildly reduced left ventricular ejection fraction after the infarction: 45 percent on the hospital echocardiogram, with an anterior wall that moves poorly; no symptoms or signs of heart failure</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Essential hypertension, known for about six years and treated with diet until the infarction; lisinopril started in hospital</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hyperlipidemia: LDL cholesterol 156 mg/dL in hospital before treatment; high-intensity atorvastatin started then</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Acute viral gastroenteritis: two days of watery diarrhoea and vomiting after a household contact with a stomach illness, with mild dehydration (light-headed on standing; creatinine 1.08 mg/dL from 0.84). Resolved within three days</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.5 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>77 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>96 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.6%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-02</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-16</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>8</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>144 mg/dL<div class="muted">Reference 100-199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>48 mg/dL (low)<div class="muted">Reference 50-100 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>118 mg/dL<div class="muted">Reference 0-149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>72 mg/dL<div class="muted">Reference 0-99 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Lipoprotein a [Mass/volume] in Serum or Plasma</td>
+    <td>22 mg/dL<div class="muted">Reference &lt;=29 mg/dL</div></td>
+    <td>http://loinc.org · 10835-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-04</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>123 mg/dL<div class="muted">Reference 100-199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-04</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>50 mg/dL<div class="muted">Reference 50-100 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-04</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>104 mg/dL<div class="muted">Reference 0-149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-04</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>52 mg/dL<div class="muted">Reference 0-99 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-04</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>136 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.9 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.08 mg/dL (high)<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>57 mL/min/1.73 m² (low)<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>92 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>27 mg/dL (high)<div class="muted">Reference 8-23 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Carbon dioxide, total [Moles/volume] in Serum or Plasma</td>
+    <td>22 mmol/L<div class="muted">Reference 22-29 mmol/L</div></td>
+    <td>http://loinc.org · 2028-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.6 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>9.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>281 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.5 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>75 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>95 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Total score [Mini-Cog]</td>
+    <td>5</td>
+    <td>http://loinc.org · 72233-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>122 mg/dL<div class="muted">Reference 100-199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>54 mg/dL<div class="muted">Reference 50-100 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>96 mg/dL<div class="muted">Reference 0-149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>49 mg/dL<div class="muted">Reference 0-99 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.6 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.82 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>79 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>94 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-02</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Body weight</td><td>72 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Body mass index (BMI) [Ratio]</td><td>29.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Diastolic blood pressure</td><td>84 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-02</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Body weight</td><td>71.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Body mass index (BMI) [Ratio]</td><td>29 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Systolic blood pressure</td><td>136 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body weight</td><td>70.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body mass index (BMI) [Ratio]</td><td>28.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Heart rate</td><td>62 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body weight</td><td>69.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body mass index (BMI) [Ratio]</td><td>28.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Heart rate</td><td>60 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body weight</td><td>68 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body mass index (BMI) [Ratio]</td><td>27.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Heart rate</td><td>58 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body weight</td><td>67.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body mass index (BMI) [Ratio]</td><td>27.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Systolic blood pressure</td><td>104 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Diastolic blood pressure</td><td>64 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body temperature</td><td>37.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body weight</td><td>68.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body mass index (BMI) [Ratio]</td><td>27.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Heart rate</td><td>60 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Painter and writer: paints the forests and shoreline, outdoors in all weathers, carrying her easel, canvases and a folding stool, and works in a studio at home; she has also begun to write stories from her travels. The chest pressure began while she was carrying her gear uphill to paint</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: unmarried; lives alone in a small house with a studio; friends visit often, and she prefers to manage on her own. Drives to painting sites, sometimes camping in a small trailer for several days</li><li><span class="badge grade-S" title="Synthetic">S</span> Exposures: never smoked; one or two glasses of wine a week; no drug use; two cups of coffee a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Diet and activity: eats simply at home, with bread, cheese and cured meats most days and few vegetables; walks a great deal when painting but takes no other regular exercise</li><li><span class="badge grade-S" title="Synthetic">S</span> Coverage and language: Medicare Part A and B since her 65th birthday two months ago, with a supplement plan; first language English. She asked to be addressed as Ms. Carr and to be told plainly what is wrong and what to do</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all activities and instrumental activities of daily living; drives. Since the heart attack she walks about 10 minutes at a time on the flat and has not painted outdoors or carried her gear</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, oriented and forthright; speech normal. Mood &quot;cross and low, because I can&#39;t work&quot;; affect a little flat but reactive, with flashes of humour; thought organized; no thoughts of self-harm; insight and judgment intact. PHQ-2 2</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Aspirin 81 mg delayed-release oral tablet, one tablet daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Ticagrelor 90 mg oral tablet, one tablet twice daily, for twelve months after the stent</li><li><span class="badge grade-S" title="Synthetic">S</span> Atorvastatin 80 mg oral tablet, one tablet daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Metoprolol succinate 25 mg extended-release oral tablet, one tablet daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Metoprolol succinate 50 mg extended-release oral tablet, one tablet daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Lisinopril 5 mg oral tablet, one tablet daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Nitroglycerin 0.4 mg sublingual tablet, one tablet under the tongue for chest pain, repeated every five minutes up to three tablets; call 911 if the pain is not better five minutes after the first</li><li><span class="badge grade-S" title="Synthetic">S</span> Pantoprazole 40 mg delayed-release oral tablet, one tablet daily while on two antiplatelet drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Ezetimibe 10 mg oral tablet, one tablet daily, with atorvastatin</li><li><span class="badge grade-S" title="Synthetic">S</span> Ondansetron 4 mg orally disintegrating tablet, one tablet on the tongue every eight hours as needed for vomiting, for up to three days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> In hospital, the day after admission: coronary angiography and a drug-eluting stent to a 90 percent stenosis of the proximal left anterior descending artery, by the wrist; 30 to 40 percent narrowings of the right coronary and circumflex arteries left alone</li><li><span class="badge grade-S" title="Synthetic">S</span> In hospital: transthoracic echocardiogram showing a left ventricular ejection fraction of 45 percent with reduced movement of the anterior wall and apex; no clot, no significant valve disease</li><li><span class="badge grade-S" title="Synthetic">S</span> Resting 12-lead electrocardiogram at intake: sinus rhythm at 74 per minute; Q waves absent; T-wave inversion in V2 to V4, as on discharge; QTc 438 ms</li><li><span class="badge grade-S" title="Synthetic">S</span> Supervised cardiac rehabilitation (phase 2), three sessions a week: 36 sessions of monitored exercise, education on diet, medicines and symptoms, and support for stress and mood; peak exercise capacity rose from 4.8 to 7.2 metabolic equivalents</li><li><span class="badge grade-S" title="Synthetic">S</span> Repeat transthoracic echocardiogram, about four months after the stent: left ventricular ejection fraction 54 percent, with only slight reduced movement at the apex; normal valves</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody screening at the preventive examination: nonreactive</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B screening (surface antigen, surface antibody and core antibody) at the preventive examination: no infection, past or present, and not immune</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 20 minutes, with her consent</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram two weeks after the preventive examination: BI-RADS 1, negative; next in two years</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan (DXA) two weeks after the preventive examination: lowest T-score -1.6 at the left femoral neck, -1.2 at the lumbar spine; low bone mass without osteoporosis. Ten-year fracture risk by FRAX 11 percent for a major osteoporotic fracture and 1.4 percent for the hip, below the thresholds for drug treatment</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2025-10-14: Influenza vaccine, high-dose, this season, at her pharmacy</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-13: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-20: RSV vaccine, single dose, at her pharmacy a week after the preventive examination</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-20: Recombinant zoster vaccine, dose 1 of 2, at her pharmacy</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-20: Tdap booster, at her pharmacy</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-21: Recombinant zoster vaccine, dose 2 of 2, at her pharmacy</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-05: Influenza vaccine, high-dose, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 12 January 1903: In her early thirties, while studying art in England, a stay of just over 14 months in a sanatorium after nervous strain and severe headaches. The diagnosis recorded then was &quot;hysteria&quot;, a label no longer used, and she was discharged recorded as cured; by her own later account the treatment was massage, electricity and heavy feeding. No modern diagnosis is assigned <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1910: In her late thirties, in Paris, a breakdown from nervous exhaustion, with a slow recovery in an infirmary and then a stay in Sweden. No modern diagnosis is assigned <span class="muted">(CLM-0006)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died after a long illness with tuberculosis</li><li><span class="badge grade-D" title="Documented">D</span> father: Died some years after retiring from business; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> brother: Died young of tuberculosis in a sanatorium</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Blood pressure below 130/80 mm Hg</td><td>2026-03-09</td><td>completed</td><td>126/76 mm Hg on metoprolol succinate 50 mg and lisinopril 5 mg</td></tr>
+  <tr><td>LDL cholesterol below 55 mg/dL</td><td>2026-05-04</td><td>completed</td><td>LDL 52 mg/dL on atorvastatin 80 mg and ezetimibe 10 mg, from 156 before treatment</td></tr>
+  <tr><td>Finish cardiac rehabilitation and walk 30 minutes on five days a week, then return to painting outdoors and carrying her own gear</td><td>2026-07-13</td><td>completed</td><td>36 sessions completed; walking 30 to 40 minutes most days; painting outdoors again with a lighter pack and a cart</td></tr>
+  <tr><td>Mood lifting as she recovers: PHQ-9 below 5</td><td>2026-05-04</td><td>completed</td><td>PHQ-9 3, from 8 two weeks after intake</td></tr>
+  <tr><td>Twelve months of dual antiplatelet therapy without serious bleeding, then aspirin alone</td><td>2026-10-05</td><td>active</td><td>Nine months without bleeding or a missed dose, including through the stomach illness; ticagrelor to stop at twelve months</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Cardiology consultation within two weeks: confirm the antiplatelet plan and its length, advise on the mildly reduced ejection fraction and when to repeat the echocardiogram, set the blood pressure and cholesterol targets and the drug changes to reach them, and advise on rehabilitation and a safe return to outdoor painting, driving and camping</td><td>completed</td><td>GL-ACS-2025, GL-CMID-2026, GL-CCD-2023</td></tr>
+  <tr><td>Medicines: aspirin and ticagrelor every day without a gap, never stopped for a dental or other procedure without a word with cardiology first; atorvastatin 80 mg, metoprolol succinate, lisinopril and pantoprazole; nitroglycerin under the tongue for chest pain, and a 911 call if the pain is not better five minutes after the first tablet</td><td>completed</td><td>GL-ACS-2025, GL-CMID-2026</td></tr>
+  <tr><td>Tests: kidney function, potassium, blood count, HbA1c and liver tests at intake; resting ECG; lipid panel four to eight weeks after starting atorvastatin</td><td>completed</td><td>GL-ACS-2025, GL-CMID-2026, GL-DYSLIP-2026</td></tr>
+  <tr><td>Cardiac rehabilitation: enrolment in the hospital&#39;s supervised program, three sessions a week for twelve weeks, starting in about three weeks, covered by Medicare after a heart attack</td><td>completed</td><td>GL-CCD-2023, GL-CMID-2026</td></tr>
+  <tr><td>Daily life: walks on the flat, adding five minutes every few days; nothing heavier than a bag of groceries and no carrying gear uphill until rehabilitation clears it; a Mediterranean-style diet with less salt and more vegetables, fish and beans</td><td>completed</td><td>GL-CCD-2023, GL-CMID-2026, GL-AHA-HTN-2025</td></tr>
+  <tr><td>Mood after the heart attack: a PHQ-9 at the next visit and depression screening at each review; time at each visit for her worries about work and independence; plain, direct explanations as she asked</td><td>completed</td><td>GL-USPSTF-DEP-2023, GL-CCD-2023, GL-CLAS-2013</td></tr>
+  <tr><td>Metoprolol succinate up to 50 mg daily for a blood pressure of 136/82 with a heart rate of 74; home blood pressure readings twice a day for a week before each visit, aiming below 130/80</td><td>completed</td><td>GL-AHA-HTN-2025, GL-CMID-2026, GL-CCD-2023</td></tr>
+  <tr><td>Repeat echocardiogram at least 90 days after the stent, to reassess the ejection fraction of 45 percent; ticagrelor and aspirin for twelve months from the stent, then aspirin alone; LDL goal below 55 mg/dL, with ezetimibe if atorvastatin alone does not reach it</td><td>completed</td><td>GL-ACS-2025, GL-CMID-2026, GL-DYSLIP-2026</td></tr>
+  <tr><td>Ezetimibe 10 mg daily added to atorvastatin 80 mg for an LDL of 72 mg/dL; lipid panel again in four to eight weeks</td><td>completed</td><td>GL-DYSLIP-2026, GL-CMID-2026</td></tr>
+  <tr><td>Imaging safety net: every imaging appointment confirmed by phone and through the portal, with the address and phone number checked at each visit, and a weekly nurse check of open imaging orders; the missed echocardiogram rebooked for ten days after the four-month review</td><td>completed</td><td>GL-ACS-2025, GL-CMID-2026</td></tr>
+  <tr><td>Sick-day rules, written on a card: when vomiting or with diarrhoea and unable to drink normally, pause lisinopril (for up to 48 hours) and restart once eating and drinking for a day; take metoprolol unless light-headed on standing; never stop aspirin or ticagrelor, and call the same day if a whole day&#39;s ticagrelor cannot be kept down; no ibuprofen or naproxen; oral rehydration solution; ondansetron for up to three days; return for blood in the stool, fever above 38.5 °C, fainting, chest pain or no urine for 12 hours</td><td>completed</td><td>GL-IDSA-DIARR-2017, GL-ACS-2025, GL-AHA-HTN-2025</td></tr>
+  <tr><td>Prevention: PCV20 at the preventive examination; RSV, the recombinant zoster series and Tdap at her pharmacy; high-dose influenza and COVID-19 vaccines in the autumn; screening mammogram and bone density scan booked; colon screening up to date; hepatitis B vaccine offered</td><td>completed</td><td>GL-CDC-IMZ-2026, GL-PREV-2026, GL-USPSTF-BREAST-2024, GL-USPSTF-OSTEO-2025</td></tr>
+  <tr><td>At twelve months from the stent: stop ticagrelor and continue aspirin 81 mg alone for life, and stop pantoprazole at the same time; continue atorvastatin, ezetimibe, metoprolol and lisinopril; lipid panel every six to twelve months; a cardiology visit at twelve months and primary care every six months</td><td>scheduled</td><td>GL-ACS-2025, GL-CMID-2026, GL-CCD-2023</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-02</strong> — New patient visit three weeks after a heart attack treated with a stent: medicines, risk factors, recovery and cardiology referral <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-16</strong> — Two-week review with the cardiology consultation the same day: antiplatelet plan, heart function, blood pressure, cholesterol target and rehabilitation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-09</strong> — Eight-week review: lipid panel on atorvastatin, blood pressure on the higher metoprolol dose, rehabilitation and mood <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-05-04</strong> — Four-month review: lipid panel on ezetimibe, completion of rehabilitation, mood, and the repeat echocardiogram <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-06-08</strong> — Same-day sick visit for vomiting and diarrhoea with light-headedness <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-07-13</strong> — Welcome to Medicare preventive examination <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-05</strong> — Care-plan review at nine months: heart, cholesterol, blood pressure, vaccines and the plan for the end of dual antiplatelet therapy <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Initial Preventive Physical Examination</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Cardiology referral</a></li><li><a href="notes/consult-01.md">Cardiology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Initial Preventive Physical Examination</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Cardiology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Cardiology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.biographi.ca/en/bio/carr_emily_17E.html" target="_blank" rel="noreferrer">Tippett M. Carr, Emily. Dictionary of Canadian Biography, volume 17 (1941-1950)</a></td>
+    <td>University of Toronto and Université Laval</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://royalbcmuseum.bc.ca/assets/2011-01-17-The-Other-Emily-Emily-Carr-Chronology.pdf" target="_blank" rel="noreferrer">Emily Carr chronology (media backgrounder for the exhibition The Other Emily)</a></td>
+    <td>Royal BC Museum</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/carr-emily-1871-1945" target="_blank" rel="noreferrer">Carr, Emily (1871-1945). Women in World History: A Biographical Encyclopedia</a></td>
+    <td>Gale, via Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://canadianwritersabroad.com/2024/05/31/carrs-curse/" target="_blank" rel="noreferrer">Martens D. Carr&#39;s curse</a></td>
+    <td>Canadian Writers Abroad (blog)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=942" target="_blank" rel="noreferrer">Carr, Emily National Historic Person (Directory of Federal Heritage Designations)</a></td>
+    <td>Parks Canada</td>
+    <td>government</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check ticagrelor with aspirin 81 mg for twelve months and then aspirin alone, pantoprazole on dual therapy at 65, the LDL goal below 55 mg/dL with ezetimibe added, metoprolol succinate 25 then 50 mg and lisinopril 5 mg, the echocardiogram after 90 days for an ejection fraction of 45 percent, the sick-day rules at the gastroenteritis visit, the Welcome to Medicare examination and vaccines, and the missed echocardiogram recorded as a deviation.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>She died in 1945; the recent-death rule does not apply. Claims rest on the Dictionary of Canadian Biography, a Royal BC Museum chronology, the Gale Women in World History entry, an essay reporting the Suffolk Record Office&#39;s confirmation of her sanatorium record, and Parks Canada. Her heart attacks and strokes are documented in lay terms; every clinical detail of the modern episode is synthetic. The strokes, later heart attacks and death are later history and are not modelled.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>The sanatorium stay and the breakdown in Paris are recorded as documented, with the historical label &quot;hysteria&quot; in quotation marks, sensitive_content true, and no modern psychiatric diagnosis. Low mood after the heart attack is screened (PHQ-2 2, PHQ-9 8) and lifts with recovery; no score reaches the threshold for a safety assessment. Her work in First Nations villages is mentioned only in history claims, factually. No real person other than the patient is given a decision, statement or health fact in the modern episode.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET037&amp;title=%5BHR-ET037%5D%20Emily%20Carr%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET037", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

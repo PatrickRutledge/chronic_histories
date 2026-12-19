@@ -1,0 +1,50 @@
+# Patient Care Plan
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+- Patient: Sukumar Ray (real historical name used in a fictional teaching record)
+- Synthetic MRN: HR-ET039-SYN-TD
+- Date: 1921-03-02
+- Fictional facility: St. Posthumous Health Center
+- Fictional author: Wilhelmina Corbett-Nakashima, MD
+- Calendar frame: true historical dates (modern content is anachronistic)
+
+> True-date frame: synthetic events are moved into the patient's historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.
+
+## What we are working on
+
+- He has had fevers most evenings for eight weeks, has lost about 7 kg, and feels a heavy fullness under his left ribs **S**
+- He has heard that kala-azar kills, and wants to know whether it can be cured and how long treatment will keep him from work **S**
+- He wants to keep writing and drawing for the magazine's next issue and to get back to his Monday-evening club **S**
+- He wants clear written summaries in English and Bengali, and an interpreter for the consent discussion **S**
+
+## Your goals
+
+- Fever gone within a week of starting treatment. Target: 1921-03-24. Recorded outcome: His last fever was on the third day of treatment; afebrile since. **S**
+- All seven doses of liposomal amphotericin B given on schedule, without kidney injury or a serious infusion reaction. Target: 1921-03-24. Recorded outcome: Seven doses, 1085 mg in all, given on days 1 to 5, 14 and 21; creatinine rose at most to 0.96 mg/dL; potassium and magnesium fell on the ninth day and were corrected by mouth. **S**
+- White cells and platelets back to normal by the end of treatment. Target: 1921-03-24. Recorded outcome: White cells 4.6 and platelets 168 (x10^3/uL) on day 21; hemoglobin 10.4 g/dL and still recovering. **S**
+- Weight back to at least 58 kg and back to full-time work and his magazine. Target: 1921-06-23. Recorded outcome: 58.2 kg three months after treatment, up 6.2 kg from intake; full-time work since five weeks after treatment, and the magazine's next issue went out with his drawings. **S**
+- Definitive cure: no relapse six months after treatment, with a spleen of normal size. Target: 1921-09-22. Recorded outcome: In progress: no fever, weight loss or skin change three months after treatment; spleen 13.5 cm on ultrasound, down from 19.5 cm, and just palpable. **S**
+
+## What we agreed to do
+
+- Infectious diseases (tropical medicine) consultation in two days to confirm the diagnosis with a bone marrow aspirate for microscopy, culture and PCR, exclude other causes, choose the treatment regimen, and plan monitoring and follow-up for relapse. Guideline: Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Aronson N, et al. Clin Infect Dis 2016;63(12):e202-e264 (PMID 27941151) (2016); Clinical Care of Leishmaniasis (for health care providers) (current); Clinical Overview of Leishmaniasis (for health care providers) (current) **S**
+- Tests at intake: rK39 rapid test; blood count with reticulocytes, liver tests, total protein and albumin, kidney function, electrolytes, magnesium, C-reactive protein and ferritin; HIV antigen and antibody test; hepatitis B and C tests; three sets of malaria smears with a rapid antigen test; two blood cultures; chest X-ray; abdominal ultrasound. Guideline: Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Aronson N, et al. Clin Infect Dis 2016;63(12):e202-e264 (PMID 27941151) (2016); 510(k) premarket notification K023483: Kalazar Detect (InBios International), substantially equivalent, 21 CFR 866.3870 (2003); CMID: Clinical Monitoring Intelligence Database, Anemia monograph (2026); Human Immunodeficiency Virus (HIV) Infection: Screening (2019) **S**
+- Until treatment starts: acetaminophen for fever, no more than 3000 mg a day; no aspirin, ibuprofen or naproxen because of the low platelet count; a soft toothbrush; go to the emergency department for bleeding, black stools, fever above 39.5 degrees C, shortness of breath, or abdominal pain. Guideline: Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Aronson N, et al. Clin Infect Dis 2016;63(12):e202-e264 (PMID 27941151) (2016) **S**
+- Language and culture: English for his care, which he chose; a qualified Bengali medical interpreter offered for the consent discussion and any complex decision, never a relative or friend; written summaries of the diagnosis, treatment and warning signs in English and Bengali. Guideline: National Standards for Culturally and Linguistically Appropriate Services in Health and Health Care (National CLAS Standards) (2013) **S**
+- Treatment: liposomal amphotericin B 3 mg/kg (155 mg) intravenously over two hours on days 1 to 5, 14 and 21 at the infusion center, each dose after 500 mL of 0.9% saline: seven doses, 21 mg/kg in all. Guideline: Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Aronson N, et al. Clin Infect Dis 2016;63(12):e202-e264 (PMID 27941151) (2016); AmBisome (amphotericin B) liposome for injection: prescribing information (visceral leishmaniasis dosing; laboratory evaluation of renal, hepatic and hematopoietic function and serum electrolytes, particularly magnesium and potassium) (Revised 11/2024); Clinical Care of Leishmaniasis (for health care providers) (current) **S**
+- Monitoring: creatinine, potassium and magnesium before the doses on days 1, 3, 5, 14 and 21, and a blood count on days 14 and 21; response judged by temperature, spleen size, weight and blood counts, without a routine repeat bone marrow; reviews at the end of treatment and one, three, six and twelve months after it for relapse, with a skin check each time for post-kala-azar dermal leishmaniasis. Guideline: Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Aronson N, et al. Clin Infect Dis 2016;63(12):e202-e264 (PMID 27941151) (2016); AmBisome (amphotericin B) liposome for injection: prescribing information (visceral leishmaniasis dosing; laboratory evaluation of renal, hepatic and hematopoietic function and serum electrolytes, particularly magnesium and potassium) (Revised 11/2024); Leishmaniasis: fact sheet (visceral leishmaniasis and post-kala-azar dermal leishmaniasis) (2023) **S**
+- Low potassium and magnesium: potassium chloride 20 mEq and magnesium oxide 400 mg twice daily to the end of treatment; standing orders so that creatinine, potassium and magnesium are drawn at the infusion center before every remaining dose, with results sent to the clinic the same day. Guideline: Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Aronson N, et al. Clin Infect Dis 2016;63(12):e202-e264 (PMID 27941151) (2016); AmBisome (amphotericin B) liposome for injection: prescribing information (visceral leishmaniasis dosing; laboratory evaluation of renal, hepatic and hematopoietic function and serum electrolytes, particularly magnesium and potassium) (Revised 11/2024) **S**
+- Prevention: hepatitis B vaccine in two doses; Tdap now; influenza vaccine in the autumn; interferon-gamma release assay for latent tuberculosis because he lived in India; on any future stay in a kala-azar area, sleep under an insecticide-treated bed net, use repellent and cover the skin from dusk to dawn. Guideline: Clinical Overview of Leishmaniasis (for health care providers) (current); Medicare Preventive Services reference: visit templates, screening cascades, and documentation elements (2026); Adult Immunization Schedule by Age (2026); Latent Tuberculosis Infection in Adults: Screening (2023) **S**
+- After treatment: review at six months for definitive cure and at twelve months; no routine test of cure or repeat rK39 test, which can stay positive for more than a year; return at once for fever, weight loss, abdominal swelling, or pale or raised patches on the face or body over the next two years. Guideline: Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Aronson N, et al. Clin Infect Dis 2016;63(12):e202-e264 (PMID 27941151) (2016); Leishmaniasis: fact sheet (visceral leishmaniasis and post-kala-azar dermal leishmaniasis) (2023) **S**
+
+## Follow-up
+
+- 1921-03-02: New patient visit for eight weeks of fever, weight loss and abdominal fullness after five weeks in villages in northern Bihar, India: a large spleen, low blood counts and a positive rK39 rapid test for visceral leishmaniasis (kala-azar), tests for malaria, HIV and other causes, abdominal ultrasound, and an infectious diseases consultation in two days **S**
+- 1921-03-04: Infectious diseases (tropical medicine) consultation, bone marrow aspirate and the first dose of liposomal amphotericin B **S**
+- 1921-03-24: End-of-treatment review on the day of the seventh and last liposomal amphotericin B dose: fever, spleen, blood counts, kidney function, potassium and magnesium, and the bone marrow PCR result **S**
+- 1921-04-21: Four-week review after treatment: clinical response, blood counts, protein and inflammation tests, and relapse and skin checks **S**
+- 1921-05-19: Periodic adult preventive visit **S**
+- 1921-06-23: Three-month review after treatment: spleen ultrasound, blood counts, relapse and skin checks, and the plan for the six-month review **S**
+
+This teaching document does not replace care from a qualified clinician.
