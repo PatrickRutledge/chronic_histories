@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ricardo Güiraldes — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Ricardo Güiraldes</h1>
+    <div>Case HR-ET043 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>13 February 1886 – 8 October 1927</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1986-02-13</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-02 at age 40</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET043-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Recognize lymphoma in primary care in a 40-year-old man with three months of enlarging painless neck lymph nodes, fevers, drenching night sweats, more than 10 percent weight loss, itching and two years of tiredness, with a widened mediastinum on chest x-ray, a raised ESR and anemia of inflammation. Get a tissue diagnosis by excisional biopsy rather than needle aspiration, stage with PET-CT by the Lugano classification, and arrange fertility preservation before any treatment. Follow curative combined-modality treatment for unfavorable early-stage classical Hodgkin lymphoma (ABVD with an interim PET after two cycles, then involved-site radiotherapy to 30 Gy), with the primary care role in toxicity monitoring: bleomycin lung toxicity and pulmonary function, doxorubicin and the heart, fever during chemotherapy, a cough during treatment, vaccines that are safe during and after chemotherapy, and culturally and linguistically appropriate care with a professional Spanish interpreter. Record and correct a missed pulmonary function test, and finish with a survivorship care plan for late effects of chest and neck radiotherapy and anthracycline.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET043&amp;title=%5BHR-ET043%5D%20Ricardo%20G%C3%BCiraldes%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>13 February 1886</td><td>Born in Buenos Aires into a wealthy landowning family; his father owned the estancia La Porteña at San Antonio de Areco.</td><td>CLM-0001</td></tr>
+  <tr><td>About 1887 to 1891</td><td>As a small child lived with his family in Paris for about four years; French was his first language.</td><td>CLM-0002</td></tr>
+  <tr><td>13 October 1913</td><td>Married Adelina del Carril.</td><td>CLM-0003</td></tr>
+  <tr><td>January to February 1924</td><td>His wife wrote of a nervous exhaustion that had flattened him after his novel Xaimaca; he could not get on with Don Segundo Sombra.</td><td>CLM-0004, CLM-0006</td></tr>
+  <tr><td>5 July 1924</td><td>Wrote to Valéry Larbaud of his exhaustion and poor physical state; a month later his wife wrote of rheumatism and an infection, improving.</td><td>CLM-0006</td></tr>
+  <tr><td>Mid-1925 (year probable)</td><td>Kept in bed for weeks under his doctor&#39;s orders, lying on his back with the head of the bed raised, unable to write and low in spirits.</td><td>CLM-0008</td></tr>
+  <tr><td>30 January 1926</td><td>His wife wrote that he had been troubled by his mouth.</td><td>CLM-0009</td></tr>
+  <tr><td>2 March 1926</td><td>The lymph nodes of his neck had grown alarmingly; an operation was weighed but judged hazardous, and X-ray treatment was chosen instead, with brief improvement.</td><td>CLM-0010</td></tr>
+  <tr><td>July 1926</td><td>Don Segundo Sombra was published, printed at San Antonio de Areco.</td><td>CLM-0011</td></tr>
+  <tr><td>8 October 1926</td><td>So exhausted after the book&#39;s publication that his doctor sent him to La Porteña to rest.</td><td>CLM-0012</td></tr>
+  <tr><td>1927</td><td>Sailed for France, intending to go on to India; went first to Arcachon, then was brought to Paris by ambulance.</td><td>CLM-0013</td></tr>
+  <tr><td>8 October 1927</td><td>Died in Paris at 41, in the house of his friend Alfredo González Garaño, of Hodgkin disease; the neck nodes had swollen again in his last weeks.</td><td>CLM-0014, CLM-0015, CLM-0016, CLM-0007, CLM-0017</td></tr>
+  <tr><td>After his death (date not given in the cited sources)</td><td>His body was returned to Argentina and buried at San Antonio de Areco.</td><td>CLM-0018</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Ricardo Güiraldes was born on 13 February 1886 in Buenos Aires, into a wealthy, aristocratic Argentine family. His father was mayor (intendente) of Buenos Aires at the time of the 1910 centenary and owned the estancia La Porteña at San Antonio de Areco, Buenos Aires Province; he spent much of his life between Buenos Aires, Europe and La Porteña.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.argentina.gob.ar/node/482026" target="_blank" rel="noreferrer">Ricardo Güiraldes, exponente de la novela autóctona [Ricardo Güiraldes, exponent of the native novel]</a> <span class="relationship">supports</span><br><a href="https://www.pagina12.com.ar/diario/cultura/7-11182-2002-10-08.html" target="_blank" rel="noreferrer">Hace hoy 75 años moría el escritor Ricardo Güiraldes [The writer Ricardo Güiraldes died 75 years ago today]. Página/12, 8 October 2002</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Ricardo_G%C3%BCiraldes" target="_blank" rel="noreferrer">Ricardo Güiraldes. Wikipedia (English)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>When he was about one year old his family took him to Europe, where they lived for four years in Paris; French was his first language, and by six he spoke Spanish, French and German.</strong><div class="muted">From an encyclopedia summary only; no primary source was read.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Ricardo_G%C3%BCiraldes" target="_blank" rel="noreferrer">Ricardo Güiraldes. Wikipedia (English)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He married Adelina del Carril on 13 October 1913.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Ricardo_G%C3%BCiraldes" target="_blank" rel="noreferrer">Ricardo Güiraldes. Wikipedia (English)</a> <span class="relationship">supports</span><br><a href="https://www.pagina12.com.ar/diario/cultura/7-11182-2002-10-08.html" target="_blank" rel="noreferrer">Hace hoy 75 años moría el escritor Ricardo Güiraldes [The writer Ricardo Güiraldes died 75 years ago today]. Página/12, 8 October 2002</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was a poet and novelist. After his novel Xaimaca he worked for years on Don Segundo Sombra, a novel of the gaucho and the pampa drawn from life at La Porteña.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span><br><a href="https://www.argentina.gob.ar/node/482026" target="_blank" rel="noreferrer">Ricardo Güiraldes, exponente de la novela autóctona [Ricardo Güiraldes, exponent of the native novel]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From the mid-1920s he read Eastern philosophy and theosophy intensely; his wife wrote to Valéry Larbaud that he was &quot;cada día más metido en el espiritualismo&quot; (more absorbed in spiritualism every day) and that India had become his passion.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Letters his wife wrote to Valéry Larbaud in January and February 1924 describe a nervous exhaustion (&quot;agotamiento nervioso&quot;) that had flattened him after Xaimaca and kept him from Don Segundo Sombra. On 5 July 1924 he wrote to Larbaud himself of feeling exhausted and of a poor physical state. A month later his wife wrote that he had rheumatism and that &quot;la infección lo incomoda todavía aunque bastante dominada&quot; (the infection still troubles him, though fairly well under control).</strong><div class="muted">Known only through Saz&#39;s quotations of unpublished letters; the nature of the infection and the rheumatism is not stated.</div></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Saz suggests that this exhaustion was an early symptom of Hodgkin disease, before any diagnosis, and calls any link between his back pains and diseased lymph nodes mere conjecture.</strong><div class="muted">Fatigue months or years before diagnosis is common in Hodgkin lymphoma but is not specific; a retrospective reading.</div></td>
+    <td>possible</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In letters of July and August, probably of 1925, his wife wrote that on his doctor&#39;s orders he was kept to a sanatorium-like regimen, lying on his back much of the day with the head of the bed raised 45 centimetres, unable to write, and that he was depressed and demoralized by it.</strong><div class="muted">The reason for the regimen is not stated in the quoted letters; low spirits are recorded as his wife described them, not as a diagnosis.</div></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 30 January 1926 his wife wrote that he had lately been troubled by his mouth (&quot;sufriendo de la boca&quot;).</strong><div class="muted">The mouth complaint is not described further.</div></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By early March 1926 the lymph nodes of his neck had grown to an alarming size. His wife wrote on 2 March 1926 that the doctors had seen no remedy but an operation, a serious undertaking because the nodes lay deep and close to the great vessels of the neck, including the jugular vein, and that they had then been told that two applications of X-rays would almost certainly return the nodes to normal. Saz writes that the radiation brought only a passing improvement.</strong></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Don Segundo Sombra was published in July 1926, printed by Francisco A. Colombo at San Antonio de Areco.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span><br><a href="https://www.argentina.gob.ar/node/482026" target="_blank" rel="noreferrer">Ricardo Güiraldes, exponente de la novela autóctona [Ricardo Güiraldes, exponent of the native novel]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After the book was published he was so exhausted that his doctor sent him to La Porteña to rest.</strong></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1927 he and his wife sailed for France, intending to travel on to India. Before sailing he told his friend Brandán Caraffa that he was going &quot;sin vuelta&quot; (without return). He went first to Arcachon, near the Atlantic coast, to recover, and was later brought to Paris by ambulance.</strong></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Ricardo_G%C3%BCiraldes" target="_blank" rel="noreferrer">Ricardo Güiraldes. Wikipedia (English)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in Paris on 8 October 1927, aged 41, in the house of his friend the painter Alfredo González Garaño.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.argentina.gob.ar/node/482026" target="_blank" rel="noreferrer">Ricardo Güiraldes, exponente de la novela autóctona [Ricardo Güiraldes, exponent of the native novel]</a> <span class="relationship">supports</span><br><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span><br><a href="https://www.pagina12.com.ar/diario/cultura/7-11182-2002-10-08.html" target="_blank" rel="noreferrer">Hace hoy 75 años moría el escritor Ricardo Güiraldes [The writer Ricardo Güiraldes died 75 years ago today]. Página/12, 8 October 2002</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Ricardo_G%C3%BCiraldes" target="_blank" rel="noreferrer">Ricardo Güiraldes. Wikipedia (English)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The sources give the cause of his death as Hodgkin disease (enfermedad de Hodgkin), a cancer of the lymphatic system; Saz also calls it &quot;linfogranuloma maligno&quot;, and Página/12 says only that he was ill with cancer.</strong><div class="muted">A diagnosis of his own time as later writers report it; no pathology report was read.</div></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span><br><a href="https://www.argentina.gob.ar/node/482026" target="_blank" rel="noreferrer">Ricardo Güiraldes, exponente de la novela autóctona [Ricardo Güiraldes, exponent of the native novel]</a> <span class="relationship">supports</span><br><a href="https://www.pagina12.com.ar/diario/cultura/7-11182-2002-10-08.html" target="_blank" rel="noreferrer">Hace hoy 75 años moría el escritor Ricardo Güiraldes [The writer Ricardo Güiraldes died 75 years ago today]. Página/12, 8 October 2002</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>An account of his death says that the lymph nodes of his neck swelled enormously again in his last weeks in Paris.</strong></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Neck lymph nodes enlarging over months, with a passing response to X-rays, years of exhaustion, and death within about eighteen months of the neck swelling, fit classical Hodgkin lymphoma, which had no curative treatment in the 1920s.</strong><div class="muted">Our reading of the sources. Other lymphomas and tuberculous lymphadenitis can look similar without a biopsy; no tissue diagnosis is recorded in the sources read.</div></td>
+    <td>probable</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His body was brought back to Argentina and buried at San Antonio de Areco.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.argentina.gob.ar/node/482026" target="_blank" rel="noreferrer">Ricardo Güiraldes, exponente de la novela autóctona [Ricardo Güiraldes, exponent of the native novel]</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Ricardo_G%C3%BCiraldes" target="_blank" rel="noreferrer">Ricardo Güiraldes. Wikipedia (English)</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Enlarged lymph nodes in the left neck and above the left collarbone, painless and growing for three months (largest about 5.5 cm on ultrasound), a 1.8 cm node in the right lower neck, a widened upper mediastinum on chest x-ray, evening fevers, drenching night sweats, 10.6 percent weight loss in six months and itching; suspected lymphoma, biopsy booked</td>
+    <td>resolved</td>
+    <td>provisional</td>
+    <td>both_with_link</td>
+    <td>CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Classical Hodgkin lymphoma, nodular sclerosis type, EBV-negative, stage IIB (Lugano): left cervical and supraclavicular, right lower cervical and anterior mediastinal nodes, with fevers, night sweats and weight loss; unfavorable early stage (B symptoms with ESR 52 mm/h, three nodal areas); mediastinal mass ratio 0.28, not bulky; no extranodal, splenic or marrow disease</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0015, CLM-0017</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Normocytic anemia (hemoglobin 11.4 g/dL) with low serum iron and transferrin saturation, high ferritin and a low reticulocyte count, in keeping with anemia of inflammation</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Acute cough and sore throat from a rhinovirus upper respiratory infection on day nine of the second ABVD cycle, without fever, low oxygen or lung changes; neutrophils 1.3</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>11.6 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>9.1 10*3/uL (high)<div class="muted">Reference 1.5-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Lymphocytes [#/volume] in Blood by Automated count</td>
+    <td>0.9 10*3/uL (low)<div class="muted">Reference 1-4.8 10*3/uL</div></td>
+    <td>http://loinc.org · 731-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.4 g/dL (low)<div class="muted">Reference 13.5 to 17.5 g/dL for men; anemia in men is below 13.0 g/dL by the CMID definition</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>84 fL<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>448 10*3/uL (high)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Reticulocytes/Erythrocytes in Blood by Automated count</td>
+    <td>0.9%<div class="muted">Reference 0.5-2.5%</div></td>
+    <td>http://loinc.org · 17849-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.92 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>108 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>92 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.3 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.4 g/dL (low)<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>28 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>142 U/L (high)<div class="muted">Reference 40-129 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference 0.2-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>310 U/L (high)<div class="muted">Reference 140-280 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>6.1 mg/dL<div class="muted">Reference 3.5-7.2 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood</td>
+    <td>52 mm/h (high)<div class="muted">Reference Up to 15 mm/h for men under 50; above 30 mm/h with B symptoms (or above 50 without) is an unfavorable risk factor in early-stage Hodgkin lymphoma</div></td>
+    <td>http://loinc.org · 30341-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>42 mg/L (high)<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Iron [Mass/volume] in Serum or Plasma</td>
+    <td>38 ug/dL (low)<div class="muted">Reference 50-170 ug/dL</div></td>
+    <td>http://loinc.org · 2498-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Iron binding capacity [Mass/volume] in Serum or Plasma</td>
+    <td>236 ug/dL (low)<div class="muted">Reference 250-450 ug/dL</div></td>
+    <td>http://loinc.org · 2500-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Iron saturation [Mass Fraction] in Serum or Plasma</td>
+    <td>16% (low)<div class="muted">Reference 20-50%</div></td>
+    <td>http://loinc.org · 2502-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>520 ng/mL (high)<div class="muted">Reference 30 to 400 ng/mL for men; with inflammation, iron deficiency is likely below 100 ng/mL or with transferrin saturation below 20 percent (CMID)</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>6</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>2</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-24</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>3.2 10*3/uL (low)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-24</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>1.3 10*3/uL (low)<div class="muted">Reference 1.5-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-24</td>
+    <td>Lymphocytes [#/volume] in Blood by Automated count</td>
+    <td>0.6 10*3/uL (low)<div class="muted">Reference 1-4.8 10*3/uL</div></td>
+    <td>http://loinc.org · 731-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-24</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.6 g/dL (low)<div class="muted">Reference 13.5 to 17.5 g/dL for men; anemia in men is below 13.0 g/dL by the CMID definition</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-24</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>236 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-24</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>9 mg/L (high)<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-16</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>186 mg/dL<div class="muted">Reference &lt;=199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-16</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>52 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-16</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>114 mg/dL<div class="muted">Reference Below 130 mg/dL; 190 mg/dL or more calls for a statin regardless of risk</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-16</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>98 mg/dL<div class="muted">Reference &lt;=149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-16</td>
+    <td>Left ventricular Ejection fraction</td>
+    <td>62%<div class="muted">Reference 52 to 72 percent in men; a fall of more than 10 points to below 53 percent is cancer therapy-related cardiac dysfunction</div></td>
+    <td>http://loinc.org · 10230-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-16</td>
+    <td>FEV1</td>
+    <td>4.12 L<div class="muted">Reference Lower limit of normal, GLI Global race-neutral equations for a man of 40, 178 cm; predicted 4.30 L</div></td>
+    <td>http://loinc.org · 20150-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-16</td>
+    <td>Forced vital capacity [Volume] Respiratory system</td>
+    <td>5.18 L<div class="muted">Reference Lower limit of normal, GLI Global race-neutral equations for a man of 40, 178 cm; predicted 5.31 L</div></td>
+    <td>http://loinc.org · 19870-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-16</td>
+    <td>FEV1/FVC</td>
+    <td>0.8<div class="muted">Reference Lower limit of normal for his age (GLI Global)</div></td>
+    <td>http://loinc.org · 19926-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-16</td>
+    <td>Diffusion capacity.carbon monoxide/Predicted</td>
+    <td>94%<div class="muted">Reference 80 percent of predicted or more is normal; a fall of 25 percent or more from baseline during bleomycin is a reason to stop it</div></td>
+    <td>http://loinc.org · 98130-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>1.9 10*3/uL<div class="muted">Reference 1.5-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Lymphocytes [#/volume] in Blood by Automated count</td>
+    <td>0.8 10*3/uL (low)<div class="muted">Reference 1-4.8 10*3/uL</div></td>
+    <td>http://loinc.org · 731-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.1 g/dL (low)<div class="muted">Reference 13.5 to 17.5 g/dL for men; anemia in men is below 13.0 g/dL by the CMID definition</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>262 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.88 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>31 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference 0.2-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.9 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood</td>
+    <td>14 mm/h<div class="muted">Reference Up to 15 mm/h for men under 50; above 30 mm/h with B symptoms (or above 50 without) is an unfavorable risk factor in early-stage Hodgkin lymphoma</div></td>
+    <td>http://loinc.org · 30341-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>192 U/L<div class="muted">Reference 140-280 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>2.4 10*3/uL<div class="muted">Reference 1.5-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Lymphocytes [#/volume] in Blood by Automated count</td>
+    <td>0.7 10*3/uL (low)<div class="muted">Reference 1-4.8 10*3/uL</div></td>
+    <td>http://loinc.org · 731-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.6 g/dL (low)<div class="muted">Reference 13.5 to 17.5 g/dL for men; anemia in men is below 13.0 g/dL by the CMID definition</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>231 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference 0.2-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.8 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>FEV1</td>
+    <td>4.08 L<div class="muted">Reference Lower limit of normal, GLI Global race-neutral equations for a man of 40, 178 cm; predicted 4.30 L</div></td>
+    <td>http://loinc.org · 20150-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Forced vital capacity [Volume] Respiratory system</td>
+    <td>5.1 L<div class="muted">Reference Lower limit of normal, GLI Global race-neutral equations for a man of 40, 178 cm; predicted 5.31 L</div></td>
+    <td>http://loinc.org · 19870-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>FEV1/FVC</td>
+    <td>0.8<div class="muted">Reference Lower limit of normal for his age (GLI Global)</div></td>
+    <td>http://loinc.org · 19926-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Diffusion capacity.carbon monoxide/Predicted</td>
+    <td>86%<div class="muted">Reference 80 percent of predicted or more is normal; a fall of 25 percent or more from baseline during bleomycin is a reason to stop it</div></td>
+    <td>http://loinc.org · 98130-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-15</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>3.1 10*3/uL<div class="muted">Reference 1.5-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Lymphocytes [#/volume] in Blood by Automated count</td>
+    <td>1 10*3/uL<div class="muted">Reference 1-4.8 10*3/uL</div></td>
+    <td>http://loinc.org · 731-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.2 g/dL (low)<div class="muted">Reference 13.5 to 17.5 g/dL for men; anemia in men is below 13.0 g/dL by the CMID definition</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>244 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood</td>
+    <td>8 mm/h<div class="muted">Reference Up to 15 mm/h for men under 50; above 30 mm/h with B symptoms (or above 50 without) is an unfavorable risk factor in early-stage Hodgkin lymphoma</div></td>
+    <td>http://loinc.org · 30341-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>176 U/L<div class="muted">Reference 140-280 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.6 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-30</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-02</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Body weight</td><td>63.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Body mass index (BMI) [Ratio]</td><td>20 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Heart rate</td><td>96 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Body temperature</td><td>37.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body weight</td><td>63.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body mass index (BMI) [Ratio]</td><td>19.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Heart rate</td><td>94 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body temperature</td><td>37.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Body weight</td><td>64.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Body mass index (BMI) [Ratio]</td><td>20.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Body temperature</td><td>37.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body weight</td><td>65 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body mass index (BMI) [Ratio]</td><td>20.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Body weight</td><td>66.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Body weight</td><td>68.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Body mass index (BMI) [Ratio]</td><td>21.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Body weight</td><td>69.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Body mass index (BMI) [Ratio]</td><td>22 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: novelist and poet, working on a long novel set on the pampa; spends part of each year at his family&#39;s cattle ranch in the country, where he rides most days when he is well</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: married, no children yet; lives with his wife in an apartment in the city and at the ranch. No relative is a source of history or a decision-maker in this episode</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: a glass of wine with dinner three or four evenings a week (AUDIT-C 2). Tobacco: never smoked. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Spanish and French from early childhood; reads English well but prefers Spanish for medical decisions. A professional Spanish medical interpreter is booked for every visit where treatment is discussed, and written information is given in Spanish</li><li><span class="badge grade-S" title="Synthetic">S</span> Faith and practice: reads Hindu philosophy and theosophy and meditates each morning; asks that treatment times leave him that hour; no dietary practice that changes his care</li><li><span class="badge grade-S" title="Synthetic">S</span> Plans a long journey to India within the next year or two</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths and supports: reflective and disciplined, writes every morning when he is well; close friends in the literary world; his wife and friends can drive him to treatment</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all self-care; works only two or three hours a day before tiring; has stopped riding in the last month; sleeps badly because he wakes drenched with sweat; ECOG performance status 1</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, calm and articulate; speaks quietly and asks directly whether this could be cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood &quot;tired rather than sad&quot;; PHQ-9 score 7 (mostly sleep, energy and appetite items) and GAD-7 score 6; no thoughts of self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two tablets up to three times a day as needed for fever or aches (no more than 3 g a day)</li><li><span class="badge grade-S" title="Synthetic">S</span> Doxorubicin 25 mg/m² (44 mg) by intravenous push through the port on days 1 and 15 of each 28-day cycle, four cycles</li><li><span class="badge grade-S" title="Synthetic">S</span> Bleomycin 10 units/m² (18 units) intravenously on days 1 and 15 of each 28-day cycle, four cycles</li><li><span class="badge grade-S" title="Synthetic">S</span> Vinblastine 6 mg/m² (10.6 mg) by intravenous push through the port on days 1 and 15 of each 28-day cycle, four cycles</li><li><span class="badge grade-S" title="Synthetic">S</span> Dacarbazine 375 mg/m² (665 mg) by intravenous infusion over one hour on days 1 and 15 of each 28-day cycle, four cycles</li><li><span class="badge grade-S" title="Synthetic">S</span> Dexamethasone 4 mg oral tablet, two tablets (8 mg) by mouth 30 minutes before each chemotherapy dose</li><li><span class="badge grade-S" title="Synthetic">S</span> Ondansetron 8 mg oral tablet, one tablet 30 minutes before each chemotherapy dose, then every 8 hours as needed for nausea for two days</li><li><span class="badge grade-S" title="Synthetic">S</span> Prochlorperazine 10 mg oral tablet, one tablet every 6 hours as needed for nausea not settled by ondansetron</li><li><span class="badge grade-S" title="Synthetic">S</span> Sennosides 8.6 mg oral tablet, two tablets at bedtime as needed for constipation from vinblastine and ondansetron</li><li><span class="badge grade-S" title="Synthetic">S</span> Lidocaine 2.5 percent and prilocaine 2.5 percent cream, a thick layer over the port under a dressing one hour before it is accessed</li><li><span class="badge grade-S" title="Synthetic">S</span> Benzonatate 100 mg oral capsule, one capsule up to three times a day as needed for cough, for up to seven days; swallow whole</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Chest x-ray, two views: widened upper mediastinum with a lobulated anterior mediastinal contour suggesting enlarged nodes; lungs clear; no pleural effusion</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the neck: a matted group of enlarged round nodes at left levels II to IV, 5.5 by 3.8 cm in all, lying deep to the sternocleidomastoid alongside the internal jugular vein and carotid artery, with loss of the fatty hilum; a separate 3.0 cm left supraclavicular node close to the skin; a 1.8 cm node at right level IV; no necrosis or calcification</li><li><span class="badge grade-S" title="Synthetic">S</span> Excisional biopsy of a 3.0 cm left supraclavicular lymph node under local anesthesia. Pathology: classical Hodgkin lymphoma, nodular sclerosis type; large Hodgkin and Reed-Sternberg cells positive for CD30 and CD15, weakly positive for PAX5, negative for CD20 and CD45, in a mixed inflammatory background with collagen bands; EBV-encoded RNA (EBER) negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Staging PET-CT (FDG) from skull base to mid-thigh: FDG-avid nodes at left cervical levels II to IV (conglomerate 5.4 by 3.7 cm, SUVmax 14.2), left supraclavicular, right level IV (1.8 cm) and anterior mediastinum (4.1 cm across; mediastinal mass ratio 0.28); no disease below the diaphragm; spleen normal in size without focal uptake; no focal bone marrow uptake; no lung or other extranodal disease. Stage II, three nodal areas</li><li><span class="badge grade-S" title="Synthetic">S</span> Transthoracic echocardiogram before doxorubicin: normal size and function, left ventricular ejection fraction 62 percent, global longitudinal strain -20 percent, no valve disease or pericardial effusion</li><li><span class="badge grade-S" title="Synthetic">S</span> Pulmonary function tests before bleomycin: normal spirometry and lung volumes; hemoglobin-corrected DLCO 94 percent of predicted</li><li><span class="badge grade-S" title="Synthetic">S</span> Sperm cryopreservation at the fertility center: two samples three days apart, with normal count and motility, stored before chemotherapy</li><li><span class="badge grade-S" title="Synthetic">S</span> Implantation of a single-lumen venous access port in the right upper chest under ultrasound and fluoroscopic guidance, away from the left neck nodes; tip at the cavoatrial junction; no complication</li><li><span class="badge grade-S" title="Synthetic">S</span> ABVD chemotherapy by the oncology infusion unit, four 28-day cycles (eight doses on days 1 and 15): doxorubicin 25 mg/m², bleomycin 10 units/m², vinblastine 6 mg/m² and dacarbazine 375 mg/m², all doses on schedule at full dose</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest x-ray, two views: lungs clear with no infiltrate, interstitial change or effusion; the mediastinal contour is smaller than at intake; port tip in good position</li><li><span class="badge grade-S" title="Synthetic">S</span> Interim PET-CT after two cycles of ABVD: residual uptake in the left cervical nodes no higher than the mediastinal blood pool, Deauville score 2; all other sites resolved; negative interim PET</li><li><span class="badge grade-S" title="Synthetic">S</span> Pulmonary function tests after two cycles, the morning before cycle three: spirometry unchanged; hemoglobin-corrected DLCO 90 percent of predicted, down 4 points from baseline</li><li><span class="badge grade-S" title="Synthetic">S</span> Pulmonary function tests after the last bleomycin dose: spirometry unchanged; hemoglobin-corrected DLCO 86 percent of predicted, down 8 points from baseline</li><li><span class="badge grade-S" title="Synthetic">S</span> Involved-site radiotherapy, 30 Gy in 15 daily fractions of 2 Gy, to the initially involved left cervical, left supraclavicular, right lower cervical and anterior mediastinal sites, by volumetric modulated arc therapy with deep-inspiration breath-hold to lower the heart and lung dose; planning CT a week before; completed without a break</li><li><span class="badge grade-S" title="Synthetic">S</span> End-of-treatment PET-CT twelve weeks after radiotherapy: no residual FDG uptake above the mediastinal blood pool at any site, Deauville score 2; mild diffuse uptake in the irradiated esophagus wall only; complete metabolic response</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-16: Influenza vaccine, trivalent, inactivated, preservative free, 0.5 mL intramuscularly in the left deltoid</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-16: COVID-19 mRNA vaccine, current-season formula, 0.3 mL intramuscularly in the right deltoid</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-16: Pneumococcal conjugate vaccine PCV20, 0.5 mL intramuscularly in the right deltoid</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-16: Recombinant zoster vaccine, dose 1 of 2, 0.5 mL intramuscularly in the left deltoid</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-16: Hepatitis B vaccine (HepB-CpG), dose 1 of 2, 0.5 mL intramuscularly in the left deltoid</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-30: Recombinant zoster vaccine, dose 2 of 2, 0.5 mL intramuscularly in the left deltoid</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-30: Hepatitis B vaccine (HepB-CpG), dose 2 of 2, 0.5 mL intramuscularly in the right deltoid</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1924: Months of exhaustion at 37 to 38 after finishing a novel, which kept him from writing <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> About August 1924: &quot;Rheumatism&quot; and an unnamed infection at 38, improving over weeks <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1925 (year probable): Weeks of bed rest on his doctor&#39;s orders at 39, lying on his back with the head of the bed raised; low in spirits during it <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> January 1926: Trouble with his mouth a month before the index date, not described further <span class="muted">(CLM-0009)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: No illness recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Tissue diagnosis and staging complete within three weeks of intake</td><td>2026-03-16</td><td>completed</td><td>Excisional biopsy three days after intake and PET-CT a week after intake; classical Hodgkin lymphoma, stage IIB, confirmed at the consultation two weeks after intake</td></tr>
+  <tr><td>Sperm banked before any chemotherapy</td><td>2026-03-16</td><td>completed</td><td>Two samples cryopreserved at the fertility center nine and eleven days after intake, before the first cycle</td></tr>
+  <tr><td>Fevers and night sweats gone and weight regained</td><td>2026-05-13</td><td>completed</td><td>No fever or night sweats since the second week of the first cycle; weight 63.5 kg at intake and 65.0 kg after two cycles</td></tr>
+  <tr><td>Negative interim PET-CT (Deauville score 1 to 3) after two cycles of ABVD</td><td>2026-05-13</td><td>completed</td><td>Deauville score 2 after two cycles: residual uptake no higher than the mediastinal blood pool</td></tr>
+  <tr><td>Four cycles of ABVD completed without a dose delay or a hospital admission</td><td>2026-07-15</td><td>completed</td><td>Eight doses over four cycles, all on schedule; no fever with neutropenia; one outpatient visit for a viral cough</td></tr>
+  <tr><td>Complete metabolic response on the end-of-treatment PET-CT</td><td>2026-10-30</td><td>completed</td><td>Deauville score 2 twelve weeks after radiotherapy: complete metabolic response</td></tr>
+  <tr><td>Back to writing every morning and riding again, with PHQ-9 below 5</td><td>2026-10-30</td><td>completed</td><td>Writing three to four hours each morning and riding twice a week; PHQ-9 7 at intake and 3 at the end of treatment</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Hematology-oncology consultation in two weeks for suspected lymphoma: review of the biopsy and PET-CT, staging, treatment and fertility</td><td>completed</td><td>GL-ESMO-LYM-2025, GL-LUGANO-2014</td></tr>
+  <tr><td>Excisional biopsy of the left supraclavicular node this week by the general surgeon, choosing the node close to the skin rather than the deep group beside the jugular vein; whole node sent fresh for lymphoma pathology; no fine-needle aspiration</td><td>completed</td><td>GL-ESMO-LYM-2025</td></tr>
+  <tr><td>PET-CT from the skull base to mid-thigh once the biopsy is done, before the hematology visit</td><td>completed</td><td>GL-LUGANO-2014, GL-ESMO-LYM-2025</td></tr>
+  <tr><td>Blood tests today for HIV, hepatitis B (surface antigen, core antibody and surface antibody) and hepatitis C, needed before any lymphoma treatment</td><td>completed</td><td>GL-ESMO-LYM-2025, GL-ASCO-HBV-2020</td></tr>
+  <tr><td>Fertility: sperm banking at the fertility center next week, before any chemotherapy</td><td>completed</td><td>GL-ASCO-FERT-2018</td></tr>
+  <tr><td>Warning signs: go to the emergency department at once for swelling of the face or arms, noisy breathing, trouble swallowing or breathlessness lying flat; call the clinic the same day for fever of 38.3 °C or more with shivering</td><td>completed</td><td>GL-ESMO-LYM-2025</td></tr>
+  <tr><td>Language: a professional Spanish medical interpreter at every visit where diagnosis or treatment is discussed, with written information in Spanish</td><td>completed</td><td>GL-NCCN-DISTRESS-2026</td></tr>
+  <tr><td>Venous access port in the right upper chest tomorrow, before the first cycle, because doxorubicin, vinblastine and dacarbazine are vesicants or irritants; flush every four weeks once chemotherapy ends</td><td>completed</td><td>GL-ESMO-LYM-2025</td></tr>
+  <tr><td>ABVD chemotherapy, four 28-day cycles from this week (doxorubicin 25 mg/m², bleomycin 10 units/m², vinblastine 6 mg/m², dacarbazine 375 mg/m² on days 1 and 15), with an interim PET-CT after two cycles; if Deauville 1 to 3, complete four cycles and then involved-site radiotherapy to 30 Gy; if Deauville 4 or 5, change to escalated BEACOPP for two cycles before radiotherapy</td><td>completed</td><td>GL-H10-2017, GL-ESMO-LYM-2025, GL-LUGANO-2014</td></tr>
+  <tr><td>Nausea: dexamethasone 8 mg and ondansetron 8 mg before each dose, ondansetron as needed for two days after, prochlorperazine for breakthrough nausea; sennosides for constipation</td><td>completed</td><td>GL-ASCO-ANTIEMETIC-2020</td></tr>
+  <tr><td>Bleomycin safety: pulmonary function tests with DLCO after two cycles and after the last dose; report new cough or breathlessness the same day; stop bleomycin for symptoms with lung changes or a fall in DLCO of 25 percent or more from baseline; tell any anesthetist about bleomycin; never smoke</td><td>completed</td><td>GL-ESMO-LYM-2025, GL-ATS-ERS-PFT-2022</td></tr>
+  <tr><td>Fever during chemotherapy: check the temperature before taking any acetaminophen; for 38.0 °C or more, or shivering, call the oncology line at once and go to the emergency department if told to; a written fever card in Spanish</td><td>completed</td><td>GL-ASCO-IDSA-FN-2018, GL-NCCN-INFX-2026</td></tr>
+  <tr><td>Vaccines: no live vaccines during treatment and for at least three months after it; inactivated vaccines (influenza, COVID-19, pneumococcal conjugate, recombinant zoster and hepatitis B) at the preventive visit once three months have passed since chemotherapy</td><td>completed</td><td>GL-CDC-IMZ-MC-2026, GL-NCCN-INFX-2026</td></tr>
+  <tr><td>Cough plan during chemotherapy: benzonatate as needed for up to a week, fluids and honey; the day-15 dose goes ahead if he has no fever; call the same day for fever of 38.0 °C or more, breathlessness, or a cough lasting beyond ten days</td><td>completed</td><td>GL-ESMO-LYM-2025, GL-ASCO-IDSA-FN-2018, GL-ARTI-2016</td></tr>
+  <tr><td>Bleomycin pulmonary function test moved to tomorrow morning, before the cycle-three infusion, with the oncology unit to see the DLCO result before giving bleomycin; a standing order for the end-of-bleomycin test, checked by the nurse coordinator</td><td>completed</td><td>GL-ESMO-LYM-2025, GL-ATS-ERS-PFT-2022</td></tr>
+  <tr><td>Involved-site radiotherapy to 30 Gy in 15 fractions from tomorrow, with deep-inspiration breath-hold; soft, cool food, salt-and-baking-soda mouth rinses and gentle skin care for the neck; call for pain on swallowing that stops him eating or drinking</td><td>completed</td><td>GL-ILROG-HL-2014, GL-H10-2017</td></tr>
+  <tr><td>Survivorship care plan: visits every three months for the first year, then every six months to year four, then yearly; no routine surveillance scans; TSH every year; blood pressure, lipids and glucose under primary care; echocardiogram six to twelve months after treatment; never smoke; report new lumps, fevers or sweats</td><td>scheduled</td><td>GL-ESMO-LYM-2025, GL-ASCO-CARDIO-2017</td></tr>
+  <tr><td>Port removal under local anesthesia next month now that the end-of-treatment PET-CT shows complete response</td><td>scheduled</td><td>GL-ESMO-LYM-2025</td></tr>
+  <tr><td>Travel clinic appointment at least two months before the journey to India: inactivated typhoid and hepatitis A vaccines, food and water advice, malaria advice for his route; no live vaccines until the oncology team agrees</td><td>scheduled</td><td>GL-CDC-IMZ-MC-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-02</strong> — New-patient visit for enlarging lumps in the neck for three months, with fevers, night sweats, weight loss and tiredness <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-16</strong> — Hematology-oncology consultation and treatment-planning visit after the lymph node biopsy and PET-CT <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-24</strong> — Same-day sick visit for cough and a sore throat during the second cycle of chemotherapy <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>2026-05-13</strong> — Review after two cycles of ABVD: interim PET-CT result, blood counts and treatment tolerance <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-07-15</strong> — End-of-chemotherapy review before involved-site radiotherapy <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-09-16</strong> — Periodic adult preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-30</strong> — End-of-treatment review: PET-CT result and survivorship care plan <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Hematology and oncology (lymphoma) referral</a></li><li><a href="notes/consult-01.md">Hematology and oncology (lymphoma) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Hematology and oncology (lymphoma) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Hematology and oncology (lymphoma) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://cvc.cervantes.es/Ensenanza/biblioteca_ele/aepe/pdf/congreso_35/congreso_35_31.pdf" target="_blank" rel="noreferrer">Saz SM. &quot;Me fui, como quien se desangra.&quot; Enfermedad y muerte en Don Segundo Sombra [&quot;I left, like one who bleeds to death&quot;: illness and death in Don Segundo Sombra]. Actas del XXXV Congreso Internacional de la Asociación Europea de Profesores de Español, pp. 305 to 314</a></td>
+    <td>Asociación Europea de Profesores de Español; Centro Virtual Cervantes (Instituto Cervantes)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.argentina.gob.ar/node/482026" target="_blank" rel="noreferrer">Ricardo Güiraldes, exponente de la novela autóctona [Ricardo Güiraldes, exponent of the native novel]</a></td>
+    <td>Secretaría de Cultura de la Nación, Argentina (argentina.gob.ar)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.pagina12.com.ar/diario/cultura/7-11182-2002-10-08.html" target="_blank" rel="noreferrer">Hace hoy 75 años moría el escritor Ricardo Güiraldes [The writer Ricardo Güiraldes died 75 years ago today]. Página/12, 8 October 2002</a></td>
+    <td>Página/12 (Buenos Aires)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://en.wikipedia.org/wiki/Ricardo_G%C3%BCiraldes" target="_blank" rel="noreferrer">Ricardo Güiraldes. Wikipedia (English)</a></td>
+    <td>Wikimedia Foundation</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check excisional biopsy of the superficial supraclavicular node rather than the deep cervical group, sperm banking before chemotherapy, the unfavorable early-stage risk grouping, ABVD for four cycles with an interim PET and involved-site radiotherapy to 30 Gy (the H10 standard arm) rather than chemotherapy alone or escalated BEACOPP, bleomycin continued after a viral cough, the missed pulmonary function test after two cycles, vaccines given after chemotherapy, and the survivorship plan.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>His birth, family and La Porteña, the childhood in Paris, his marriage, his writing and Eastern reading, the exhaustion and illness of 1924, the bed rest of about 1925, the mouth trouble of January 1926, the enlarged neck nodes and X-ray treatment of March 1926, the publication of Don Segundo Sombra, the rest at La Porteña, the voyage to France, Arcachon and Paris, his death of Hodgkin disease on 8 October 1927 and burial at San Antonio de Areco are documented (D), mostly through Saz&#39;s quotations of unpublished letters. That the early exhaustion was a symptom, and that the illness fits classical Hodgkin lymphoma, are retrospective (R).</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. The low spirits his wife described during the bed rest of about 1925 are a sensitive D claim and are not used as a diagnosis; the modern episode has no behavioral-health diagnosis (PHQ-9 7 at intake, falling to 3), so no safety assessment is required. His wife and friends appear only in history claims; nothing is said about their private lives.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET043&amp;title=%5BHR-ET043%5D%20Ricardo%20G%C3%BCiraldes%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET043", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
