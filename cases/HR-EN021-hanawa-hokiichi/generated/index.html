@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanawa Hokiichi — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Hanawa Hokiichi</h1>
+    <div>Case HR-EN021 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>23 June 1746 – 7 October 1821, in Edo (now Tokyo)</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1960-06-23</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-09 at age 65</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-EN021-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Diagnose and manage new type 2 diabetes in a 65-year-old Japanese scholar who has been blind since early childhood, and make every part of diabetes care work without sight: diagnosis from an HbA1c and a fasting glucose in the same sample (ADA 2026); metformin titrated for tolerance and a high-intensity statin for a high cardiovascular risk; diabetes self-management education and medical nutrition therapy given by audio, accessible electronic documents and touch, in Japanese with a qualified medical interpreter, with a meal plan built around the foods he eats; a talking glucose meter and pharmacy labels that speak; daily foot checks by touch, since he cannot see his feet, and what to do when that check finds a problem; an ophthalmology consultation that confirms what sight remains, explains why diabetic retinopathy screening has a different purpose in eyes with little or no vision while eye-health review still matters, and advises on vision rehabilitation for self-management; and Medicare annual wellness screening adapted to blindness (a verbal memory screen instead of a clock-drawing test). A urine albumin test missed because its instructions were print-only is recorded as a protocol deviation and fixed. The sick visit treats a mild diabetes-related foot infection he found by touch. Blindness is part of his life and work, not the problem to be solved. The modern episode is a teaching case, not a claim about his real health or care.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN021&amp;title=%5BHR-EN021%5D%20Hanawa%20Hokiichi%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>23 June 1746 (Enkyō 3, 5th month, 5th day)</td><td>Born in Hokino village, Kodama District, Musashi Province, the eldest son of the farmer Ogino Uhei; childhood name Toranosuke.</td><td>CLM-0001</td></tr>
+  <tr><td>1752 (Hōreki 2), at 7 by the traditional count</td><td>Loses his sight after an illness; renamed Tatsunosuke. Two dictionaries give the age as 5.</td><td>CLM-0002</td></tr>
+  <tr><td>1760 (Hōreki 10), at 15</td><td>Goes to Edo and becomes a pupil of Amatomi Sugaichi, a kengyō of the guild of blind men; from the next year he is allowed to study waka and Shinto.</td><td>CLM-0003</td></tr>
+  <tr><td>1769 (Meiwa 6), at 24</td><td>Studies national learning with Kamo no Mabuchi, who dies about half a year later.</td><td>CLM-0003</td></tr>
+  <tr><td>1775 (An&#39;ei 4), at 30</td><td>Rises to the guild rank of kōtō and takes the name Hanawa Hokiichi.</td><td>CLM-0004</td></tr>
+  <tr><td>1779 (An&#39;ei 8), at 34</td><td>Resolves to compile and publish the Gunsho ruijū, a collection of Japanese texts.</td><td>CLM-0005</td></tr>
+  <tr><td>1783 (Tenmei 3), at 38</td><td>Rises to the guild rank of kengyō.</td><td>CLM-0004</td></tr>
+  <tr><td>1786 (Tenmei 6), at 41</td><td>Publication of the Gunsho ruijū begins.</td><td>CLM-0005</td></tr>
+  <tr><td>1793 (Kansei 5), at 48</td><td>Founds the Wagaku Kōdansho, an institute for Japanese studies, with the shogunate&#39;s support.</td><td>CLM-0006</td></tr>
+  <tr><td>1819 (Bunsei 2), at 74</td><td>Completes the Gunsho ruijū.</td><td>CLM-0007</td></tr>
+  <tr><td>1821 (Bunsei 4), at 76</td><td>Appointed sōkengyō, the head of the guild of blind men.</td><td>CLM-0008</td></tr>
+  <tr><td>7 October 1821 (Bunsei 4, 9th month, 12th day)</td><td>Dies in Edo at 76 by the traditional count; the cited sources do not record the cause.</td><td>CLM-0009</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Hanawa Hokiichi was born on the 5th day of the 5th month of Enkyō 3 (23 June 1746 in the Gregorian calendar) in Hokino village, Kodama District, Musashi Province (now Kodama-machi Hokino, Honjō, Saitama Prefecture), the eldest son of the farmer Ogino Uhei. His family name at birth was Ogino and his childhood name Toranosuke.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span><br><a href="https://ja.wikipedia.org/wiki/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He lost his sight in childhood after an illness. Most dictionaries and the Saitama Prefecture chronology give the age as 7 by the traditional count (1752 in the chronology, when he was renamed Tatsunosuke), which is about five or six by the Western count; Encyclopedia Mypedia and the Obunsha history dictionary give 5. The Nipponica says the blindness was caused by an illness (病により失明); none of the dictionary or prefecture sources names the illness.</strong><div class="muted">Blindness of both eyes since early childhood, cause not recorded in the reliable sources read: the anchor for the modern problem of blindness. The record names no cause.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span><br><a href="https://ja.wikipedia.org/wiki/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]</a> <span class="relationship">context</span><br><a href="https://www.asahi-net.or.jp/~sg2h-ymst/yamatouta/sennin/hanawa.html" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi], in 千人万首 [A Thousand Poets, Ten Thousand Poems]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At 15 by the traditional count (1760) he went to Edo and became a pupil of Amatomi Sugaichi, a kengyō of the guild of blind men; the next year he was allowed to take up scholarship and studied waka poetry and Shinto. At 24 (1769), on Hagiwara Sōko&#39;s advice, he became a pupil of Kamo no Mabuchi, who died about half a year later.</strong><div class="muted">Context: a blind scholar trained within the guild system who learned texts by hearing them; the modern episode makes him a scholar who works with readers and screen-reading software.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He rose through the ranks of the guild of blind men: shūbun at 18 (1763), kōtō at 30 (1775), when he took the name Hanawa Hokiichi, and kengyō at 38 (1783).</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span><br><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1779 (An&#39;ei 8), at 34, he resolved to compile and publish the Gunsho ruijū, a great collection of Japanese texts; the Nipponica dates the start of publication to 1786, when he was 41.</strong><div class="muted">Context for the modern social history: a scholar in the middle of a long editing project at the index age.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span><br><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1793 (Kansei 5), at 48, he founded the Wagaku Kōdansho, an institute for Japanese studies, with the support of the shogunate.</strong><div class="muted">Context: the modern social history makes him the head of a research institute.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He completed the Gunsho ruijū in 1819 (Bunsei 2), at 74: 530 books in 1,270 works according to the Nipponica, published as 666 volumes according to Saitama Prefecture (670 in the Yamakawa dictionary).</strong><div class="muted">After the index date; linked only to the later timeline event.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1821 (Bunsei 4), at 76, he was appointed sōkengyō, the head of the guild of blind men.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span><br><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died on the 12th day of the 9th month of Bunsei 4 (7 October 1821 in the Gregorian calendar), at 76 by the traditional count, in Edo; his death was reported to the shogunate in the 7th month of the following year. The cited sources do not record the cause of death.</strong><div class="muted">After the index date; linked only to the final timeline event. No cause of death is recorded.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a> <span class="relationship">supports</span><br><a href="https://ja.wikipedia.org/wiki/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Blindness of both eyes since early childhood: by his account a dim sense of bright light in the right eye only and no light perception in the left; both eyes comfortable; independent with a long cane, a screen reader and human readers</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0002</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Type 2 diabetes mellitus, new, with hyperglycemia: HbA1c 8.4% and fasting plasma glucose 176 mg/dL in the same sample, after three months of thirst, night-time urination and 4 kg of weight loss</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hyperlipidemia with high cardiovascular risk: LDL cholesterol 146 mg/dL, HDL 42 mg/dL and triglycerides 200 mg/dL, with new diabetes at 65</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Overweight: BMI 27.2 at 162 cm and 71.5 kg, above the threshold of 23 used to screen Asian American adults for diabetes; long hours of seated work</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Mild diabetes-related foot infection: nonpurulent cellulitis around a friction blister on the top of the right foot from new sandals, about 2 cm of redness around the blister, no systemic signs; resolved</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>8.4% (high)<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Fasting glucose [Mass/volume] in Serum or Plasma</td>
+    <td>176 mg/dL (high)<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 1558-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>228 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.92 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>89 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.5 mg/dL<div class="muted">Reference 8.6-10.3 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>34 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 8-48 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.8 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>228 mg/dL (high)<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>42 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>146 mg/dL (high)<div class="muted">Reference &lt;=130 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>200 mg/dL (high)<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>8.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>168 mg/dL (high)<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-05</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>12 mg/g<div class="muted">Reference &lt;=29 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-01</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>7.2% (high)<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-01</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>140 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-01</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>45 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-01</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>68 mg/dL<div class="muted">Reference &lt;=130 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-01</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>135 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-08</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>6.7% (high)<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-08</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.94 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-08</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>88 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-08</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-09</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body weight</td><td>71.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body mass index (BMI) [Ratio]</td><td>27.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Systolic blood pressure</td><td>134 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body weight</td><td>71.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body mass index (BMI) [Ratio]</td><td>27.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Systolic blood pressure</td><td>130 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Body weight</td><td>69.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Body mass index (BMI) [Ratio]</td><td>26.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-01</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body weight</td><td>68.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body mass index (BMI) [Ratio]</td><td>26.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body weight</td><td>68.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body mass index (BMI) [Ratio]</td><td>26.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body weight</td><td>69.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body mass index (BMI) [Ratio]</td><td>26.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body temperature</td><td>37.3 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body weight</td><td>68.7 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body mass index (BMI) [Ratio]</td><td>26.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Scholar of classical Japanese literature and history; directs a small university research institute that is editing and publishing a very large collection of early Japanese texts, now in its later volumes; works long days at his desk with research assistants who read texts aloud to him, a screen reader and dictation software, and lectures from memory</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives in an apartment a short walk from the institute with his household; covered by Medicare and a university retiree plan; a pharmacy near home</li><li><span class="badge grade-S" title="Synthetic">S</span> Japanese is his first language and the language he chooses for medical decisions; he speaks working English; a qualified Japanese medical interpreter in person or by video for every visit and call, never a research assistant; he reads Japanese braille slowly and does most reading by listening, so he asks for documents as accessible electronic files and audio; he reports no religious or dietary practice that affects his care, and says rice at each meal matters to him</li><li><span class="badge grade-S" title="Synthetic">S</span> Never smoked; a small cup of sake with dinner once or twice a week; no drug use; walks to and from the institute with his long cane, about 20 minutes a day, otherwise sits most of the day; meals of white rice, miso soup, fish, vegetables and pickles, with sweet canned coffee from the institute&#39;s vending machine two or three times a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths he names: his work, a phenomenal memory for texts he has heard, and the readers and colleagues at the institute; he wants care that lets him keep working, and says plainly that he has never needed his eyes to do it</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in self-care, home life and travel on familiar routes with a long cane; uses a sighted guide in unfamiliar places; cannot read print medicine labels or see his feet; a member of his household reads his medicine labels to him</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous and precise; organized, detailed history; remembers every result read to him</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood steady; tired from broken sleep; PHQ-9 4, with item 9 scored 0; worried mainly that diabetes might harm his feet without his noticing</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Metformin extended-release 500 mg tablet, one with the evening meal</li><li><span class="badge grade-S" title="Synthetic">S</span> Metformin extended-release 500 mg tablets, two (1000 mg) with the evening meal</li><li><span class="badge grade-S" title="Synthetic">S</span> Atorvastatin 40 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Cephalexin 500 mg capsule, four times a day for 7 days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Comprehensive diabetic foot examination at diagnosis: skin intact, no deformity, pedal pulses present, 10-g monofilament felt at all sites, vibration and pinprick normal in both feet</li><li><span class="badge grade-S" title="Synthetic">S</span> Diabetes self-management education, ten hours in individual and small-group sessions given by audio, accessible electronic files and touch, in Japanese with the interpreter, with three medical nutrition therapy sessions with a dietitian</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 20 minutes, with his consent and the Japanese medical interpreter</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2022-05-10: Tdap vaccine, from the record he brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-05: High-dose influenza vaccine, the new season</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-05: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-05: Recombinant zoster vaccine (RZV), dose 1 of 2</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> about 1751 to 1752: Illness in early childhood after which he lost his sight, at 7 by the traditional count (about five or six by the Western count; two dictionaries give 5); cause not recorded in the cited sources <span class="muted">(CLM-0002)</span></li></ul><h3>Family history</h3><p class="muted">No family medical history is documented in the logged sources. Family history of real relatives is never synthesized.</p></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>HbA1c below 7.0% without hypoglycemia, as agreed for a healthy, active adult of 65</td><td>2026-09-08</td><td>completed</td><td>HbA1c 6.7% at six months, down from 8.4% at diagnosis, with no low glucose readings</td></tr>
+  <tr><td>LDL cholesterol below 70 mg/dL, at least 50 percent lower than at diagnosis</td><td>2026-06-01</td><td>completed</td><td>LDL 68 mg/dL twelve weeks after starting atorvastatin, down from 146 mg/dL (53 percent)</td></tr>
+  <tr><td>Completes diabetes self-management education in formats he can use, checks his feet by touch every day and uses the talking meter on his own</td><td>2026-06-01</td><td>completed</td><td>Ten hours of education completed by audio, accessible files and touch; daily tactile foot checks and the talking meter in use</td></tr>
+  <tr><td>Lose 5 percent of body weight (to about 68 kg) over a year, through meal changes and walking</td><td>2027-03-08</td><td>active</td><td>In progress: 68.6 kg at the care-plan review, 4 percent below intake</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Ophthalmology (low vision and rehabilitation) consultation in two weeks, on the day of the review visit: record what sight remains in each eye, examine the eyes for diabetic retinopathy and for eye problems that could cause pain, advise on how often his eyes need review, and advise on vision rehabilitation and devices for diabetes self-management without sight</td><td>completed</td><td>GL-ADA-RETFOOT-2026, GL-ADA-EC</td></tr>
+  <tr><td>Diabetes and cholesterol treatment: metformin extended-release 500 mg with the evening meal, increased to 1000 mg after two weeks if he has no stomach upset; atorvastatin 40 mg daily; a urine sample for the albumin-to-creatinine ratio before the two-week review; HbA1c every three months until at goal, then every six months; lipid panel 4 to 12 weeks after starting atorvastatin</td><td>completed</td><td>GL-ADA-DX-2026, GL-ADA-PHARM-2026, GL-ADA-CVD-2026, GL-CMID-2026</td></tr>
+  <tr><td>Diabetes self-management education (ten hours) and medical nutrition therapy with a dietitian, all by audio, accessible electronic files and touch, in Japanese with the interpreter: a meal plan built around rice, fish and vegetables with smaller rice portions and no sweetened canned coffee; a 10-minute walk after lunch and dinner; a talking glucose meter for checks that the educator teaches and for sick days; daily foot checks by touch, with clean socks and closed shoes</td><td>completed</td><td>GL-ADA-BEHAV-2026, GL-ADA-TECH-2026, GL-ADA-RETFOOT-2026, GL-CMID-2026</td></tr>
+  <tr><td>Accessible care in his language: a qualified Japanese medical interpreter at every visit and call, never a research assistant; every instruction, result summary and consent form as an accessible electronic file in Japanese and English and as audio; pharmacy labels that speak; tablets of different shapes for his two medicines; a sighted guide offered and the room described at each visit</td><td>in-progress</td><td>GL-ADA-EC, GL-CLAS-2013</td></tr>
+  <tr><td>Eyes and self-management without sight, as the ophthalmologist advised: a dilated eye-health examination every one to two years, and sooner for eye pain, redness or discharge; a talking glucose meter now, and a continuous glucose monitor with a screen-reader app if insulin or another medicine that can cause low glucose is ever needed; an assistive-technology review of phone apps that read labels aloud and identify tablets; foot checks by touch every day and a podiatry check of the feet each year</td><td>in-progress</td><td>GL-ADA-RETFOOT-2026, GL-ADA-TECH-2026, GL-AAO-VR-2022, GL-ADA-EC</td></tr>
+  <tr><td>Urine tests made accessible: urine albumin samples collected at the clinic with a nurse&#39;s help on the day of a visit, or with audio instructions and a container he can identify by touch; the nurse confirms by telephone in Japanese that every ordered test is done</td><td>in-progress</td><td>GL-ADA-EVAL-2026, GL-ADA-EC, GL-CMID-2026</td></tr>
+  <tr><td>Foot infection: cephalexin 500 mg four times a day for 7 days; keep the blister covered with a dry dressing and wear his old closed shoes with soft socks, no sandals; a clinic nurse checks the foot in two days and calls in Japanese daily until it settles; a podiatry visit for properly fitted shoes; metformin continued while he eats and drinks normally, and held under the sick-day rules if he cannot</td><td>completed</td><td>GL-IWGDF-DFI-2023, GL-IDSA-SSTI-2014, GL-ADA-RETFOOT-2026, GL-ADA-PHARM-2026</td></tr>
+  <tr><td>Prevention: high-dose influenza, PCV20 and recombinant zoster vaccines (dose 2 in two to six months); COVID-19 vaccine at his pharmacy after discussion; hepatitis B vaccine discussed and declined; bone density scan (DXA) because he is 65 or older with diabetes; colonoscopy next due in about six years; yearly hearing, memory and fall screening by methods that do not need sight</td><td>completed</td><td>GL-PREV-2026, GL-AWV-CMS, GL-CDC-IMZ-2026, GL-ADA-EVAL-2026, GL-ADA-OLDER-2026</td></tr>
+  <tr><td>Long-term diabetes plan: metformin extended-release 1000 mg and atorvastatin 40 mg continued; HbA1c every six months while at goal; each year a urine albumin-to-creatinine ratio, creatinine and eGFR, lipid panel, liver tests with FIB-4, a comprehensive foot examination and two hours of diabetes education; vitamin B12 after about five years of metformin, or sooner for numbness or anemia; eye-health review every one to two years; bone density again in two to three years; review in three months</td><td>scheduled</td><td>GL-ADA-GOALS-2026, GL-ADA-EVAL-2026, GL-ADA-RETFOOT-2026, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-09</strong> — New patient visit for three months of thirst, night-time urination and weight loss in a 65-year-old scholar of classical Japanese texts who has been blind since early childhood: new type 2 diabetes and high cholesterol found, metformin and atorvastatin started, diabetes education in accessible formats and in Japanese, and an ophthalmology consultation <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-23</strong> — Two-week review on the day of the ophthalmology (low vision and rehabilitation) consultation: metformin tolerance and dose increase, eye findings, and the missed urine albumin test <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-06-01</strong> — Three-month diabetes review: HbA1c, lipid panel twelve weeks after starting atorvastatin, education completed, foot care and talking meter <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-07-20</strong> — Same-day sick visit for a red, warm area around a blister on the right foot, found by touch during his daily foot check <span class="muted">(ENC-006, unscheduled)</span></li>
+  <li><strong>2026-09-08</strong> — Six-month diabetes review: HbA1c and kidney function, recovery of the foot, weight and mood <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-10-05</strong> — Subsequent annual wellness visit <span class="muted">(ENC-007)</span></li>
+  <li><strong>2026-10-26</strong> — Care-plan review about seven months after diagnosis: the long-term diabetes plan and yearly checks <span class="muted">(ENC-005)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Ophthalmology (low vision and rehabilitation) referral</a></li><li><a href="notes/consult-01.md">Ophthalmology (low vision and rehabilitation) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Ophthalmology (low vision and rehabilitation) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Ophthalmology (low vision and rehabilitation) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://kotobank.jp/word/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80-115966" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]: entries from the Nihon Daihyakka Zensho (Nipponica, Shogakukan), the Seisen-ban Nihon Kokugo Daijiten, the Kaitei Shinpan Sekai Daihyakka Jiten (Heibonsha), the Britannica Kokusai Daihyakka Jiten concise edition, the Yamakawa Nihonshi Shōjiten, Encyclopedia Mypedia, the Digital-ban Nihon Jinmei Daijiten+, the Obunsha Nihonshi Jiten and the Digital Daijisen</a></td>
+    <td>Kotobank (The Asahi Shimbun Company and VOYAGE MARKETING)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.pref.saitama.lg.jp/a0604/hanawa/hanawahokiichi.html" target="_blank" rel="noreferrer">塙保己一について [About Hanawa Hokiichi], with a year-by-year chronology</a></td>
+    <td>Saitama Prefecture</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://ja.wikipedia.org/wiki/%E5%A1%99%E4%BF%9D%E5%B7%B1%E4%B8%80" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi]</a></td>
+    <td>Japanese Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.asahi-net.or.jp/~sg2h-ymst/yamatouta/sennin/hanawa.html" target="_blank" rel="noreferrer">塙保己一 [Hanawa Hokiichi], in 千人万首 [A Thousand Poets, Ten Thousand Poems]</a></td>
+    <td>やまとうた (Yamatouta, a personal anthology site)</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the diagnosis of type 2 diabetes from one sample (HbA1c and fasting glucose); metformin titration and high-intensity atorvastatin at 65; the HbA1c goal below 7.0%; how education, glucose checks and foot care are made to work without sight; the ophthalmology advice on retinopathy screening in eyes with little or no vision; the recorded missed urine albumin test; the treatment of a mild diabetes-related foot infection; and the wellness-visit choices at 66.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1821; the recent-death rule does not apply. Claims rest on the Kotobank dictionary entries (Nipponica, Seisen-ban Nihon Kokugo Daijiten, Sekai Daihyakka Jiten, Britannica Japan concise, Yamakawa, Mypedia, Nihon Jinmei Daijiten+, Obunsha) and the Saitama Prefecture page and chronology. The Japanese Wikipedia article is used only for Gregorian date equivalents. No reliable source read names the illness that blinded him; the sources differ on his age at blindness (7 or 5 by the traditional count).</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>No psychiatric claim is made; PHQ-9 at most 4 with item 9 scored 0, so no safety assessment is required. An unsourced report of a suicide attempt in his youth (Japanese Wikipedia) is not used. Blindness is described in person-first, non-pitying language as part of his life and work. No real person is named in the modern episode.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN021&amp;title=%5BHR-EN021%5D%20Hanawa%20Hokiichi%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-EN021", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
