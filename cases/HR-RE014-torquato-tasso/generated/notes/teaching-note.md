@@ -1,0 +1,31 @@
+# Teaching Note — Torquato Tasso pilot
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+## Why this case matters
+
+This case shows how historical evidence can support a transparent fictional modern episode without presenting interpretation or generated content as documented fact.
+
+## Learning objectives
+
+1. Distinguish documented (**D**), retrospective (**R**), and synthetic (**S**) content.
+2. Keep historical and active problems distinct.
+3. Connect measurable goals and interventions to guidelines.
+4. Preserve strengths, function, identity, and agency.
+
+## Destigmatization message
+
+A health condition is one part of a person’s life and does not erase achievement, relationships, purpose, or agency.
+
+## Discussion questions
+
+- Which facts support concern without establishing a modern diagnosis?
+- Which entries belong in active problems, historical problems, or both?
+- What additional evidence would change an evidence grade?
+- How should an EHR distinguish synthetic and historical content?
+
+## Evidence-grade summary
+
+- **D:** Torquato Tasso was born in Sorrento on 11 March 1544 (Julian calendar), the son of the poet Bernardo Tasso and of Porzia de' Rossi, a Neapolitan noblewoman. His mother died about 1556, when he was about twelve and away from her with his father, and he did not see her again. His father died at Ostiglia on 5 September 1569 (Julian), with his son at his side. The causes of both deaths are not recorded in the cited sources. He studied law at Padua from 1560 and at Bologna from 1562. From October 1565 he served Cardinal Luigi d'Este in Ferrara, and from January 1572 Duke Alfonso II d'Este, on better terms. His pastoral play Aminta was first performed, probably in Ferrara, in 1573. He finished the 1575 version of his crusade epic, later titled Gerusalemme liberata, and on 17 February 1575 (Julian) sent its first four cantos to Rome, beginning the review by a committee of readers known as the "Roman revision". In the mid-1570s he had a fever: his national biography records a sudden quartan fever in 1575, with after-effects, that delayed the last canto of the poem; a history of psychiatry in Ferrara dates malaria to 1574 and says that his father's death and the fever brought back the psychological suffering that had been with him for years. From 1575, after he finished the poem, he went through a period of agitation, restlessness, anxiety and fear, feeling in danger and surrounded by enemies. He believed his strongbox had been forced, some of his papers searched and some of his letters intercepted, and he felt envied at court. He suffered intense religious scruples about the liberties of his poem and submitted it to the Inquisition; his fear that the Inquisition would block its publication is called by his biographer not unjustified but certainly exaggerated. In 1576 and 1577 his complaints grew: he accused a ducal official of intercepting his letters and searching his papers, and complained of continual annoyances and thefts by servants. In May 1577 he underwent two bloodlettings and other cures without effect. On 7 June 1577, doubtful of his own faith, he was examined at his own request and absolved by the inquisitor of Ferrara. On 18 June 1577 he was confined for threatening a servant with a knife in the presence of Lucrezia d'Este, then held in his rooms; he escaped on the night of 26 to 27 July and stayed with his sister Cornelia in Sorrento from August 1577 to early 1578. From then on, his biographer writes, word spread that he was in the grip of a disturbing alteration of mind. All dates are Julian. He returned to Ferrara at the end of February 1579, at the time of the third wedding of Alfonso II, and a few days later was confined in the hospital of Sant'Anna as a "pazzo furioso" (a raving madman), after insulting members of the court and, by the chronicles, the duke himself. Sant'Anna had a wing for the mentally ill, built after the earthquake of 1570. An older encyclopedia writes that, at least in the first year, he was treated more as a dangerous prisoner than as a patient, and chained as a madman. All dates are Julian. During the confinement his letters describe auditory experiences, a "folletto" (a sprite) that stole his money or papers (which may be coded language), and his belief that he had been bewitched; in 1581 he wrote of the frightening noise of the prison, the cries of the mad, and rats in his room that seemed to him possessed, while doubting whether enchantment was certain. After the first months he was not kept in a dark cell: he had periods of greater freedom, received visits, went on working and wrote very many letters, and his main works were published in these years. In July 1586 Vincenzo Gonzaga obtained custody of him from Alfonso II and took him to Mantua, ending seven years in Sant'Anna. In March 1595, in Rome, he was struck by a mild fever; ill, he was taken in the spring to the monastery of Sant'Onofrio, wrote his last letter in early April, and died there on the morning of 25 April 1595, a month after turning fifty-one. The cited sources record no more exact cause of death.
+- **R:** The nature of his illness has been debated for four centuries. A dialogue of 1610 suggested his madness was feigned; nineteenth-century physicians described a gastro-encephalitis (Giacomazzi, 1827), the three stages of lipemania, the older name for melancholia (Verga, 1846), an intermittent lipemania with very clear intervals (Cardona, 1873), and an inborn disposition made worse by moral causes and fevers (Roth); Lombroso called it a degenerative neurosis bound to genius. A 1912 encyclopedia speaks of a kind of mania about persecution. Cabras and Lippi (2007) read his letters and his good relations with those who confined him as pointing to an affective disorder: bipolar disorder with mood-incongruent delusions, or schizoaffective disorder. A Ferrara history says that many scholars now think of a mental disorder with persecutory ideas and depression, while historians still debate whether it was a true mental illness, a nervous crisis made worse by court tensions, or partly a political measure to silence an awkward man.
+- **S:** Shifted identity, fictional care team, modern encounters, results, plans, and outcomes.
