@@ -6,7 +6,7 @@
 - Synthetic MRN: HR-ML049-SYN-TD
 - Date: 1969-09-15
 - Fictional facility: St. Posthumous Health Center
-- Fictional author: Colette Ashby-Nwosu, MD
+- Fictional author: Solange Ashby-Nwosu, MD
 - Calendar frame: true historical dates (modern content is anachronistic)
 
 > True-date frame: synthetic events are moved into the patient's historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.
