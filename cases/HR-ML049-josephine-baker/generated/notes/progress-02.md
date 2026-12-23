@@ -6,7 +6,7 @@
 - Synthetic MRN: HR-ML049-SYN
 - Date: 2026-04-28
 - Fictional facility: St. Posthumous Health Center
-- Fictional author: Colette Ashby-Nwosu, MD
+- Fictional author: Solange Ashby-Nwosu, MD
 - Calendar frame: modern shifted
 
 - Visit type: Focused Visit (Follow-up)

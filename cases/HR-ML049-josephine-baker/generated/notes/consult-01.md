@@ -9,7 +9,7 @@
 - Fictional author: Laurent Mbeki-Fontaine, MD
 - Calendar frame: modern shifted
 
-- Requested by: Colette Ashby-Nwosu, MD
+- Requested by: Solange Ashby-Nwosu, MD
 
 ## Reason for consultation
 
