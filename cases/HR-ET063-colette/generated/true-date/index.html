@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colette — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Colette</h1>
+    <div>Case HR-ET063-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>28 January 1873 – 3 August 1954</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1873-01-28</div>
+        <div class="card"><div class="label">Index visit</div>1948-03-10 at age 75</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET063-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A modern hip osteoarthritis pathway for a 75-year-old novelist who works in bed, can walk ten steps and takes too much ibuprofen. The episode teaches how to diagnose hip osteoarthritis and grade its effect on life; how a shelf medicine can raise blood pressure and lower kidney function, and that stopping it can reverse both; acetaminophen within a safe daily limit; a real trial of exercise at home for someone who was never offered one; weight as a shared subject without blame; why a steroid injection is avoided when an operation may follow within three months; a decision about hip replacement made by the patient, with evidence that surgery helps far more than exercise in severe disease and that exercise was not a hurdle she had to clear; clot prevention and a small opioid prescription after the operation; a swollen leg in the second week, where ultrasound and not a D-dimer gives the answer; anemia after surgery and a missed blood test; and a home made safe around a writer&#39;s place of work.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET063-TD&amp;title=%5BHR-ET063-TD%5D%20Colette%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>28 January 1873</td><td>Born in Saint-Sauveur-en-Puisaye, Burgundy.</td><td>CLM-0001</td></tr>
+  <tr><td>1894</td><td>Serious illness of more than two months, then recovery by the sea.</td><td>CLM-0005</td></tr>
+  <tr><td>1902</td><td>Has a small gymnasium at home.</td><td>CLM-0006</td></tr>
+  <tr><td>17 September 1905</td><td>Her father dies.</td><td>CLM-0003</td></tr>
+  <tr><td>25 September 1912</td><td>Her mother dies of cancer.</td><td>CLM-0002</td></tr>
+  <tr><td>31 December 1913</td><td>Her half-brother, a doctor, dies.</td><td>CLM-0004</td></tr>
+  <tr><td>5 September 1931</td><td>Falls into a trench and breaks her fibula.</td><td>CLM-0007</td></tr>
+  <tr><td>December 1938</td><td>First signs of arthritis of the hip.</td><td>CLM-0008, CLM-0009, CLM-0010</td></tr>
+  <tr><td>1946</td><td>L&#39;Étoile Vesper is published. She blames her broken leg for the arthritis and keeps no painkiller at her bedside.</td><td>CLM-0010, CLM-0016</td></tr>
+  <tr><td>1946 to 1947</td><td>Long course of treatment in Geneva: injections, massage and electricity.</td><td>CLM-0011</td></tr>
+  <tr><td>Summer to December 1947</td><td>Ten steps are the worst part of the day; pain breaks her nights; goes out by car and wheelchair.</td><td>CLM-0012, CLM-0013, CLM-0014</td></tr>
+  <tr><td>1949</td><td>Le Fanal bleu is published, with its passage on pain.</td><td>CLM-0015, CLM-0019</td></tr>
+  <tr><td>November 1952</td><td>Goes in a wheelchair to the first showing of a film about her life.</td><td>CLM-0020</td></tr>
+  <tr><td>3 August 1954</td><td>Dies at home in Paris at 81.</td><td>CLM-0021</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Colette was born Sidonie-Gabrielle Colette in Saint-Sauveur-en-Puisaye, Burgundy, France, on 28 January 1873. She published under her family name alone.</strong><div class="muted">Sets the birthday kept in the synthetic record and the single name used in it.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span><br><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://essentiels.bnf.fr/fr/article/134db94b-7b6f-41df-92ca-7db99df0bde4-biographie-colette" target="_blank" rel="noreferrer">Biographie de Colette [Biography of Colette]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother died in September 1912, in her late seventies, of cancer. The kind of cancer is not given in the source.</strong><div class="muted">Family history of cancer of an unnamed kind.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/colette-1873-1954" target="_blank" rel="noreferrer">Colette (1873-1954)</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span><br><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died in September 1905. He had lost a leg as an army officer.</strong><div class="muted">The amputation was a war wound, not an inherited disease. The cause of his death is not recorded in the cited sources.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span><br><a href="https://essentiels.bnf.fr/fr/article/134db94b-7b6f-41df-92ca-7db99df0bde4-biographie-colette" target="_blank" rel="noreferrer">Biographie de Colette [Biography of Colette]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her half-brother Achille, a country doctor, died on 31 December 1913.</strong><div class="muted">Cause of death not recorded in the cited source.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1894, soon after her first marriage, she was seriously ill for more than two months and then spent the summer recovering by the sea.</strong><div class="muted">An old serious illness with full recovery. The sources read do not agree on what it was, so the record gives no diagnosis.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She exercised on parallel bars, a trapeze and rings at home as a young woman, and then worked on stage as a mime.</strong><div class="muted">A physically active life before the hip disease. One reviewer wondered whether the gymnastics caused it; there is no evidence for that.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span><br><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://www.nybooks.com/articles/2000/02/10/la-vagabonde/" target="_blank" rel="noreferrer">La Vagabonde</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 5 September 1931, at 58, she fell into a newly dug trench and broke her fibula, the thin outer bone of the lower leg.</strong><div class="muted">A fracture after a clear accident. It was below the knee, not at the hip.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://greencardamom.github.io/BooksAndWriters/colette.htm" target="_blank" rel="noreferrer">Colette (1873-1954)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1938, at 65, she felt the first signs of arthritis of the hip. In time it took away her ability to walk.</strong><div class="muted">Onset of the hip disease on which the modern episode is built. The side is not named in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://www.uoa.gr/fileadmin/user_upload/PDF-files/anakoinwseis/ekdoseis/150_ans.pdf" target="_blank" rel="noreferrer">150 ans de la naissance de Colette: Actes du colloque international [150 Years Since the Birth of Colette: Proceedings of the International Colloquium]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The words used for the disease differ: arthritis of the hip, osteoarthritis of the hip, and arthritis in general.</strong><div class="muted">French arthrose is osteoarthritis; arthrite was used loosely. The hip disease of a woman of 65 with slow loss of movement fits osteoarthritis best, but no examination or X-ray report was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://www.uoa.gr/fileadmin/user_upload/PDF-files/anakoinwseis/ekdoseis/150_ans.pdf" target="_blank" rel="noreferrer">150 ans de la naissance de Colette: Actes du colloque international [150 Years Since the Birth of Colette: Proceedings of the International Colloquium]</a> <span class="relationship">supports</span><br><a href="https://essentiels.bnf.fr/fr/article/134db94b-7b6f-41df-92ca-7db99df0bde4-biographie-colette" target="_blank" rel="noreferrer">Biographie de Colette [Biography of Colette]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Colette herself blamed the arthritis on her broken leg. Others name a car accident or gymnastics in youth.</strong><div class="muted">Her own belief is well documented; the cause is not proven. The chronology puts seven years between the fracture of the fibula and the first hip symptoms, and that fracture does not enter the hip joint.</div></td>
+    <td>disputed</td>
+    <td><a href="https://fr.wikisource.org/wiki/L%E2%80%99%C3%89toile_Vesper" target="_blank" rel="noreferrer">Colette. L&#39;Étoile Vesper [The Evening Star]</a> <span class="relationship">supports</span><br><a href="https://greencardamom.github.io/BooksAndWriters/colette.htm" target="_blank" rel="noreferrer">Colette (1873-1954)</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">disputes</span><br><a href="https://www.nybooks.com/articles/2000/02/10/la-vagabonde/" target="_blank" rel="noreferrer">La Vagabonde</a> <span class="relationship">disputes</span><br><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Doctors treated her with needles in the groin, acupuncture and rays, and in the late 1940s with a long course of injections, deep massage and electricity in Geneva.</strong><div class="muted">The physical treatments of the time, painful in themselves. Hip replacement as it is known today did not exist.</div></td>
+    <td>probable</td>
+    <td><a href="https://fr.wikisource.org/wiki/L%E2%80%99%C3%89toile_Vesper" target="_blank" rel="noreferrer">Colette. L&#39;Étoile Vesper [The Evening Star]</a> <span class="relationship">supports</span><br><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span><br><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By 1947 she wrote that ten steps in the apartment were worse than any journey, that sharp pains broke her nights, that she used a cane, and that she hid her trouble on the stairs by pretending to put on a glove when a stranger passed.</strong><div class="muted">Severe pain with weight-bearing, night pain, loss of stairs, and embarrassment: the picture the modern episode is built around.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She wrote that she could still travel by car and in a wheelchair, and was proud of it.</strong><div class="muted">A wheelchair as a way to go out, not as a defeat.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She lived and wrote on a divan bed by the window of her apartment in the Palais-Royal, Paris, with a table built to fit over it. She called it her raft.</strong><div class="muted">Work goes on in bed. Long days half sitting also stiffen and weaken a hip.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span><br><a href="https://essentiels.bnf.fr/fr/article/134db94b-7b6f-41df-92ca-7db99df0bde4-biographie-colette" target="_blank" rel="noreferrer">Biographie de Colette [Biography of Colette]</a> <span class="relationship">supports</span><br><a href="https://fr.wikisource.org/wiki/L%E2%80%99%C3%89toile_Vesper" target="_blank" rel="noreferrer">Colette. L&#39;Étoile Vesper [The Evening Star]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She wrote that she fortunately had pain, always young and active, which stirred astonishment, anger, rhythm and defiance.</strong><div class="muted">Her own way of speaking about pain. It is a stance, not a wish to suffer: she says in the same passage that the pain hopes for a truce.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She wrote that she kept no painkiller and no sleeping medicine at her bedside, because she did not want a thick waking, a bitter tongue or troubled sleep.</strong><div class="muted">A documented choice, made to keep her mind clear, and not a wish to have pain. She accepted needles in the groin, acupuncture, rays and injections, and had taken aspirin for influenza.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/L%E2%80%99%C3%89toile_Vesper" target="_blank" rel="noreferrer">Colette. L&#39;Étoile Vesper [The Evening Star]</a> <span class="relationship">supports</span><br><a href="https://time.com/archive/6811449/books-regarde" target="_blank" rel="noreferrer">Books: Regarde</a> <span class="relationship">supports</span><br><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She did not smoke.</strong><div class="muted">Anchors the social history.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A review of her biography says that in later life her body would be called obese by modern standards.</strong><div class="muted">A reviewer&#39;s description, not a measurement. It is used only to make weight a fair subject in the modern episode.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.lrb.co.uk/v22/n06/terry-castle/yes-you-sweetheart" target="_blank" rel="noreferrer">Castle T. Yes, you, sweetheart</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She went on writing through the illness. Le Fanal bleu, her last major book, came out in 1949.</strong><div class="muted">Work is what she protects. The book appeared after the synthetic index date.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a> <span class="relationship">supports</span><br><a href="https://time.com/archive/6811449/books-regarde" target="_blank" rel="noreferrer">Books: Regarde</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In her last years she could not walk. She was in a wheelchair at Monte Carlo in 1951 and at the first showing of a film about her in 1952.</strong><div class="muted">The untreated end of the disease.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.uoa.gr/fileadmin/user_upload/PDF-files/anakoinwseis/ekdoseis/150_ans.pdf" target="_blank" rel="noreferrer">150 ans de la naissance de Colette: Actes du colloque international [150 Years Since the Birth of Colette: Proceedings of the International Colloquium]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died at home in Paris at about eight in the evening on 3 August 1954, at 81.</strong><div class="muted">Outcome. No cause of death is given in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a> <span class="relationship">supports</span><br><a href="https://essentiels.bnf.fr/fr/article/134db94b-7b6f-41df-92ca-7db99df0bde4-biographie-colette" target="_blank" rel="noreferrer">Biographie de Colette [Biography of Colette]</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Osteoarthritis of both hips, severe on the right and mild on the left, with pain at night and on every step</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008, CLM-0009, CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Can walk only about ten steps with a cane; one fall in the past year; spends most of the day half sitting in bed</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012, CLM-0014</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure, above goal at the first visit while taking ibuprofen</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Fall in kidney function from daily ibuprofen above the packet limit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Obesity, class 1 at the first visit (BMI 31.0)</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0018</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Right hip replacement (cemented stem)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Swelling of the right leg in the second week after hip replacement; no clot on ultrasound</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Anemia from blood loss at the operation</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.7 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>58 ng/mL<div class="muted">Reference 15-200 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.9 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.1 mg/dL (high)<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>52 mL/min/1.73 m² (low)<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>19 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>14 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>8</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Total interval score [HOOSJR]</td>
+    <td>29</td>
+    <td>http://loinc.org · 82323-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-10</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>4</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-24</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-24</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-24</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>70 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-24</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>7</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-24</td>
+    <td>DXA Femur [T-score] Bone density</td>
+    <td>-0.7<div class="muted">Reference -1.0 or higher is normal; -2.5 or lower is osteoporosis</div></td>
+    <td>http://loinc.org · 38263-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.85 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>71 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>21 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Total interval score [HOOSJR]</td>
+    <td>39.9</td>
+    <td>http://loinc.org · 82323-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-16</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-07-27</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.4 g/dL (low)<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-07-27</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-07-27</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.88 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-07-27</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>68 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-07-27</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-25</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.8 g/dL (low)<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-25</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-25</td>
+    <td>Total interval score [HOOSJR]</td>
+    <td>64.7</td>
+    <td>http://loinc.org · 82323-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-22</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-22</td>
+    <td>Total score [Mini-Cog]</td>
+    <td>5</td>
+    <td>http://loinc.org · 72233-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-22</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>4</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-22</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>214 mg/dL (high)<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-22</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>62 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-22</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>110 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-22</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>130 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.8 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>72 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-20</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-20</td>
+    <td>Total interval score [HOOSJR]</td>
+    <td>80.6</td>
+    <td>http://loinc.org · 82323-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-20</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1948-03-10</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Body weight</td><td>79.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>31 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Systolic blood pressure</td><td>156 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Diastolic blood pressure</td><td>88 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Body weight</td><td>79 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Body mass index (BMI) [Ratio]</td><td>30.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Body weight</td><td>76.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>29.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Body weight</td><td>76.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Body mass index (BMI) [Ratio]</td><td>30 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Body temperature</td><td>36.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-07-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Body weight</td><td>75.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>29.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Body weight</td><td>74.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Body mass index (BMI) [Ratio]</td><td>29.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-22</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Body weight</td><td>74 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>28.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Novelist, still at work: writes for three to four hours a day on a divan bed by the window, half sitting, with a table over her knees</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives with her family and a housekeeper in a first-floor apartment above a public garden; 24 stairs, no lift</li><li><span class="badge grade-S" title="Synthetic">S</span> French is her first language. She understands everyday English and chooses French, with a professional interpreter, for medical decisions</li><li><span class="badge grade-S" title="Synthetic">S</span> Does not smoke; no other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> One small glass of wine with dinner every day (AUDIT-C 4, from frequency alone); never more</li><li><span class="badge grade-S" title="Synthetic">S</span> Loves food and cooks by giving orders from the bed; bread, cheese and cakes most days, little fish or pulses</li><li><span class="badge grade-S" title="Synthetic">S</span> Was a gymnast at home and a stage performer when young; no regular exercise for about ten years</li><li><span class="badge grade-S" title="Synthetic">S</span> Housing, food and money are secure; a car can be arranged, but the stairs keep her in</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths: curiosity, humor, discipline at work, and visitors most days</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Walks about ten steps with a cane held in the right hand. Timed Up and Go 34 seconds. Needs help with stairs, shoes, stockings and the bath; washes her upper body, eats and manages her medicines alone. Goes out about twice a month, by car and wheelchair</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, precise and funny. Speaks of her pain as a companion that keeps her sharp, then says that she would gladly be rid of it at night. Tired; mood low on bad days; no hopelessness; no thoughts of suicide. Memory good</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 200 mg oral tablet, three tablets three times daily, bought without prescription</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two tablets three times daily, at most 3000 mg a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two tablets when needed, at most 3000 mg a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg oral tablet, one tablet once daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Rivaroxaban 10 mg oral tablet, one tablet once daily for the first five days after the operation</li><li><span class="badge grade-S" title="Synthetic">S</span> Aspirin 81 mg delayed-release oral tablet, one tablet once daily for 30 days, starting on the sixth day after the operation</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 5 mg oral tablet, one tablet when needed for strong pain after the operation, at most four a day; 20 tablets, no repeat</li><li><span class="badge grade-S" title="Synthetic">S</span> Sennosides 8.6 mg oral tablet, two tablets at bedtime while taking oxycodone</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> X-rays of the pelvis and right hip: right hip with no joint space left at the top, large bony spurs, hardened bone and cysts (Kellgren-Lawrence grade 4); left hip with mild narrowing (grade 2); no fracture or collapse of the femoral head</li><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead electrocardiogram: sinus rhythm at 80 a minute, no thickening of the heart muscle, no old heart attack</li><li><span class="badge grade-S" title="Synthetic">S</span> Physical therapy assessment at home, then twice-weekly visits for twelve weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan of the left hip and spine: normal at the left hip; the spine reads falsely high because of worn joints and was not used</li><li><span class="badge grade-S" title="Synthetic">S</span> Right total hip replacement with a cemented stem and an uncemented cup, posterior approach, spinal anesthesia, tranexamic acid; blood loss about 350 mL; no transfusion; home after two nights</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of all the deep veins of the right leg, groin to ankle, the same morning: no clot; swelling under the skin only</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 20 minutes, in French, with her consent</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool immunochemical test for bowel cancer, done at home after the wellness visit, result reviewed today: negative</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1948-09-22: Influenza vaccine for this season, high dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1948-09-22: RSV vaccine (Abrysvo), one dose</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1894: Serious illness of more than two months in her early twenties, with full recovery; diagnosis not settled in the sources <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> 5 September 1931: Broken fibula after a fall into a trench, at 58 <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> December 1938: First signs of arthritis of the hip, at 65 <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1946 to 1947: Injections, acupuncture, rays, deep massage and electrical treatment for the hip, without lasting relief <span class="muted">(CLM-0011)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1947: Pain at night and on every step; cane indoors, car and wheelchair outdoors <span class="muted">(CLM-0012, CLM-0013)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died in her late seventies of cancer; the kind is not recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> father: Lost a leg as a soldier; cause of death not recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> half-brother: A doctor; cause of death not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Walk down one floor to the garden and back up, with a rail and a cane if needed</td><td>1948-10-20</td><td>completed</td><td>Goes down on most dry days; one cane outdoors, none at home</td></tr>
+  <tr><td>Blood pressure below 130/80 and normal kidney tests without anti-inflammatory tablets</td><td>1948-06-16</td><td>completed</td><td>128/76 with an eGFR of 71</td></tr>
+  <tr><td>Sleep through most nights without being woken by the hip</td><td>1948-08-25</td><td>completed</td><td>Woken once or not at all in most nights</td></tr>
+  <tr><td>Lose about 4 kg slowly, without giving up good food</td><td>1948-08-25</td><td>completed</td><td>Down 4.2 kg, or 5 percent, since the first visit</td></tr>
+  <tr><td>No working day lost to a painkiller</td><td>1948-10-20</td><td>completed</td><td>Two foggy days in the week after the operation, none since</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Orthopedic surgery consultation in two weeks, with a bone density scan the same morning: is she a candidate for hip replacement, and what should be tried first</td><td>completed</td><td>GL-ACR-OA-2026, GL-ACR-AAHKS-2023, GL-AAOS-HIP-2023</td></tr>
+  <tr><td>Stop ibuprofen today; check blood pressure, creatinine and potassium in two weeks; no other anti-inflammatory tablets from the shelf</td><td>completed</td><td>GL-IBUPROFEN-LABEL, GL-AHA-BP-2025, GL-CMID-2026</td></tr>
+  <tr><td>Acetaminophen on a fixed schedule, at most 3000 mg a day, with a liver test when it is taken for months</td><td>completed</td><td>GL-ACR-OA-2026, GL-AAOS-HIP-2023, GL-ACETAMINOPHEN-LABEL, GL-CMID-2026</td></tr>
+  <tr><td>Exercise with a physical therapist at home twice a week for twelve weeks: hip and thigh strength, standing up from a chair, lying flat for 20 minutes twice a day, and a few steps every waking hour; cane in the left hand, set to the right height</td><td>completed</td><td>GL-ACR-OA-2026, GL-AAOS-HIP-2023</td></tr>
+  <tr><td>Slow weight loss of about 4 kg (5 percent) without a strict diet: smaller evening plate, protein at every meal, good food kept</td><td>in-progress</td><td>GL-ACR-OA-2026, GL-CMID-2026</td></tr>
+  <tr><td>A safer place to work: divan raised to chair height, a firm chair with arms at the window, the writing table kept, rails by the bed and toilet, loose rugs gone, shoes with a back in place of slippers</td><td>completed</td><td>GL-USPSTF-AB, GL-CMID-2026</td></tr>
+  <tr><td>No steroid injection into the hip while an operation within three months is possible</td><td>completed</td><td>GL-INJECTION-2016, GL-AAOS-HIP-2023</td></tr>
+  <tr><td>Decision about surgery at twelve weeks, at her own pace: a written guide in French, a list of what she wants to be able to do, and a telephone line to the surgical nurse</td><td>completed</td><td>GL-ACR-AAHKS-2023, GL-PROHIP-2024</td></tr>
+  <tr><td>Right hip replacement, her decision; before it, a check of teeth, skin and blood count, and practice with a walker</td><td>completed</td><td>GL-ACR-AAHKS-2023, GL-PROHIP-2024, GL-AAOS-HIP-2023</td></tr>
+  <tr><td>Clot prevention: rivaroxaban for five days, then low-dose aspirin for 30 days; walking from the first day</td><td>completed</td><td>GL-EPCAT2-2018, GL-ASH-VTE-2019, GL-RIVAROXABAN-LABEL</td></tr>
+  <tr><td>Pain after the operation: acetaminophen on schedule first; no more than 20 oxycodone tablets, no repeat, a laxative with them, and unused tablets returned</td><td>completed</td><td>GL-CDC-OPIOID-2022, GL-OPIOID-PILLS-2019, GL-OXYCODONE-LABEL</td></tr>
+  <tr><td>For the swollen leg: ultrasound the same morning, then right leg up on the divan for 30 minutes four times a day, no more than an hour at a time in the chair, ankle pumps, and a short walk every hour</td><td>completed</td><td>GL-ASH-DX-2018</td></tr>
+  <tr><td>Blood count and kidney checks after a hospital stay: orders go straight to the home nurse with a copy to this clinic, and a named nurse checks each result within a week of discharge</td><td>completed</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Vaccines and screening: influenza and RSV vaccines now, stool test for bowel cancer at home, COVID-19 vaccine at the pharmacy</td><td>completed</td><td>GL-CDC-IMZ-2026, GL-CDC-IMZ-NOTES, GL-USPSTF-CRC-2021</td></tr>
+  <tr><td>Exercises at home three times a week for good, for the new hip and the mild arthritis on the left; review in six months, sooner if the left hip limits her</td><td>in-progress</td><td>GL-ACR-OA-2026, GL-AAOS-HIP-2023</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1948-03-10</strong> — First visit: severe hip pain, ten steps at a time, and too much ibuprofen <span class="muted">(ENC-001)</span></li>
+  <li><strong>1948-03-24</strong> — Two-week safety check after stopping ibuprofen, on the day of the bone density scan and the orthopedic consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>1948-06-16</strong> — Twelve-week review: results of the exercise trial and the decision about surgery <span class="muted">(ENC-003)</span></li>
+  <li><strong>1948-07-27</strong> — Same-day sick visit for a swollen right leg on the thirteenth day after hip replacement <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>1948-08-25</strong> — Six-week review after hip replacement <span class="muted">(ENC-005)</span></li>
+  <li><strong>1948-09-22</strong> — Subsequent annual wellness visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>1948-10-20</strong> — Fourteen-week care-plan review after hip replacement <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Orthopedic surgery (hip reconstruction) referral</a></li><li><a href="notes/consult-01.md">Orthopedic surgery (hip reconstruction) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Orthopedic surgery (hip reconstruction) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Orthopedic surgery (hip reconstruction) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://fr.wikisource.org/wiki/Le_Fanal_bleu" target="_blank" rel="noreferrer">Colette. Le Fanal bleu [The Blue Lantern]</a></td>
+    <td>Fayard, Paris (French Wikisource transcription of a later reprint)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.amisdecolette.fr/colette/chronologie/" target="_blank" rel="noreferrer">Chronologie [Chronology]</a></td>
+    <td>Les Amis de Colette (Society of the Friends of Colette)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://archive.org/details/coletteaprovinci000023mbp" target="_blank" rel="noreferrer">Crosland M. Madame Colette: A Provincial in Paris</a></td>
+    <td>British Book Center, New York (Internet Archive copy)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://essentiels.bnf.fr/fr/article/134db94b-7b6f-41df-92ca-7db99df0bde4-biographie-colette" target="_blank" rel="noreferrer">Biographie de Colette [Biography of Colette]</a></td>
+    <td>Bibliothèque nationale de France, Les Essentiels</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/colette-1873-1954" target="_blank" rel="noreferrer">Colette (1873-1954)</a></td>
+    <td>Encyclopedia.com (Women in World History)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.uoa.gr/fileadmin/user_upload/PDF-files/anakoinwseis/ekdoseis/150_ans.pdf" target="_blank" rel="noreferrer">150 ans de la naissance de Colette: Actes du colloque international [150 Years Since the Birth of Colette: Proceedings of the International Colloquium]</a></td>
+    <td>National and Kapodistrian University of Athens Press</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://time.com/archive/6811449/books-regarde" target="_blank" rel="noreferrer">Books: Regarde</a></td>
+    <td>Time magazine, 18 October 1963</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.nybooks.com/articles/2000/02/10/la-vagabonde/" target="_blank" rel="noreferrer">La Vagabonde</a></td>
+    <td>The New York Review of Books, 10 February 2000</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.lrb.co.uk/v22/n06/terry-castle/yes-you-sweetheart" target="_blank" rel="noreferrer">Castle T. Yes, you, sweetheart</a></td>
+    <td>London Review of Books, volume 22, number 6</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://greencardamom.github.io/BooksAndWriters/colette.htm" target="_blank" rel="noreferrer">Colette (1873-1954)</a></td>
+    <td>Books and Writers (Petri Liukkonen)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://fr.wikisource.org/wiki/L%E2%80%99%C3%89toile_Vesper" target="_blank" rel="noreferrer">Colette. L&#39;Étoile Vesper [The Evening Star]</a></td>
+    <td>Fayard, Paris (French Wikisource transcription of a later reprint)</td>
+    <td>primary</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the twelve-week exercise trial in severe disease, no steroid injection, rivaroxaban followed by aspirin, the cemented stem, no strict movement rules after a posterior approach, ultrasound without a D-dimer, no iron for the anemia, and the statin offer at 75.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The strongest source is her own book, read in French. The society&#39;s chronology, the library page and the reviews were read through fetch extracts. The cause of the arthritis is disputed and graded R; the side of the bad hip is synthetic.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Body weight is discussed with her agreement and without blame. Pain is not presented as noble or useful. Relationships, a family suicide and a reported cause of her illness of 1894 are left out because no claim needs them. No relative, doctor or friend of the historical person is given a statement, decision or health fact in the modern episode.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET063-TD&amp;title=%5BHR-ET063-TD%5D%20Colette%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET063-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
