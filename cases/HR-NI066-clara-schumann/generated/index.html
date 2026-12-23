@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clara Schumann — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Clara Schumann</h1>
+    <div>Case HR-NI066 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>13 September 1819 – 20 May 1896</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1970-09-13</div>
+        <div class="card"><div class="label">Index visit</div>2026-01-27 at age 55</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI066-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Get a 55-year-old concert pianist with five months of right arm pain back to the stage. Take an occupational history at the keyboard; examine the wrist, shoulder, neck and nerves; look for inflammatory arthritis, nerve compression, thumb-base arthritis and focal dystonia before naming overuse. Confirm de Quervain tenosynovitis with ultrasound and treat it with one guided steroid injection and three weeks in a thumb splint, and treat rotator cuff tendinopathy with exercise rather than early imaging. Replace complete rest with graded playing. Notice a raised blood pressure while she takes naproxen and check it at home. Test the hearing of a musician who has started to lose high notes, and fit hearing aids for music as well as speech. Avoid a fluoroquinolone for a bladder infection in a patient with tendon disease. Record a flare after missed therapy sessions and correct the plan.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI066&amp;title=%5BHR-NI066%5D%20Clara%20Schumann%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>13 September 1819</td><td>Born in Leipzig to the piano teacher Friedrich Wieck and the pianist and singer Marianne Tromlitz.</td><td>CLM-0001, CLM-0002</td></tr>
+  <tr><td>12 September 1840</td><td>Married the composer Robert Schumann. Eight children were born in fourteen years while she went on performing.</td><td>CLM-0003</td></tr>
+  <tr><td>Autumn 1854</td><td>Took up full concert work again after her husband entered an asylum, and supported the family by it.</td><td>CLM-0004</td></tr>
+  <tr><td>November 1857</td><td>Severe pain in the left arm on tour in Augsburg and Munich; concerts canceled, opium given.</td><td>CLM-0005</td></tr>
+  <tr><td>March 1866</td><td>Continual pain in the muscles of the right hand in Vienna; changed her programs.</td><td>CLM-0006</td></tr>
+  <tr><td>Early 1871</td><td>Wrote from London that her hearing varied.</td><td>CLM-0008</td></tr>
+  <tr><td>21 February 1872</td><td>Wrote from London of severe pain in the muscles of her arms and fingers.</td><td>CLM-0007</td></tr>
+  <tr><td>10 November 1872</td><td>Her daughter Julie died.</td><td>CLM-0009</td></tr>
+  <tr><td>6 October 1873</td><td>Her father died, aged 88.</td><td>CLM-0009</td></tr>
+  <tr><td>December 1873</td><td>After playing the first piano concerto of Johannes Brahms in Leipzig, could not play because of pain in her arm.</td><td>CLM-0010</td></tr>
+  <tr><td>21 May to 30 June 1874</td><td>Treatment at the spa of Teplitz; no concerts that year.</td><td>CLM-0010</td></tr>
+  <tr><td>Late January to 24 March 1875</td><td>Treated in Kiel by Friedrich Esmarch: massage, douches, encouragement, and an hour of playing every day.</td><td>CLM-0011</td></tr>
+  <tr><td>18 March 1875</td><td>Concert in Kiel, her first for nearly eighteen months.</td><td>CLM-0012</td></tr>
+  <tr><td>May 1875</td><td>Three weeks of severe arm pain; by the end of the year she wrote that her arm was cured.</td><td>CLM-0013</td></tr>
+  <tr><td>1878</td><td>Gave up the Brahms concerto after renewed pain; became first piano teacher at Dr. Hoch&#39;s Conservatory in Frankfurt.</td><td>CLM-0014, CLM-0015</td></tr>
+  <tr><td>February 1886</td><td>Hearing so poor that music was blurred and high parts sounded about a semitone too high.</td><td>CLM-0016</td></tr>
+  <tr><td>12 March 1891</td><td>Last public performance, in Frankfurt.</td><td>CLM-0015</td></tr>
+  <tr><td>26 March 1896</td><td>A slight stroke, with difficulty in speaking in the days that followed.</td><td>CLM-0017</td></tr>
+  <tr><td>20 May 1896</td><td>Died in Frankfurt four days after a second, more severe stroke.</td><td>CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born Clara Josephine Wieck in Leipzig on 13 September 1819. Her father, Friedrich Wieck (1785 to 1873), was a piano teacher and dealer; her mother, Marianne Tromlitz (1797 to 1872), was a pianist and singer.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/claraschumannart01litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 1. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The diary her father wrote for her says that she spoke no single words until she was between four and five, that her parents often complained that she was dull of hearing, and that this was not entirely over by her eighth year. It adds that she was more sensitive to music than to speech.</strong><div class="muted">What was written is documented. Her later training and career make lasting childhood deafness unlikely; no diagnosis can be made.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart01litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 1. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She married Robert Schumann on 12 September 1840. She went through ten pregnancies in fourteen years of marriage and had four sons and four daughters, and she kept up her concert career.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/20375525/" target="_blank" rel="noreferrer">Altenmüller E, Kopiez R. Suffering for her art: the chronic pain syndrome of pianist Clara Wieck-Schumann. Front Neurol Neurosci 2010;27:101-118 (PMID 20375525)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After her husband entered an asylum in 1854 she returned to full concert work, with long tours each winter, to support the family.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/20375525/" target="_blank" rel="noreferrer">Altenmüller E, Kopiez R. Suffering for her art: the chronic pain syndrome of pianist Clara Wieck-Schumann. Front Neurol Neurosci 2010;27:101-118 (PMID 20375525)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In November 1857, between concerts in Munich and Augsburg, her left arm became so painful that she canceled concerts. Doctors called it a rheumatic inflammation caused partly by overwork and partly by a cold. She needed opium, wore a sling, and thought that she might have overstrained herself in a concerto.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In Vienna in March 1866 she had continual pain in the muscles of the right hand and took works off her programs because of it. She had also had an arm in a sling in January 1862.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In London in February 1872 she wrote that she was suffering badly from rheumatism in the muscles of her arms and fingers, that even quiet practice tired her out within an hour, and that it settled in the limbs she used most.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Early in 1871 she wrote from London that her hearing varied, sometimes better and sometimes worse. Her translator notes that she had been troubled by slight deafness for some time.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her daughter Julie died on 10 November 1872 and her father on 6 October 1873. She wrote of deep grief, and that art was her most faithful comrade.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1873, after playing the first piano concerto of Johannes Brahms in Leipzig, she wrote that the pain in her arm was so bad that she could not play at all. She gave up festivals, took a cure at Teplitz from 21 May to 30 June 1874, and wrote at the end of 1874 that she had no longer been able to practise her art.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span><br><a href="https://www.schumann-zwickau.de/en/04/clara/berlin-baden-baden.php" target="_blank" rel="noreferrer">Clara Schumann: Berlin/Baden-Baden, 1857 to 1878 (timeline)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/20375525/" target="_blank" rel="noreferrer">Altenmüller E, Kopiez R. Suffering for her art: the chronic pain syndrome of pianist Clara Wieck-Schumann. Front Neurol Neurosci 2010;27:101-118 (PMID 20375525)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In late January 1875 she went to Kiel for treatment by Friedrich Esmarch: massage, douches and daily encouragement. He had her play for an hour a day from the start, in spite of the pain, although the other doctors had advised complete rest. She wrote that this made the pain worse for the moment but not in the long run.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/20375525/" target="_blank" rel="noreferrer">Altenmüller E, Kopiez R. Suffering for her art: the chronic pain syndrome of pianist Clara Wieck-Schumann. Front Neurol Neurosci 2010;27:101-118 (PMID 20375525)</a> <span class="relationship">supports</span><br><a href="https://www.schumann-zwickau.de/en/04/clara/berlin-baden-baden.php" target="_blank" rel="noreferrer">Clara Schumann: Berlin/Baden-Baden, 1857 to 1878 (timeline)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 18 March 1875, at his urging, she gave a concert in Kiel, her first after nearly eighteen months. When she left on 24 March her arm was slightly better and still painful at times.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1875 she had three weeks of the worst arm pain of her life and missed a festival. On New Year&#39;s Eve 1875 she wrote that the year had cured her arm.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The pain came back. In early 1878 she believed that she had injured herself again by working on the Brahms concerto and gave it up. In the summer of 1878 only morphine relieved three weeks of arm pain, and in October 1886 she wrote of severe pain in the arm and shoulder.</strong><div class="muted">The 2010 medical article says that she recovered fully after Kiel; her own later letters show relapses.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span><br><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 1878 she was first piano teacher at Dr. Hoch&#39;s Conservatory in Frankfurt, a post she gave up in 1892. She last played in public on 12 March 1891.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1886 she wrote that her hearing was so bad that all music was blurred and that she often heard the higher parts a semitone too high. By 1891 she could follow only music that she knew by heart.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span><br><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 26 March 1896 she had a slight stroke and then difficulty in speaking and writing. She improved in April, had a more severe stroke in the night of 16 May, and died in Frankfurt on 20 May 1896. She was buried in Bonn.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">supports</span><br><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Two specialists in musicians&#39; medicine describe her illness as a chronic pain syndrome from overuse, brought on by heavy concert work and by large-scale piano writing for which her technique had not prepared her.</strong><div class="muted">A later medical reading. Her doctors spoke of rheumatism and neuralgia, and no examination findings survive in the sources read.</div></td>
+    <td>probable</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/20375525/" target="_blank" rel="noreferrer">Altenmüller E, Kopiez R. Suffering for her art: the chronic pain syndrome of pianist Clara Wieck-Schumann. Front Neurol Neurosci 2010;27:101-118 (PMID 20375525)</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Hearing high notes at the wrong pitch, with blurred harmony, fits disease of the inner ear with distorted pitch (diplacusis).</strong><div class="muted">Our reading of her description. The cause of her hearing loss is not known.</div></td>
+    <td>possible</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Right wrist and forearm pain with piano playing for five months, on the thumb side; de Quervain tenosynovitis suspected</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006, CLM-0007, CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Right shoulder pain from rotator cuff tendinopathy: painful arc, full passive movement, no weakness</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Trouble hearing: high notes and soft speech less clear in both ears for about two years</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>De Quervain tenosynovitis of the right wrist from heavy piano practice, confirmed by ultrasound; one guided steroid injection and three weeks in a thumb splint</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised blood pressure reading, 142/86 mm Hg, while in pain and taking naproxen; normal at home afterwards</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sensorineural hearing loss in both ears, mild to moderate in the high notes and nearly equal on the two sides</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Uncomplicated bladder infection</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.4 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.74 mg/dL<div class="muted">Reference 0.51-0.95 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>95 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>92 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 5.7 to 6.4 percent is prediabetes</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood by Westergren method</td>
+    <td>14 mm/h<div class="muted">Reference &lt;=30 mm/h</div></td>
+    <td>http://loinc.org · 4537-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>2 mg/L<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Cyclic citrullinated peptide IgG Ab [Units/volume] in Serum or Plasma</td>
+    <td>3 U/mL<div class="muted">Reference Below 20 U/mL is negative</div></td>
+    <td>http://loinc.org · 33935-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>7</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>17 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Grip strength Hand - left Dynamometer</td>
+    <td>25 kg</td>
+    <td>http://loinc.org · 83173-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>6</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.77 mg/dL<div class="muted">Reference 0.51-0.95 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>91 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>18 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>22 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - right --500 Hz</td>
+    <td>20 dB<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89025-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - right --1000 Hz</td>
+    <td>20 dB<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89017-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - right --2000 Hz</td>
+    <td>35 dB (high)<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89019-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - right --4000 Hz</td>
+    <td>55 dB (high)<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89023-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - left --500 Hz</td>
+    <td>15 dB<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89024-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - left --1000 Hz</td>
+    <td>20 dB<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89016-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - left --2000 Hz</td>
+    <td>30 dB (high)<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89018-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Hearing threshold Ear - left --4000 Hz</td>
+    <td>50 dB (high)<div class="muted">Reference 25 dB HL or better is normal hearing</div></td>
+    <td>http://loinc.org · 89022-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.79 mg/dL<div class="muted">Reference 0.51-0.95 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>88 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>23 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.75 mg/dL<div class="muted">Reference 0.51-0.95 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>94 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>204 mg/dL (high)<div class="muted">Reference &lt;=199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>66 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>121 mg/dL (high)<div class="muted">Reference Below 100 mg/dL is optimal; 130 mg/dL or more counts as dyslipidemia in the USPSTF statin recommendation</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>85 mg/dL<div class="muted">Reference &lt;=149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-18</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-18</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>24 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Grip strength Hand - left Dynamometer</td>
+    <td>25 kg</td>
+    <td>http://loinc.org · 83173-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>4</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-01-27</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Body weight</td><td>62 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Body mass index (BMI) [Ratio]</td><td>23.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body weight</td><td>62.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body mass index (BMI) [Ratio]</td><td>23.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Systolic blood pressure</td><td>142 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Diastolic blood pressure</td><td>86 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body weight</td><td>62.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body mass index (BMI) [Ratio]</td><td>23.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body weight</td><td>61.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body mass index (BMI) [Ratio]</td><td>23.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Systolic blood pressure</td><td>136 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body temperature</td><td>37 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body weight</td><td>61.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body mass index (BMI) [Ratio]</td><td>23.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body weight</td><td>62 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body mass index (BMI) [Ratio]</td><td>23.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body weight</td><td>62.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body mass index (BMI) [Ratio]</td><td>23.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: concert pianist, composer and teacher, and the main earner for her family. Practiced three to four hours a day, often 90 minutes without a break, while preparing a large concerto with wide octave passages; pain began in the second week. Four concerts canceled; next engagements in about eight weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: her own apartment with two adult children. Widowed. Mourning her father, who died fifteen months ago, and a daughter, who died the year before him</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: a glass of wine about twice a month (AUDIT-C 1). Tobacco: never smoked. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Activity and diet: long daily walks since childhood; regular meals at home, irregular on tour</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: German at home; fluent English from many tours. Asked for medical words in German: professional interpreter by video at each visit, and written plans in both languages</li><li><span class="badge grade-S" title="Synthetic">S</span> What matters to her: &quot;I can bear pain, but not silence.&quot; She wants to play in public again, to go on choosing her own repertoire, and to keep her pupils in the meantime</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent. Right hand plays about ten minutes before pain; octaves and wide chords not possible. Turning a key, lifting a kettle and writing hurt; reaching a high shelf hurts the shoulder. QuickDASH 52 of 100</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, precise and direct; describes passages, fingerings and pain exactly. Asks for low, clear speech and faces the speaker</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood sad when she speaks of not playing and of her father and daughter; long-standing nerves before concerts. PHQ-9 score 7 and GAD-7 score 6; no thoughts of self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Naproxen 500 mg tablet, one twice a day with food for up to two weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, two tablets up to three times a day as needed for pain</li><li><span class="badge grade-S" title="Synthetic">S</span> Nitrofurantoin monohydrate/macrocrystals 100 mg capsule, one twice a day with food for 5 days</li><li><span class="badge grade-S" title="Synthetic">S</span> Diclofenac sodium 1% gel, 2 g to the right wrist up to four times a day for up to two weeks</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Musculoskeletal examination with playing observed on a keyboard: tender over the right radial styloid, Finkelstein test positive on the right and negative on the left; thumb-base grind test negative; painful arc at the right shoulder between 70 and 110 degrees with normal strength; neck movement full and Spurling test negative; feeling and thumb strength normal, Tinel and Phalen tests negative; no swollen joints. Fingers move evenly in slow scales, with no curling or loss of control</li><li><span class="badge grade-S" title="Synthetic">S</span> Plain X-rays of both hands: joint spaces normal for age, thumb bases preserved, no erosions</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the right wrist: thickened retinaculum and swollen sheath of the first extensor compartment, which is divided by a septum; tendons intact</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound-guided injection of the first extensor compartment sheath, right wrist, on both sides of the septum: triamcinolone acetonide 20 mg with 1 mL of 1 percent lidocaine; no complication</li><li><span class="badge grade-S" title="Synthetic">S</span> Hand therapy: splint removed three weeks after the injection; graded thumb loading, shoulder strengthening and coaching at the keyboard, four sessions so far</li><li><span class="badge grade-S" title="Synthetic">S</span> Otoscopy and pure tone audiometry, air and bone: ear canals and drums normal; sensorineural loss in both ears, greatest at 4000 Hz, nearly equal on the two sides</li><li><span class="badge grade-S" title="Synthetic">S</span> Speech testing in German: word recognition 88 percent on the right and 92 percent on the left</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine dipstick: leukocyte esterase and nitrite positive, no blood</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing aids fitted to both ears, with separate programs for speech and for music</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B surface antigen, surface antibody and core antibody: all negative (never infected, not immune)</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: nonreactive</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV-1 and HIV-2 antigen and antibody test: nonreactive</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation; health care proxy form completed in English with a German copy</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram of both breasts, done after the preventive visit and reviewed today: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Fecal immunochemical test, done at home after the preventive visit: negative</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-30: Recombinant zoster vaccine, dose 1 of 2, left arm</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-18: Pneumococcal conjugate vaccine (PCV21), one dose, left arm</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-18: Hepatitis B vaccine (HepB-CpG), dose 1 of 2, left arm</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-18: Tetanus, diphtheria and pertussis (Tdap) vaccine, left arm</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-27: Influenza vaccine, this season, left arm</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-27: Recombinant zoster vaccine, dose 2 of 2, left arm</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-27: Hepatitis B vaccine (HepB-CpG), dose 2 of 2, left arm</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> About 1823 to 1827: Late speech in childhood; her parents thought her dull of hearing until about her eighth year <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1840 to 1854: Ten pregnancies and eight births in fourteen years <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> November 1857: Severe left arm pain on a concert tour, called rheumatic inflammation from overwork and cold; treated with opium and a sling <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> March 1866: Continual pain in the muscles of the right hand during a concert season <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> February 1872: Pain in the muscles of both arms and the fingers during a concert season <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> December 1873 to 1874: Arm pain that stopped all playing after a performance of a large concerto; spa treatment without lasting relief <span class="muted">(CLM-0010)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died at about 75; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> father: Died at 88 after a few days&#39; illness; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> natural daughter: Died as a young adult; cause not recorded in the passages read</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Pain with playing at 2 out of 10 or less</td><td>2026-06-30</td><td>completed</td><td>7 at intake, 2 at eight weeks, 5 in a flare in the fourth month, and 2 again at five months</td></tr>
+  <tr><td>Right-hand grip within 10 percent of the left</td><td>2026-10-27</td><td>completed</td><td>17 kg at intake against 25 kg on the left; 24 kg against 25 kg at nine months</td></tr>
+  <tr><td>Play a full public recital, in a program she has chosen</td><td>2026-10-27</td><td>completed</td><td>Two full recitals in the eighth and ninth months, without pain above 2 out of 10</td></tr>
+  <tr><td>Hearing tested, and speech and music clear enough for lessons and rehearsals</td><td>2026-10-27</td><td>completed</td><td>Tested at eight weeks; hearing aids worn about nine hours a day, with a separate music program</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Rheumatology consultation in two weeks, on the day of the next visit, with wrist ultrasound: cause of the wrist and shoulder pain, arthritis or not, injection or not, and how much to play</td><td>completed</td><td>GL-DQT-NMA-2023, GL-JOSPT-RC-2025, GL-CMID-2026</td></tr>
+  <tr><td>Naproxen 500 mg twice a day with food for up to two weeks, with blood pressure and kidney function checked at the next visit</td><td>completed</td><td>GL-JOSPT-RC-2025, GL-CMID-2026</td></tr>
+  <tr><td>Relative rest, not silence: soft thumb splint at night and for lifting; no octaves or wide chords in the right hand. Left-hand repertoire, slow right-hand playing below 3 out of 10 pain for ten minutes twice a day, and score study away from the keyboard</td><td>completed</td><td>GL-KEYB-2018, GL-JOSPT-RC-2025</td></tr>
+  <tr><td>Full hearing test with speech testing within eight weeks</td><td>completed</td><td>GL-AAO-ARHL-2024</td></tr>
+  <tr><td>One ultrasound-guided steroid injection for the right wrist, then a rigid thumb splint day and night for three weeks, off for washing</td><td>completed</td><td>GL-DQT-NMA-2023, GL-DQT-US-2022</td></tr>
+  <tr><td>Hand therapy every two weeks: thumb loading after the splint comes off, shoulder strengthening from today, and coaching at the keyboard</td><td>completed</td><td>GL-JOSPT-RC-2025, GL-KEYB-2018</td></tr>
+  <tr><td>Naproxen stopped; acetaminophen if needed. Home blood pressure twice a day for a week, starting one week after the last tablet</td><td>completed</td><td>GL-AHA-HTN-2025, GL-CMID-2026</td></tr>
+  <tr><td>Graded return to playing, planned with her and her therapist: blocks of 25 minutes with 10 minutes off, total time up by no more than about 10 minutes a day each week, wide chords added last. Hold the level if pain passes 3 out of 10 or lasts into the next morning</td><td>completed</td><td>GL-KEYB-2018, GL-JOSPT-RC-2025</td></tr>
+  <tr><td>Hearing aids for both ears with a separate music program, and musicians&#39; earplugs for loud rehearsals; hearing test again within three years, sooner for any change</td><td>in-progress</td><td>GL-AAO-ARHL-2024, GL-HA-MUSIC-2021, GL-NIDCD-NIHL</td></tr>
+  <tr><td>Flare rule: message the clinic within two days of a flare, drop back two steps in the playing plan, wear the splint at night, and take no leftover tablets of any kind</td><td>in-progress</td><td>GL-JOSPT-RC-2025, GL-MEDLINE-CIPRO</td></tr>
+  <tr><td>Therapy by video whenever she is on tour, booked with the concert dates; large concertos worked up over 12 weeks, one movement at a time, if she chooses to play them</td><td>completed</td><td>GL-KEYB-2018, GL-JOSPT-RC-2025</td></tr>
+  <tr><td>Maintenance: warm-up, exercises three times a week, a break in every hour of practice, and one day a week without the piano. Surgery opinion only if wrist pain returns for more than six weeks</td><td>in-progress</td><td>GL-KEYB-2018, GL-JOSPT-RC-2025, GL-DQT-NMA-2023</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-01-27</strong> — New-patient visit for right wrist, forearm and shoulder pain with piano playing <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-10</strong> — Two-week medication check, with rheumatology consultation and wrist ultrasound the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-24</strong> — Eight-week review of the wrist, shoulder and return to playing, with hearing test results <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-05-19</strong> — Same-day sick visit for burning urination, during a flare of wrist pain <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-06-30</strong> — Five-month review after the flare, with hearing aid fitting and laboratory tests <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-08-18</strong> — Periodic adult preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-27</strong> — Nine-month care-plan review: playing, wrist, shoulder and hearing <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Rheumatology (hand and shoulder disorders) referral</a></li><li><a href="notes/consult-01.md">Rheumatology (hand and shoulder disorders) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Rheumatology (hand and shoulder disorders) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Rheumatology (hand and shoulder disorders) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://archive.org/details/claraschumannart02litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 2. Translated and abridged by Grace E. Hadow. London, 1913</a></td>
+    <td>Macmillan (Internet Archive scan)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://archive.org/details/claraschumannart01litz" target="_blank" rel="noreferrer">Litzmann B. Clara Schumann: An Artist&#39;s Life, based on material found in diaries and letters, vol. 1. Translated and abridged by Grace E. Hadow. London, 1913</a></td>
+    <td>Macmillan (Internet Archive scan)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.deutsche-biographie.de/sfz68986.html" target="_blank" rel="noreferrer">Brück M. Schumann, Clara Josephine, geborene Wieck. Neue Deutsche Biographie 23 (2007) [New German Biography]</a></td>
+    <td>Bavarian Academy of Sciences and Humanities (Deutsche Biographie)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/20375525/" target="_blank" rel="noreferrer">Altenmüller E, Kopiez R. Suffering for her art: the chronic pain syndrome of pianist Clara Wieck-Schumann. Front Neurol Neurosci 2010;27:101-118 (PMID 20375525)</a></td>
+    <td>Karger</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.schumann-zwickau.de/en/04/clara/berlin-baden-baden.php" target="_blank" rel="noreferrer">Clara Schumann: Berlin/Baden-Baden, 1857 to 1878 (timeline)</a></td>
+    <td>Robert-Schumann-Haus Zwickau</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check one guided steroid injection with three weeks of splinting in a pianist, playing through mild pain rather than full rest, no early shoulder imaging, reading of the raised blood pressure while on naproxen, nitrofurantoin without a culture at 55, and hearing aids with a music program for mild to moderate high-frequency loss.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Her arm pain and hearing trouble are documented (D) from her own letters and diary in the 1913 English edition of Litzmann. Overuse as the cause (R, probable) and distorted pitch from inner-ear disease (R, possible) are later readings. The modern diagnoses are synthetic.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Grief and concert nerves are described without a diagnosis; PHQ-9 7 at intake with no thoughts of self-harm.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI066&amp;title=%5BHR-NI066%5D%20Clara%20Schumann%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI066", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
