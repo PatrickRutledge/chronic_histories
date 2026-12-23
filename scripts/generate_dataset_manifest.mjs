@@ -1,18 +1,20 @@
-// Writes manifest.csv and index.html (the main page linking every record) at the repository root: one row per released-track case under pilots/ and cases/.
+// Writes manifest.csv, index.html (the main page linking every record) and start.html (the page to share, see lib/start_page.mjs) at the repository root: one row per released-track case under pilots/ and cases/.
 // Test fixtures are excluded. Every value is derived from case.json and the committed
 // conformance summary, so the file can be regenerated at any time and must not be hand-edited.
 //   node scripts/generate_dataset_manifest.mjs [--check]
-// --check exits 1 if manifest.csv differs from what would be generated.
+// --check exits 1 if any of the three differs from what would be generated.
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { REPO_URL, SITE_SCRIPT, feedbackUrl, isoYear } from "./lib/common.mjs";
+import { startPageHtml } from "./lib/start_page.mjs";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const pilotsDir = path.join(repoRoot, "pilots");
 const manifestPath = path.join(repoRoot, "manifest.csv");
 const indexPath = path.join(repoRoot, "index.html");
+const startPath = path.join(repoRoot, "start.html");
 const RECENT_DEATH_AFTER_YEAR = 1990; // Project instruction: deaths after 1990 need extra review.
 
 const columns = [
@@ -195,6 +197,8 @@ ${SITE_SCRIPT}
 </html>
 `;
 
+const startHtml = startPageHtml(rows);
+
 if (process.argv.includes("--check")) {
   const current = fs.existsSync(manifestPath) ? fs.readFileSync(manifestPath, "utf8").replace(/\r\n/g, "\n") : "";
   if (current !== csv) {
@@ -206,9 +210,15 @@ if (process.argv.includes("--check")) {
     console.error("ERROR: index.html is out of date. Run: node scripts/generate_dataset_manifest.mjs");
     process.exit(1);
   }
-  console.log(`manifest.csv and index.html are current (${rows.length} cases).`);
+  const currentStart = fs.existsSync(startPath) ? fs.readFileSync(startPath, "utf8").replace(/\r\n/g, "\n") : "";
+  if (currentStart !== startHtml) {
+    console.error("ERROR: start.html is out of date. Run: node scripts/generate_dataset_manifest.mjs");
+    process.exit(1);
+  }
+  console.log(`manifest.csv, index.html and start.html are current (${rows.length} cases).`);
 } else {
   fs.writeFileSync(manifestPath, csv, "utf8");
   fs.writeFileSync(indexPath, indexHtml, "utf8");
-  console.log(`Wrote manifest.csv and index.html (${rows.length} cases).`);
+  fs.writeFileSync(startPath, startHtml, "utf8");
+  console.log(`Wrote manifest.csv, index.html and start.html (${rows.length} cases).`);
 }

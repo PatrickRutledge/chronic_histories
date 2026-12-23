@@ -17,6 +17,10 @@ Records contain codes and display names from external terminologies. Their inclu
 
 Each case's `sources.md` and `case.json` cite the material used. Short quotations and facts are used for scholarship and teaching. U.S. National Park Service pages are U.S. government works. Journal articles, books, and news pieces remain under their publishers' copyright and are cited, not reproduced.
 
+## Photographs
+
+The photographs in `assets/people/`, used on `start.html`, come from Wikimedia Commons, where they are marked as public domain. They are cropped and resized, and are not covered by the repository licenses. `assets/people/credits.json` lists the photographer and source page of each.
+
 ## Validation tools
 
 `scripts/install_validators.ps1` downloads the HL7 CDA schema and C-CDA Schematron, the ISO Schematron skeleton, Saxon-HE, and the HL7 FHIR Validator into `.work/validators/`. They are not redistributed in this repository and remain under their own licenses.
