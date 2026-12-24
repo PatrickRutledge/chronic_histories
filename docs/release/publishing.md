@@ -5,7 +5,7 @@ Zenodo holds the citable copy and gives it a DOI. Hugging Face holds a second co
 ## Build the package
 
 1. Set `version` and `date-released` in [CITATION.cff](../../CITATION.cff), and give the version its section in [CHANGELOG.md](../../CHANGELOG.md). Commit both.
-2. Run `python -I scripts/build_release.py --version 0.1.0`. It reads the commit, not the working folder, and writes to `.work/release/0.1.0/`.
+2. Run `python -I scripts/build_release.py --version 0.3.0`. It reads the commit, not the working folder, and writes to `.work/release/0.3.0/`.
 
 The script leaves out records flagged `recent_death` in `manifest.csv`. It stops if a record lacks a current conformance pass, a required file or the synthetic banner. The wording of the package README is in [dataset-card.md](dataset-card.md); the script fills in the counts.
 
@@ -20,7 +20,7 @@ Upload the two zip files, `manifest.csv`, `README.md` and `SHA256SUMS`, then fil
 | Resource type | Dataset |
 | Title | Chronos Archive: The Human Record (preview, unreviewed drafts) |
 | Creator | Rutledge, Pat; affiliation Aether Forge |
-| Version | 0.1.0 |
+| Version | 0.3.0 |
 | License | Creative Commons Attribution Non Commercial 4.0 International |
 | Language | English |
 | Keywords | synthetic data; electronic health records; FHIR; C-CDA; International Patient Summary; medical history |

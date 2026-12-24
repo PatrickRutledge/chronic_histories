@@ -1,6 +1,6 @@
 """Build the downloadable dataset package from a commit.
 
-    python -I scripts/build_release.py --version 0.1.0 [--commit HEAD] [--out DIR]
+    python -I scripts/build_release.py --version 0.3.0 [--commit HEAD] [--out DIR]
 
 Writes to .work/release/<version>/ (or --out):
 

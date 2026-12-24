@@ -10,9 +10,9 @@ A case ID is never reused for a different person.
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-12-24
+## [0.3.0] - 2026-12-24
 
-First packaged version, a preview of unreviewed drafts. The package holds 259 records; the 28 whose subjects died after 1990 are in the repository but not in the package.
+First version published as a package, a preview of unreviewed drafts. The package holds 259 records; the 28 whose subjects died after 1990 are in the repository but not in the package.
 
 ### Added
 
