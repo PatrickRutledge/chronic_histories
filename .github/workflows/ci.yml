@@ -1,8 +1,12 @@
-# Checks every push and pull request. The scripts use Windows paths, so jobs run on Windows.
+# Checks every pull request and every push to main. A change that cannot affect a record (landing
+# pages, assets, documentation) skips the rebuild; scripts/ci_scope.mjs decides, inside the job so
+# that the check always reports. A manual run is always full.
+# The scripts use Windows paths, so jobs run on Windows.
 name: CI
 
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
     inputs:
@@ -19,30 +23,56 @@ jobs:
         shell: pwsh
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v7
         with:
           node-version: 22
 
+      - name: Decide how much to check
+        id: scope
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          $base = ''
+          if ($env:GITHUB_EVENT_NAME -eq 'pull_request') {
+            # The checkout is the merge commit; its first parent is the target branch.
+            $base = git rev-parse HEAD^1
+          } elseif ($env:GITHUB_EVENT_NAME -eq 'push' -and $env:BEFORE -notmatch '^0*$') {
+            $base = $env:BEFORE
+            git fetch --quiet --depth=1 origin $base
+          }
+          $scope = node scripts/ci_scope.mjs "$base"
+          if ($LASTEXITCODE -ne 0 -or $scope -notin 'full', 'light') { Write-Error 'ci_scope.mjs failed'; exit 1 }
+          "scope=$scope" >> $env:GITHUB_OUTPUT
+          "Scope: $scope" >> $env:GITHUB_STEP_SUMMARY
+          exit 0
+
       # Committed outputs must match their case.json before anything is regenerated.
       - name: Committed outputs are current
+        if: steps.scope.outputs.scope != 'light'
         run: |
           foreach ($dir in Get-ChildItem pilots, cases -Directory -ErrorAction SilentlyContinue) {
             pwsh -NoProfile -File scripts/validate_case.ps1 -CaseDirectory $dir.FullName
             if ($LASTEXITCODE -ne 0) { exit 1 }
           }
-          node scripts/generate_dataset_manifest.mjs --check
-          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Manifest and landing pages are current
+        run: node scripts/generate_dataset_manifest.mjs --check
 
       - name: Build every case
+        if: steps.scope.outputs.scope != 'light'
         run: pwsh -NoProfile -File scripts/build.ps1
 
       - name: Rebuild matches the committed files
+        if: steps.scope.outputs.scope != 'light'
         run: |
           git add -A --renormalize .
           git diff --cached --exit-code --stat
           if ($LASTEXITCODE -ne 0) { Write-Error 'Generated files differ from the committed ones. Run scripts/build.ps1 and commit.'; exit 1 }
 
       - name: Negative controls
+        if: steps.scope.outputs.scope != 'light'
         run: pwsh -NoProfile -File scripts/run_controls.ps1
 
   conformance:
