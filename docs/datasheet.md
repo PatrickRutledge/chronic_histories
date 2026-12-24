@@ -2,7 +2,7 @@
 
 > **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
 
-This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" (2021). It describes the current working set: 153 draft records, none of which has completed review. The project's target is 2,000 or more records.
+This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" (2021). It describes the current working set: 287 draft records, none of which has completed review. The project's target is 2,000 or more records.
 
 ## Motivation
 
@@ -16,13 +16,13 @@ This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" 
 
 ## Composition
 
-**Instances.** One instance is one case: a historical figure plus one synthetic modern care episode of about three months. The working set has 153 cases: 3 pilots in `pilots/` and 150 batch records in `cases/`. All are drafts. [manifest.csv](../manifest.csv) lists every case, and the [online index](https://patrickrutledge.github.io/chronic_histories/) links to each one.
+**Instances.** One instance is one case: a historical figure plus one synthetic modern care episode of about three months. The working set has 287 cases: 3 pilots in `pilots/` and 284 batch records in `cases/`. All are drafts. [manifest.csv](../manifest.csv) lists every case, and the [online index](https://patrickrutledge.github.io/chronic_histories/) links to each one.
 
 **Files per case.**
 
 - `case.json`: the canonical record, valid against [schema/case.schema.json](../schema/case.schema.json). Everything else is generated from it.
 - `generated/ccda.xml`: C-CDA R2.1 Continuity of Care Document summarizing the episode.
-- `generated/ccda/`: one C-CDA R2.1 document per clinical event. `hp-01.xml` is a History and Physical, `progress-01.xml` onward are Progress Notes, one per follow-up visit (usually three to six), `referral-01.xml` is a Referral Note carrying the coded referral order, and `consult-01.xml` is a Consultation Note that fulfills that order. Each names the patient, birth date, and MRN, and passes the CDA XSD and C-CDA R2.1 Schematron.
+- `generated/ccda/`: one C-CDA R2.1 document per clinical event. `hp-01.xml` is a History and Physical, `progress-01.xml` onward are Progress Notes, one per follow-up visit (four to seven), `referral-01.xml` is a Referral Note carrying the coded referral order, and `consult-01.xml` is a Consultation Note that fulfills that order. Each names the patient, birth date, and MRN, and passes the CDA XSD and C-CDA R2.1 Schematron.
 - `generated/fhir-bundle.json`: FHIR R4 collection bundle with US Core 6.1.0 profiles, including the referral as a `ServiceRequest` whose identifier matches the C-CDA order.
 - `generated/ips-bundle.json` and `generated/ips.html`: International Patient Summary, a FHIR R4 document Bundle conforming to HL7 IPS 2.0.1 (ISO 27269), with a readable page built from its section narratives. A snapshot at the last visit, built from the same resources as the collection bundle.
 - `generated/index.html`: a record page for people, with a comment thread on the online site.
@@ -56,9 +56,9 @@ This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" 
 
 **Dates.** Modern dates follow policy `HR-DATE-SHIFT-1` ([date-shifting.md](date-shifting.md)). The synthetic birth date keeps the true month and day, with the year chosen so the patient is the selected index age at a 2026 visit.
 
-**Timeframe.** Built in November 2026. Sources were accessed on the dates recorded in each case.
+**Timeframe.** Built in November and December 2026. Sources were accessed on the dates recorded in each case.
 
-**Consent.** Every anchor figure is deceased. Figures who died after 1990 need extra review before release, and records may use only what they or their physicians made public; 24 cases are in that group and are flagged `recent_death` in `manifest.csv`.
+**Consent.** Every anchor figure is deceased. Figures who died after 1990 need extra review before release, and records may use only what they or their physicians made public; 28 cases are in that group and are flagged `recent_death` in `manifest.csv`.
 
 ## Preprocessing and validation
 
@@ -90,11 +90,11 @@ See [validation.md](validation.md) for what a pass does and does not establish.
 
 **Selection and survivorship.** Figures were chosen because they are famous and well documented. That over-represents people who achieved public success and whose conditions were recorded, often by biographers rather than clinicians.
 
-**Demographic skew.** Across the 153 cases:
+**Demographic skew.** Across the 287 cases:
 
-- Sex: 95 male and 58 female (62% male).
-- Nationality: 81 American (53%) and 16 English, with no more than 4 for any other nationality.
-- Era: 61 mid-to-late 20th century, 33 19th century, 31 early 20th century, 16 Enlightenment, 6 Renaissance and early modern, and 6 ancient and classical.
+- Sex: 196 male and 91 female (68% male).
+- Nationality: 86 American (30%), 21 English, 20 French, 17 German, 16 Japanese, 13 Indian, 13 Italian, 11 British and 10 Brazilian, with no more than 8 for any other nationality. People listed with two nationalities are counted separately.
+- Era: 90 mid-to-late 20th century, 72 19th century, 71 early 20th century, 29 Enlightenment, 18 Renaissance and early modern, and 7 ancient and classical.
 
 Later batches plan more non-Western figures and original archetypes. Until then, do not treat the dataset as representative of any population.
 
