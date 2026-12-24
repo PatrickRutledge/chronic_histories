@@ -12,6 +12,7 @@ A case ID is never reused for a different person.
 
 ### Added
 
+- `start.html`, a page to share on social media: nine well-known patients with a public-domain photo, a one-line hook and FHIR, C-CDA and IPS downloads, linking on to the full index. It is generated with `index.html` from `scripts/lib/start_page.mjs` and covered by the same `--check`. The index itself is unchanged.
 - Medication route `rectal` (SNOMED CT 37161004, NCI Thesaurus C38295). Tarsila do Amaral (HR-ML067) now lists her bisacodyl suppository as two medication entries (MED-002 and MED-003) instead of only in note text.
 - International Patient Summary for every record ([#103](https://github.com/PatrickRutledge/chronic_histories/issues/103)): `generated/ips-bundle.json`, a FHIR R4 document conforming to HL7 IPS 2.0.1 (ISO 27269), and `generated/ips.html`, a readable page built from its section narratives. Both are written for the true-date variant too. The record page and the index link to it. `validate_case.ps1` checks the document structure, the required sections and that references resolve. `run_conformance.ps1` validates it against `hl7.fhir.uv.ips#2.0.1`. Two new controls test these checks. See docs/validation.md for what the summary includes.
 - Public site at https://patrickrutledge.github.io/chronic_histories/, published by `.github/workflows/pages.yml` on every push to `main`. On the site, sources and terminology open in GitHub's formatted view.
