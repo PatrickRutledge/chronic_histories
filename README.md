@@ -20,6 +20,10 @@ Clinicians, historians, and anyone else can help, with no code and no file editi
 
 Both need a free GitHub account.
 
+## Cite
+
+[CITATION.cff](CITATION.cff) has the citation details; GitHub shows them under *Cite this repository*. How a dataset version is packaged and published is in [docs/release/publishing.md](docs/release/publishing.md).
+
 ## Support
 
 Chronos Archive is built and maintained independently. If it is useful to you, you can [support it on Buy Me a Coffee](https://buymeacoffee.com/patrickrutledge).

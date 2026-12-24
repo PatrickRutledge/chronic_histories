@@ -10,8 +10,13 @@ A case ID is never reused for a different person.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-24
+
+First packaged version, a preview of unreviewed drafts. The package holds 259 records; the 28 whose subjects died after 1990 are in the repository but not in the package.
+
 ### Added
 
+- `scripts/build_release.py` builds the downloadable package and its checksums from a commit. `docs/release/` has the dataset card and the publishing steps, and `CITATION.cff` says how to cite the dataset.
 - `more-than.html`, a page to share with families: eight faces to recognize, what each person lived with, what the modern chart does about it, and who else in the archive had the condition. People whose condition is documented (a D claim, checked at build time) are listed apart from those who have it only in the modern chart.
 - `start.html`, a page to share on social media: nine well-known patients with a public-domain photo, a one-line hook and FHIR, C-CDA and IPS downloads, linking on to the full index. It is generated with `index.html` from `scripts/lib/start_page.mjs` and covered by the same `--check`. The index itself is unchanged.
 - Medication route `rectal` (SNOMED CT 37161004, NCI Thesaurus C38295). Tarsila do Amaral (HR-ML067) now lists her bisacodyl suppository as two medication entries (MED-002 and MED-003) instead of only in note text.
