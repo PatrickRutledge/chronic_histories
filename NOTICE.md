@@ -19,7 +19,7 @@ Each case's `sources.md` and `case.json` cite the material used. Short quotation
 
 ## Photographs
 
-The photographs in `assets/people/`, used on `start.html`, come from Wikimedia Commons, where they are marked as public domain. They are cropped and resized, and are not covered by the repository licenses. `assets/people/credits.json` lists the photographer and source page of each.
+The photographs in `assets/people/`, used on `start.html`, `more-than.html` and `assets/more-than-preview.jpg`, come from Wikimedia Commons, where they are marked as public domain. They are cropped and resized, and are not covered by the repository licenses. `assets/people/credits.json` lists the photographer and source page of each.
 
 ## Validation tools
 
