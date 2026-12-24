@@ -65,7 +65,7 @@ These rules are checked by the build where possible and by reviewers where not.
 
 ## Pull requests
 
-- CI checks that committed outputs are current, rebuilds every case, compares the results with your commit, and runs the negative controls. Pull requests must pass CI.
+- CI checks that committed outputs are current, rebuilds every case, compares the results with your commit, and runs the negative controls. A change that cannot affect a record (landing pages, assets, documentation; the list is in `scripts/ci_scope.mjs`) only gets the manifest and landing-page check. Pull requests must pass CI.
 - Describe what changed and why. For a new case, summarize the teaching objective, the index age, and any editorial decisions, such as claims you excluded and why.
 - Add a line to the Unreleased section of [CHANGELOG.md](CHANGELOG.md).
 
