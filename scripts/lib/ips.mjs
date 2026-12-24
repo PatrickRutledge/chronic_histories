@@ -5,6 +5,7 @@
 // one identity across both files) and declares IPS profiles in place of US Core ones. It carries only
 // what a patient summary needs: no encounters, referral order, health concerns, mental-status or safety
 // observations, and no family history (IPS has no section for it). See docs/validation.md.
+import { PORTRAIT_CSS, portraitFigure } from "./portraits.mjs";
 import { ROUTES, TRUE_DATE_NOTICE, allRecordsHref, faviconLink, isTrueDateFrame, logoImg } from "./common.mjs";
 import { INTERPRETATIONS, rangeText, withUnit } from "./episode.mjs";
 
@@ -212,6 +213,7 @@ export function ipsPage(data, bundle, outputDir) {
     header { background:#17365d; color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); display:flex; gap:18px; align-items:center; }
     header h1 { margin:4px 0; font-size:28px; }
     .seal { flex:none; border-radius:50%; }
+    ${PORTRAIT_CSS}
     .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
     main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
     section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
@@ -232,7 +234,7 @@ export function ipsPage(data, bundle, outputDir) {
       <div>The Human Record · International Patient Summary</div>
       <h1>${esc(data.identity.display_name)}</h1>
       <div>Case ${esc(data.case_id)} · Born ${esc(patient.birthDate)} · ${esc(patient.gender)} · MRN ${esc(data.identity.synthetic_identity.mrn)} · Summary as of ${esc(composition.date)}</div>
-    </div>
+    </div>${portraitFigure(data.case_id, outputDir)}
   </header>
   <main>
     <section>

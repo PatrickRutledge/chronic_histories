@@ -8,7 +8,7 @@ import { execFileSync } from "node:child_process";
 const LIGHT = [
   /^(index|start|more-than)\.html$/,
   /^manifest\.csv$/,
-  /^assets\//,
+  /^assets\/(?!portraits\/)/, // the FHIR and IPS files name each portrait and its credit
   /^docs\//,
   /^chronos_artwork\//,
   /^outputs\//,
