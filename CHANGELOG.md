@@ -12,6 +12,7 @@ A case ID is never reused for a different person.
 
 ### Added
 
+- Pictures of the patients for 283 of the 287 records (`assets/portraits/`), on the index, the record pages and the IPS pages, with creator, license and source shown beside each picture and listed in `assets/portraits/credits.json`. The FHIR and IPS files link to the picture in `Patient.photo`, by URL and with its credit in the title; C-CDA has no patient photo field. Queen Inhyeon, King Munjong, George Orwell and Lee Jung-seob have no picture. `generate_dataset_manifest.mjs` rejects a picture without a credit. A change under `assets/portraits/` gets the full CI run, because records are built from it.
 - `more-than.html`, a page to share with families: eight faces to recognize, what each person lived with, what the modern chart does about it, and who else in the archive had the condition. People whose condition is documented (a D claim, checked at build time) are listed apart from those who have it only in the modern chart.
 - `start.html`, a page to share on social media: nine well-known patients with a public-domain photo, a one-line hook and FHIR, C-CDA and IPS downloads, linking on to the full index. It is generated with `index.html` from `scripts/lib/start_page.mjs` and covered by the same `--check`. The index itself is unchanged.
 - Medication route `rectal` (SNOMED CT 37161004, NCI Thesaurus C38295). Tarsila do Amaral (HR-ML067) now lists her bisacodyl suppository as two medication entries (MED-002 and MED-003) instead of only in note text.

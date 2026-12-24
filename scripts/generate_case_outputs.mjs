@@ -3,6 +3,7 @@ import path from "node:path";
 import { NAMESPACE, ROUTES, SITE_SCRIPT, TRUE_DATE_NOTICE, allRecordsHref, commentsSection, faviconLink, feedbackUrl, logoImg, deterministicUuid, isTrueDateFrame, outputDirFor, parseClinician, patientName, splitName } from "./lib/common.mjs";
 import { reviewPage } from "./lib/review_page.mjs";
 import { buildIpsBundle, ipsPage } from "./lib/ips.mjs";
+import { PORTRAIT_CSS, photoAttachment, portraitFigure } from "./lib/portraits.mjs";
 import { INTERPRETATIONS, documentationOf, isConsultStep, isLab, isUnscheduled, rangeText, visitLabels, withUnit } from "./lib/episode.mjs";
 
 const inputPath = process.argv[2];
@@ -132,6 +133,7 @@ const html = `<!doctype html>
     header { display:flex; gap:18px; align-items:center; }
     header h1 { margin:4px 0; font-size:30px; }
     .seal { flex:none; border-radius:50%; }
+    ${PORTRAIT_CSS}
     .feedback { background:#2d6a4f !important; }
     .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
     main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
@@ -161,7 +163,7 @@ ${isTrueDateFrame(data) ? `  <div class="banner">${esc(TRUE_DATE_NOTICE)}</div>
     <div>The Human Record</div>
     <h1>${esc(data.identity.display_name)}</h1>
     <div>Case ${esc(data.case_id)} · Modern EHR teaching episode · Draft for review</div>
-    </div>
+    </div>${portraitFigure(data.case_id, outputDir)}
   </header>
   <main>
     <section>
@@ -250,7 +252,8 @@ const fhirEntries = [{
     active: true,
     name: [{ use: "official", text: data.identity.display_name, family: humanName.family, given: humanName.given.length ? humanName.given : undefined }],
     gender: data.identity.sex,
-    birthDate: data.identity.synthetic_identity.date_of_birth
+    birthDate: data.identity.synthetic_identity.date_of_birth,
+    photo: photoAttachment(data.case_id)
   }
 }];
 
