@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { REPO_URL, SITE_SCRIPT, feedbackUrl, isoYear } from "./lib/common.mjs";
+import { checkPortraits, portraitFor } from "./lib/portraits.mjs";
 import { startPageHtml } from "./lib/start_page.mjs";
 import { moreThanPageHtml } from "./lib/more_than_page.mjs";
 
@@ -105,6 +106,7 @@ const caseDirs = [pilotsDir, path.join(repoRoot, "cases")]
     .map(entry => path.join(dir, entry.name)))
   .sort();
 const rows = caseDirs.map(row).sort((a, b) => a.case_id.localeCompare(b.case_id));
+checkPortraits(rows.map(r => r.case_id));
 const csv = [columns.join(","), ...rows.map(r => columns.map(col => csvField(r[col])).join(","))].join("\n") + "\n";
 
 // index.html: the dataset's main page, one row per record with links to its pages and files, a search
@@ -128,8 +130,10 @@ function indexRow(r) {
     [issue, "Issue"],
     [feedbackUrl(r.case_id, r.display_name), "Report"],
   ].map(([href, label]) => `<a href="${esc(href)}">${label}</a>`).join(" ");
+  const portrait = portraitFor(r.case_id);
+  const face = portrait ? `<a href="${esc(base)}/generated/index.html" tabindex="-1"><img src="${esc(portrait.path)}" alt="" width="56" height="56" loading="lazy"></a>` : "";
   const search = [r.case_id, r.display_name, r.era, r.nationality, ...problems].join(" ").toLowerCase();
-  return `<tr data-id="${esc(r.case_id)}" data-search="${esc(search)}"><td><input type="checkbox" aria-label="Verified ${esc(r.display_name)}"></td><td>${esc(r.case_id)}</td><td><a href="${esc(base)}/generated/index.html">${esc(r.display_name)}</a></td><td>${esc(r.era)}</td><td>${esc(dates.birth.preferred.display)} – ${esc(dates.death.preferred.display)}</td><td>${esc(r.index_age)}</td><td>${esc(problems.join("; "))}</td><td>${esc(r.conformance)}</td><td class="links">${links}</td></tr>`;
+  return `<tr data-id="${esc(r.case_id)}" data-search="${esc(search)}"><td><input type="checkbox" aria-label="Verified ${esc(r.display_name)}"></td><td>${esc(r.case_id)}</td><td class="face">${face}</td><td><a href="${esc(base)}/generated/index.html">${esc(r.display_name)}</a></td><td>${esc(r.era)}</td><td>${esc(dates.birth.preferred.display)} – ${esc(dates.death.preferred.display)}</td><td>${esc(r.index_age)}</td><td>${esc(problems.join("; "))}</td><td>${esc(r.conformance)}</td><td class="links">${links}</td></tr>`;
 }
 const indexHtml = `<!doctype html>
 <html lang="en">
@@ -148,6 +152,7 @@ const indexHtml = `<!doctype html>
   th { position: sticky; top: 0; background: #f4f5fa; }
   tr.done { background: #eef8ee; }
   td.links a { margin-right: .4rem; white-space: nowrap; }
+  td.face { width: 56px; } td.face img { display: block; border-radius: 4px; object-fit: cover; }
   .note { color: #555; max-width: 70rem; }
   .title { display: flex; gap: 1rem; align-items: center; } .title h1 { margin: .2rem 0; } .seal { flex: none; border-radius: 50%; }
 </style>
@@ -156,14 +161,14 @@ const indexHtml = `<!doctype html>
 <div class="banner">SYNTHETIC RECORDS, NOT REAL MEDICAL RECORDS</div>
 <div class="title"><img class="seal" src="assets/chronos-seal.png" alt="Chronos Archive seal" width="72" height="72"><div><h1>The Human Record: all records</h1><div class="note">Chronos Archive · <a href="https://buymeacoffee.com/patrickrutledge">Support Chronos Archive</a></div></div></div>
 <p class="note">Synthetic modern clinical records for ${rows.length} deceased historical figures, for teaching and for testing health software. Each record grades every clinical claim: D (documented in the sources), R (retrospective interpretation) or S (synthetic, invented for teaching). The patients are historical; the visits, results and notes are not. All records are drafts under review.</p>
-<p class="note">Each row links to the record, its review checklist, its sources, its C-CDA and FHIR files, its International Patient Summary (IPS), the true-date version where one exists, and its open review questions on GitHub. <strong>To help:</strong> use <em>Report</em> to send a correction (a source helps), or comment at the bottom of any record page. Both need only a free GitHub account. The Verified box is a reading aid kept only in this browser.</p>
+<p class="note">Each row links to the record, its review checklist, its sources, its C-CDA and FHIR files, its International Patient Summary (IPS), the true-date version where one exists, and its open review questions on GitHub. <strong>To help:</strong> use <em>Report</em> to send a correction (a source helps), or comment at the bottom of any record page. Both need only a free GitHub account. The Verified box is a reading aid kept only in this browser. Each picture's creator, license and source are on its record page and in <a href="assets/portraits/credits.json">credits.json</a>.</p>
 <div class="bar">
   <input type="search" id="q" placeholder="Search name, case ID, era or problem">
   <label><input type="checkbox" id="hide"> Hide verified</label>
   <span id="count"></span>
 </div>
 <table>
-<thead><tr><th>Verified</th><th>Case</th><th>Name</th><th>Era</th><th>Lived</th><th>Index age</th><th>Active problems</th><th>Conformance</th><th>Open</th></tr></thead>
+<thead><tr><th>Verified</th><th>Case</th><th>Picture</th><th>Name</th><th>Era</th><th>Lived</th><th>Index age</th><th>Active problems</th><th>Conformance</th><th>Open</th></tr></thead>
 <tbody>
 ${rows.map(indexRow).join("\n")}
 </tbody>

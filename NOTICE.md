@@ -21,6 +21,10 @@ Each case's `sources.md` and `case.json` cite the material used. Short quotation
 
 The photographs in `assets/people/`, used on `start.html`, `more-than.html` and `assets/more-than-preview.jpg`, come from Wikimedia Commons, where they are marked as public domain. They are cropped and resized, and are not covered by the repository licenses. `assets/people/credits.json` lists the photographer and source page of each.
 
+## Portraits of the patients
+
+The pictures in `assets/portraits/`, shown on the index and record pages and linked from `Patient.photo` in the FHIR and IPS files, come from Wikimedia Commons, except Michihiko Hachiya's, which comes from the Library of Congress. They are cropped and resized, and are not covered by the repository licenses. Most are public domain. The others are under Creative Commons licenses (CC0, CC BY and CC BY-SA), the Government Open Data License - India or similar terms, and the cropped copies of CC BY-SA pictures stay under the same CC BY-SA license. `assets/portraits/credits.json` lists the creator, license and source page of each; keep that credit with any picture you reuse. Pictures of people who lived before photography may be later or imagined likenesses.
+
 ## Validation tools
 
 `scripts/install_validators.ps1` downloads the HL7 CDA schema and C-CDA Schematron, the ISO Schematron skeleton, Saxon-HE, and the HL7 FHIR Validator into `.work/validators/`. They are not redistributed in this repository and remain under their own licenses.
