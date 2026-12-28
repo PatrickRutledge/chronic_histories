@@ -2,7 +2,7 @@
 
 > **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
 
-This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" (2021). It describes the current working set: 287 draft records, none of which has completed review. The project's target is 2,000 or more records.
+This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" (2021). It describes the current working set: 297 draft records, none of which has completed review. The project's target is 2,000 or more records.
 
 ## Motivation
 
@@ -16,7 +16,7 @@ This datasheet follows the structure of Gebru et al., "Datasheets for Datasets" 
 
 ## Composition
 
-**Instances.** One instance is one case: a historical figure plus one synthetic modern care episode of about three months. The working set has 287 cases: 3 pilots in `pilots/` and 284 batch records in `cases/`. All are drafts. [manifest.csv](../manifest.csv) lists every case, and the [online index](https://patrickrutledge.github.io/chronic_histories/) links to each one.
+**Instances.** One instance is one case: a historical figure plus one synthetic modern care episode of about three months. The working set has 297 cases: 3 pilots in `pilots/` and 294 batch records in `cases/`. All are drafts. [manifest.csv](../manifest.csv) lists every case, and the [online index](https://patrickrutledge.github.io/chronic_histories/) links to each one.
 
 **Files per case.**
 
@@ -91,11 +91,11 @@ See [validation.md](validation.md) for what a pass does and does not establish.
 
 **Selection and survivorship.** Figures were chosen because they are famous and well documented. That over-represents people who achieved public success and whose conditions were recorded, often by biographers rather than clinicians.
 
-**Demographic skew.** Across the 287 cases:
+**Demographic skew.** Across the 297 cases:
 
-- Sex: 196 male and 91 female (68% male).
-- Nationality: 86 American (30%), 21 English, 20 French, 17 German, 16 Japanese, 13 Indian, 13 Italian, 11 British and 10 Brazilian, with no more than 8 for any other nationality. People listed with two nationalities are counted separately.
-- Era: 90 mid-to-late 20th century, 72 19th century, 71 early 20th century, 29 Enlightenment, 18 Renaissance and early modern, and 7 ancient and classical.
+- Sex: 202 male and 95 female (68% male).
+- Nationality: 86 American (29%), 23 French, 22 English, 17 German, 17 Japanese, 14 Indian, 14 Italian, 12 Brazilian and 11 British, with no more than 8 for any other nationality. People listed with two nationalities are counted separately.
+- Era: 93 mid-to-late 20th century, 76 19th century, 73 early 20th century, 29 Enlightenment, 19 Renaissance and early modern, and 7 ancient and classical.
 
 Later batches plan more non-Western figures and original archetypes. Until then, do not treat the dataset as representative of any population.
 
