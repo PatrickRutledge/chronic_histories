@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ary Barroso — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Ary Barroso</h1>
+    <div>Case HR-ML082 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>7 November 1903 – 9 February 1964</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1969-11-07</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-09 at age 56</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML082-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Compensated alcohol-associated cirrhosis found early in a 56-year-old composer and broadcaster who feels nearly well: following up a low platelet count; talking about drinking without judgment with a man who hopes to moderate; outpatient alcohol withdrawal with supportive care alone when the risk is low; staging by ultrasound and liver stiffness; carvedilol to prevent a first decompensation when stiffness shows clinically significant portal hypertension, without endoscopy; a liver nodule under 1 cm followed by ultrasound every three months, not by CT; naltrexone in compensated cirrhosis and the opioids it blocks; and an honest answer about transplantation: not needed now, what would change that, and what to put in order meanwhile. Childhood household exposure to tuberculosis leads to a screening test. A dental abscess teaches pain control with cirrhosis, low platelets and naltrexone. A missed four-week liver panel is recorded as a protocol deviation.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML082&amp;title=%5BHR-ML082%5D%20Ary%20Barroso%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>7 November 1903</td><td>Born in Ubá, Minas Gerais, Brazil.</td><td>CLM-0001</td></tr>
+  <tr><td>1911</td><td>Both parents died of tuberculosis; raised by his grandmother and aunt.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>26 February 1930</td><td>Married Ivone Belfort Arantes after winning a Carnival song contest.</td><td>CLM-0004</td></tr>
+  <tr><td>1939</td><td>Wrote Aquarela do Brasil.</td><td>CLM-0005</td></tr>
+  <tr><td>Late 1950s</td><td>Heavy whisky drinking on nightly rounds and about four hours of sleep, by one account.</td><td>CLM-0006, CLM-0007</td></tr>
+  <tr><td>1961</td><td>Seriously ill with cirrhosis; withdrew to Araras.</td><td>CLM-0008</td></tr>
+  <tr><td>1962</td><td>Returned to his Sunday television program.</td><td>CLM-0009</td></tr>
+  <tr><td>1963</td><td>Cirrhosis returned; two hospital stays.</td><td>CLM-0010</td></tr>
+  <tr><td>9 February 1964</td><td>Died in Rio de Janeiro on Carnival Sunday; most sources give cirrhosis as the cause.</td><td>CLM-0011, CLM-0012, CLM-0013</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Ary Barroso was born in Ubá, Minas Gerais, Brazil, on 7 November 1903, the son of João Evangelista Barroso, a lawyer and public prosecutor, and Angelina de Resende Barroso. Most sources call him Ary Evangelista Barroso; a reference dictionary says that in 2003 his daughter had the name corrected to Ary de Resende Barroso.</strong><div class="muted">Gregorian date. The synthetic date of birth keeps 7 November.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">context</span><br><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Both of his parents died of tuberculosis within about two months of each other when he was a small boy, in 1911 by the reference dictionary. Sources give his age as six, seven or almost eight.</strong><div class="muted">Anchors the family history and the modern tuberculosis screening. No source read says that he had tuberculosis himself.</div></td>
+    <td>probable</td>
+    <td><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">supports</span><br><a href="https://www.ebiografia.com/ary_barroso/" target="_blank" rel="noreferrer">Biografia de Ary Barroso [Biography of Ary Barroso]</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was raised by his maternal grandmother Gabriela and his aunt Rita (Ritinha), a piano teacher who made him practice three hours a day. At 12 he was playing the piano for silent films at the Cinema Ideal in Ubá.</strong><div class="muted">Anchors the modern social history: a pianist who has worked since childhood.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">supports</span><br><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He moved to Rio de Janeiro to study law, worked as a pianist, won a Carnival song contest with Dá Nela in 1930, and used the prize to marry Ivone Belfort Arantes; they had two children. He completed his law degree the same year and never made a career of law.</strong><div class="muted">Anchors the modern household. No relative is given a statement, decision or health fact in the modern episode.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://www.brazzil.com/?p=21800" target="_blank" rel="noreferrer">Faria A de. Extraordin Ary. Brazzil Magazine (translated by Barbara Maglio)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He wrote Aquarela do Brasil (1939), known abroad as Brazil, and many other sambas; hosted radio and television programs; was a football commentator who played a small harmonica at each goal; was elected to the Rio de Janeiro city council in 1946; and was a passionate supporter of the Flamengo football club.</strong><div class="muted">Anchors the modern occupation, interests and strengths.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A magazine biography says that by the late 1950s he was drinking bottles of whisky on his nightly rounds, and quotes him: &quot;The doctor told me to drink whiskey with soda, and moderately. I drink it straight. And almost with moderation.&quot; Other sources describe a bohemian night life.</strong><div class="muted">Anchor for the modern alcohol use disorder. The amounts, criteria and course in the modern record are synthetic. The quotation is given in the English translation of the source, which does not date it.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.brazzil.com/?p=21800" target="_blank" rel="noreferrer">Faria A de. Extraordin Ary. Brazzil Magazine (translated by Barbara Maglio)</a> <span class="relationship">supports</span><br><a href="https://www.brazzil.com/?p=21800" target="_blank" rel="noreferrer">Faria A de. Extraordin Ary. Brazzil Magazine (translated by Barbara Maglio)</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The same biography says that he slept an average of four hours a night because of his nightly rounds of the city.</strong><div class="muted">Anchor for the modern short sleep; a single source.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.brazzil.com/?p=21800" target="_blank" rel="noreferrer">Faria A de. Extraordin Ary. Brazzil Magazine (translated by Barbara Maglio)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1961 he fell seriously ill with cirrhosis of the liver and withdrew to a country property at Araras, in the state of Rio de Janeiro.</strong><div class="muted">History only, after the true-frame index date. No medical record was read. The modern episode, in which cirrhosis is found earlier and without complications, is synthetic.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span><br><a href="https://www.ebiografia.com/ary_barroso/" target="_blank" rel="noreferrer">Biografia de Ary Barroso [Biography of Ary Barroso]</a> <span class="relationship">supports</span><br><a href="https://www.portalsaofrancisco.com.br/biografias/ary-barroso" target="_blank" rel="noreferrer">Ary Barroso [biography and chronology]</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He had recovered enough by 1962 to resume his Sunday television program, Encontro com Ary.</strong><div class="muted">History only, after the index date.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span><br><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1963 the cirrhosis returned. He was in the Casa de Saúde São José, in September by one account, improved around Christmas, relapsed, and was taken to the Instituto Cirúrgico Gabriel de Lucena.</strong><div class="muted">History only, after the index date. The sources do not say which complications he had.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in Rio de Janeiro on 9 February 1964, a Carnival Sunday, at 60, at 9:50 in the evening by one account, as the Império Serrano samba school prepared to parade with a theme in his honor.</strong><div class="muted">History only.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">supports</span><br><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Most sources give cirrhosis of the liver as the cause of his death. One web biography says pneumonia and one magazine says a heart attack.</strong><div class="muted">History only. No death certificate was read; cirrhosis as the underlying illness does not exclude another final event.</div></td>
+    <td>probable</td>
+    <td><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a> <span class="relationship">supports</span><br><a href="https://jornaldaparaiba.com.br/_/170880" target="_blank" rel="noreferrer">Osias S. Um dos gigantes da música popular brasileira morreu num domingo de carnaval há 60 anos [One of the giants of Brazilian popular music died on a Carnival Sunday 60 years ago]. Jornal da Paraíba, 9 February 2024</a> <span class="relationship">supports</span><br><a href="https://www.ebiografia.com/ary_barroso/" target="_blank" rel="noreferrer">Biografia de Ary Barroso [Biography of Ary Barroso]</a> <span class="relationship">disputes</span><br><a href="https://www.brazzil.com/?p=21800" target="_blank" rel="noreferrer">Faria A de. Extraordin Ary. Brazzil Magazine (translated by Barbara Maglio)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later writers attribute his cirrhosis to alcohol.</strong><div class="muted">A later attribution, consistent with the reported drinking. Hepatitis viruses could not be tested for in his lifetime and no liver examination was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://jornaldaparaiba.com.br/_/170880" target="_blank" rel="noreferrer">Osias S. Um dos gigantes da música popular brasileira morreu num domingo de carnaval há 60 anos [One of the giants of Brazilian popular music died on a Carnival Sunday 60 years ago]. Jornal da Paraíba, 9 February 2024</a> <span class="relationship">supports</span><br><a href="https://jornaldaparaiba.com.br/_/151113" target="_blank" rel="noreferrer">Osias S. O que há de comum entre os Beatles e Ary Barroso? [What do the Beatles and Ary Barroso have in common?]. Jornal da Paraíba, 9 February 2022</a> <span class="relationship">supports</span><br><a href="https://www.brazzil.com/?p=21800" target="_blank" rel="noreferrer">Faria A de. Extraordin Ary. Brazzil Magazine (translated by Barbara Maglio)</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol use disorder, severe: seven to nine standard drinks of whisky on most nights for many years; drinks more than he intends, has failed to cut down, craves it at work in the evening, spends much of the night drinking, needs more for the same effect, went on after a doctor&#39;s advice, and has poor sleep and shaky hands when he stops (seven of eleven DSM-5-TR criteria). AUDIT-C 11</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low platelet count with abnormal liver enzymes: platelets 98, AST 92 and GGT 318 U/L, with a palpable spleen tip and three spider angiomas, but no jaundice, abdominal fluid or asterixis; FIB-4 7.59. Advanced liver disease suspected; cause and stage to be settled by ultrasound, liver stiffness and hepatology</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Short sleep: four to five hours a night for years because he works and goes out at night, with daytime tiredness; falls asleep easily, no snoring or witnessed pauses in breathing</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol-associated cirrhosis, compensated: Child-Pugh A (5 points) and MELD 3.0 of 7 at diagnosis; nodular liver on ultrasound, liver stiffness 27.4 kPa; viral hepatitis and iron overload excluded; no ascites, bleeding or encephalopathy. A 7 mm liver nodule is followed by ultrasound</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Clinically significant portal hypertension without decompensation: liver stiffness above 25 kPa, spleen 14.1 cm and platelets of 98 to 102 at diagnosis; carvedilol to prevent a first complication</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Acute dental abscess of the lower left first molar, with fever and malaise; tooth drained the same day and removed after the fever settled</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.6 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>102 fL (high)<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>98 10*3/uL (low)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>94 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>102 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>92 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>48 U/L (high)<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>318 U/L (high)<div class="muted">Reference 8-61 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>96 U/L<div class="muted">Reference 40-129 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1.1 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.1<div class="muted">Reference 0.9-1.1</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Magnesium [Mass/volume] in Serum or Plasma</td>
+    <td>1.8 mg/dL<div class="muted">Reference 1.7-2.3 mg/dL</div></td>
+    <td>http://loinc.org · 19123-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.2 mg/dL<div class="muted">Reference 2.5-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Folate [Mass/volume] in Serum or Plasma</td>
+    <td>5.1 ng/mL<div class="muted">Reference 4-20 ng/mL</div></td>
+    <td>http://loinc.org · 2284-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma</td>
+    <td>410 pg/mL<div class="muted">Reference 200-900 pg/mL</div></td>
+    <td>http://loinc.org · 2132-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>412 ng/mL (high)<div class="muted">Reference 24-336 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Iron saturation [Mass Fraction] in Serum or Plasma</td>
+    <td>38%<div class="muted">Reference 20-50%</div></td>
+    <td>http://loinc.org · 2502-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Phosphatidylethanol [Mass/volume] in Blood</td>
+    <td>780 ng/mL (high)<div class="muted">Reference 0-19 ng/mL</div></td>
+    <td>http://loinc.org · 74661-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>11</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>4</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>102 10*3/uL (low)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.88 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>101 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>58 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>40 U/L<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.8 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.1<div class="muted">Reference 0.9-1.1</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>5.2 ng/mL<div class="muted">Reference 0-8 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Liver stiffness by US.transient elastography</td>
+    <td>27.4 kPa (high)<div class="muted">Reference 2-7.9 kPa</div></td>
+    <td>http://loinc.org · 77615-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.1 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>98 fL<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>108 10*3/uL (low)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>100 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>38 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>30 U/L<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>112 U/L (high)<div class="muted">Reference 8-61 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.1<div class="muted">Reference 0.9-1.1</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>4.8 ng/mL<div class="muted">Reference 0-8 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Phosphatidylethanol [Mass/volume] in Blood</td>
+    <td>14 ng/mL<div class="muted">Reference 0-19 ng/mL</div></td>
+    <td>http://loinc.org · 74661-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-03</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.2 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-03</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>11.8 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-03</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>104 10*3/uL (low)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-03</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.1<div class="muted">Reference 0.9-1.1</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-03</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.98 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-03</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>91 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>95 fL<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>116 10*3/uL (low)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.88 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>101 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>32 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>27 U/L<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>62 U/L (high)<div class="muted">Reference 8-61 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4.2 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1<div class="muted">Reference 0.9-1.1</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>4.4 ng/mL<div class="muted">Reference 0-8 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Liver stiffness by US.transient elastography</td>
+    <td>19.6 kPa (high)<div class="muted">Reference 2-7.9 kPa</div></td>
+    <td>http://loinc.org · 77615-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Phosphatidylethanol [Mass/volume] in Blood</td>
+    <td>8 ng/mL<div class="muted">Reference 0-19 ng/mL</div></td>
+    <td>http://loinc.org · 74661-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>178 mg/dL<div class="muted">Reference 100-199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>58 mg/dL<div class="muted">Reference 40-100 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>102 mg/dL<div class="muted">Reference 0-129 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>90 mg/dL<div class="muted">Reference 0-149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-09</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body weight</td><td>66.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body mass index (BMI) [Ratio]</td><td>23 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body weight</td><td>66 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body mass index (BMI) [Ratio]</td><td>22.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body weight</td><td>66.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body mass index (BMI) [Ratio]</td><td>23.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Heart rate</td><td>62 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body weight</td><td>66.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body mass index (BMI) [Ratio]</td><td>22.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body temperature</td><td>38.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body weight</td><td>67.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body mass index (BMI) [Ratio]</td><td>23.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Heart rate</td><td>60 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body weight</td><td>67.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>23.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Heart rate</td><td>62 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Composer, pianist and broadcaster. He hosts a weekly television program, comments on football matches and plays in clubs, so most of his work is in the evening and at night</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Portuguese (Brazil). He jokes in English but wants medical talk in Portuguese, with a professional interpreter at every visit and written materials in Portuguese. He likes to be called Ary</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: married, with two grown children; lives with his wife. He wants to tell his family about his health himself. As a public figure he asks that nothing be shared with the television station, the football club or the press</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: whisky, seven to nine standard drinks on five or six nights a week, for many years; the last drink was yesterday evening. He was once told to drink with soda and in moderation, and says he managed &quot;almost&quot;. Twice in the past year he went four days without alcohol because of a cold, with poor sleep and slightly shaky hands but no seizure or confusion. Never a regular smoker; no other drugs; no opioid medicines. Takes ibuprofen now and then for headaches</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: coffee in the morning, one proper meal in the late afternoon, and snacks at night. Faith: Catholic upbringing; he is on good terms with a priest he likes to tease about football</li><li><span class="badge grade-S" title="Synthetic">S</span> Insurance: private coverage through a musicians&#39; union. No firearm at home. Strengths and supports: humor, his music, his football club, many friends, and coming in because of one abnormal blood count</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all daily activities; works full weeks. Tires by mid-afternoon. Rises from a chair five times without using his arms</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert and oriented; quick, talkative and funny. Speech fluent through the interpreter. Mood &quot;tired, not sick&quot;; affect warm. Thought logical; no hallucinations or delusions. No tremor at rest, no asterixis. Uses jokes to step around questions about drinking, then answers them. Insight partial: he hopes to drink less rather than stop. PHQ-9 6 with item 9 scored 0; no thoughts of suicide or self-harm</li></ul></section>
+    <section><h2>Structured safety assessment</h2><div class="grid"><div class="card"><div class="label">Current ideation</div>absent</div><div class="card"><div class="label">Intent</div>absent</div><div class="card"><div class="label">Plan</div>absent</div><div class="card"><div class="label">Disposition</div>Routine outpatient care with close follow-up. Asked directly, he has no thoughts of suicide now or in the past month and has never attempted suicide. Risk factors reviewed: severe alcohol use disorder, the first days without alcohol, short sleep and possible serious health news. The plan names the clinic, its nurse line and the 988 Suicide &amp; Crisis Lifeline (call or text 988), on a card in Portuguese. Safety is reviewed at every visit</div></div><p class="muted">This assessment is synthetic and does not convert historical behavior into a present-day fact.</p></section>
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Thiamine 100 mg oral tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Naltrexone 50 mg oral tablet, one daily (half a tablet on the first day)</li><li><span class="badge grade-S" title="Synthetic">S</span> Carvedilol 6.25 mg oral tablet, one daily (first week)</li><li><span class="badge grade-S" title="Synthetic">S</span> Carvedilol 12.5 mg oral tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Amoxicillin 500 mg oral capsule, one three times daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, one every six hours as needed for pain, no more than 2 g a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> HIV-1/2 antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B serology: surface antigen, core antibody and surface antibody negative (not infected and not immune)</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis A IgG antibody: negative (not immune)</li><li><span class="badge grade-S" title="Synthetic">S</span> Tuberculosis screening by interferon-gamma release assay: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Abdominal ultrasound with Doppler: nodular liver surface; one 7 mm echogenic nodule in the right lobe (US LI-RADS category US-2, visualization A); spleen 14.1 cm; portal vein open with forward flow; no ascites</li><li><span class="badge grade-S" title="Synthetic">S</span> Liver transient elastography after a four-hour fast: 27.4 kPa, interquartile range 14 percent of the median, ten valid readings</li><li><span class="badge grade-S" title="Synthetic">S</span> Liver ultrasound: the 7 mm nodule unchanged; no new lesion; no ascites</li><li><span class="badge grade-S" title="Synthetic">S</span> Liver ultrasound: the nodule still 7 mm, unchanged on a second follow-up scan; spleen 13.6 cm; portal vein open; no ascites</li><li><span class="badge grade-S" title="Synthetic">S</span> Liver transient elastography after a four-hour fast: 19.6 kPa, interquartile range 12 percent of the median, ten valid readings</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 20 minutes, with his consent and the interpreter</li><li><span class="badge grade-S" title="Synthetic">S</span> Simple extraction of the lower left first molar by the clinic dentist, with sutures and a hemostatic dressing; no bleeding problem</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2021-05-17: Tdap vaccine, from the record he brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-03-23: Hepatitis B vaccine (HepB-CpG), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-03-23: Hepatitis A vaccine (adult), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-03-23: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-04-20: Hepatitis B vaccine (HepB-CpG), dose 2 of 2, at a nurse visit four weeks after dose 1</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-21: Influenza vaccine, the new season</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-21: Recombinant zoster vaccine, dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Hepatitis A vaccine (adult), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: RSV vaccine (RSVpreF), single dose</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1911: Lost both parents to tuberculosis in early childhood; no source records tuberculosis in him <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> Late 1950s: Heavy whisky drinking on nightly rounds, against a doctor&#39;s advice to drink moderately, by one account <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> Late 1950s: About four hours of sleep a night, by the same account <span class="muted">(CLM-0007)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died of tuberculosis when the patient was a small boy</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died of tuberculosis about two months before his father</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>No alcohol for the first two weeks, then a decision about the longer term with the test results in hand</td><td>2026-03-23</td><td>completed</td><td>Fourteen nights without alcohol. With the results explained, he chose to go on without drinking</td></tr>
+  <tr><td>Find out how the liver is, and keep it free of complications</td><td>2026-09-21</td><td>active</td><td>Compensated cirrhosis, with no fluid, bleeding or confusion at six months; liver tests nearly normal. Goal continues</td></tr>
+  <tr><td>Sleep at least six hours on most nights</td><td>2026-09-21</td><td>completed</td><td>Six to six and a half hours on five nights a week, from four to five</td></tr>
+  <tr><td>Keep playing, broadcasting and going to the football, sober</td><td>2026-09-21</td><td>active</td><td>Working full weeks; no alcohol since the three-month review, after two single drinks before it. Goal continues</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Hepatology consultation in two weeks, on the day of his next visit, with abdominal ultrasound and liver stiffness that morning, to find the cause and stage of the liver disease and to advise on complications, a medicine for alcohol use disorder, and whether transplantation is a question for him</td><td>completed</td><td>GL-ACG-ALD-2024</td></tr>
+  <tr><td>Stopping alcohol at home from today: supportive care without a sedative, because his withdrawal score is low (CIWA-Ar 4) and earlier breaks were mild; a nurse check every day for five days; fluids without caffeine, food and rest; someone with him for the first nights; emergency care for a seizure, confusion, hallucinations, fever or vomiting</td><td>completed</td><td>GL-ASAM-AWM-2020</td></tr>
+  <tr><td>Thiamine 100 mg daily; breakfast with protein, three meals and a snack before bed</td><td>completed</td><td>GL-ASAM-AWM-2020, GL-EASL-NUT-2019</td></tr>
+  <tr><td>Recovery support: weekly counseling in Portuguese with the behavioral health clinician, a peer recovery specialist who works evenings, and a mutual-help group in Portuguese; PEth explained as part of care</td><td>completed</td><td>GL-NIAAA-CORE, GL-ACG-ALD-2024</td></tr>
+  <tr><td>No ibuprofen or other anti-inflammatory tablets; acetaminophen for pain, no more than 2 g a day</td><td>completed</td><td>GL-AASLD-SYMPTOM-2022</td></tr>
+  <tr><td>Safety plan in Portuguese: warning signs, people to call, the clinic, the nurse line and the 988 Suicide &amp; Crisis Lifeline; safety asked about at every visit</td><td>completed</td><td>GL-SUICIDE-2024, GL-USPSTF-DEP-2023, GL-CMID-2026</td></tr>
+  <tr><td>Sleep: two evenings a week with no late work or outing to begin with, a fixed rising time, and no sleeping pills</td><td>completed</td><td>GL-SLEEP-2015</td></tr>
+  <tr><td>A professional Portuguese interpreter at every visit, written materials in Portuguese, and nothing shared with employers, the club, the press or family without his written consent</td><td>completed</td><td>GL-CLAS-2013</td></tr>
+  <tr><td>Blood tests today for hepatitis A, B and C, HIV and iron overload, to look for other causes of liver disease, and for latent tuberculosis, because both of his parents died of tuberculosis and he grew up in Brazil</td><td>completed</td><td>GL-USPSTF-LTBI-2023, GL-USPSTF-HCV-2020, GL-USPSTF-HIV-2019, GL-ACG-ALD-2024</td></tr>
+  <tr><td>Naltrexone: half a 50 mg tablet on the first day, then 50 mg daily, taken whether or not he has had a drink; liver panel at four weeks and at each review; stop and call for yellow eyes, dark urine or steady abdominal pain; a wallet card saying that opioid pain medicines will not work</td><td>completed</td><td>GL-ACG-ALD-2024, GL-NALCI-2026, GL-NALTREX-PI</td></tr>
+  <tr><td>Carvedilol 6.25 mg daily, raised to 12.5 mg daily after one week by nurse telephone review if systolic blood pressure stays 90 or more and pulse 55 or more; no endoscopy while he takes it</td><td>completed</td><td>GL-BAVENO-VII-2022, GL-CARV-2015</td></tr>
+  <tr><td>Liver nodule of 7 mm: ultrasound and AFP every three months twice, then every six months if unchanged; contrast CT or MRI if it reaches 1 cm or AFP rises</td><td>completed</td><td>GL-AASLD-HCC-2023</td></tr>
+  <tr><td>Transplant evaluation only if things change: ascites, bleeding, encephalopathy or jaundice, liver cancer, or a MELD 3.0 near 15; the score worked out at each review; teeth, vaccines and cancer screening brought up to date meanwhile</td><td>completed</td><td>GL-AASLD-LT-2026, GL-MELD3-2021, GL-ANT-2017</td></tr>
+  <tr><td>After the missed four-week liver panel: vaccine visits and laboratory orders are booked together, and the nurse checks the open orders before he leaves</td><td>completed</td><td>GL-NALTREX-PI, GL-NALCI-2026</td></tr>
+  <tr><td>Dental abscess: drainage the same day by the clinic dentist and removal of the tooth once the fever has settled, with sutures and a hemostatic dressing; amoxicillin 500 mg three times daily with a check at three days; acetaminophen up to 2 g a day; no ibuprofen, codeine or tramadol</td><td>completed</td><td>GL-ADA-ABX-2019, GL-AASLD-SYMPTOM-2022, GL-DENTBLEED-2021, GL-NALTREX-PI</td></tr>
+  <tr><td>Prevention plan: stool test (FIT) every year, hepatitis A dose 2 and RSV vaccine at the preventive visit, zoster dose 2 in two to six months, a dental check every six months</td><td>completed</td><td>GL-PREV-2026, GL-CDC-IMZ-NOTES, GL-CDC-RSV-2026, GL-USPSTF-CRC-2021</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-09</strong> — New patient visit: tiredness and a low platelet count in a man who drinks heavily; tests for liver disease, a safe plan to stop drinking, and hepatology referral <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-23</strong> — Two-week review after stopping alcohol, with abdominal ultrasound, liver stiffness and the hepatology consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-06-22</strong> — Three-month review: repeat liver ultrasound, liver tests, medicines, and drinking <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-08-03</strong> — Same-day sick visit for toothache and facial swelling <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-09-21</strong> — Six-month care-plan review: liver ultrasound and stiffness, medicines, recovery, and vaccines <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-10-13</strong> — Periodic adult preventive visit <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Care-plan review)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/referral-01.md">Hepatology (cirrhosis and transplant evaluation) referral</a></li><li><a href="notes/consult-01.md">Hepatology (cirrhosis and transplant evaluation) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Hepatology (cirrhosis and transplant evaluation) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Hepatology (cirrhosis and transplant evaluation) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://dicionariompb.com.br/artista/ary-barroso/" target="_blank" rel="noreferrer">Ary Barroso. Dicionário Cravo Albin da Música Popular Brasileira [Cravo Albin Dictionary of Brazilian Popular Music]</a></td>
+    <td>Instituto Cultural Cravo Albin (Rio de Janeiro)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.al.sp.gov.br/noticia/?id=269791" target="_blank" rel="noreferrer">Brasil, meu Brasil brasileiro... 100 anos de Ary Barroso [Brazil, my Brazilian Brazil: 100 years of Ary Barroso]</a></td>
+    <td>Assembleia Legislativa do Estado de São Paulo</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/1863_ARY+DO+BRASIL" target="_blank" rel="noreferrer">Ary do Brasil [Ary of Brazil]. Sesc São Paulo online magazine, 1 May 2003</a></td>
+    <td>Sesc São Paulo</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.brazzil.com/?p=21800" target="_blank" rel="noreferrer">Faria A de. Extraordin Ary. Brazzil Magazine (translated by Barbara Maglio)</a></td>
+    <td>Brazzil Magazine</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.ebiografia.com/ary_barroso/" target="_blank" rel="noreferrer">Biografia de Ary Barroso [Biography of Ary Barroso]</a></td>
+    <td>eBiografia</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.portalsaofrancisco.com.br/biografias/ary-barroso" target="_blank" rel="noreferrer">Ary Barroso [biography and chronology]</a></td>
+    <td>Portal São Francisco</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://jornaldaparaiba.com.br/_/170880" target="_blank" rel="noreferrer">Osias S. Um dos gigantes da música popular brasileira morreu num domingo de carnaval há 60 anos [One of the giants of Brazilian popular music died on a Carnival Sunday 60 years ago]. Jornal da Paraíba, 9 February 2024</a></td>
+    <td>Jornal da Paraíba</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://jornaldaparaiba.com.br/_/151113" target="_blank" rel="noreferrer">Osias S. O que há de comum entre os Beatles e Ary Barroso? [What do the Beatles and Ary Barroso have in common?]. Jornal da Paraíba, 9 February 2022</a></td>
+    <td>Jornal da Paraíba</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check outpatient withdrawal without a sedative, naltrexone in compensated cirrhosis, carvedilol started on liver stiffness without endoscopy, the carvedilol dose steps, the follow-up of a liver nodule under 1 cm, the transplant advice, antibiotic and pain treatment for the dental abscess, and the missed four-week liver panel.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1964; the recent-death rule does not apply. The drinking and short sleep rest on one magazine biography. No medical record, death certificate or book-length biography was read.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Claims about his drinking, cirrhosis and cause of death are marked sensitive. Person-first language; no suicidal ideation is recorded; the 988 Suicide &amp; Crisis Lifeline is in the plan. No relative has a part in the modern episode.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML082&amp;title=%5BHR-ML082%5D%20Ary%20Barroso%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML082", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
