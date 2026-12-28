@@ -1,0 +1,94 @@
+# Sources — Lola Mora
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+Accessed December 27, 2026. The canonical source metadata and claim links are in `case.json`. All the historical sources are in Spanish; translations are ours. Sources 2 to 11 were read through a fetch extract, so quotations from them are as the extract gave them.
+
+## Historical evidence
+
+1. Universidade de São Paulo (Redalyc). Corsani PV. Honores y renuncias. La escultora argentina Lola Mora y la fuente de los debates [Honors and refusals: the Argentine sculptor Lola Mora and the fountain of the debates]. Anais do Museu Paulista 2007;15(2):169-196. The one scholarly source, read as text from the PDF (summary, notes on her life and the passages on the fountain). Supports the inauguration on 21 May 1903, study with Monteverde, and death in Buenos Aires on 7 June 1936. Note 2 gives her birth as 22 April 1867 at El Tala. It does not discuss her health. https://www.redalyc.org/pdf/273/27315217.pdf
+2. La Gaceta, Tucumán. Delgado R. Recuerdos fotográficos: 1936. El triste final de Lola Mora y la despedida de LA GACETA [Photographic memories: 1936. The sad end of Lola Mora and LA GACETA's farewell]. The main source for her late illness. Quotes Carlos Peláez de Justo: she "caminaba con dificultad, perdía la memoria y con frecuencia divagaba expresando ideas inconexas" [walked with difficulty, was losing her memory and often rambled, voicing disconnected ideas]. Supports the 1932 "amague de ataque a la cabeza" [threatened attack to the head], the appeal of 1933, the attack of 17 August 1935, and the death. https://www.lagaceta.com.ar/nota/1142830/opinion/recuerdos-fotograficos-1936-triste-final-lola-mora-despedida-la-gaceta.html
+3. La Gaceta, Tucumán. Páez de la Torre C (h). Hace 80 años murió Lola Mora [Lola Mora died 80 years ago]. Supports the return ill and aged, the nieces' home at Santa Fe 3036, a cerebral episode with memory loss and disconnected phrases, and the death. https://www.lagaceta.com.ar/nota/685130/sociedad/hace-80-anos-murio-lola-mora.html
+4. La Gaceta, Tucumán. Olmos Sgrosso J, Delgado R. Recuerdos fotográficos: ¿dónde y cuándo nació Lola Mora? [Photographic memories: where and when was Lola Mora born?]. Supports the dispute over the birth date and place, and how the date of 17 November 1866 came to be used. https://www.lagaceta.com.ar/nota/1141789/opinion/recuerdos-fotograficos-donde-cuando-nacio-lola-mora.html
+5. La Gaceta, Tucumán. Posse JM. Lola Mora: la artista era tucumana, y se lo puede probar [Lola Mora: the artist was from Tucumán, and it can be proved]. Transcribes the baptism entry of 22 June 1867 at Trancas: "de edad de dos meses" [two months old], daughter of Romualdo Mora and Regina Vega. The entry does not state a birthplace. https://www.lagaceta.com.ar/nota/868093/actualidad/lola-mora-artista-era-tucumana-se-lo-puede-probar.html
+6. Argentina.gob.ar, Presidencia de la Nación. Lola Mora, pionera del arte monumental argentino [Lola Mora, pioneer of Argentine monumental art]. Supports the training under Monteverde and the uncertainty over her birth. https://www.argentina.gob.ar/node/504046
+7. Museo de Bellas Artes de Salta. Lola Mora. Supports the scholarship, the prospecting in Salta from 1924, the return in 1933 because of failing health, the cerebral attack of 1935, and the pension. https://bellasartesdesalta.gob.ar/2024/11/14/lola-mora/
+8. Infobae. Di Fazio G. Lola Mora, la mujer que enfrentó a los prejuicios y llevó el arte argentino a lo más alto [Lola Mora, the woman who faced prejudice and took Argentine art to the top]. Supports the parents' deaths in 1885, the end of her sculpture about 1920, her poor mental health in the early 1930s, and the day at the fountain in 1932. https://www.infobae.com/sociedad/2022/10/15/lola-mora-la-mujer-que-enfrento-a-los-prejuicios-y-llevo-el-arte-argentino-a-lo-mas-alto/
+9. Busca Biografías. Biografía de Lola Mora (1866-1936), escultora argentina [Biography of Lola Mora, Argentine sculptor]. Supports the parents' deaths and the attack of 17 August 1935 that left her "hemipléjica" [paralyzed on one side] until her death. https://www.buscabiografias.com/biografia/verDetalle/10777/Lola%20Mora
+10. Contexto Tucumán. Lola Mora, la artista tucumana que desafió prejuicios de época y dejó una huella imborrable en la historia [Lola Mora, the artist from Tucumán who defied the prejudices of her time]. Supports the parents' deaths, the lack of income in the early 1930s, the pension of 200 pesos and the three days unconscious. https://www.contextotucuman.com/nota/428631/lola-mora-la-artista-tucumana-que-desafio-prejuicios-de-epoca-y-dejo-una-huella-imborrable-en-la-historia.html
+11. Diario de Cuyo, San Juan. Lola Mora. Supports the three days unconscious with difficulty breathing, the care by three nieces, and the national day set on her birthday. https://www.diariodecuyo.com.ar/noticias/lola-mora-732821.html
+
+## Clinical guidance
+
+1. Progress toward standardized diagnosis of vascular cognitive impairment: Guidelines from the Vascular Impairment of Cognition Classification Consensus Study. VICCCS group (Skrobot OA, et al. Alzheimers Dement 2018), 2018. https://pubmed.ncbi.nlm.nih.gov/29055812/
+2. Vascular contributions to cognitive impairment and dementia: a statement for healthcare professionals. American Heart Association/American Stroke Association (Gorelick PB, et al. Stroke 2011), 2011. https://pubmed.ncbi.nlm.nih.gov/21778438/
+3. European Stroke Organisation (ESO) guideline on cerebral small vessel disease, part 2, lacunar ischaemic stroke. European Stroke Organisation (Wardlaw JM, et al. Eur Stroke J 2024), 2024. https://pubmed.ncbi.nlm.nih.gov/38380638/
+4. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimer's Association (Alzheimers Dement 2025;e14333), 2024. https://pubmed.ncbi.nlm.nih.gov/39713942/
+5. CMID: Clinical Monitoring Intelligence Database, non-Alzheimer's dementia, stroke and transient ischemic attack, and hypertension monographs. Aether Forge, 2026. https://patrickrutledge.github.io/topthirty/
+6. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults. American Heart Association and American College of Cardiology (Circulation 2025), 2025. https://pubmed.ncbi.nlm.nih.gov/40811497/
+7. Cholinesterase inhibitors for vascular dementia and other vascular cognitive impairments: a network meta-analysis. Cochrane Database of Systematic Reviews (Battle CE, et al.), 2021. https://pubmed.ncbi.nlm.nih.gov/33704781/
+8. Donepezil hydrochloride tablets: prescribing information. DailyMed, National Library of Medicine, 2024. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03e26183-3e07-45e8-a414-a8bad32483e2
+9. Amlodipine besylate tablets: prescribing information. DailyMed, National Library of Medicine, 2026. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=003dd1ec-16f8-4f96-b6a8-c4689d35892a
+10. Losartan potassium tablets: prescribing information. DailyMed, National Library of Medicine, 2026. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=021cd76a-b093-4704-8410-5e7d01e20a54
+11. Atorvastatin calcium tablets: prescribing information. DailyMed, National Library of Medicine, 2025. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00afce9b-48c9-487a-a738-e359c005c707
+12. American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. American Geriatrics Society (J Am Geriatr Soc 2023;71(7):2052-2081), 2023. https://pubmed.ncbi.nlm.nih.gov/37139824/
+13. Assessment of patients' competence to consent to treatment. Appelbaum PS. N Engl J Med 2007;357(18):1834-1840, 2007. https://pubmed.ncbi.nlm.nih.gov/17978292/
+14. Guiding an Improved Dementia Experience (GUIDE) Model. Centers for Medicare & Medicaid Services, Innovation Center, 2024. https://www.cms.gov/priorities/innovation/innovation-models/guide
+15. Wandering. Alzheimer's Association, 2026. https://www.alz.org/help-support/caregiving/stages-behaviors/wandering
+16. Signs and Symptoms of Stroke. Centers for Disease Control and Prevention, 2026. https://www.cdc.gov/stroke/signs-symptoms/index.html
+17. Medicare Savings Programs. Centers for Medicare & Medicaid Services (Medicare.gov), 2026. https://www.medicare.gov/basics/costs/help/medicare-savings-programs
+18. Falls Prevention in Community-Dwelling Older Adults: Interventions. U.S. Preventive Services Task Force, 2024. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions
+19. World guidelines for falls prevention and management for older adults: a global initiative. World Falls Guidelines Task Force (Montero-Odasso M, et al. Age Ageing 2022;51(9):afac205), 2022. https://pubmed.ncbi.nlm.nih.gov/36178003/
+20. Annual Wellness Visit. Centers for Medicare & Medicaid Services, 2026. https://www.cms.gov/medicare/coverage/preventive-services/medicare-wellness-visits/annual-wellness-visit
+21. Medicare Preventive Services reference: visit templates, screening cascades, and documentation elements. Aether Forge, 2026. https://patrickrutledge.github.io/preventative_services/
+22. Adult Immunization Schedule by Age, United States. Centers for Disease Control and Prevention, 2026. https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html
+23. Pneumococcal Vaccine Recommendations. Centers for Disease Control and Prevention, 2026. https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/index.html
+24. RSV Vaccine Guidance for Adults. Centers for Disease Control and Prevention, 2026. https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html
+25. Depression and Suicide Risk in Adults: Screening. U.S. Preventive Services Task Force, 2023. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults
+26. Breast Cancer: Screening. U.S. Preventive Services Task Force, 2024. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening
+27. Colorectal Cancer: Screening. U.S. Preventive Services Task Force, 2021. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening
+28. Cervical Cancer: Screening. U.S. Preventive Services Task Force, 2018. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening
+29. Osteoporosis to Prevent Fractures: Screening. U.S. Preventive Services Task Force, 2025. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
+30. Hepatitis C Virus Infection in Adolescents and Adults: Screening. U.S. Preventive Services Task Force, 2020. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening
+
+What was read:
+
+- Recommendations read in the full text: the ESO lacunar stroke guideline (long-term single antiplatelet treatment, blood pressure, lipid lowering, lifestyle).
+- Abstract only, through Europe PMC: VICCCS-2, the AHA statement of 2011, the 2025 blood pressure guideline (its abstract gives no target), the Cochrane review, the DETeCD-ADRD primary care summary, the Beers Criteria and the World Falls guidelines. The capacity article has no abstract; only its citation was checked.
+- Dosing and warnings sections read through openFDA: donepezil, amlodipine, losartan and atorvastatin labels.
+- Pages read through a fetch extract: CMS GUIDE model, CMS Annual Wellness Visit, Medicare Savings Programs, Alzheimer's Association on wandering, CDC pages on stroke signs, adult vaccines, pneumococcal and RSV vaccines, and the USPSTF pages on falls, depression, breast, colorectal and cervical cancer, osteoporosis and hepatitis C. The USPSTF site now redirects to uspstf.ahrq.gov; the address used across the dataset is kept.
+- The CMID monographs on non-Alzheimer's dementia, stroke and hypertension were read in full for this record.
+- The Medicare Preventive Services reference is carried over from earlier records and was not read again.
+
+## Editorial resolutions
+
+- **Brief points checked.** (1) Birth on 17 November 1866: conventional, disputed. (2) Death in Buenos Aires on 7 June 1936: confirmed. (3) Stroke late in life: two cerebral events are reported, in 1932 and on 17 August 1935. (4) Cognitive decline: reported by a journalist and two newspaper histories, without a physician's record. (5) Poverty: confirmed. (6) Care by nieces: confirmed, three of them.
+- **Birth date.** The baptism entry of 22 June 1867 says two months old, which points to 22 April 1867, the date the scholarly article uses. The conventional date, 17 November 1866, rests on a later reinterpretation of that entry, but Argentina set a national day on it. The conventional date is used for the synthetic birthday, and the April date is recorded as an alternative. The birthplace (El Tala or Trancas) is left open.
+- **Quality of the evidence.** The late illness is known only from newspaper histories and short biographies that quote earlier writers. No medical record, death certificate or medical paper was found, and no full biography was read. The chart is thin and is left thin.
+- **Pages not used.** Spanish Wikipedia was read for leads only and is not cited. The AHA/ASA 2021 stroke prevention guideline refused automated access (403) and is not cited; the National Institute on Aging page on wandering could not be read (405), so the Alzheimer's Association page is used.
+- **Pension.** Sources disagree on whether the pension of 1935 was granted, and whether she ever received it. Both versions are given (CLM-0009, disputed).
+- **Day at the fountain.** Told as fact in one article and near to a popular legend. The claim is graded possible and keeps only the plain core.
+- **Vascular reading.** CLM-0012 is our own reading of the reported sequence, graded R, possible. No published source for a diagnosis was found.
+- **Private life.** Rumors about her private life are left out. Her marriage is not mentioned because no health claim needs it.
+- **Index age and dates.** Index age 67, with a shift of 92 years: the visits run from 17 March to 13 October 1934 in the true frame, after the first event of 1932 and the move to Buenos Aires, and before the attack of August 1935. The sources describe nothing specific in 1934. The pension, the second attack and her death are linked only to later timeline events.
+- **Diagnosis.** Mild vascular dementia (F01.A0) with an old lacunar stroke (I69.314). The dataset's other dementia records concern different types; this one centers on vascular disease, early planning and care partner support. The episode of getting lost is not coded as wandering (Z91.83), because it was a single outing with a purpose.
+- **Aspirin with microbleeds.** Two deep microbleeds were chosen to teach the use of one antiplatelet medicine and not two. The ESO guideline recommends long-term single antiplatelet treatment after lacunar stroke; it was not found to give a rule for microbleeds, so that step is a clinical judgment.
+- **Atorvastatin 40 mg.** The label allows a start at 40 mg when LDL must fall by more than 45 percent. No numeric LDL goal is stated in the record.
+- **Amlodipine 5 mg.** The label allows 2.5 mg for small, fragile or elderly patients. She is slight but not frail, and her pressure was 162/92, so the usual starting dose was used.
+- **Blood pressure goal.** Below 130/80 mm Hg follows the ESO consensus statement (which also warns against drastic falls) and the CMID.
+- **Heart rhythm patch.** Fourteen days. The CMID advises at least 30 days within six months of a stroke; her event was two years old and of small vessel type, so the shorter test was judged enough.
+- **Donepezil trial.** Off-label, started once blood pressure was at goal, at 5 mg for twelve weeks, and stopped for lack of benefit. The Cochrane review found a slight effect unlikely to be clinically important. The CMID notes that the AAN does not endorse routine use. A clinician could reasonably not offer it at all.
+- **Missed check.** Home blood pressure readings were not done between the second and third visits because the cuff was not supplied. This is recorded as a deviation, with a corrective step (INT-009).
+- **Sick visit.** Gastroenteritis was chosen because it tests losartan, donepezil and blood pressure treatment together. Creatinine rose from 0.84 to 1.24 mg/dL. The recheck of 0.86 three days later is given in text, because observations are dated only on visit days. Donepezil and amlodipine were also paused, as a clinical judgment.
+- **Sick-day advice.** The advice to pause losartan was on the English label from the start but had not been gone over in Spanish. The sick visit names this gap, and INT-013 corrects it.
+- **Results in text.** The stool test and the hepatitis C antibody are qualitative and are given in note text. The only SNOMED concept found for the stool test means a positive result, so it is not coded as a procedure.
+- **RSV and COVID-19 vaccines.** The CDC page lists no condition that she has for RSV vaccine at 67, so it is marked not indicated; a clinician may judge otherwise. COVID-19 vaccine is recorded as offered and declined.
+- **Safety assessment.** Not included: codes F01 to F03 are outside the rule, and PHQ-9 scores are 7, 4 and 3 with item 9 at 0.
+- **True-date variant.** The Tdap date from her records shifts to 1930 with everything else. Modern vaccines, drugs and guidelines are out of their time throughout that variant, by design.
+- **Family history.** The parents' causes of death come from modern retellings and are marked "by later accounts".
+- **People.** The friend she lives with is synthetic and unnamed, and is not one of her nieces. No statement, decision or health fact in the modern episode is attributed to a real person.
+- **Language.** Spanish with a qualified interpreter for testing, decisions, teaching and written material. This is a synthetic preference that fits her first language.
+- **Body size and habits.** No height, weight, blood pressure, tobacco or alcohol information was found. All such values are synthetic.
+- **Instruments in text.** The Zarit Burden Interview, Functional Activities Questionnaire and Timed Up and Go are given in text only, in keeping with the dataset's practice.
+- **Units.** TSH is shown in m[IU]/L, as in earlier records. No other unit without a plain display is used.
+- **Name.** "Dolores Candelaria Mora Vega" and "Dolores Mora" are the aliases. In the modern episode she is addressed as Ms. Mora. No other figure with a record is named, so identity.historical_mentions is not used.
