@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>José Hernández — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>José Hernández</h1>
+    <div>Case HR-NI080 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>10 November 1834 – 21 October 1886</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1976-11-10</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-24 at age 49</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI080-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Look after a 49-year-old legislator and writer in the seven months after a first, uncomplicated myocarditis that followed influenza. Set limits on exertion and lift them on evidence, not by the calendar. Treat the high blood pressure that the illness uncovered. Because he grew up in the Argentine countryside, test him for Chagas disease, a treatable infection of the heart that is easily missed. Handle a new viral infection, with a drug interaction, without panic. Give all of it in Spanish.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI080&amp;title=%5BHR-NI080%5D%20Jos%C3%A9%20Hern%C3%A1ndez%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>10 November 1834</td><td>Born on the Pueyrredón farm, in the present district of San Martín, Buenos Aires Province.</td><td>CLM-0001</td></tr>
+  <tr><td>July 1843</td><td>His mother died when he was eight.</td><td>CLM-0002</td></tr>
+  <tr><td>about 1846</td><td>Left school because of a chest illness and went to live on the cattle ranches of the south, where he recovered.</td><td>CLM-0003, CLM-0004</td></tr>
+  <tr><td>5 June 1857</td><td>His father died.</td><td>CLM-0007</td></tr>
+  <tr><td>1858</td><td>Moved to Paraná. People who knew him described a big, vigorous man with a powerful voice.</td><td>CLM-0005</td></tr>
+  <tr><td>1872</td><td>Published El gaucho Martín Fierro.</td><td>CLM-0006</td></tr>
+  <tr><td>1881</td><td>Elected to the Senate of Buenos Aires Province.</td><td>CLM-0006</td></tr>
+  <tr><td>21 October 1886</td><td>Died at his house in Belgrano, aged 51.</td><td>CLM-0008, CLM-0009, CLM-0010, CLM-0011</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>José Rafael Hernández was born on 10 November 1834 on the Pueyrredón farm in Buenos Aires Province. He was baptized in Buenos Aires on 27 July 1835.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.ensayistas.org/filosofos/argentina/hernandez/cronologia.htm" target="_blank" rel="noreferrer">Padula Perkins JE. Cronología de José Hernández en el contexto cultural argentino [Chronology of José Hernández in Its Argentine Cultural Setting]</a> <span class="relationship">supports</span><br><a href="https://www.ayacucho.gob.ar/?q=jose-hernandez" target="_blank" rel="noreferrer">José Hernández</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>His mother died in July 1843. A 1972 essay says that a heart illness showed itself, or grew worse, after a fright on the road and ended her life within days.</strong><div class="muted">No symptom, examination or diagnosis is given. The nature of the heart illness cannot be known.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.marxists.org/espanol/rivera/1970s/hernandez/2.htm" target="_blank" rel="noreferrer">Rivera E. En la Pampa Cimarrona [On the Wild Pampa], from Notas con motivo del &#39;Año Hernandiano&#39; [Notes for the Hernández Year], 1972</a> <span class="relationship">supports</span><br><a href="https://www.ensayistas.org/filosofos/argentina/hernandez/cronologia.htm" target="_blank" rel="noreferrer">Padula Perkins JE. Cronología de José Hernández en el contexto cultural argentino [Chronology of José Hernández in Its Argentine Cultural Setting]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After his mother&#39;s death he developed a chest illness. A doctor prescribed a change of climate, he left school about 1846, and he recovered on the plains.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.ensayistas.org/filosofos/argentina/hernandez/cronologia.htm" target="_blank" rel="noreferrer">Padula Perkins JE. Cronología de José Hernández en el contexto cultural argentino [Chronology of José Hernández in Its Argentine Cultural Setting]</a> <span class="relationship">supports</span><br><a href="https://www.ayacucho.gob.ar/?q=jose-hernandez" target="_blank" rel="noreferrer">José Hernández</a> <span class="relationship">supports</span><br><a href="https://www.laprensa.com.ar/482075-Jose-Hernandez.note.aspx" target="_blank" rel="noreferrer">José Hernández (opinion article, 21 October 2019)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The 1972 essay adds that the doctors could not name the illness and that the boy came to spit blood, so that his life was feared for.</strong><div class="muted">Blood in the sputum has many causes, tuberculosis among them. No source read gives a diagnosis, and none is made here.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.marxists.org/espanol/rivera/1970s/hernandez/2.htm" target="_blank" rel="noreferrer">Rivera E. En la Pampa Cimarrona [On the Wild Pampa], from Notas con motivo del &#39;Año Hernandiano&#39; [Notes for the Hernández Year], 1972</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>People who knew him described a big, vigorous man with a powerful voice, used in field work and in the city, and quick in body and mind.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.ensayistas.org/filosofos/argentina/hernandez/cronologia.htm" target="_blank" rel="noreferrer">Padula Perkins JE. Cronología de José Hernández en el contexto cultural argentino [Chronology of José Hernández in Its Argentine Cultural Setting]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was a soldier, journalist, bookseller, deputy and, from 1881, provincial senator. He published El gaucho Martín Fierro in 1872 and its second part in 1879.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.ensayistas.org/filosofos/argentina/hernandez/cronologia.htm" target="_blank" rel="noreferrer">Padula Perkins JE. Cronología de José Hernández en el contexto cultural argentino [Chronology of José Hernández in Its Argentine Cultural Setting]</a> <span class="relationship">supports</span><br><a href="https://www.laprensa.com.ar/482075-Jose-Hernandez.note.aspx" target="_blank" rel="noreferrer">José Hernández (opinion article, 21 October 2019)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father died on 5 June 1857.</strong><div class="muted">Cause not recorded in the cited source.</div></td>
+    <td>probable</td>
+    <td><a href="https://es.wikipedia.org/wiki/Rafael_Hern%C3%A1ndez_(pol%C3%ADtico)" target="_blank" rel="noreferrer">Rafael Hernández (político) [Rafael Hernández, politician]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died on Thursday, 21 October 1886, of a heart condition.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.ensayistas.org/filosofos/argentina/hernandez/cronologia.htm" target="_blank" rel="noreferrer">Padula Perkins JE. Cronología de José Hernández en el contexto cultural argentino [Chronology of José Hernández in Its Argentine Cultural Setting]</a> <span class="relationship">supports</span><br><a href="https://www.ayacucho.gob.ar/?q=jose-hernandez" target="_blank" rel="noreferrer">José Hernández</a> <span class="relationship">supports</span><br><a href="https://www.laprensa.com.ar/482075-Jose-Hernandez.note.aspx" target="_blank" rel="noreferrer">José Hernández (opinion article, 21 October 2019)</a> <span class="relationship">supports</span><br><a href="https://es.wikipedia.org/wiki/Jos%C3%A9_Hern%C3%A1ndez" target="_blank" rel="noreferrer">José Hernández</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The Diario de Buenos Aires reported the next day that the illness that ended his life was &#39;myocarditis of the heart&#39; (our translation), as quoted in a 2019 article.</strong><div class="muted">The newspaper itself was not seen.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.laprensa.com.ar/482075-Jose-Hernandez.note.aspx" target="_blank" rel="noreferrer">José Hernández (opinion article, 21 October 2019)</a> <span class="relationship">supports</span><br><a href="https://www.ayacucho.gob.ar/?q=jose-hernandez" target="_blank" rel="noreferrer">José Hernández</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A 2019 article says that his health was failing in his years as a senator because of a heart condition.</strong><div class="muted">One late source, without details or dates.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.laprensa.com.ar/482075-Jose-Hernandez.note.aspx" target="_blank" rel="noreferrer">José Hernández (opinion article, 21 October 2019)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>What the heart condition was is not known. Myocarditis, a heart attack and, in one press article, diabetes are all named.</strong><div class="muted">In 1886 there was no electrocardiogram and no test for heart muscle injury, and the word myocarditis was then used for many heart diseases that do not involve the valves, including those now traced to high blood pressure or blocked arteries. No autopsy was found.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.laprensa.com.ar/482075-Jose-Hernandez.note.aspx" target="_blank" rel="noreferrer">José Hernández (opinion article, 21 October 2019)</a> <span class="relationship">supports</span><br><a href="https://www.ayacucho.gob.ar/?q=jose-hernandez" target="_blank" rel="noreferrer">José Hernández</a> <span class="relationship">supports</span><br><a href="https://www.canal26.com/historia/los-hermanos-sean-unidos-jose-y-rafael-hernandez-la-relacion-que-inspiro-el-martin-fierro-con-un-conmovedor-final--310057" target="_blank" rel="noreferrer">Los hermanos sean unidos: José y Rafael Hernández [Let Brothers Be United]</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/30725613/" target="_blank" rel="noreferrer">Nonviral Myocarditis (PMID 30725613)</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Acute myocarditis after influenza A, without heart failure or dangerous rhythms: shown on heart MRI in the hospital; chest pain began 12 days before intake</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised blood pressure in the hospital and at intake (148/92 mmHg), not yet confirmed at home</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Overweight: BMI 29.5 at intake</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hypertension, stage 2, confirmed at home: average 144/90 mmHg over two weeks; goal below 130/80</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>COVID-19, mild, on the second day of symptoms; no sign of heart inflammation</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>318 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.98 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>95 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>96 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference Laboratory reference range; 5.7 to 6.4 percent is prediabetes</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>205 mg/dL (high)<div class="muted">Reference &lt;=199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>44 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>132 mg/dL (high)<div class="muted">Reference Below 100 mg/dL is the laboratory reference, not a treatment goal</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>145 mg/dL<div class="muted">Reference &lt;=149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.9 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Troponin T.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method</td>
+    <td>34 ng/L (high)<div class="muted">Reference 99th percentile upper reference limit 14 ng/L</div></td>
+    <td>http://loinc.org · 67151-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>9 mg/L (high)<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma</td>
+    <td>210 pg/mL (high)<div class="muted">Reference Below 125 pg/mL makes heart failure unlikely outside the hospital</div></td>
+    <td>http://loinc.org · 33762-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Troponin T.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method</td>
+    <td>13 ng/L<div class="muted">Reference 99th percentile upper reference limit 14 ng/L</div></td>
+    <td>http://loinc.org · 67151-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>3 mg/L<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Left ventricular Ejection fraction</td>
+    <td>56%<div class="muted">Reference 53-73%</div></td>
+    <td>http://loinc.org · 10230-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>12 mg/g{creat}<div class="muted">Reference &lt;=29 mg/g{creat}</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.02 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>90 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>94 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Troponin T.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method</td>
+    <td>7 ng/L<div class="muted">Reference 99th percentile upper reference limit 14 ng/L</div></td>
+    <td>http://loinc.org · 67151-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/L<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma</td>
+    <td>48 pg/mL<div class="muted">Reference Below 125 pg/mL makes heart failure unlikely outside the hospital</div></td>
+    <td>http://loinc.org · 33762-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Left ventricular Ejection fraction</td>
+    <td>61%<div class="muted">Reference 53-73%</div></td>
+    <td>http://loinc.org · 10230-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-11</td>
+    <td>Troponin T.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method</td>
+    <td>9 ng/L<div class="muted">Reference 99th percentile upper reference limit 14 ng/L</div></td>
+    <td>http://loinc.org · 67151-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-11</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>22 mg/L (high)<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-11</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.01 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-11</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>91 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.74-1.35 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>92 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>93 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Troponin T.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method</td>
+    <td>7 ng/L<div class="muted">Reference 99th percentile upper reference limit 14 ng/L</div></td>
+    <td>http://loinc.org · 67151-1</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-24</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body weight</td><td>95.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body mass index (BMI) [Ratio]</td><td>29.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Systolic blood pressure</td><td>148 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Diastolic blood pressure</td><td>92 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body weight</td><td>95.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>29.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Systolic blood pressure</td><td>146 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Diastolic blood pressure</td><td>90 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body weight</td><td>94.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body mass index (BMI) [Ratio]</td><td>29.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Diastolic blood pressure</td><td>86 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Heart rate</td><td>62 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body weight</td><td>94 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>29 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Heart rate</td><td>60 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body weight</td><td>93.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>29 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Heart rate</td><td>60 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Body weight</td><td>93.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Body mass index (BMI) [Ratio]</td><td>28.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Body temperature</td><td>38.2 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-11</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body weight</td><td>93.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body mass index (BMI) [Ratio]</td><td>28.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Heart rate</td><td>58 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: state legislator and writer; long sittings, late dinners and much public speaking. On leave since the hospital stay</li><li><span class="badge grade-S" title="Synthetic">S</span> Grew up from about eleven on cattle ranches in Buenos Aires Province, Argentina, and slept in farmhands&#39; huts with earth walls</li><li><span class="badge grade-S" title="Synthetic">S</span> Activity: until this illness rode a horse for an hour or more, four days a week. Strong; does heavy work around his house in the country</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: a glass of wine with dinner three or four times a week; AUDIT-C 3. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Diet: beef most days, heavily salted; bread; few vegetables; mate through the day</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Spanish. Professional Spanish interpreter at every visit and call; written instructions in Spanish</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: lives with family; insured. What matters to him: to ride again, to speak in the chamber, and to know the truth about his heart</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent. Walks on the flat without symptoms; tires after two flights of stairs. Not riding, lifting or exercising, on the hospital&#39;s advice</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, warm and direct, with a voice that fills the room. Worried about his heart. PHQ-2 score 1. No thoughts of self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Metoprolol succinate 25 mg extended-release tablet, one every morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 400 mg tablet, one twice a day; started in the hospital for chest pain</li><li><span class="badge grade-S" title="Synthetic">S</span> Metoprolol succinate 50 mg extended-release tablet, one every morning; do not stop suddenly</li><li><span class="badge grade-S" title="Synthetic">S</span> Losartan 50 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Nirmatrelvir 300 mg (two 150 mg tablets) with ritonavir 100 mg (one tablet), all three together twice a day for 5 days</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 2.5 mg tablet, one daily in place of the 5 mg tablet, during the antiviral course and for three days after</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, two every 8 hours as needed for fever or aches, no more than 6 tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Metoprolol succinate 25 mg extended-release tablet, one every morning for two weeks, then stop</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Influenza A detected by PCR on a nose swab in the hospital</li><li><span class="badge grade-S" title="Synthetic">S</span> Coronary angiogram in the hospital: heart arteries open, no narrowing</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart MRI with contrast in the hospital: swelling and an outer-layer scar pattern in the side wall of the left ventricle, the picture of myocarditis; ejection fraction 52 percent; no clot, no fluid around the heart</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray in the hospital: normal heart size, clear lungs, no old scars</li><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG at rest: sinus rhythm, 78 a minute; shallow inverted T waves in the side leads, less than on the hospital tracings; no bundle branch block; normal QT interval</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood drawn for an antibody test for Trypanosoma cruzi, the parasite of Chagas disease (ELISA); result awaited</li><li><span class="badge grade-S" title="Synthetic">S</span> Echocardiogram: ejection fraction 56 percent; the side wall moves a little less than the rest; walls of normal thickness; no bulge at the tip of the heart; valves normal; no fluid</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood drawn for a second, different antibody test for Trypanosoma cruzi (recombinant antigen)</li><li><span class="badge grade-S" title="Synthetic">S</span> 48-hour heart rhythm recording: sinus rhythm; 38 single extra beats in two days; no runs, no pauses</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart MRI with contrast: swelling gone; a thin scar in the outer layer of the side wall, about 2 percent of the heart muscle, smaller than before; ejection fraction 60 percent</li><li><span class="badge grade-S" title="Synthetic">S</span> Treadmill exercise test: 10 minutes 20 seconds, stopped for tired legs; normal rise in blood pressure; no chest pain, no ECG change, no extra beats in runs</li><li><span class="badge grade-S" title="Synthetic">S</span> Echocardiogram: ejection fraction 61 percent; all walls move normally</li><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG at rest: sinus rhythm, 60 a minute; T waves normal again</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation in Spanish; health care proxy form completed</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood drawn for HIV, hepatitis B and hepatitis C tests</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood drawn for an interferon-gamma release assay for tuberculosis infection</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for bowel cancer screening (fecal immunochemical test): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Rapid antigen test on a nose swab: SARS-CoV-2 detected</li><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG at rest: sinus rhythm, 84 a minute; no change since the normal tracing two months ago</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-14: Tetanus, diphtheria and pertussis (Tdap) vaccine</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-14: Hepatitis B vaccine (HepB-CpG), first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-15: Hepatitis B vaccine (HepB-CpG), second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-15: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-R" title="Retrospective">R</span> about 1846: Chest illness in boyhood that took him out of school for the country air; recovered. One account says that he spat blood. No diagnosis was recorded <span class="muted">(CLM-0003, CLM-0004)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-R" title="Retrospective">R</span> mother: Died when he was eight, reportedly of a heart illness within days of a fright; its nature is not recorded</li><li><span class="badge grade-D" title="Documented">D</span> father: Died when he was 22; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Ride a horse again, once tests show that the heart is no longer inflamed</td><td>2026-09-15</td><td>completed</td><td>Rides four days a week without symptoms</td></tr>
+  <tr><td>Home blood pressure average below 130/80 mmHg</td><td>2026-06-09</td><td>completed</td><td>123/77 mmHg over two weeks, from 144/90</td></tr>
+  <tr><td>Troponin and C-reactive protein back to normal</td><td>2026-06-09</td><td>completed</td><td>Troponin T 7 ng/L and C-reactive protein 1 mg/L</td></tr>
+  <tr><td>Know for certain whether he has Chagas disease</td><td>2026-04-07</td><td>completed</td><td>Two different antibody tests, both negative</td></tr>
+  <tr><td>Weigh 90 kg or less</td><td>2026-09-15</td><td>active</td><td>93.1 kg, from 95.5; goal not yet met; same plan continued</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Cardiology consultation in two weeks, with an echocardiogram the same day: treatment, limits on exertion and follow-up after myocarditis</td><td>completed</td><td>GL-ESC-MYOPERI-2025, GL-MYO-CMR-2026</td></tr>
+  <tr><td>No riding, lifting, sport or heavy work until tests show that the heart has healed. Walking on the flat at a talking pace, light housework and desk work are allowed</td><td>completed</td><td>GL-ESC-MYOPERI-2025, GL-MYO-CMR-2026</td></tr>
+  <tr><td>Call 911 for chest pain lasting more than a few minutes, fainting, a racing heartbeat or sudden breathlessness. Card in Spanish for his wallet</td><td>in-progress</td><td>GL-ESC-MYOPERI-2025</td></tr>
+  <tr><td>Home blood pressure twice a day for two weeks with a checked arm cuff; written log</td><td>completed</td><td>GL-AHA-BP-2025, GL-CMID-2026</td></tr>
+  <tr><td>Blood test for Chagas disease, because he grew up in rural Argentina</td><td>completed</td><td>GL-CHAGAS-US-2022, GL-CDC-CHAGAS</td></tr>
+  <tr><td>Stop ibuprofen now that the chest pain has gone; it can raise blood pressure. Acetaminophen for aches</td><td>completed</td><td>GL-CMID-2026, GL-LOSARTAN-LABEL</td></tr>
+  <tr><td>Professional Spanish interpreter at visits and on calls, and every written instruction in Spanish</td><td>in-progress</td><td>GL-CLAS-2013</td></tr>
+  <tr><td>Metoprolol succinate 50 mg every morning for at least six months</td><td>completed</td><td>GL-MYO-REV-2025, GL-METO-LABEL</td></tr>
+  <tr><td>Losartan 50 mg daily, with potassium and creatinine in two to four weeks</td><td>completed</td><td>GL-AHA-BP-2025, GL-LOSARTAN-LABEL, GL-CMID-2026</td></tr>
+  <tr><td>Second, different antibody test for Chagas disease; our order set for this test now asks for both at once</td><td>completed</td><td>GL-CHAGAS-US-2022, GL-CDC-CHAGAS</td></tr>
+  <tr><td>Before any return to exertion: heart MRI, 48-hour rhythm recording, treadmill test, echocardiogram and blood tests, about four months after the illness</td><td>completed</td><td>GL-ESC-MYOPERI-2025, GL-MYO-CMR-2026</td></tr>
+  <tr><td>Amlodipine 5 mg daily added to losartan</td><td>in-progress</td><td>GL-AHA-BP-2025, GL-NORVASC-PI, GL-CMID-2026</td></tr>
+  <tr><td>Return to riding in steps over six weeks: brisk walks, then hills and light work, then short rides at a walk, then his usual rides. Stop and call for chest pain, palpitations, faintness or unusual breathlessness</td><td>completed</td><td>GL-ESC-MYOPERI-2025, GL-MYO-REV-2025</td></tr>
+  <tr><td>Stool test for bowel cancer every year; Tdap and hepatitis B vaccines; pneumococcal and shingles vaccines when he turns 50</td><td>in-progress</td><td>GL-USPSTF-CRC-2021, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Nirmatrelvir-ritonavir for 5 days, amlodipine halved until three days after the last dose, and no riding until he has been well for a week</td><td>completed</td><td>GL-PAXLOVID-PI, GL-CDC-COVID-TX, GL-NORVASC-PI</td></tr>
+  <tr><td>Metoprolol cut to 25 mg for two weeks and then stopped; home blood pressure and pulse during that time and a nurse&#39;s call in three weeks</td><td>in-progress</td><td>GL-MYO-REV-2025, GL-METO-LABEL</td></tr>
+  <tr><td>Cardiology review with ECG and echocardiogram at 12 and 24 months after the illness; sooner for new symptoms</td><td>in-progress</td><td>GL-MYO-REV-2025</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-24</strong> — New-patient visit one week after a hospital stay for myocarditis <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-10</strong> — Two-week review with the cardiology consultation, echocardiogram and home blood pressures <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-07</strong> — Six-week review: blood pressure, kidney tests and activity limits <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-06-09</strong> — Four-month recovery review: may he ride again? <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-07-14</strong> — Periodic adult preventive visit at 49 <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-08-11</strong> — Same-day sick visit: fever and cough, and fear for his heart <span class="muted">(ENC-006, unscheduled)</span></li>
+  <li><strong>2026-09-15</strong> — Seven-month care-plan review: heart, blood pressure and medicines <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Sick Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Cardiology (preventive and general) referral</a></li><li><a href="notes/consult-01.md">Cardiology (preventive and general) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Sick Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Cardiology (preventive and general) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Cardiology (preventive and general) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.ensayistas.org/filosofos/argentina/hernandez/cronologia.htm" target="_blank" rel="noreferrer">Padula Perkins JE. Cronología de José Hernández en el contexto cultural argentino [Chronology of José Hernández in Its Argentine Cultural Setting]</a></td>
+    <td>Proyecto Ensayo Hispánico (ensayistas.org)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.marxists.org/espanol/rivera/1970s/hernandez/2.htm" target="_blank" rel="noreferrer">Rivera E. En la Pampa Cimarrona [On the Wild Pampa], from Notas con motivo del &#39;Año Hernandiano&#39; [Notes for the Hernández Year], 1972</a></td>
+    <td>Marxists Internet Archive, Spanish section</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.laprensa.com.ar/482075-Jose-Hernandez.note.aspx" target="_blank" rel="noreferrer">José Hernández (opinion article, 21 October 2019)</a></td>
+    <td>La Prensa, Buenos Aires</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.ayacucho.gob.ar/?q=jose-hernandez" target="_blank" rel="noreferrer">José Hernández</a></td>
+    <td>Municipality of Ayacucho, Buenos Aires Province</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://es.wikipedia.org/wiki/Jos%C3%A9_Hern%C3%A1ndez" target="_blank" rel="noreferrer">José Hernández</a></td>
+    <td>Spanish Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://es.wikipedia.org/wiki/Rafael_Hern%C3%A1ndez_(pol%C3%ADtico)" target="_blank" rel="noreferrer">Rafael Hernández (político) [Rafael Hernández, politician]</a></td>
+    <td>Spanish Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.canal26.com/historia/los-hermanos-sean-unidos-jose-y-rafael-hernandez-la-relacion-que-inspiro-el-martin-fierro-con-un-conmovedor-final--310057" target="_blank" rel="noreferrer">Los hermanos sean unidos: José y Rafael Hernández [Let Brothers Be United]</a></td>
+    <td>Canal 26, Buenos Aires</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/30725613/" target="_blank" rel="noreferrer">Nonviral Myocarditis (PMID 30725613)</a></td>
+    <td>StatPearls, National Library of Medicine</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the return to riding at four months, metoprolol for seven months with a normal ejection fraction, losartan and then amlodipine, the halved amlodipine dose with nirmatrelvir-ritonavir, and the decision not to do genetic testing.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Death from a heart condition is documented (D). The word myocarditis comes from a newspaper quoted in 2019. His mother&#39;s heart illness and his own blood-spitting rest on one essay (R).</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. No behavioral-health diagnosis. His death is described briefly.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI080&amp;title=%5BHR-NI080%5D%20Jos%C3%A9%20Hern%C3%A1ndez%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI080", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

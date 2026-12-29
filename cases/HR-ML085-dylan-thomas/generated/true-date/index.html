@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dylan Thomas — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Dylan Thomas</h1>
+    <div>Case HR-ML085-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>27 October 1914 – 9 November 1953</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1914-10-27</div>
+        <div class="card"><div class="label">Index visit</div>1951-03-23 at age 36</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML085-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Severe alcohol use disorder and untreated chest disease in a 36-year-old poet who wants help: moderate alcohol withdrawal treated in a day unit with a short, supervised lorazepam taper because the lungs are not yet assessed; spirometry after withdrawal that turns a &quot;smoker&#39;s cough&quot; into asthma; acamprosate, chosen in part because it leaves pain treatment open; varenicline for smoking; sleep treated without sleeping pills; low mood reassessed once he is sober; a lapse and a missed telephone call handled without blame; and a wrist fracture treated with a handful of opioid tablets, breath alcohol and oxygen saturation checked first, no sedative alongside, and naloxone in the house</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML085-TD&amp;title=%5BHR-ML085-TD%5D%20Dylan%20Thomas%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>27 October 1914</td><td>Born in Swansea, Wales.</td><td>CLM-0001</td></tr>
+  <tr><td>Childhood, about 1920</td><td>Bronchitis and asthma-like illness from childhood; falls and broken bones.</td><td>CLM-0002, CLM-0009</td></tr>
+  <tr><td>July 1937</td><td>Married Caitlin Macnamara in Penzance.</td><td>CLM-0010</td></tr>
+  <tr><td>10 March 1946</td><td>Admitted to St Stephen&#39;s Hospital, London, after vomiting blood; discharged after five days with a diagnosis of gastritis.</td><td>CLM-0005, CLM-0008</td></tr>
+  <tr><td>May 1949</td><td>Moved to the Boat House, Laugharne.</td><td>CLM-0010</td></tr>
+  <tr><td>1950</td><td>First American reading tour, with violent coughing fits and vomiting of blood.</td><td>CLM-0002, CLM-0004, CLM-0012</td></tr>
+  <tr><td>20 March 1951</td><td>Wrote of gastric influenza, soon after five weeks in Iran.</td><td>CLM-0004, CLM-0013</td></tr>
+  <tr><td>June 1953</td><td>Broke an arm in a fall in New York; used an inhaler that spring; treated for gout.</td><td>CLM-0014, CLM-0015, CLM-0016</td></tr>
+  <tr><td>5 November 1953</td><td>Admitted to St Vincent&#39;s Hospital, New York, in a coma after morphine injections during a chest infection.</td><td>CLM-0017, CLM-0018</td></tr>
+  <tr><td>9 November 1953</td><td>Died in New York; the causes are still debated.</td><td>CLM-0019, CLM-0020, CLM-0021</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Dylan Marlais Thomas was born at 5 Cwmdonkin Drive, Swansea, Wales, on 27 October 1914. His parents spoke Welsh to each other, but his father chose not to raise the children to speak it.</strong><div class="muted">Gregorian date. The synthetic date of birth keeps 27 October. English is his language of care.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He had chest illness from childhood into adult life, called bronchitis by some writers and asthma by others. He described it himself in 1943 as &quot;laryngitis or bronchitis or asthma or something&quot;. Violent coughing fits were described on his 1950 American tour.</strong><div class="muted">The symptoms are well documented; which disease it was is not settled. No lung function test from his life is known.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2023/12/11/dylan-thomass-terminal-illness/" target="_blank" rel="noreferrer">Pearce JMS. Dylan Thomas&#39;s terminal illness</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Dylan_Thomas" target="_blank" rel="noreferrer">Dylan Thomas</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Chest disease ran through the family. His maternal grandfather died of bronchopneumonia and his paternal grandfather of chronic bronchitis; two of his father&#39;s sisters died of pulmonary tuberculosis in their thirties; his father had pneumonia in 1949 and 1950. He worried about tuberculosis.</strong><div class="muted">From death certificates and letters, as reported by one study. No source records tuberculosis in him.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was a poet, short-story writer, film scriptwriter and radio broadcaster, and toured the United States reading his poems in 1950. Early in 1951 he spent five weeks in Iran to write a film script.</strong><div class="muted">His voice and breath were his livelihood.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a> <span class="relationship">supports</span><br><a href="https://www.dylanthomas.com/dylan/1950s-dylans-death/" target="_blank" rel="noreferrer">Dylan&#39;s life: 1950s to Dylan&#39;s death</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was in St Stephen&#39;s Hospital, London, from 10 to 15 March 1946 after vomiting blood. The notes record bouts of depression, a paroxysmal morning cough, tremor, a fast pulse, blood pressure of 160/98 falling to 132/96, a tender enlarged liver and a clear chest. He was given phenobarbitone and discharged as recovered with a diagnosis of gastritis.</strong><div class="muted">Read as quoted by a later study, not from the hospital file. Alcohol withdrawal is one possible reading of the tremor, fast pulse and raised pressure; the study suggests others.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was a habitual smoker, and smoking was thought to make his chest worse.</strong><div class="muted">The amount is not documented; the figure in the episode is synthetic.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2023/12/11/dylan-thomass-terminal-illness/" target="_blank" rel="noreferrer">Pearce JMS. Dylan Thomas&#39;s terminal illness</a> <span class="relationship">supports</span><br><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He drank heavily for much of his adult life, mostly beer, with whisky on tour. By a friend&#39;s account he once went to a London hospital and asked a psychiatrist to be cured of &quot;drinking obsessions&quot;, and did not keep the next appointment.</strong><div class="muted">The drinking is widely documented and often exaggerated, by him as well as others. The account of the psychiatrist rests on one memoir and is not dated in the source read.</div></td>
+    <td>probable</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2023/12/11/dylan-thomass-terminal-illness/" target="_blank" rel="noreferrer">Pearce JMS. Dylan Thomas&#39;s terminal illness</a> <span class="relationship">supports</span><br><a href="https://people.clas.ufl.edu/snod/files/ThomasDylanIntroductionNB.102715.pdf" target="_blank" rel="noreferrer">Snodgrass C. Dylan Thomas (introduction for students)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1946 a hospital psychiatrist wrote that he had mostly reactive depression and &quot;finds sleep aided by drink&quot;.</strong><div class="muted">A single note during one hospital stay. It does not establish a lasting mood or sleep disorder.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He had falls and broken bones from childhood on.</strong><div class="muted">Stated in general terms; the bones and dates are not given.</div></td>
+    <td>probable</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He married Caitlin Macnamara in Penzance in July 1937. Their children were born in 1939, 1943 and 1949. From May 1949 the family lived at the Boat House in Laugharne, reached by a steep path from the cliff walk.</strong><div class="muted">Neutral household facts only.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a> <span class="relationship">supports</span><br><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was short of money for most of his working life; the Welsh dictionary writes of his &quot;naivety in the matter of money&quot;, and he was in financial difficulty in 1951.</strong><div class="muted">Relevant to paying for medicines.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a> <span class="relationship">supports</span><br><a href="https://people.clas.ufl.edu/snod/files/ThomasDylanIntroductionNB.102715.pdf" target="_blank" rel="noreferrer">Snodgrass C. Dylan Thomas (introduction for students)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Two witnesses saw him vomit blood on the 1950 American tour.</strong><div class="muted">No examination of the cause is recorded. Vomiting often followed his coughing fits.</div></td>
+    <td>probable</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He wrote of gastric influenza on 20 March 1951.</strong><div class="muted">His own word in a letter, as listed by a later study; he was known to exaggerate his illnesses.</div></td>
+    <td>probable</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>He was treated for gout, and gastritis was reported, on his American tours of 1952 and 1953. No medical confirmation of either is known.</strong><div class="muted">History only, after the index visit. He is not given gout in the modern episode.</div></td>
+    <td>possible</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">disputes</span><br><a href="https://en.wikipedia.org/wiki/Dylan_Thomas" target="_blank" rel="noreferrer">Dylan Thomas</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In June 1953 he broke an arm falling down a flight of stairs in New York.</strong><div class="muted">Rests on an encyclopedia citing a printed biography. The modern wrist fracture is synthetic and is not this injury.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Dylan_Thomas" target="_blank" rel="noreferrer">Dylan Thomas</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1953 he was using an inhaler to help his breathing.</strong><div class="muted">Reported by biographers whom the study cites; the drug is not known.</div></td>
+    <td>probable</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 4 November 1953 he told a companion that he had drunk eighteen whiskies. Biographers agree that this was not true and that he had drunk eight at most.</strong><div class="muted">That he made the boast is documented; the boast itself is doubtful and should not be repeated as fact.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/a-chronology-of-a-death" target="_blank" rel="noreferrer">Thomas DN, Barton S. A Chronology of a Death</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2023/12/11/dylan-thomass-terminal-illness/" target="_blank" rel="noreferrer">Pearce JMS. Dylan Thomas&#39;s terminal illness</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 4 November 1953, already ill with a chest infection, he was given three injections of morphine by a private doctor, the last of half a grain (30 mg) shortly before midnight. About half an hour later he fell into a coma.</strong><div class="muted">How much the morphine contributed is argued. The record takes the lesson that opioids and sedatives need care in lung disease; it does not judge the physicians.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/a-chronology-of-a-death" target="_blank" rel="noreferrer">Thomas DN, Barton S. A Chronology of a Death</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2023/12/11/dylan-thomass-terminal-illness/" target="_blank" rel="noreferrer">Pearce JMS. Dylan Thomas&#39;s terminal illness</a> <span class="relationship">supports</span><br><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in St Vincent&#39;s Hospital, New York, on 9 November 1953, aged 39, and was buried at Laugharne on 24 November.</strong><div class="muted">Gregorian dates.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The post-mortem gave the cause of death as pial edema, fatty liver and hypostatic bronchopneumonia. It found slight emphysema, a large fatty liver of 2,400 g without a statement of cirrhosis, fine varices in the lower esophagus and a coronary artery narrowed by about half.</strong><div class="muted">From the report as reproduced by the study&#39;s authors.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/post-mortem-report" target="_blank" rel="noreferrer">Post-mortem report on Dylan Thomas, New York, 1953 (reproduced)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Writers disagree on what killed him. The pathologist&#39;s classification named acute and chronic alcohol use with bronchopneumonia; a later study puts untreated bronchitis and pneumonia first, with morphine as a further cause; the Welsh dictionary stresses the morphine.</strong><div class="muted">Alcohol, lung disease and morphine may each have contributed. The record takes no side.</div></td>
+    <td>disputed</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/post-mortem-report" target="_blank" rel="noreferrer">Post-mortem report on Dylan Thomas, New York, 1953 (reproduced)</a> <span class="relationship">supports</span><br><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a> <span class="relationship">disputes</span><br><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol use disorder, severe: eight to ten standard drinks of beer and whisky on most days for several years; drinks more than he means to, has failed to cut down, craves it by late morning, misses deadlines because of it, goes on although it makes his chest and stomach worse, needs more for the same effect, and shakes and sweats when he stops (seven of eleven DSM-5-TR criteria). AUDIT-C 11. He asks for help</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol withdrawal, moderate: tremor, sweating, anxiety and a fast pulse about fifteen hours after the last drink; CIWA-Ar 13; no seizure, hallucination or confusion now or in the past</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Chronic cough with wheeze, cause not yet known: worst before dawn and in cold air, on and off since childhood; wheeze on examination today, chest film clear. Asthma, smoking-related disease or both are possible; spirometry follows once withdrawal is over</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0002</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Asthma, moderate persistent, in a man who smokes: wheeze and night waking since childhood; at diagnosis FEV1 2.52 L (74 percent predicted) rising by 440 mL (17 percent) after a bronchodilator, with a normal ratio afterwards, so no fixed obstruction</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0002</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Tobacco use disorder: about 20 cigarettes a day since the age of 16, the first within ten minutes of waking</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Chronic insomnia: lies awake for two hours or more without whisky and wakes again at about four; four to five hours a night. Insomnia Severity Index 17</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised liver enzymes: AST 88, ALT 62 and GGT 244 U/L with a normal bilirubin, albumin and platelet count; liver edge just palpable. Cause to be confirmed by hepatitis tests and ultrasound</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol-associated fatty liver: steatosis on ultrasound, liver stiffness 6.4 kPa, viral hepatitis excluded; no sign of advanced scarring</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised blood pressure reading, 148/94 mmHg, during alcohol withdrawal; to be measured again when he is well and at home before any diagnosis</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Closed fracture of the left distal radius after a slip on wet steps while sober: extra-articular, 5 degrees of dorsal tilt, 1 mm of shortening; treated in a splint and then a cast</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.4 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>101 fL (high)<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>196 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>137 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>3.7 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>96 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>116 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>88 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>62 U/L (high)<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>244 U/L (high)<div class="muted">Reference 8-61 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>92 U/L<div class="muted">Reference 40-129 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4.1 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1<div class="muted">Reference 0.9-1.1</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Magnesium [Mass/volume] in Serum or Plasma</td>
+    <td>1.7 mg/dL<div class="muted">Reference 1.7-2.3 mg/dL</div></td>
+    <td>http://loinc.org · 19123-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.1 mg/dL<div class="muted">Reference 2.5-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Phosphatidylethanol [Mass/volume] in Blood</td>
+    <td>910 ng/mL (high)<div class="muted">Reference 0-19 ng/mL</div></td>
+    <td>http://loinc.org · 74661-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Carbon monoxide/Gas total corrected for ambient CO Exhaled gas --at end expiration</td>
+    <td>24 [ppm] (high)<div class="muted">Reference 0-6 [ppm]</div></td>
+    <td>http://loinc.org · 96701-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>11</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>12</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-03-23</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>9</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>115 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>44 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>41 U/L<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>158 U/L (high)<div class="muted">Reference 8-61 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4.2 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>258 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Liver stiffness by US.transient elastography</td>
+    <td>6.4 kPa<div class="muted">Reference 2-7.9 kPa</div></td>
+    <td>http://loinc.org · 77615-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Carbon monoxide/Gas total corrected for ambient CO Exhaled gas --at end expiration</td>
+    <td>22 [ppm] (high)<div class="muted">Reference 0-6 [ppm]</div></td>
+    <td>http://loinc.org · 96701-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>FEV1 --pre bronchodilation</td>
+    <td>2.52 L (low)<div class="muted">Reference Lower limit of normal; predicted 3.39 L (GLI Global race-neutral equations)</div></td>
+    <td>http://loinc.org · 20157-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>FEV1 measured/predicted</td>
+    <td>74% (low)<div class="muted">Reference GLI Global race-neutral equations</div></td>
+    <td>http://loinc.org · 20152-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Forced vital capacity [Volume] Respiratory system by Spirometry --pre bronchodilation</td>
+    <td>3.72 L<div class="muted">Reference Lower limit of normal; predicted 4.06 L (GLI Global race-neutral equations)</div></td>
+    <td>http://loinc.org · 19876-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>FEV1/FVC</td>
+    <td>0.68 (low)<div class="muted">Reference Lower limit of normal for his age (GLI Global)</div></td>
+    <td>http://loinc.org · 19926-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>FEV1 --post bronchodilation</td>
+    <td>2.96 L<div class="muted">Reference Lower limit of normal; predicted 3.39 L (GLI Global race-neutral equations)</div></td>
+    <td>http://loinc.org · 20155-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>FEV1/FVC --post bronchodilation</td>
+    <td>0.75<div class="muted">Reference Lower limit of normal for his age (GLI Global)</div></td>
+    <td>http://loinc.org · 69970-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Total score [ACT]</td>
+    <td>12</td>
+    <td>http://loinc.org · 82668-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-04-06</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>9</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.7 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>96 fL<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>244 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.85 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>115 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>32 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>34 U/L<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>74 U/L (high)<div class="muted">Reference 8-61 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Carbon monoxide/Gas total corrected for ambient CO Exhaled gas --at end expiration</td>
+    <td>17 [ppm] (high)<div class="muted">Reference 0-6 [ppm]</div></td>
+    <td>http://loinc.org · 96701-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>FEV1 --pre bronchodilation</td>
+    <td>3.02 L<div class="muted">Reference Lower limit of normal; predicted 3.39 L (GLI Global race-neutral equations)</div></td>
+    <td>http://loinc.org · 20157-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>FEV1 measured/predicted</td>
+    <td>89%<div class="muted">Reference GLI Global race-neutral equations</div></td>
+    <td>http://loinc.org · 20152-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>FEV1/FVC</td>
+    <td>0.77<div class="muted">Reference Lower limit of normal for his age (GLI Global)</div></td>
+    <td>http://loinc.org · 19926-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Phosphatidylethanol [Mass/volume] in Blood</td>
+    <td>11 ng/mL<div class="muted">Reference 0-19 ng/mL</div></td>
+    <td>http://loinc.org · 74661-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Total score [ACT]</td>
+    <td>17</td>
+    <td>http://loinc.org · 82668-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-07-06</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.87 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>115 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>28 U/L<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>46 U/L<div class="muted">Reference 8-61 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Carbon monoxide/Gas total corrected for ambient CO Exhaled gas --at end expiration</td>
+    <td>3 [ppm]<div class="muted">Reference 0-6 [ppm]</div></td>
+    <td>http://loinc.org · 96701-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Phosphatidylethanol [Mass/volume] in Blood</td>
+    <td>7 ng/mL<div class="muted">Reference 0-19 ng/mL</div></td>
+    <td>http://loinc.org · 74661-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Total score [ACT]</td>
+    <td>22</td>
+    <td>http://loinc.org · 82668-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-05</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-26</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>186 mg/dL<div class="muted">Reference 100-199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-26</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>54 mg/dL<div class="muted">Reference 40-100 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-26</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>112 mg/dL<div class="muted">Reference 0-129 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-26</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>100 mg/dL<div class="muted">Reference 0-149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-26</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1951-10-26</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1951-03-23</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Body weight</td><td>79 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Body mass index (BMI) [Ratio]</td><td>29 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Systolic blood pressure</td><td>148 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Diastolic blood pressure</td><td>94 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Heart rate</td><td>104 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Body temperature</td><td>37.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-03-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Body weight</td><td>78.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Body mass index (BMI) [Ratio]</td><td>28.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Systolic blood pressure</td><td>136 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Diastolic blood pressure</td><td>86 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-04-06</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Body weight</td><td>78 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Body mass index (BMI) [Ratio]</td><td>28.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-07-06</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Body weight</td><td>77.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Body mass index (BMI) [Ratio]</td><td>28.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Systolic blood pressure</td><td>134 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-08-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Body weight</td><td>77 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Body mass index (BMI) [Ratio]</td><td>28.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Body weight</td><td>76.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Body mass index (BMI) [Ratio]</td><td>28.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1951-10-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Poet, scriptwriter and broadcaster. He reads his work in public and on the radio, travels for it, and says that his voice and his breath are his living. Right-handed</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: English; he does not speak Welsh. No interpreter needed. He likes plain talk and to be called Dylan</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: married, with three children; the house is by the sea at the foot of a steep path with worn steps, and is damp in winter. An old friend has offered to sleep in the house this week. Nothing is to be shared with his agent, broadcasters or the press</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: beer through the day and whisky at night, eight to ten standard drinks on most days for several years; the last drink was at about eleven last night. The longest break was nine days two years ago, with shaking, sweating and no sleep for the first three; no seizure, hallucination or confusion then or at any time. No earlier treatment. He says that he makes it sound worse for an audience, and gives the same figures when asked twice</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: about 20 cigarettes a day since the age of 16; two attempts to stop, the longer three weeks. Other substances: none. No opioid or sedative now, checked in the prescription monitoring database. He has no problem with aspirin or ibuprofen that he knows of, and seldom takes them. He asks today for sleeping pills</li><li><span class="badge grade-S" title="Synthetic">S</span> Money and food: irregular income; Medicaid coverage since the start of the year; has gone without medicines because of cost. Eats little on drinking days, and lives on sweets and pub food. A stomach upset last week, with vomiting but no blood, has settled. No blood vomited and no black stools for a year</li><li><span class="badge grade-S" title="Synthetic">S</span> Does not drive. No firearm and no stored medicines at home. Strengths and supports: his work, his wish to go on reading aloud, a loyal friend, humor, and asking for help himself</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all daily activities. Stops once for breath on the steep path to his house. Works in the mornings when he has slept; has missed two deadlines this year</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert and fully oriented; restless, sweating, with a fine tremor of both hands. Speech quick and vivid, in full sentences between coughs. Mood &quot;low and jumpy&quot;; affect anxious, warms with talk. Thought logical; no hallucinations or delusions. Attention good: gives the months backwards without error. Insight good: &quot;I want to be able to read a whole poem without a drink or a cough&quot;. PHQ-9 12 with item 9 scored 0; no thoughts of suicide or self-harm</li></ul></section>
+    <section><h2>Structured safety assessment</h2><div class="grid"><div class="card"><div class="label">Current ideation</div>absent</div><div class="card"><div class="label">Intent</div>absent</div><div class="card"><div class="label">Plan</div>absent</div><div class="card"><div class="label">Disposition</div>Day withdrawal unit from today, then outpatient care with close follow-up. Asked directly, he has no thoughts of suicide now or in the past month and has never attempted suicide. Risk factors reviewed: severe alcohol use disorder, the first days without alcohol, low mood, poor sleep and money worries. The plan names the clinic, its nurse line and the 988 Suicide &amp; Crisis Lifeline (call or text 988), on a card he keeps in his wallet. Safety is reviewed at every visit</div></div><p class="muted">This assessment is synthetic and does not convert historical behavior into a present-day fact.</p></section>
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Lorazepam 2 mg oral tablet, one every eight hours, for the first two days of withdrawal</li><li><span class="badge grade-S" title="Synthetic">S</span> Lorazepam 1 mg oral tablet: every eight hours on day three, every twelve hours on day four, one at bedtime on day five, then stop</li><li><span class="badge grade-S" title="Synthetic">S</span> Thiamine 100 mg oral tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Albuterol 90 mcg metered-dose inhaler with a spacer, two puffs every four to six hours as needed for wheeze, until spirometry</li><li><span class="badge grade-S" title="Synthetic">S</span> Budesonide 160 mcg and formoterol 4.5 mcg inhaler, one inhalation twice daily and one as needed for symptoms, up to 12 inhalations a day in all</li><li><span class="badge grade-S" title="Synthetic">S</span> Acamprosate 333 mg delayed-release oral tablet, two (666 mg) three times daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 0.5 mg oral tablet: one daily for three days, then one twice daily for four days (first course)</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 1 mg oral tablet, one twice daily (first course; stopped early by him)</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 0.5 mg oral tablet: one daily for three days, then one twice daily for four days (second course)</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 1 mg oral tablet, one twice daily (second course, 24 weeks planned)</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two (1 g) every eight hours for the first week, no more than 3 g a day from all products</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 5 mg oral tablet, one every six hours only if pain stays severe after acetaminophen; six tablets, no refill</li><li><span class="badge grade-S" title="Synthetic">S</span> Naloxone 4 mg nasal spray, one spray for a suspected overdose, repeated in the other nostril after three minutes if there is no response</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: lungs clear, no consolidation, scarring or effusion; heart size normal</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV-1/2 antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B serology: surface antigen, core antibody and surface antibody negative (not infected and not immune)</li><li><span class="badge grade-S" title="Synthetic">S</span> Spirometry before and 15 minutes after albuterol 400 mcg by spacer: FEV1 2.52 L then 2.96 L (up 440 mL, 17 percent); FEV1/FVC 0.68 then 0.75; good-quality curves</li><li><span class="badge grade-S" title="Synthetic">S</span> Abdominal ultrasound: bright liver of fatty change, smooth edge, no lesion; spleen normal; no gallstones or fluid</li><li><span class="badge grade-S" title="Synthetic">S</span> Liver transient elastography after a four-hour fast: 6.4 kPa, ten valid readings</li><li><span class="badge grade-S" title="Synthetic">S</span> Spirometry before a bronchodilator: FEV1 3.02 L (89 percent predicted), FEV1/FVC 0.77</li><li><span class="badge grade-S" title="Synthetic">S</span> Left wrist X-ray, front and side views: fracture of the distal radius outside the joint, dorsal tilt 5 degrees, shortening 1 mm; no other fracture</li><li><span class="badge grade-S" title="Synthetic">S</span> Padded forearm splint applied to the left wrist; feeling, finger movement and circulation normal before and after</li><li><span class="badge grade-S" title="Synthetic">S</span> Left wrist X-ray, front and side views: fracture healed, position unchanged</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 20 minutes, with his consent</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1945-06-11: Tdap vaccine, from the record he brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 1951-04-06: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1951-04-06: Hepatitis B vaccine (HepB-CpG), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 1951-04-06: Hepatitis A vaccine (adult), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 1951-07-06: Hepatitis B vaccine (HepB-CpG), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 1951-10-05: Influenza vaccine, the new season</li><li><span class="badge grade-S" title="Synthetic">S</span> 1951-10-26: Hepatitis A vaccine (adult), dose 2 of 2</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Since childhood, about 1920: Chest illness since childhood, called bronchitis by some and asthma by others; violent coughing fits on tour in 1950. No lung function test on record <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> 10 March 1946: Five days in a London hospital after vomiting blood; tremor, fast pulse and blood pressure 160/98, then 132/96; tender enlarged liver; clear chest; given phenobarbitone; discharge diagnosis gastritis <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1950: Vomited blood again on a reading tour, seen by two witnesses; no investigation on record <span class="muted">(CLM-0012)</span></li><li><span class="badge grade-D" title="Documented">D</span> Since childhood, about 1920: Falls and broken bones since childhood; details not recorded <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> 12 March 1946: Reactive depression noted by a hospital psychiatrist, who also wrote that he &quot;finds sleep aided by drink&quot; <span class="muted">(CLM-0008)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Pneumonia twice in later life</li><li><span class="badge grade-D" title="Documented">D</span> maternal grandfather: Died of bronchopneumonia</li><li><span class="badge grade-D" title="Documented">D</span> paternal grandfather: Died of chronic bronchitis</li><li><span class="badge grade-D" title="Documented">D</span> paternal aunt: Two paternal aunts died of pulmonary tuberculosis in their thirties</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Get through alcohol withdrawal safely, then live without alcohol</td><td>1951-10-05</td><td>active</td><td>Five days in the day unit without a complication. Three evenings of drinking between the second and third visits, none since. Goal continues</td></tr>
+  <tr><td>Find out why he coughs and wheezes, and read for an hour without coughing</td><td>1951-10-05</td><td>completed</td><td>Asthma, now well controlled; read for an hour in public without coughing</td></tr>
+  <tr><td>Stop smoking</td><td>1951-10-05</td><td>active</td><td>Twelve weeks without a cigarette at the six-month review, on the second attempt. Goal continues</td></tr>
+  <tr><td>Fall asleep without alcohol or sleeping pills, and sleep at least six hours on most nights</td><td>1951-10-05</td><td>completed</td><td>Six and a half hours on most nights; Insomnia Severity Index 8, from 17</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Addiction medicine consultation in two weeks, on the day of his next visit, to advise on a medicine for alcohol use disorder that suits his lungs, liver and risk of injury, and on smoking, sleep and the safe use of sedatives and opioids</td><td>completed</td><td>GL-NIAAA-CORE, GL-ASAM-AWM-2020</td></tr>
+  <tr><td>Alcohol withdrawal in the health center&#39;s day unit for five days from today: a doctor sees him daily; a nurse scores CIWA-Ar and checks breath alcohol, breathing rate, oxygen saturation and alertness on arrival, every four hours and before each dose. Lorazepam 2 mg every eight hours for two days, then 1 mg three times, twice and once a day, then stop. Bedtime doses handed out one night at a time; a friend stays overnight. A dose is held for drowsiness, any breath alcohol, fewer than 12 breaths a minute or saturation below 93 percent. Emergency care for a seizure, confusion, hallucinations or worse breathing</td><td>completed</td><td>GL-ASAM-AWM-2020, GL-AAFP-AWS-2013, GL-LORAZ-PI</td></tr>
+  <tr><td>Thiamine 100 mg daily, fluids, and three small meals a day</td><td>completed</td><td>GL-ASAM-AWM-2020</td></tr>
+  <tr><td>No sleeping pills: they add to lorazepam and to alcohol, and his lungs have not been assessed. Regular rising time and no screens in bed for now; cognitive behavioral therapy for insomnia once withdrawal is over</td><td>completed</td><td>GL-ACP-INS-2016, GL-NIAAA-CORE, GL-LORAZ-PI</td></tr>
+  <tr><td>Chest X-ray today; albuterol inhaler with a spacer as needed for two weeks; spirometry before and after a bronchodilator at the next visit, when withdrawal is over</td><td>completed</td><td>GL-GINA-2026, GL-ALBUT-PI</td></tr>
+  <tr><td>Blood tests today for hepatitis B and C and HIV; liver ultrasound and stiffness at the next visit; no anti-inflammatory tablets, because he has vomited blood twice in the past; endoscopy if it happens again or hemoglobin falls</td><td>completed</td><td>GL-ACG-ALD-2024, GL-USPSTF-HCV-2020, GL-USPSTF-HIV-2019</td></tr>
+  <tr><td>Recovery support: weekly counseling with the behavioral health clinician, a peer recovery specialist by telephone, and a mutual-help group if he likes one; PEth explained as part of care</td><td>completed</td><td>GL-NIAAA-CORE</td></tr>
+  <tr><td>Smoking: offered help today; he wants to stop drinking first and smoking next. Medicine and a quit date to be settled at the next visit</td><td>completed</td><td>GL-USPSTF-TOB-2021</td></tr>
+  <tr><td>Blood pressure measured again at the next visit, then at home for a week with a loaned cuff</td><td>completed</td><td>GL-USPSTF-BP-2021</td></tr>
+  <tr><td>Low mood: PHQ-9 repeated at two weeks and at each review; an antidepressant considered if the score stays at 10 or more after about four weeks without alcohol</td><td>completed</td><td>GL-NIAAA-CORE, GL-USPSTF-DEP-2023, GL-CMID-2026</td></tr>
+  <tr><td>Safety plan: warning signs, people to call, the clinic, the nurse line and the 988 Suicide &amp; Crisis Lifeline; safety asked about at every visit</td><td>completed</td><td>GL-SUICIDE-2024, GL-USPSTF-DEP-2023, GL-CMID-2026</td></tr>
+  <tr><td>Asthma: budesonide-formoterol 160/4.5, one inhalation twice daily and one as needed, no more than 12 a day; albuterol stopped; inhaler technique and a written action plan at every visit; review in three months. He is told that using it as a reliever is outside the U.S. label</td><td>completed</td><td>GL-GINA-2026, GL-CMID-2026, GL-ACT-2004</td></tr>
+  <tr><td>Acamprosate 666 mg three times daily, continued even after a drink; kidney function checked before starting and at reviews; mood asked about at every visit; planned for at least a year</td><td>completed</td><td>GL-ACAMP-PI, GL-AUDMED-2023, GL-NIAAA-CORE</td></tr>
+  <tr><td>Varenicline with counseling and the state quitline; quit date one week after starting; nurse telephone call the week after the quit date</td><td>completed</td><td>GL-VAREN-PI, GL-USPSTF-TOB-2021, GL-VARENAUD-2018</td></tr>
+  <tr><td>Cognitive behavioral therapy for insomnia, six weekly sessions with the behavioral health clinician; no sleeping pills or sedating antihistamines</td><td>completed</td><td>GL-ACP-INS-2016, GL-CBTI-AUD-2025</td></tr>
+  <tr><td>Safe-prescribing note at the top of the chart: asthma, alcohol use disorder in early recovery. No benzodiazepine or sleeping pill outside a supervised withdrawal; any opioid only for severe acute pain, in single-figure tablet counts, after breath alcohol, oxygen saturation and database checks, with naloxone, and never with another sedative</td><td>completed</td><td>GL-CDC-OPIOID-2022, GL-ASAM-AWM-2020, GL-NIAAA-CORE</td></tr>
+  <tr><td>After the missed quit-date call: varenicline started again, always after a meal, with a new quit date in one week; calls at one, two and four weeks booked before he leaves; the nurse keeps a list of unanswered calls and tries each on three days and by text</td><td>completed</td><td>GL-VAREN-PI, GL-USPSTF-TOB-2021</td></tr>
+  <tr><td>Wrist fracture: splint, then a cast after one week; X-ray at one and two weeks; elevation, ice and finger exercises; acetaminophen 1 g every eight hours for up to a week; six oxycodone 5 mg tablets for severe pain only, with a naloxone spray; no anti-inflammatory tablets; unused tablets brought back</td><td>completed</td><td>GL-AAOS-DRF-2020, GL-CDC-OPIOID-2022, GL-OXY-PI, GL-APAP-LABEL</td></tr>
+  <tr><td>Prevention plan: hepatitis A dose 2 at the preventive visit, influenza vaccine every autumn, COVID-19 vaccine offered, lipids in about five years, blood pressure every year</td><td>completed</td><td>GL-PREV-2026, GL-CDC-IMZ-NOTES</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1951-03-23</strong> — New patient visit: wants to stop drinking; shaky and sweating since this morning, with a long-standing cough and wheeze <span class="muted">(ENC-001)</span></li>
+  <li><strong>1951-04-06</strong> — Two-week review after alcohol withdrawal, with spirometry, liver ultrasound and the addiction medicine consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>1951-07-06</strong> — Three-month review: drinking, asthma, smoking, sleep and liver tests <span class="muted">(ENC-003)</span></li>
+  <li><strong>1951-08-10</strong> — Same-day sick visit for a painful wrist after a fall <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1951-10-05</strong> — Six-month care-plan review: recovery, asthma, smoking, wrist and vaccines <span class="muted">(ENC-004)</span></li>
+  <li><strong>1951-10-26</strong> — Periodic adult preventive visit <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Care-plan review)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/referral-01.md">Addiction medicine (alcohol use disorder) referral</a></li><li><a href="notes/consult-01.md">Addiction medicine (alcohol use disorder) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Addiction medicine (alcohol use disorder) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Addiction medicine (alcohol use disorder) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://biography.wales/article/s10-THOM-MAR-1914" target="_blank" rel="noreferrer">Thomas, Dylan Marlais (1914-1953), poet and prose writer</a></td>
+    <td>Dictionary of Welsh Biography (University of Wales and National Library of Wales)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/death-by-neglect" target="_blank" rel="noreferrer">Thomas DN, Barton S. Death by Neglect (first published in Dylan Remembered 1935-1953, Seren, 2004)</a></td>
+    <td>Dylan Thomas: Death by Neglect (authors&#39; website)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/post-mortem-report" target="_blank" rel="noreferrer">Post-mortem report on Dylan Thomas, New York, 1953 (reproduced)</a></td>
+    <td>Dylan Thomas: Death by Neglect (authors&#39; website)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://sites.google.com/view/dylanthomasdeathbyneglect/a-chronology-of-a-death" target="_blank" rel="noreferrer">Thomas DN, Barton S. A Chronology of a Death</a></td>
+    <td>Dylan Thomas: Death by Neglect (authors&#39; website)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://hekint.org/2023/12/11/dylan-thomass-terminal-illness/" target="_blank" rel="noreferrer">Pearce JMS. Dylan Thomas&#39;s terminal illness</a></td>
+    <td>Hektoen International</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://en.wikipedia.org/wiki/Dylan_Thomas" target="_blank" rel="noreferrer">Dylan Thomas</a></td>
+    <td>Wikipedia</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://people.clas.ufl.edu/snod/files/ThomasDylanIntroductionNB.102715.pdf" target="_blank" rel="noreferrer">Snodgrass C. Dylan Thomas (introduction for students)</a></td>
+    <td>University of Florida, College of Liberal Arts and Sciences</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.dylanthomas.com/dylan/1950s-dylans-death/" target="_blank" rel="noreferrer">Dylan&#39;s life: 1950s to Dylan&#39;s death</a></td>
+    <td>Discover Dylan Thomas (dylanthomas.com)</td>
+    <td>biography</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the day-unit lorazepam taper with untreated lung disease and its hold limits, the two-week wait for spirometry on albuterol alone, maintenance and reliever budesonide-formoterol outside the U.S. label, acamprosate over naltrexone, varenicline beside alcohol use disorder, six oxycodone tablets in early recovery, and the acetaminophen limit with fatty liver.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1953; the recent-death rule does not apply. The 1946 hospital notes and the post-mortem report were read as reproduced by one pair of authors who argue a case. No printed biography was read.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Claims about his drinking, depression, final illness and cause of death are marked sensitive. Person-first language; no suicidal ideation is recorded; the 988 Suicide &amp; Crisis Lifeline is in the plan. No relative or real physician has a part in the modern episode, and no physician is blamed.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML085-TD&amp;title=%5BHR-ML085-TD%5D%20Dylan%20Thomas%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML085-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
