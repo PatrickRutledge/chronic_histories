@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>María Izquierdo — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>María Izquierdo</h1>
+    <div>Case HR-ML087 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>30 October 1902 – 2 December 1955</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1980-10-30</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-05 at age 45</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML087-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A stroke before 50 with aphasia, in a 45-year-old right-handed painter whose hospital stay ended without a cause. The episode teaches how to take a history from a person with few words, in her own language; how a heart murmur, a 14-day monitor and an ultrasound that measures the mitral valve can find what the first tests missed; why atrial fibrillation with a rheumatic mitral valve calls for warfarin and not a direct oral anticoagulant; how to start it safely and prevent pregnancy while it is taken; how to treat heavy periods and iron deficiency without stopping it; why a woman of 45 with abnormal bleeding needs a biopsy; how an order that ran out left her without protection for part of the summer; how to dose speech therapy and build hand therapy around painting; and how to ask about money before the bills decide what medicine is taken.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML087&amp;title=%5BHR-ML087%5D%20Mar%C3%ADa%20Izquierdo%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>30 October 1902</td><td>Born in San Juan de los Lagos, Jalisco.</td><td>CLM-0001</td></tr>
+  <tr><td>About 1916</td><td>Married by her family at fourteen.</td><td>CLM-0003</td></tr>
+  <tr><td>Early 1928</td><td>Enters the national art school in Mexico City.</td><td>CLM-0004</td></tr>
+  <tr><td>1929</td><td>Heart trouble begins; its kind is not recorded.</td><td>CLM-0005</td></tr>
+  <tr><td>1945</td><td>A mural commission is given and withdrawn.</td><td>CLM-0006</td></tr>
+  <tr><td>February 1948</td><td>Stroke, with paralysis of the right side and loss of speech.</td><td>CLM-0007, CLM-0008, CLM-0009</td></tr>
+  <tr><td>20 July 1948</td><td>Fellow artists hold an auction to help her.</td><td>CLM-0012</td></tr>
+  <tr><td>1948</td><td>First painting of her recovery.</td><td>CLM-0010, CLM-0011</td></tr>
+  <tr><td>1950</td><td>A further stroke.</td><td>CLM-0013</td></tr>
+  <tr><td>By September 1952</td><td>Another severe stroke.</td><td>CLM-0013</td></tr>
+  <tr><td>2 December 1955</td><td>Dies in Mexico City, short of money; atrial fibrillation is on the death certificate.</td><td>CLM-0014, CLM-0015</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>María Izquierdo was born María Cenobia Izquierdo Gutiérrez in San Juan de los Lagos, Jalisco, Mexico, on 30 October 1902. Articles printed in her lifetime also give 1904 and 1906.</strong><div class="muted">Sets the birthday kept in the synthetic record.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span><br><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">supports</span><br><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died of kidney failure when she was a child. She was brought up partly by her mother&#39;s family.</strong><div class="muted">The only illness of a parent named in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her family married her at fourteen to an older man. She had three children, and later brought them up in Mexico City as a working painter.</strong><div class="muted">Family context only. Nothing in the modern episode is attributed to them.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">supports</span><br><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She entered the national art school in Mexico City in January or February 1928 and became one of the best-known painters in the country.</strong><div class="muted">Painting was her work and her income.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">supports</span><br><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had heart trouble from 1929. The source, an essay based on her papers, does not say what kind.</strong><div class="muted">Heart trouble nineteen years before the stroke points to the heart as the source of a clot. The note rests on a magazine interview with her daughters printed in 1951.</div></td>
+    <td>probable</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A mural commission given to her in 1945 was withdrawn when the scaffolding was already up. She and her daughters later held this to be the cause of her stroke.</strong><div class="muted">The belief is documented. A disappointment does not explain a stroke, and the record does not adopt it.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span><br><a href="https://www.redalyc.org/journal/5897/589782230014/589782230014.pdf" target="_blank" rel="noreferrer">Moctezuma LE, Nahón A. Imágenes, archivo y memoria: Digitalización de la obra de la artista María Izquierdo [Images, Archive and Memory: Digitization of the Work of the Artist María Izquierdo]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1948, aged 45, she had a stroke that paralyzed the right side of her body and left her unable to speak. She was right-handed.</strong><div class="muted">The documented event on which the episode is built. The day in February is not given.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">supports</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span><br><a href="https://www.redalyc.org/journal/5897/589782230014/589782230014.pdf" target="_blank" rel="noreferrer">Moctezuma LE, Nahón A. Imágenes, archivo y memoria: Digitalización de la obra de la artista María Izquierdo [Images, Archive and Memory: Digitization of the Work of the Artist María Izquierdo]</a> <span class="relationship">supports</span><br><a href="https://theartstory.org/artist/izquierdo-maria/" target="_blank" rel="noreferrer">María Izquierdo</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Read today, loss of speech with right-sided paralysis in a right-handed person points to a stroke in the left half of the brain, with aphasia.</strong><div class="muted">A retrospective reading. No source describes her language closely enough to tell aphasia from other speech disorders.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Heart trouble that began nineteen years earlier, and a stroke that one source calls an embolism, fit a clot from the heart. The kind of heart disease is not known.</strong><div class="muted">The later strokes and the atrial fibrillation on the death certificate add weight to it. Rheumatic disease of the mitral valve would explain all of this, but no source names it.</div></td>
+    <td>possible</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">context</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>With great effort she learned to paint and speak again. The first work of her recovery dates from the year of the stroke.</strong><div class="muted">Partial recovery within months, with work resumed.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">supports</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span><br><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She painted with the right hand supported on the left. That she painted with the left hand is widely repeated, but the essay based on her papers calls it a myth.</strong><div class="muted">Adapted use of a weak dominant hand.</div></td>
+    <td>probable</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span><br><a href="https://www.redalyc.org/journal/5897/589782230014/589782230014.pdf" target="_blank" rel="noreferrer">Moctezuma LE, Nahón A. Imágenes, archivo y memoria: Digitalización de la obra de la artista María Izquierdo [Images, Archive and Memory: Digitization of the Work of the Artist María Izquierdo]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 20 July 1948 fellow artists held an auction to help her with money.</strong><div class="muted">Illness had cut her income within months.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had further strokes in 1950 and in 1952. Paintings of 1954 show a loss of skill in the hand.</strong><div class="muted">Recurrent stroke, in a time without the treatment that now prevents it.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span><br><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In her last years she was short of money, because of large medical bills and the poor handling of her affairs by others.</strong><div class="muted">The cost of illness is part of the documented history.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died in Mexico City on 2 December 1955, aged 53. The death certificate gives atrial fibrillation as the cause; other accounts give a stroke or an embolism.</strong><div class="muted">The three accounts agree with each other: atrial fibrillation is a common source of an embolic stroke.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a> <span class="relationship">supports</span><br><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a> <span class="relationship">supports</span><br><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a> <span class="relationship">supports</span><br><a href="https://www.redalyc.org/journal/5897/589782230014/589782230014.pdf" target="_blank" rel="noreferrer">Moctezuma LE, Nahón A. Imágenes, archivo y memoria: Digitalización de la obra de la artista María Izquierdo [Images, Archive and Memory: Digitization of the Work of the Artist María Izquierdo]</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Aphasia since an ischemic stroke on the left side of the brain three weeks before the first visit: understands most of what is said, speaks in single words</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007, CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Weakness of the right (dominant) side since the stroke, hand most of all</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Fluttering heartbeat for years and a soft murmur heard at the first visit; possible source of the stroke, being looked into</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Rheumatic narrowing of the mitral valve, not yet severe: opening 1.7 square cm</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Atrial fibrillation that comes and goes, with a narrowed mitral valve: the cause of the stroke</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Heavy periods since starting warfarin</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Iron deficiency anemia from heavy periods: hemoglobin 10.6 g/dL and ferritin 9 ng/mL when found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Money worries: no income since the stroke, and hospital bills</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.6-5.2 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.72 mg/dL<div class="muted">Reference 0.59-1.04 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>105 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 11.6-15 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>262 10*3/uL<div class="muted">Reference 157-371 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>19 U/L<div class="muted">Reference 7-45 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.9 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference &lt;=5.7%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>9 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>172 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>54 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>110 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>96 mg/dL<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>6</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Modified rankin scale</td>
+    <td>3</td>
+    <td>http://loinc.org · 75859-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>8 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Grip strength Hand - left Dynamometer</td>
+    <td>26 kg</td>
+    <td>http://loinc.org · 83173-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-26</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1<div class="muted">Reference 0.8-1.2</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-26</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.8 g/dL<div class="muted">Reference 11.6-15 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-26</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>38 ng/mL<div class="muted">Reference 11-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-30</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>2.4<div class="muted">Reference 2-3</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-30</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.3 g/dL<div class="muted">Reference 11.6-15 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-30</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-30</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>5</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-30</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>12 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>2.6<div class="muted">Reference 2-3</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.6 g/dL (low)<div class="muted">Reference 11.6-15 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>82 fL<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>9 ng/mL (low)<div class="muted">Reference 11-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>318 10*3/uL<div class="muted">Reference 157-371 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.7 (low)<div class="muted">Reference 2-3</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.4 g/dL<div class="muted">Reference 11.6-15 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>4</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>16 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>2.5<div class="muted">Reference 2-3</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.2 g/dL<div class="muted">Reference 11.6-15 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>87 fL<div class="muted">Reference 80-100 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>44 ng/mL<div class="muted">Reference 11-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Modified rankin scale</td>
+    <td>2</td>
+    <td>http://loinc.org · 75859-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Grip strength Hand - right Dynamometer</td>
+    <td>20 kg</td>
+    <td>http://loinc.org · 83174-3</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-05</td><td>Body height</td><td>156 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Body weight</td><td>58.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Body mass index (BMI) [Ratio]</td><td>24 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Body height</td><td>156 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Body weight</td><td>58.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Body mass index (BMI) [Ratio]</td><td>24.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Body height</td><td>156 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Body weight</td><td>58.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Body mass index (BMI) [Ratio]</td><td>24.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body height</td><td>156 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body weight</td><td>58.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body mass index (BMI) [Ratio]</td><td>24 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body height</td><td>156 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body weight</td><td>59.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body mass index (BMI) [Ratio]</td><td>24.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body height</td><td>156 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body weight</td><td>59.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>24.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Heart rate</td><td>62 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body height</td><td>156 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body weight</td><td>59.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>24.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Painter. Right-handed. Has not painted since the stroke. Lives by the sale of her pictures and by teaching</li><li><span class="badge grade-S" title="Synthetic">S</span> Married, with three grown children. Lives in a ground-floor apartment with a studio. Does not drive</li><li><span class="badge grade-S" title="Synthetic">S</span> Spanish is her language for speaking, reading and writing. A professional interpreter is booked for every visit; written plans are in Spanish, with pictures and few words</li><li><span class="badge grade-S" title="Synthetic">S</span> Has never smoked. A glass of wine or mezcal once or twice a month (AUDIT-C 1). No drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> No income since the stroke and no sick pay. The first hospital bill has come. Went without a meal more than once this month to pay the rent</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Walks indoors alone and outdoors with a stick; Timed Up and Go 15 seconds; no falls. Needs help with buttons and with cutting food. Holds a cup in the right hand for a few seconds; cannot hold a brush in it. Fugl-Meyer arm score 38 of 66. Swallows water without coughing. Names 7 of 30 pictures in Spanish, reads short sentences, copies her name with the left hand</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Awake, attentive and dressed with care. Speaks in single words with long pauses, and knows when a word is wrong. Follows two-step requests; answers yes or no by word, nod or thumb, and the answers hold up when asked again the other way round. Laughs at a joke, cries once when shown a brush. Shows on a picture scale that she is sad on some days and still takes pleasure in company. No thoughts of death or suicide, asked with pictures and confirmed twice</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Aspirin 81 mg delayed-release oral tablet, one tablet daily, since the stroke</li><li><span class="badge grade-S" title="Synthetic">S</span> Warfarin 5 mg oral tablet, one tablet every evening; INR goal 2.0 to 3.0</li><li><span class="badge grade-S" title="Synthetic">S</span> Metoprolol succinate 25 mg extended-release oral tablet, one tablet daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Ferrous sulfate 325 mg oral tablet (65 mg of iron), one tablet every other morning</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: normal rhythm, 76 a minute; broad notched P waves, a sign of a stretched left atrium</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart monitor patch worn for 14 days: three bouts of atrial fibrillation, the longest 4 hours 10 minutes, at up to 148 beats a minute</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart ultrasound: thickened mitral valve leaflets joined at the edges and doming; opening 1.7 square cm, mean gradient 5 mm Hg at 70 beats a minute; slight leak; left atrium enlarged (44 mL per square meter); pumping function 62 percent; normal lung artery pressure; no clot seen</li><li><span class="badge grade-S" title="Synthetic">S</span> Pregnancy test before warfarin: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Speech and language therapy in Spanish, ten weeks, four one-hour sessions a week, with 30 minutes of practice at home each day</li><li><span class="badge grade-S" title="Synthetic">S</span> Occupational therapy for the right hand, eight weeks, three sessions a week, built around holding a brush, mixing paint and daily tasks</li><li><span class="badge grade-S" title="Synthetic">S</span> Physical therapy for walking and balance, six weekly sessions and home exercises</li><li><span class="badge grade-S" title="Synthetic">S</span> Pregnancy test at the sick visit: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Celiac disease blood test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for Helicobacter pylori: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the womb and ovaries: normal; no fibroid or polyp; lining 7 mm</li><li><span class="badge grade-S" title="Synthetic">S</span> Biopsy of the womb lining: normal, no precancer or cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Hormone-releasing intrauterine system (levonorgestrel 52 mg) placed without stopping warfarin</li><li><span class="badge grade-S" title="Synthetic">S</span> Cervical screening with an HPV test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 25 minutes, in Spanish with pictures and written key words</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood (FIT): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram: normal</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-25: Tetanus, diphtheria and pertussis vaccine (Tdap), one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-25: Pneumococcal conjugate vaccine (PCV21), one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1929: Heart trouble of an unstated kind since her twenties <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> February 1948: Stroke with paralysis of the right side and loss of speech <span class="muted">(CLM-0007)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died of kidney failure when she was a child; its cause is not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Find out why the stroke happened, and treat the cause</td><td>2026-03-26</td><td>completed</td><td>A narrowed mitral valve with bouts of atrial fibrillation; warfarin started</td></tr>
+  <tr><td>Finish a painting that she is willing to sign</td><td>2026-10-13</td><td>completed</td><td>Finished and signed a panel of 30 by 40 cm, right hand steadied by the left</td></tr>
+  <tr><td>Say what she needs, in sentences, to someone who does not know her</td><td>2026-10-13</td><td>active</td><td>Speaks in short sentences and names 25 of 30 pictures, from 7; the telephone is still hard</td></tr>
+  <tr><td>No second stroke and no serious bleeding</td><td>2026-10-13</td><td>active</td><td>No new stroke. One episode of heavy bleeding, treated without stopping warfarin</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Vascular neurology consultation in three weeks: why a woman of 45 had this stroke, how to prevent another, and what will bring back speech and hand</td><td>completed</td><td>GL-AAFP-STROKE-2022, GL-VADOD-STROKE-2024, GL-CMID-2026</td></tr>
+  <tr><td>Look at the heart again: a monitor patch for 14 days, and a new heart ultrasound that measures the mitral valve</td><td>completed</td><td>GL-AAFP-STROKE-2022, GL-AF-2023, GL-VHD-2020</td></tr>
+  <tr><td>Aspirin 81 mg every day until the cause is known</td><td>completed</td><td>GL-AAFP-STROKE-2022</td></tr>
+  <tr><td>Speak with her, not about her: Spanish interpreter, one question at a time, written key words, pictures, a pencil, and time to answer; check every yes and no by asking again the other way round</td><td>in-progress</td><td>GL-VADOD-STROKE-2024</td></tr>
+  <tr><td>Social worker this week: sick pay, help with the hospital bill, free medicines, food</td><td>in-progress</td><td>GL-VADOD-STROKE-2024</td></tr>
+  <tr><td>Warfarin 5 mg every evening, INR goal 2.0 to 3.0; blood test every day until the INR is in range twice, weekly for a month, then at least monthly; aspirin stops once the INR is in range</td><td>in-progress</td><td>GL-VHD-2020, GL-AF-2023, GL-INVICTUS-2022, GL-CHEST-VKA-2012, GL-WARFARIN-LABEL, GL-CMID-2026</td></tr>
+  <tr><td>Metoprolol succinate 25 mg every morning, to slow the heart during bouts and give the narrowed valve time to fill the heart</td><td>in-progress</td><td>GL-VHD-2020, GL-AF-2023, GL-METOPROLOL-LABEL</td></tr>
+  <tr><td>Speech and language therapy in Spanish, four hours a week for ten weeks, with 30 minutes of practice at home every day</td><td>completed</td><td>GL-RELEASE-2022, GL-VADOD-STROKE-2024</td></tr>
+  <tr><td>Hand therapy three times a week for eight weeks, with painting as the main task: left hand now, right hand as soon as it can hold a thick brush, one hand steadying the other</td><td>completed</td><td>GL-VADOD-STROKE-2024</td></tr>
+  <tr><td>No pregnancy while on warfarin, which can harm an unborn child: condoms for now, and a better method to be chosen</td><td>completed</td><td>GL-WARFARIN-LABEL, GL-USMEC-2024</td></tr>
+  <tr><td>Heavy periods: ultrasound and biopsy of the womb lining, then a hormone-releasing intrauterine system; warfarin goes on without a break</td><td>completed</td><td>GL-HMB-ASH-2020, GL-AAFP-AUB-2019, GL-FSRH-IUC-2023, GL-MIRENA-LABEL, GL-USMEC-2024</td></tr>
+  <tr><td>Iron tablet every other morning until three months after the blood count is normal</td><td>completed</td><td>GL-IRON-2020, GL-AGA-IDA-2021, GL-CMID-2026</td></tr>
+  <tr><td>INR order that lasts a full year, one named nurse who checks every Monday who is overdue, and a message to her telephone in Spanish with a picture</td><td>in-progress</td><td>GL-CHEST-VKA-2012, GL-CMID-2026</td></tr>
+  <tr><td>Vaccines and cancer screening as set out at the preventive visit</td><td>completed</td><td>GL-USPSTF-AB, GL-CDC-IMZ-NOTES, GL-CDC-IMZ-BEST</td></tr>
+  <tr><td>Warfarin for good, INR every four weeks; heart ultrasound in five months; the same day for breathlessness, bleeding, or any new weakness or loss of words</td><td>in-progress</td><td>GL-VHD-2020, GL-AF-2023, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-05</strong> — First visit three weeks after a stroke at 45: few words, a weak right hand, and a cause nobody has found <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-26</strong> — Three-week review on the day of the vascular neurology consultation: heart monitor and heart ultrasound results <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-30</strong> — Five weeks on warfarin: blood test, speech, hand and money <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-06-02</strong> — Same-day sick visit: very heavy period on warfarin <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-07-21</strong> — Four-month review: blood test, bleeding, speech and hand <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-08-25</strong> — Periodic adult preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-13</strong> — Seven-month care-plan review, eight months after the stroke <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Vascular neurology (stroke in young adults) referral</a></li><li><a href="notes/consult-01.md">Vascular neurology (stroke in young adults) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Vascular neurology (stroke in young adults) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Vascular neurology (stroke in young adults) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.redalyc.org/journal/774/77457318001/77457318001.pdf" target="_blank" rel="noreferrer">Deffebach N. María Izquierdo: arte puro y mexicanidad [María Izquierdo: Pure Art and Mexicanness]</a></td>
+    <td>Co-herencia 2018;15(29):13-36, Universidad EAFIT, Medellín</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000715410/3/0715410.pdf" target="_blank" rel="noreferrer">Martín Navarrete MC. Lo que no pudo ser: María Izquierdo y su intento fallido por incursionar en el muralismo en 1945 [What Could Not Be: María Izquierdo and Her Failed Attempt to Enter Muralism in 1945]</a></td>
+    <td>Master&#39;s essay in art history, Universidad Nacional Autónoma de México</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://scielo.org.mx/pdf/facmed/v67n4/2448-4865-facmed-67-04-57.pdf" target="_blank" rel="noreferrer">Fortoul van der Goes TI. Ser una mujer talentosa [To Be a Talented Woman]</a></td>
+    <td>Revista de la Facultad de Medicina de la UNAM 2024;67(4):57-59</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.redalyc.org/journal/5897/589782230014/589782230014.pdf" target="_blank" rel="noreferrer">Moctezuma LE, Nahón A. Imágenes, archivo y memoria: Digitalización de la obra de la artista María Izquierdo [Images, Archive and Memory: Digitization of the Work of the Artist María Izquierdo]</a></td>
+    <td>InMediaciones de la Comunicación 2024;19(2)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://theartstory.org/artist/izquierdo-maria/" target="_blank" rel="noreferrer">María Izquierdo</a></td>
+    <td>The Art Story</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the choice of rheumatic mitral stenosis as the cause, warfarin for a valve area of 1.7 square cm, aspirin until the INR was in range, no statin at an LDL of 96, the intrauterine system placed on warfarin, no endoscopy for the iron deficiency, and no heparin at an INR of 1.7.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Heart trouble from 1929 and atrial fibrillation on the death certificate rest on one master&#39;s essay that cites her papers. The papers themselves were not seen.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>She died in 1955; the recent-death rule does not apply. No thoughts of suicide in the modern episode. No relative, friend or doctor of the historical person is given a statement, decision or health fact in the modern episode.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML087&amp;title=%5BHR-ML087%5D%20Mar%C3%ADa%20Izquierdo%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML087", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
