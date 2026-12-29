@@ -70,4 +70,3 @@ What was read is stated for each.
 - **Recent-death rule.** She died in 1923, so the rule does not apply. The claim about her health after her husband's death is marked sensitive.
 - **Synthetic content.** All visits, results, vital signs, scores, medicines, vaccines, height and weight are synthetic. Words quoted in the mental status note are invented for the modern patient.
 - **Sources not read.** Sen BK, "Kadambini Bose Ganguly: An Illustrious Lady" (*Science and Culture*, 2014) refused automated access (HTTP 403) and was not tried again; it may say more about her last day. Karlekar (2012), Rao and colleagues (2007) and the *Journal of Medical Biography* article (2025; PMID 39311050, abstract only) were not read and support no claim. The English Wikipedia page was read for leads and is not cited. No Bengali source with health details was found.
-- **Another record.** HR-ET021 already names her in its sources file.
