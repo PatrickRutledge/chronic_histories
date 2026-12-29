@@ -6,7 +6,7 @@
 - Synthetic MRN: HR-EN029-SYN
 - Date: 2026-06-22
 - Fictional facility: St. Posthumous Health Center
-- Fictional author: Philippa Thornbury-Mensah, MD
+- Fictional author: Philippa Merrowdale-Addo, MD
 - Calendar frame: modern shifted
 
 - Visit type: Sick Visit

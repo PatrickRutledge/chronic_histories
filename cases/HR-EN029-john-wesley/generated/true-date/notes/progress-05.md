@@ -6,7 +6,7 @@
 - Synthetic MRN: HR-EN029-SYN-TD
 - Date: 1774-07-27
 - Fictional facility: St. Posthumous Health Center
-- Fictional author: Philippa Thornbury-Mensah, MD
+- Fictional author: Philippa Merrowdale-Addo, MD
 - Calendar frame: true historical dates (modern content is anachronistic)
 
 > True-date frame: synthetic events are moved into the patient's historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.
@@ -32,7 +32,7 @@ Mr. Wesley, now 71, comes for his annual wellness visit. His last was at another
 
 ## Health risk assessment
 
-Completed by him on paper at home and gone through with him by Dr. Thornbury-Mensah. **S**
+Completed by him on paper at home and gone through with him by Dr. Merrowdale-Addo. **S**
 
 | Domain | Finding |
 |---|---|

@@ -6,7 +6,7 @@
 - Synthetic MRN: HR-EN029-SYN-TD
 - Date: 1774-10-05
 - Fictional facility: St. Posthumous Health Center
-- Fictional author: Philippa Thornbury-Mensah, MD
+- Fictional author: Philippa Merrowdale-Addo, MD
 - Calendar frame: true historical dates (modern content is anachronistic)
 
 > True-date frame: synthetic events are moved into the patient's historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.

@@ -6,7 +6,7 @@
 - Synthetic MRN: HR-EN029-SYN
 - Date: 2026-02-23
 - Fictional facility: St. Posthumous Health Center
-- Fictional author: Philippa Thornbury-Mensah, MD
+- Fictional author: Philippa Merrowdale-Addo, MD
 - Calendar frame: modern shifted
 
 - To: Lucius Haverstock-Bose, MD, Urology (groin and scrotal swelling)

@@ -9,7 +9,7 @@
 - Fictional author: Lucius Haverstock-Bose, MD
 - Calendar frame: modern shifted
 
-- Requested by: Philippa Thornbury-Mensah, MD
+- Requested by: Philippa Merrowdale-Addo, MD
 
 ## Reason for consultation
 
@@ -17,7 +17,7 @@ A 70-year-old traveling minister whose right-sided hydrocele was drained with a 
 
 ## History
 
-Mr. Wesley is seen at the request of Dr. Thornbury-Mensah. The swelling is a little larger than three weeks ago and heavy by evening. It was sore in the saddle until he stopped riding. He has had no sudden pain, fever, discharge or injury since the fall. He was comfortable for about five weeks after the drainage. He gets up twice at night to pass water and has never been unable to go. He has no children and does not plan any. He says that he can live with the swelling but not with being drained every two months. **S**
+Mr. Wesley is seen at the request of Dr. Merrowdale-Addo. The swelling is a little larger than three weeks ago and heavy by evening. It was sore in the saddle until he stopped riding. He has had no sudden pain, fever, discharge or injury since the fall. He was comfortable for about five weeks after the drainage. He gets up twice at night to pass water and has never been unable to go. He has no children and does not plan any. He says that he can live with the swelling but not with being drained every two months. **S**
 
 ## Examination
 
@@ -59,7 +59,7 @@ Ultrasound this morning: simple fluid, about 230 mL, around the right testicle; 
 
 ## Communication
 
-Discussed with Dr. Thornbury-Mensah, who saw him the same day. The choices and figures were given to him on paper. He chose surgery and signed the consent form. **S**
+Discussed with Dr. Merrowdale-Addo, who saw him the same day. The choices and figures were given to him on paper. He chose surgery and signed the consent form. **S**
 
 ## Follow-up
 
