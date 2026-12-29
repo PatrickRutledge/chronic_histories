@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lead Belly — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Lead Belly</h1>
+    <div>Case HR-ML095-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>January 15, 1888 (disputed) – December 6, 1949</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1888-01-15</div>
+        <div class="card"><div class="label">Index visit</div>1948-03-16 at age 60</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML095-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Recognize amyotrophic lateral sclerosis (ALS) behind a musician&#39;s weak hand before the wrong operation is done. The clues are weakness without numbness, wasting of muscles that the median nerve does not supply, and brisk reflexes in a weak limb. Send one clear request that says ALS is suspected, and reach a diagnosis in two weeks; Black patients in two United States clinics were diagnosed later and first came with weaker breathing. Record the voice at once, while it is strong. Measure cough as well as breathing, judge breathing by race-neutral equations, and plan for the first chest infection. Start breathing support at night on symptoms, and decide about a feeding tube while breathing still allows it. A home oxygen test that never arrived is recorded as a deviation.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML095-TD&amp;title=%5BHR-ML095-TD%5D%20Lead%20Belly%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>January 15, 1888 (disputed)</td><td>Born near Mooringsport, Louisiana.</td><td>CLM-0001</td></tr>
+  <tr><td>About 1903</td><td>Took up the guitar.</td><td>CLM-0002</td></tr>
+  <tr><td>1908</td><td>Serious illness, not named; returned to his parents&#39; home.</td><td>CLM-0003</td></tr>
+  <tr><td>Before the mid-1930s</td><td>A knife wound left a scar on his neck.</td><td>CLM-0004</td></tr>
+  <tr><td>From the mid-1930s</td><td>Lived and recorded in New York; later sang on WNYC radio.</td><td>CLM-0005</td></tr>
+  <tr><td>By 1948</td><td>Muscular pain, put down to earlier hard labor.</td><td>CLM-0006</td></tr>
+  <tr><td>Autumn 1948</td><td>Recorded nearly 100 songs in three evenings.</td><td>CLM-0007</td></tr>
+  <tr><td>May 1949</td><td>Could not go on playing in Paris; ALS diagnosed.</td><td>CLM-0008, CLM-0009, CLM-0012</td></tr>
+  <tr><td>June 15, 1949</td><td>Last public concert, University of Texas, Austin.</td><td>CLM-0010</td></tr>
+  <tr><td>December 6, 1949</td><td>Died in Bellevue Hospital, New York.</td><td>CLM-0011</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Huddie Ledbetter was born in January near Mooringsport, Louisiana, to the farmers Sallie and Wes Ledbetter. The National Park Service and the Smithsonian give January 15, 1888; other sources give 1885 or 1889.</strong><div class="muted">The birth date used for the synthetic date of birth.</div></td>
+    <td>probable</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/locations/lowermsdeltaregion/leadbelly.htm" target="_blank" rel="noreferrer">Huddie William &quot;Leadbelly&quot; Ledbetter</a> <span class="relationship">supports</span><br><a href="https://64parishes.org/entry/lead-belly" target="_blank" rel="noreferrer">Lornell K. Huddie &quot;Lead Belly&quot; Ledbetter</a> <span class="relationship">supports</span><br><a href="https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology" target="_blank" rel="noreferrer">Lead Belly/Lomax Chronology</a> <span class="relationship">disputes</span><br><a href="https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/leadbelly" target="_blank" rel="noreferrer">Leadbelly (Encyclopedia of World Biography; Contemporary Musicians)</a> <span class="relationship">disputes</span><br><a href="https://en.wikipedia.org/wiki/Lead_Belly" target="_blank" rel="noreferrer">Lead Belly</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>An uncle gave him a small accordion when he was about seven. He took up the guitar around 1903 and became known for the twelve-string guitar. He sometimes used a knife on the strings.</strong><div class="muted">Playing depends on both hands; the knife is a way of playing slide.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">supports</span><br><a href="https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology" target="_blank" rel="noreferrer">Lead Belly/Lomax Chronology</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/locations/lowermsdeltaregion/leadbelly.htm" target="_blank" rel="noreferrer">Huddie William &quot;Leadbelly&quot; Ledbetter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1908 he had a serious illness and went back to his parents&#39; home in Louisiana. The source does not name the illness.</strong><div class="muted">Past medical history; the cause is not recorded.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.nps.gov/locations/lowermsdeltaregion/leadbelly.htm" target="_blank" rel="noreferrer">Huddie William &quot;Leadbelly&quot; Ledbetter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A knife wound in a fight left a scar on his neck. A man who met him in New York wrote that it was still there.</strong><div class="muted">An old neck injury is one reason to image the neck when a hand becomes weak.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40068.pdf" target="_blank" rel="noreferrer">Ramsey F Jr, Killeen S, and others. Notes to Lead Belly&#39;s Last Sessions (SFW 40068)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/leadbelly" target="_blank" rel="noreferrer">Leadbelly (Encyclopedia of World Biography; Contemporary Musicians)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He lived in New York from the mid-1930s, made records there, and sang on WNYC radio through the 1940s.</strong><div class="muted">Social history: his voice and hands were his living.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">supports</span><br><a href="https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology" target="_blank" rel="noreferrer">Lead Belly/Lomax Chronology</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/locations/lowermsdeltaregion/leadbelly.htm" target="_blank" rel="noreferrer">Huddie William &quot;Leadbelly&quot; Ledbetter</a> <span class="relationship">supports</span><br><a href="https://wnyc.org/story/king-twelve-string-guitar-wnyc-regular-through-1940s" target="_blank" rel="noreferrer">Lanset A. The &quot;King of the Twelve-String Guitar&quot; is a WNYC Regular Through the 1940s</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By 1948 he had muscular pain, which he had thought came from prison life and hard labor.</strong><div class="muted">Anchor for the presenting problem: a symptom explained away by past hard work. The source is an essay, not a medical record.</div></td>
+    <td>probable</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the autumn of 1948 he recorded nearly 100 songs in three evenings at a friend&#39;s apartment, later issued as his Last Sessions. His last regular WNYC program ran from August to October 1948.</strong><div class="muted">He was still singing and playing late in 1948.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">supports</span><br><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40068.pdf" target="_blank" rel="noreferrer">Ramsey F Jr, Killeen S, and others. Notes to Lead Belly&#39;s Last Sessions (SFW 40068)</a> <span class="relationship">supports</span><br><a href="https://wnyc.org/story/king-twelve-string-guitar-wnyc-regular-through-1940s" target="_blank" rel="noreferrer">Lanset A. The &quot;King of the Twelve-String Guitar&quot; is a WNYC Regular Through the 1940s</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On a concert tour in Paris in May 1949 he found that he could no longer keep playing the guitar. One account also mentions trouble walking, and another numbness in his legs.</strong><div class="muted">Hand and leg trouble while performing. Numbness is not typical of the disease; no examination is recorded in the sources.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">supports</span><br><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40068.pdf" target="_blank" rel="noreferrer">Ramsey F Jr, Killeen S, and others. Notes to Lead Belly&#39;s Last Sessions (SFW 40068)</a> <span class="relationship">supports</span><br><a href="https://wnyc.org/story/king-twelve-string-guitar-wnyc-regular-through-1940s" target="_blank" rel="noreferrer">Lanset A. The &quot;King of the Twelve-String Guitar&quot; is a WNYC Regular Through the 1940s</a> <span class="relationship">supports</span><br><a href="https://www.ebsco.com/research-starters/history/leadbelly/" target="_blank" rel="noreferrer">Lemon C. Leadbelly</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A doctor in Paris diagnosed amyotrophic lateral sclerosis (ALS). Most sources date this to May 1949; two date it to 1948.</strong><div class="muted">The documented diagnosis on which the modern episode is built.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">supports</span><br><a href="https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology" target="_blank" rel="noreferrer">Lead Belly/Lomax Chronology</a> <span class="relationship">supports</span><br><a href="https://wnyc.org/story/king-twelve-string-guitar-wnyc-regular-through-1940s" target="_blank" rel="noreferrer">Lanset A. The &quot;King of the Twelve-String Guitar&quot; is a WNYC Regular Through the 1940s</a> <span class="relationship">supports</span><br><a href="https://64parishes.org/entry/lead-belly" target="_blank" rel="noreferrer">Lornell K. Huddie &quot;Lead Belly&quot; Ledbetter</a> <span class="relationship">supports</span><br><a href="https://www.ebsco.com/research-starters/history/leadbelly/" target="_blank" rel="noreferrer">Lemon C. Leadbelly</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He gave his last public concert at the University of Texas in Austin on June 15, 1949.</strong><div class="muted">He sang in public weeks after the diagnosis.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology" target="_blank" rel="noreferrer">Lead Belly/Lomax Chronology</a> <span class="relationship">supports</span><br><a href="https://kutx.org/this-week-in-texas-music-history/the-swan-song-of-an-american-music-legend/" target="_blank" rel="noreferrer">The Swan Song of an American Music Legend</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By July 1949 the disease was getting worse and he was in Bellevue Hospital, New York. He died there on December 6, 1949.</strong><div class="muted">About half a year from the diagnosis in Paris to death.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://wnyc.org/story/king-twelve-string-guitar-wnyc-regular-through-1940s" target="_blank" rel="noreferrer">Lanset A. The &quot;King of the Twelve-String Guitar&quot; is a WNYC Regular Through the 1940s</a> <span class="relationship">supports</span><br><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40068.pdf" target="_blank" rel="noreferrer">Ramsey F Jr, Killeen S, and others. Notes to Lead Belly&#39;s Last Sessions (SFW 40068)</a> <span class="relationship">supports</span><br><a href="https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology" target="_blank" rel="noreferrer">Lead Belly/Lomax Chronology</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/locations/lowermsdeltaregion/leadbelly.htm" target="_blank" rel="noreferrer">Huddie William &quot;Leadbelly&quot; Ledbetter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Looking back, the muscular pain of 1948 may have been an early sign of ALS. No examination or test from Paris was found, so this cannot be checked.</strong><div class="muted">Retrospective reading. The modern findings are synthetic.</div></td>
+    <td>possible</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a> <span class="relationship">derived_from</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Weakness and wasting of the right hand: thumb and first finger can no longer hold a pick, with cramps and twitching in the forearm and no numbness. It limits playing the guitar, buttons and keys</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Carpal tunnel syndrome, right: diagnosed elsewhere four months ago without nerve tests; in doubt, because there is no numbness and the wasting is outside the median nerve</td>
+    <td>resolved</td>
+    <td>provisional</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Amyotrophic lateral sclerosis (ALS), starting in the right hand: upper and lower motor neuron signs in the arms and legs, with electromyography changes in three body regions and other causes excluded</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Acute bronchitis with a cough too weak to clear phlegm without help</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Trouble swallowing thin liquids, from ALS: early spill with a cough, no liquid entering the airway on video X-ray</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>3.9 10*3/uL<div class="muted">Reference 1.5-8 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>232 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>94 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>99 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.5 mg/dL<div class="muted">Reference 8.6-10.3 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>28 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>27 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Creatine kinase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>398 U/L (high)<div class="muted">Reference 39-308 U/L</div></td>
+    <td>http://loinc.org · 2157-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma</td>
+    <td>486 pg/mL<div class="muted">Reference 200-900 pg/mL</div></td>
+    <td>http://loinc.org · 2132-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.9 mIU/L<div class="muted">Reference 0.4-4.5 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Forced vital capacity [Volume] Respiratory system</td>
+    <td>3.57 L<div class="muted">Reference 3.28-4.92 L</div></td>
+    <td>http://loinc.org · 19870-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>FVC measured/predicted</td>
+    <td>87%<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Cough peak flow Respiratory system airway</td>
+    <td>400 L/min<div class="muted">Reference 270-700 L/min</div></td>
+    <td>http://loinc.org · 111524-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-30</td>
+    <td>Total score [ALSFRS-R]</td>
+    <td>41</td>
+    <td>http://loinc.org · 82953-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-03-30</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-05-11</td>
+    <td>Forced vital capacity [Volume] Respiratory system</td>
+    <td>3.32 L<div class="muted">Reference 3.28-4.92 L</div></td>
+    <td>http://loinc.org · 19870-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-05-11</td>
+    <td>FVC measured/predicted</td>
+    <td>81%<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-05-11</td>
+    <td>Cough peak flow Respiratory system airway</td>
+    <td>340 L/min<div class="muted">Reference 270-700 L/min</div></td>
+    <td>http://loinc.org · 111524-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-05-11</td>
+    <td>Total score [ALSFRS-R]</td>
+    <td>39</td>
+    <td>http://loinc.org · 82953-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-05-11</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>9.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>6.9 10*3/uL<div class="muted">Reference 1.5-8 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.2 g/dL<div class="muted">Reference 13.5-17.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>251 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>24 mg/L (high)<div class="muted">Reference 0-5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>46 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>38 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Forced vital capacity [Volume] Respiratory system</td>
+    <td>2.79 L (low)<div class="muted">Reference 3.28-4.92 L</div></td>
+    <td>http://loinc.org · 19870-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>FVC measured/predicted</td>
+    <td>68% (low)<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-06-29</td>
+    <td>Cough peak flow Respiratory system airway</td>
+    <td>160 L/min (low)<div class="muted">Reference 270-700 L/min</div></td>
+    <td>http://loinc.org · 111524-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-03</td>
+    <td>Forced vital capacity [Volume] Respiratory system</td>
+    <td>2.95 L (low)<div class="muted">Reference 3.28-4.92 L</div></td>
+    <td>http://loinc.org · 19870-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-03</td>
+    <td>FVC measured/predicted</td>
+    <td>72% (low)<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-03</td>
+    <td>Cough peak flow Respiratory system airway</td>
+    <td>250 L/min (low)<div class="muted">Reference 270-700 L/min</div></td>
+    <td>http://loinc.org · 111524-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-03</td>
+    <td>Carbon dioxide, total [Moles/volume] in Serum or Plasma</td>
+    <td>28 mmol/L<div class="muted">Reference 22-29 mmol/L</div></td>
+    <td>http://loinc.org · 2028-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-03</td>
+    <td>Total score [ALSFRS-R]</td>
+    <td>35</td>
+    <td>http://loinc.org · 82953-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-08-03</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-09-14</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>2</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>Forced vital capacity [Volume] Respiratory system</td>
+    <td>2.62 L (low)<div class="muted">Reference 3.28-4.92 L</div></td>
+    <td>http://loinc.org · 19870-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>FVC measured/predicted</td>
+    <td>64% (low)<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>Cough peak flow Respiratory system airway</td>
+    <td>220 L/min (low)<div class="muted">Reference 270-700 L/min</div></td>
+    <td>http://loinc.org · 111524-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>41 U/L<div class="muted">Reference 7-55 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>34 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>Total score [ALSFRS-R]</td>
+    <td>32</td>
+    <td>http://loinc.org · 82953-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1948-10-19</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1948-03-16</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Body weight</td><td>80 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Body mass index (BMI) [Ratio]</td><td>27 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Body weight</td><td>79.7 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Body mass index (BMI) [Ratio]</td><td>26.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-03-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Body weight</td><td>78.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Body mass index (BMI) [Ratio]</td><td>26.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-05-11</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Body weight</td><td>78.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Body mass index (BMI) [Ratio]</td><td>26.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Heart rate</td><td>96 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Respiratory rate</td><td>20 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Body temperature</td><td>37.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-06-29</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>94 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Body weight</td><td>77.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Body mass index (BMI) [Ratio]</td><td>26.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-08-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>95 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Body weight</td><td>76.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Body mass index (BMI) [Ratio]</td><td>26 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-09-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Body weight</td><td>76.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Body mass index (BMI) [Ratio]</td><td>25.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1948-10-19</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Singer and guitarist who performs in clubs and schools and on the radio in New York; plays a twelve-string guitar with picks on the right hand, and sometimes slide. Known on stage as Lead Belly; in clinic he is Mr. Ledbetter</li><li><span class="badge grade-S" title="Synthetic">S</span> Never smoked; one drink a week; no other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives with his wife in a third-floor apartment without an elevator. He decides who joins his visits and who is told</li><li><span class="badge grade-S" title="Synthetic">S</span> He is paid only when he performs, and has health insurance through a musicians&#39; plan</li><li><span class="badge grade-S" title="Synthetic">S</span> Years of farm and other heavy work when young; he blamed the pain in his arms on it</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent, but slow with buttons and keys. Drops his thumb pick, cannot finish a full set, and has caught his right toe on the stairs twice without falling</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous and exact about his music; worried about his hands. Memory and speech normal in conversation. PHQ-2 score 1</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Riluzole 50 mg tablet, one tablet twice a day, at least one hour before or two hours after a meal</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, one tablet every 6 hours only if needed for fever or aches, no more than four tablets a day, for up to 5 days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Seated breathing test with peak cough flow, read with race-neutral equations</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain: no cause for the weakness</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the neck: mild wear, no pressure on the spinal cord or nerve roots, old scar in the skin only</li><li><span class="badge grade-S" title="Synthetic">S</span> Needle electromyography of the arm, back and leg muscles</li><li><span class="badge grade-S" title="Synthetic">S</span> Nerve conduction studies of both arms and the right leg</li><li><span class="badge grade-S" title="Synthetic">S</span> Genetic testing for ALS with counseling before and after: C9orf72, SOD1, FUS, TARDBP and other genes</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test and peak cough flow, six weeks after diagnosis</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: clear</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test and peak cough flow, four months after diagnosis</li><li><span class="badge grade-S" title="Synthetic">S</span> Video X-ray of swallowing: thin liquid spills early and brings a cough; nothing enters the airway; slight residue with dry bread</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning talk, about 30 minutes</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test and peak cough flow, nearly seven months after diagnosis</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1948-05-11: Pneumococcal vaccine (PCV20), one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1948-09-14: Influenza vaccine, this season&#39;s dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1948-09-14: RSV vaccine, one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1948-10-19: COVID-19 vaccine, this season&#39;s dose</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1908: Serious illness, not named in the source, after which he went home to his parents <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> Before the mid-1930s: Knife wound that left a scar on the neck <span class="muted">(CLM-0004)</span></li></ul><h3>Family history</h3><p class="muted">No family medical history is documented in the logged sources. Family history of real relatives is never synthesized.</p></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>A clear answer about the weak hand within four weeks, and no operation before it</td><td>1948-03-30</td><td>completed</td><td>Answer given in two weeks; the operation was cancelled</td></tr>
+  <tr><td>His own voice and songs recorded while they are strong</td><td>1948-05-11</td><td>completed</td><td>Voice bank and 40 songs recorded within six weeks of diagnosis</td></tr>
+  <tr><td>Keep making music in a way his hands allow</td><td>1948-10-19</td><td>active</td><td>Sings every week with a second guitarist, and plays slide on his lap for a song or two</td></tr>
+  <tr><td>Weight within 5 percent of the first visit</td><td>1948-10-19</td><td>active</td><td>76.4 kg, 4.5 percent below the first visit; the loss is slower since he began eating softer, richer meals</td></tr>
+  <tr><td>Breathing and cough measured often enough that support starts before a crisis</td><td>1948-10-19</td><td>completed</td><td>Cough device and night support started at home, with no hospital stay</td></tr>
+  <tr><td>His own wishes about support written down, and his to change</td><td>1948-09-14</td><td>completed</td><td>Health care agent named and wishes recorded</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Neuromuscular neurology consultation within two weeks, with nerve conduction studies and electromyography the same day. The request says in its first line that ALS is suspected</td><td>completed</td><td>GL-GOLDCOAST-2020, GL-THINKALS-2024</td></tr>
+  <tr><td>Put the wrist operation on hold today, with a call to the surgeon&#39;s office, until the nerve tests are back</td><td>completed</td><td>GL-ALS-SURGERY-2006</td></tr>
+  <tr><td>Look for other causes: blood count, metabolic tests, creatine kinase, vitamin B12, thyroid test, HbA1c, blood proteins and HIV test today; MRI of the brain and neck within a week</td><td>completed</td><td>GL-GOLDCOAST-2020</td></tr>
+  <tr><td>Baseline breathing and cough test today, read with race-neutral equations; rail and light on the stairs; same-day call for trouble breathing or swallowing. Results go to him first, in person, in plain words</td><td>completed</td><td>GL-CHEST-NMD-2023, GL-ATS-RACE-2023</td></tr>
+  <tr><td>Riluzole 50 mg twice a day. Liver tests every month for three months, then at regular intervals; report any fever, so that white cells can be checked</td><td>in-progress</td><td>GL-RILUZOLE-LABEL, GL-EAN-ALS-2024, GL-AAN-ALS-DRUG-2009</td></tr>
+  <tr><td>Genetic testing with counseling, offered as to every person with ALS. Tofersen only if an SOD1 change is found</td><td>completed</td><td>GL-ALS-GENETICS-2023, GL-QALSODY-LABEL</td></tr>
+  <tr><td>Record his voice, set phrases and songs, starting this week, before speech changes. He owns the recordings</td><td>completed</td><td>GL-MSGBANK-2021, GL-EAN-ALS-2024</td></tr>
+  <tr><td>ALS clinic every two to three months: function score, breathing, cough, weight, swallowing, thinking and mood, with hand therapy and social work</td><td>in-progress</td><td>GL-AAN-ALS-CARE-2009, GL-CHEST-NMD-2023</td></tr>
+  <tr><td>Cough plan: breath stacking with a hand-held bag every day, and a helper taught to push below the ribs with each cough. Pneumococcal vaccine today</td><td>in-progress</td><td>GL-EAN-ALS-2024, GL-CHEST-NMD-2023, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Cough-assist device and suction at home within two days, with teaching at the bedside, and calls from the nurse on the next day and the third day</td><td>completed</td><td>GL-CHEST-NMD-2023, GL-EAN-ALS-2024</td></tr>
+  <tr><td>Breathing support by mask every night, starting this week, because of symptoms with a vital capacity below 80 percent. From now on the clinic lends test equipment itself and calls within three days to check that it came</td><td>in-progress</td><td>GL-CHEST-NMD-2023, GL-EAN-ALS-2024</td></tr>
+  <tr><td>Safer swallowing: small sips, chin down, soft moist food, no talking with food in the mouth; swallowing checked at each clinic visit</td><td>in-progress</td><td>GL-EAN-ALS-2024</td></tr>
+  <tr><td>Feeding tube placed in two weeks, by his choice, with breathing support on during the procedure. Home palliative care team joins the ALS clinic</td><td>scheduled</td><td>GL-EAN-ALS-2024, GL-AAN-ALS-DRUG-2009</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1948-03-16</strong> — New patient: a guitarist&#39;s right hand has been getting weaker for nine months, and a wrist operation is already booked <span class="muted">(ENC-001)</span></li>
+  <li><strong>1948-03-30</strong> — Two-week visit with the neuromuscular neurology consultation, nerve and muscle tests, the diagnosis, and the start of treatment and voice recording <span class="muted">(ENC-002)</span></li>
+  <li><strong>1948-05-11</strong> — Six weeks after diagnosis: riluzole safety, genetic result, breathing and cough, voice bank, and playing with a weaker hand <span class="muted">(ENC-003)</span></li>
+  <li><strong>1948-06-29</strong> — Same-day sick visit for a chest cold with a cough too weak to clear phlegm <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>1948-08-03</strong> — Four months after diagnosis: poor sleep, weaker breathing, and the start of breathing support at night <span class="muted">(ENC-005)</span></li>
+  <li><strong>1948-09-14</strong> — Periodic adult preventive visit with advance care planning <span class="muted">(ENC-006)</span></li>
+  <li><strong>1948-10-19</strong> — Care-plan review nearly seven months after diagnosis: breathing support, swallowing, and the feeding tube decision <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Neuromuscular neurology (motor neuron disease) referral</a></li><li><a href="notes/consult-01.md">Neuromuscular neurology (motor neuron disease) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Neuromuscular neurology (motor neuron disease) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Neuromuscular neurology (motor neuron disease) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40201.pdf" target="_blank" rel="noreferrer">Place J, Santelli R. Lead Belly: The Smithsonian Folkways Collection (book with the recordings, SFW 40201)</a></td>
+    <td>Smithsonian Folkways Recordings</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://folkways-media.si.edu/docs/folkways/artwork/SFW40068.pdf" target="_blank" rel="noreferrer">Ramsey F Jr, Killeen S, and others. Notes to Lead Belly&#39;s Last Sessions (SFW 40068)</a></td>
+    <td>Smithsonian Folkways Recordings</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.culturalequity.org/alan-lomax/friends/ledbetter/chronology" target="_blank" rel="noreferrer">Lead Belly/Lomax Chronology</a></td>
+    <td>Association for Cultural Equity</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.nps.gov/locations/lowermsdeltaregion/leadbelly.htm" target="_blank" rel="noreferrer">Huddie William &quot;Leadbelly&quot; Ledbetter</a></td>
+    <td>National Park Service, Lower Mississippi Delta Region</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://wnyc.org/story/king-twelve-string-guitar-wnyc-regular-through-1940s" target="_blank" rel="noreferrer">Lanset A. The &quot;King of the Twelve-String Guitar&quot; is a WNYC Regular Through the 1940s</a></td>
+    <td>New York Public Radio Archives</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/leadbelly" target="_blank" rel="noreferrer">Leadbelly (Encyclopedia of World Biography; Contemporary Musicians)</a></td>
+    <td>Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://en.wikipedia.org/wiki/Lead_Belly" target="_blank" rel="noreferrer">Lead Belly</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://64parishes.org/entry/lead-belly" target="_blank" rel="noreferrer">Lornell K. Huddie &quot;Lead Belly&quot; Ledbetter</a></td>
+    <td>64 Parishes, Louisiana Endowment for the Humanities</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.ebsco.com/research-starters/history/leadbelly/" target="_blank" rel="noreferrer">Lemon C. Leadbelly</a></td>
+    <td>EBSCO Research Starters</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://kutx.org/this-week-in-texas-music-history/the-swan-song-of-an-american-music-legend/" target="_blank" rel="noreferrer">The Swan Song of an American Music Legend</a></td>
+    <td>KUTX, Austin</td>
+    <td>biography</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the two-week route to diagnosis, home treatment of the chest cold and its limits, night breathing support started on symptoms without an overnight test, leaving out edaravone, and the timing of the feeding tube.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1949; the recent-death rule does not apply. Birth date disputed (1885, 1888 or 1889). The date of the diagnosis is told as May 1949 or 1948. No medical record was found.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>A progressive fatal illness, told plainly and without battle words. PHQ-9 stays below 10 with no thoughts of self-harm; no safety assessment is required. One sentence mentions prison, because he blamed his pain on it. No real relative has a part in the modern episode.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML095-TD&amp;title=%5BHR-ML095-TD%5D%20Lead%20Belly%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML095-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
