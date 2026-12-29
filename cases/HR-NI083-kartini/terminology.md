@@ -1,4 +1,4 @@
-# Terminology — Giosuè Carducci
+# Terminology — Kartini
 
 > **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
 
