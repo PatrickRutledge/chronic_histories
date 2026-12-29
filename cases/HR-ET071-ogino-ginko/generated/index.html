@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ogino Ginko — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Ogino Ginko</h1>
+    <div>Case HR-ET071 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>4 April 1851 – 23 June 1913</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1988-04-04</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-10 at age 37</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET071-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Trauma-informed primary care and gynecology for a 37-year-old physician with chronic pelvic pain years after a pelvic infection: taking the history once and without blame; letting her choose who examines her, when, and with whom in the room; self-collected swabs and self-collected cervical screening; ruling out active infection so that no more antibiotics are given; finding both a hydrosalpinx and pelvic floor muscle pain, and explaining that the muscle pain is treatable; combining pelvic floor physical therapy, pain education and duloxetine; stopping daily ibuprofen when duloxetine starts; and not offering surgery for adhesions as a pain cure. A missed two-week blood pressure and sodium check is recorded as a protocol deviation. A bladder infection teaches how to tell a new problem from the old pain without an unnecessary pelvic examination.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET071&amp;title=%5BHR-ET071%5D%20Ogino%20Ginko%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>4 April 1851</td><td>Born at Tawarase, now in Kumagaya, Japan.</td><td>CLM-0001</td></tr>
+  <tr><td>1866 to 1868</td><td>First marriage.</td><td>CLM-0002</td></tr>
+  <tr><td>About 1870 to 1872</td><td>Severe gynecological illness, reported as gonorrhea; long hospital stay in Tokyo; divorce; decision to become a doctor.</td><td>CLM-0003, CLM-0004, CLM-0005, CLM-0006, CLM-0007, CLM-0008</td></tr>
+  <tr><td>March 1885</td><td>Passed the final licensing examination; her mother died soon after; opened a clinic in Tokyo.</td><td>CLM-0009, CLM-0010</td></tr>
+  <tr><td>1886 to 1887</td><td>Baptism; growing reputation for treating diseases of women.</td><td>CLM-0011, CLM-0012</td></tr>
+  <tr><td>1890</td><td>Second marriage, then a move to Hokkaido in 1894.</td><td>CLM-0014</td></tr>
+  <tr><td>About 1893</td><td>Essay on why women doctors are needed.</td><td>CLM-0013</td></tr>
+  <tr><td>17 April 1903</td><td>Fell ill in Sapporo and recovered in Kumagaya.</td><td>CLM-0015</td></tr>
+  <tr><td>23 September 1905</td><td>Her second husband died; she returned to Tokyo in 1908.</td><td>CLM-0016</td></tr>
+  <tr><td>23 June 1913</td><td>Died in Tokyo after pleurisy and a cerebral hemorrhage.</td><td>CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Ogino Ginko was born on 4 April 1851 (the third day of the third month of Kaei 4 in the Japanese lunisolar calendar) at Tawarase, now part of Kumagaya, Saitama. She was the fifth daughter of the village headman, and her given name was Gin.</strong><div class="muted">The synthetic date of birth keeps 4 April. Some works print 3 March 1851, which is the lunisolar date.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.ndl.go.jp/portrait/e/datas/43.html" target="_blank" rel="noreferrer">Ogino, Ginko. Portraits of Modern Japanese Historical Figures</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was married at about 15 to 17 to Inamura Kan&#39;ichiro, the eldest son of a leading family of a nearby village.</strong><div class="muted">The sources give 1866 to 1868 for the marriage.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At about 19 to 21 she fell ill with a disease described as gynecological. She was in a Tokyo hospital for up to two years, and for a time her life was in danger.</strong><div class="muted">A long and severe gynecological illness, before any effective treatment existed. The sources disagree on the hospital and the years.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/03/29/the-life-of-a-trailblazer-ogino-ginko-one-of-the-first-female-doctors-in-japan/" target="_blank" rel="noreferrer">Tishma M. The life of a trailblazer: Ogino Ginko, one of the first female doctors in Japan. Winter 2021</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Modern reference works say that the illness was gonorrhea, passed to her by her husband. No medical record is known.</strong><div class="muted">The usual account, given by encyclopedias. Official local sources say only &quot;illness&quot; or &quot;women&#39;s disease&quot;.</div></td>
+    <td>probable</td>
+    <td><a href="https://kotobank.jp/word/荻野吟子-451597" target="_blank" rel="noreferrer">荻野吟子 [Ogino Ginko]: entries from eight reference works</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/03/29/the-life-of-a-trailblazer-ogino-ginko-one-of-the-first-female-doctors-in-japan/" target="_blank" rel="noreferrer">Tishma M. The life of a trailblazer: Ogino Ginko, one of the first female doctors in Japan. Winter 2021</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the hospital she found it painful to be examined by male doctors, and she heard the distress of other women with the same illness. She decided to become a doctor herself.</strong><div class="muted">Distress caused by medical examination itself. Anchors the trauma-informed care and the choice of examiner.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/03/29/the-life-of-a-trailblazer-ogino-ginko-one-of-the-first-female-doctors-in-japan/" target="_blank" rel="noreferrer">Tishma M. The life of a trailblazer: Ogino Ginko, one of the first female doctors in Japan. Winter 2021</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The marriage ended by agreement after her illness.</strong><div class="muted">Divorce linked to illness. The sources place it before or after the hospital stay.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span><br><a href="https://kotobank.jp/word/荻野吟子-451597" target="_blank" rel="noreferrer">荻野吟子 [Ogino Ginko]: entries from eight reference works</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later accounts say that the infection left her unable to have children.</strong><div class="muted">Fits scarring of the uterine tubes, but the sources that say so are recent and give no medical evidence.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.pastmedicalhistory.co.uk/ogino-ginko-japans-first-female-doctor/" target="_blank" rel="noreferrer">Barton M. Ogino Ginko: Japan&#39;s First Female Doctor</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>A gynecological illness of up to two years that threatened her life fits a gonococcal infection that had spread to the uterine tubes and pelvis (pelvic inflammatory disease).</strong><div class="muted">Retrospective reading made for this record. No source describes lasting pelvic pain, so the pain in the modern episode is synthetic.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">context</span><br><a href="https://www.cdc.gov/std/treatment-guidelines/pid.htm" target="_blank" rel="noreferrer">Sexually Transmitted Infections Treatment Guidelines, 2021: Pelvic Inflammatory Disease (PID)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After two years in which her applications were refused because she was a woman, she passed the two medical licensing examinations in 1884 and 1885. She became the first woman licensed as a physician under Japan&#39;s modern examination system and opened a clinic in Tokyo in May 1885.</strong><div class="muted">Anchors the modern occupation: a physician who runs her own clinic for women.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="http://www.kumagaya-bunkazai.jp/museum/ijin/oginoginko.htm" target="_blank" rel="noreferrer">荻野吟子 [Ogino Ginko]</a> <span class="relationship">supports</span><br><a href="https://www.ndl.go.jp/portrait/e/datas/43.html" target="_blank" rel="noreferrer">Ogino, Ginko. Portraits of Modern Japanese Historical Figures</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother, the one relative who had supported her wish to be a doctor, died about a month after she passed the final examination in 1885. She did not reach home in time.</strong><div class="muted">Family history: the cause of death is not given.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>About two years after she opened her clinic, newspapers praised her work, above all for the treatment of diseases of the womb.</strong><div class="muted">She was herself an expert in this field, so the modern visits speak to her as a colleague.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was baptized at the Hongo church in Tokyo in 1886 or 1887.</strong><div class="muted">Christian faith, recorded only as a source of support.</div></td>
+    <td>confirmed</td>
+    <td><a href="http://www.kumagaya-bunkazai.jp/museum/ijin/oginoginko.htm" target="_blank" rel="noreferrer">荻野吟子 [Ogino Ginko]</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In an essay, which appears to be the one published in 1893, she argued that some fields of medicine suit women doctors better, and that victims of sexual crime need a woman doctor to examine them.</strong><div class="muted">Her own published view on choice of examiner. The leaflet gives no date; the 1893 title comes from a reference list.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/03/29/the-life-of-a-trailblazer-ogino-ginko-one-of-the-first-female-doctors-in-japan/" target="_blank" rel="noreferrer">Tishma M. The life of a trailblazer: Ogino Ginko, one of the first female doctors in Japan. Winter 2021</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1890 she married Shikata Yukiyoshi, a young Christian. She joined him in Hokkaido in 1894, opened a clinic in Setana in 1897, and adopted his niece.</strong><div class="muted">History only; later than the modern index date.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In April 1903, while working in Sapporo, she became ill and went to recover near her sister in Kumagaya. The illness is not named.</strong><div class="muted">History only; later than the modern index date.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her second husband died of illness on 23 September 1905. She returned to Tokyo in 1908 and opened a clinic there.</strong><div class="muted">History only; later than the modern index date.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was in bed with pleurisy from 23 March 1913. On 11 June she had a sudden cerebral hemorrhage and lost consciousness, and she died in Tokyo on 23 June 1913, aged 62.</strong><div class="muted">History only. The museum rests on her own letter of April 1913, a relative&#39;s postcard and a newspaper death notice. A popular English account gives atherosclerosis instead.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.city.hanno.lg.jp/material/files/group/65/202407ippin.pdf" target="_blank" rel="noreferrer">尾崎泰弘 [Ozaki Y]. 荻野吟子、最期の様子 [The last days of Ogino Ginko]. 今月の一品, July 2024</a> <span class="relationship">supports</span><br><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a> <span class="relationship">supports</span><br><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a> <span class="relationship">supports</span><br><a href="https://www.pastmedicalhistory.co.uk/ogino-ginko-japans-first-female-doctor/" target="_blank" rel="noreferrer">Barton M. Ogino Ginko: Japan&#39;s First Female Doctor</a> <span class="relationship">disputes</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Chronic pelvic pain: a deep ache on both sides, worse on the left, on most days for six years, with sharper flares after long standing, long sitting and before her period. It stops her working about four days a month. No fever, discharge, bleeding between periods or weight loss (PEG 6.3 at intake)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0003, CLM-0004, CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Distress with pelvic examinations since a long hospital treatment at about 20, when she was examined many times without being asked. She has avoided pelvic examination and cervical screening for nine years. Entered with her agreement, so that she need not explain it again</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0003, CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hydrosalpinx, left: a fluid-filled, scarred uterine tube 4.2 cm long on ultrasound, with a less mobile left ovary, the lasting effect of the old infection. No sign of active infection</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0007, CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pelvic floor muscle pain: tight, tender muscles on both sides, worse on the left, that reproduce her usual pain</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Acute bladder infection (cystitis) without fever or flank pain; urine culture grew Escherichia coli; treated with nitrofurantoin; resolved</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>248 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>1.2 mg/L<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.62 mg/dL<div class="muted">Reference 0.5-1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>118 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>86 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>16 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Pain intensity, Enjoyment of life, General activity scale [PEG]</td>
+    <td>6.3</td>
+    <td>http://loinc.org · 91148-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>5</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Pain intensity, Enjoyment of life, General activity scale [PEG]</td>
+    <td>6</td>
+    <td>http://loinc.org · 91148-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Pain intensity, Enjoyment of life, General activity scale [PEG]</td>
+    <td>5</td>
+    <td>http://loinc.org · 91148-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Pain intensity, Enjoyment of life, General activity scale [PEG]</td>
+    <td>3.3</td>
+    <td>http://loinc.org · 91148-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Pain intensity, Enjoyment of life, General activity scale [PEG]</td>
+    <td>2</td>
+    <td>http://loinc.org · 91148-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>2</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-10</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body weight</td><td>47.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body weight</td><td>47.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body weight</td><td>46.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body mass index (BMI) [Ratio]</td><td>20.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body weight</td><td>46.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body mass index (BMI) [Ratio]</td><td>20.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body temperature</td><td>36.8 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body weight</td><td>47 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body weight</td><td>47.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body weight</td><td>47.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body temperature</td><td>36.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Work: physician; runs her own small clinic for women, four and a half days a week, and is on her feet for much of the day</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: lives alone near the clinic. Divorced; no partner now. No current sexual activity, and no plan for pregnancy at present; she asked for plain facts about her fertility</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: a small cup of sake about once a month. Never smoked. No drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: reads and speaks English at work, and chooses Japanese for personal matters. A professional woman interpreter joined by video for the private part of the history, at her request</li><li><span class="badge grade-S" title="Synthetic">S</span> Supports: two close colleagues, her church on most Sundays, and pride in her work. Knows this field of medicine well and wants to be spoken to as a colleague, but cared for as a patient</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all daily activities. Lies down between patients on bad days and has stopped her evening walks. Cancels about four clinic days a month</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Composed, precise and fully oriented; tired by the end of the visit. Voice lowered when speaking of the hospital, and she chose when to stop and go on. Mood &quot;worn, not sad&quot;. Thought clear. No nightmares or daily fear; the distress comes with examinations and the days before them. Asked directly, she has no thoughts of death or suicide. Makes her own decisions with full understanding</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 400 mg oral tablet, one up to three times a day as needed, taken on about 20 days a month</li><li><span class="badge grade-S" title="Synthetic">S</span> Duloxetine 30 mg delayed-release capsule, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two every eight hours as needed for pain, no more than six tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Duloxetine 60 mg delayed-release capsule, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Nitrofurantoin (monohydrate/macrocrystals) 100 mg oral capsule, one every 12 hours with food for seven days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Self-collected vaginal swab for gonorrhea, chlamydia and trichomonas (nucleic acid tests)</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood tests for HIV (antigen and antibody) and syphilis, with her consent</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine dipstick: negative for blood, nitrite and leukocytes</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine pregnancy test, with her consent: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Transvaginal pelvic ultrasound by a woman sonographer; she placed the probe herself</li><li><span class="badge grade-S" title="Synthetic">S</span> Pelvic examination by a woman gynecologist, with consent at each step and a nurse she chose beside her</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine dipstick: leukocytes and nitrite positive, no blood</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine culture</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine pregnancy test, with her consent: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Self-collected vaginal sample for high-risk human papillomavirus (cervical screening)</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B serology (triple panel): surface antigen negative, core antibody negative, surface antibody positive (immune from vaccination)</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 20 minutes, at her choice</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2021-06-14: Tdap vaccine, from her employee health record</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-20: Influenza vaccine, the new season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> About 1870 to 1872: Severe gynecological illness, reported as gonorrhea, with a hospital stay of up to two years; her life was in danger for a time <span class="muted">(CLM-0003, CLM-0004)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> About 1870 to 1872: Infection probably spread to the uterine tubes and pelvis; later accounts say that she could not have children <span class="muted">(CLM-0007, CLM-0008)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died when the patient was about 34; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Any internal examination is done only with her consent, by the person she chooses, and stops when she says so</td><td>2026-03-10</td><td>completed</td><td>Examination completed on her terms, with one pause that she asked for</td></tr>
+  <tr><td>PEG pain score down by at least 30 percent, from 6.3 to 4.4 or less, by the five-month review</td><td>2026-07-21</td><td>completed</td><td>PEG 3.3, a fall of 48 percent</td></tr>
+  <tr><td>No more than one clinic day a month lost to pain</td><td>2026-07-21</td><td>completed</td><td>One half day lost in the past month</td></tr>
+  <tr><td>Cervical screening brought up to date in a way she can accept</td><td>2026-07-21</td><td>completed</td><td>Self-collected HPV test negative</td></tr>
+  <tr><td>Evening walks four times a week, and a PEG score of 3 or less</td><td>2026-10-20</td><td>completed</td><td>Walks most evenings; PEG 2.0</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Gynecology (chronic pelvic pain) consultation in four weeks, with a pelvic ultrasound the same morning. She chooses the examiner, the companion in the room and the time, and may stop at any point</td><td>completed</td><td>GL-ACOG-CPP-2020, GL-AAFP-CPP-2025, GL-ACOG-TRAUMA-2021</td></tr>
+  <tr><td>Examination plan written with her: abdominal examination only today; a woman for any internal examination; each step explained before it is done; no students; the plan placed at the front of the chart</td><td>completed</td><td>GL-ACOG-TRAUMA-2021</td></tr>
+  <tr><td>Tests for active infection before any treatment: self-collected swabs for gonorrhea, chlamydia and trichomonas, HIV and syphilis blood tests, blood count and C-reactive protein. No antibiotics unless a test or examination shows infection</td><td>completed</td><td>GL-CDC-PID-2021</td></tr>
+  <tr><td>Pain and period diary for four weeks, with bladder and bowel symptoms; heat; ibuprofen only with food, no more than three tablets a day</td><td>completed</td><td>GL-AAFP-CPP-2025</td></tr>
+  <tr><td>Pelvic floor physical therapy with a woman therapist, weekly for up to ten sessions: breathing, stretching and relaxation first; internal work only if she chooses it later</td><td>completed</td><td>GL-AAFP-CPP-2025, GL-MYOFASC-PT-2013</td></tr>
+  <tr><td>Duloxetine 30 mg each morning, with a plan to step up to 60 mg at the next review; stop ibuprofen and use acetaminophen instead; nurse check of blood pressure and sodium at two weeks</td><td>completed</td><td>GL-AAFP-CPP-2025, GL-DULOX-LABEL-2026, GL-ACETA-LABEL-2026</td></tr>
+  <tr><td>Pain education and four sessions of cognitive behavioral therapy for pain, by video, in Japanese</td><td>completed</td><td>GL-AAFP-CPP-2025</td></tr>
+  <tr><td>No surgery for adhesions as a treatment for pain, and no antibiotics for the old infection. Laparoscopy is discussed again only if pain does not improve, the ultrasound changes, or she wants pregnancy by in vitro fertilization</td><td>completed</td><td>GL-ADHESIOLYSIS-2026, GL-COCHRANE-TUBAL-2020, GL-CDC-PID-2021</td></tr>
+  <tr><td>Duloxetine raised to 60 mg each morning; home blood pressure cuff, with two readings sent to the nurse at two weeks; early-morning nurse visits opened for patients who work clinic hours</td><td>completed</td><td>GL-DULOX-LABEL-2026</td></tr>
+  <tr><td>Bladder infection: nitrofurantoin 100 mg every 12 hours with food for seven days, urine culture, and a nurse call in two days. No pelvic examination unless there is fever, discharge or new one-sided pain</td><td>completed</td><td>GL-IDSA-UTI-2010, GL-NITRO-LABEL-2026, GL-ACOG-TRAUMA-2021</td></tr>
+  <tr><td>Prevention plan: self-collected HPV test today; hepatitis B and C tests today; influenza vaccine in the autumn; COVID-19 and HPV vaccines to be decided by her after discussion; breast screening from 40</td><td>in-progress</td><td>GL-PREV-2026, GL-HRSA-CERV-2026, GL-CDC-IMZ-2026, GL-USPSTF-AB, GL-CDC-HBV-2023</td></tr>
+  <tr><td>Flare plan in her own words: ten minutes of breathing and stretches, heat, acetaminophen, a shorter clinic list for two days; call for fever, discharge, fainting or sudden one-sided pain</td><td>completed</td><td>GL-AAFP-CPP-2025</td></tr>
+  <tr><td>Coming off duloxetine: stay at 60 mg for three more months; then, if the PEG score is still 3 or less, 30 mg for four weeks and stop, going back a step if dizziness, nausea, tingling or pain returns</td><td>scheduled</td><td>GL-DULOX-LABEL-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-10</strong> — New patient visit for pelvic pain on most days for six years after an old pelvic infection: history, tests she agrees to, an examination plan on her own terms, and gynecology referral <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-10</strong> — Four-week visit with pelvic ultrasound and the gynecology consultation the same day: diagnosis, treatment choices and first medicine <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-21</strong> — Ten-week review: duloxetine dose, blood pressure and sodium, and pelvic floor physical therapy <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-05-26</strong> — Same-day sick visit for burning on passing urine <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-06-16</strong> — Periodic adult preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-07-21</strong> — Five-month care-plan review: pain, function, treatment progress and cervical screening result <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-20</strong> — Eight-month care-plan review: keeping the gains and planning to come off duloxetine <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Gynecology (chronic pelvic pain) referral</a></li><li><a href="notes/consult-01.md">Gynecology (chronic pelvic pain) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Follow-up)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Gynecology (chronic pelvic pain) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Gynecology (chronic pelvic pain) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.pref.saitama.lg.jp/documents/190553/oginoginkonosyougai.pdf" target="_blank" rel="noreferrer">日本で最初の公許女性医師「荻野吟子」の生涯 [The life of Ogino Ginko, the first publicly licensed woman physician in Japan] (four-page leaflet)</a></td>
+    <td>Saitama Prefecture</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.town.setana.lg.jp/ogino/article48.html" target="_blank" rel="noreferrer">荻野吟子の略年表 [Short chronology of Ogino Ginko]</a></td>
+    <td>Setana Town, Hokkaido</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.city.hanno.lg.jp/material/files/group/65/202407ippin.pdf" target="_blank" rel="noreferrer">尾崎泰弘 [Ozaki Y]. 荻野吟子、最期の様子 [The last days of Ogino Ginko]. 今月の一品, July 2024</a></td>
+    <td>Hanno Municipal Museum</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="http://www.kumagaya-bunkazai.jp/museum/ijin/oginoginko.htm" target="_blank" rel="noreferrer">荻野吟子 [Ogino Ginko]</a></td>
+    <td>Kumagaya City Board of Education, Kumagaya Digital Museum</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.ndl.go.jp/portrait/e/datas/43.html" target="_blank" rel="noreferrer">Ogino, Ginko. Portraits of Modern Japanese Historical Figures</a></td>
+    <td>National Diet Library, Japan</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://kotobank.jp/word/荻野吟子-451597" target="_blank" rel="noreferrer">荻野吟子 [Ogino Ginko]: entries from eight reference works</a></td>
+    <td>Kotobank</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://hekint.org/2021/03/29/the-life-of-a-trailblazer-ogino-ginko-one-of-the-first-female-doctors-in-japan/" target="_blank" rel="noreferrer">Tishma M. The life of a trailblazer: Ogino Ginko, one of the first female doctors in Japan. Winter 2021</a></td>
+    <td>Hektoen International</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.pastmedicalhistory.co.uk/ogino-ginko-japans-first-female-doctor/" target="_blank" rel="noreferrer">Barton M. Ogino Ginko: Japan&#39;s First Female Doctor</a></td>
+    <td>Past Medical History</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.cdc.gov/std/treatment-guidelines/pid.htm" target="_blank" rel="noreferrer">Sexually Transmitted Infections Treatment Guidelines, 2021: Pelvic Inflammatory Disease (PID)</a></td>
+    <td>Centers for Disease Control and Prevention</td>
+    <td>guideline</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check duloxetine as an off-label choice for pelvic pain with a muscle component; the slower dose step; the missed two-week blood pressure and sodium check; leaving a simple hydrosalpinx in place; seven days of nitrofurantoin by the label; and Z91.49 on the problem list for distress with examinations.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>She died in 1913; the recent-death rule does not apply. The illness, hospital stay and distress at examination rest on a prefectural leaflet and a town chronology; the name of the infection rests on modern reference works. No source describes lasting pelvic pain. The Kumagaya City research report of 2023 and Nakamura&#39;s 2008 article were not read.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Sexually transmitted infection, infertility and distress at examination are stated plainly and without blame. No motive or conduct is assigned to her first husband beyond the reported source of the infection. Claims on these topics carry sensitive_content true.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET071&amp;title=%5BHR-ET071%5D%20Ogino%20Ginko%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET071", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
