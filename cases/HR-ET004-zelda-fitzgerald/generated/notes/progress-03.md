@@ -85,10 +85,10 @@ All examination findings are synthetic. **S**
    - Oral rehydration solution in small, frequent sips, then normal food as tolerated.
    - No anti-diarrheal or anti-inflammatory medicines.
 2. **Lithium level above the therapeutic range with dehydration** (T43.595A). Lithium 1.4 mmol/L, about 13 hours after the last dose, from dehydration and a lower kidney filtration while she kept taking it. The worse tremor and nausea fit a mildly raised level; there is no confusion, unsteadiness, or myoclonus, so she can be managed at home with fluids while lithium is held. **S**
-   - Hold lithium for 48 hours, then restart at the same dose once she is eating and drinking normally.
+   - Hold lithium for 48 hours, and do not restart it until the recheck visit.
    - Care coordinator phone check tomorrow.
    - Go to the emergency department for confusion, unsteadiness, slurred speech, a coarse tremor, or if she cannot keep fluids down.
-   - Lithium level, kidney function, and electrolytes at the visit in one week.
+   - Return in two days, before any restart, for lithium level, kidney function, and electrolytes; repeat them at the visit in one week.
    - A written lithium sick-day plan.
 3. **First episode of psychosis with marked mood symptoms, provisional diagnosis** (F29). No manic or psychotic symptoms. Missing two days of lithium carries little risk of relapse; this was explained, because she was afraid to stop it. Safety reviewed: no thoughts of suicide or self-harm; the safety plan and the 988 Suicide & Crisis Lifeline are in her phone. **S**
    - Continue risperidone 2 mg at bedtime.
@@ -99,8 +99,11 @@ All examination findings are synthetic. **S**
 - VA/DoD Clinical Practice Guideline for Assessment and Management of Patients at Risk for Suicide (2024), United States Department of Veterans Affairs and Department of Defense
 - CMID: Clinical Monitoring Intelligence Database, depression, bipolar, and mood disorders monograph (2026), Aether Forge
 - 2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea (2017), Infectious Diseases Society of America (Clinical Infectious Diseases)
+- Lithium carbonate tablets and capsules: prescribing information (2025), Hikma Pharmaceuticals USA Inc. (DailyMed, National Library of Medicine)
+- Drug Specific Monitoring Document: Lithium, version 1.3 (2026), NHS Lanarkshire (Right Decisions, Scotland)
+- Managing medicines during acute illness (sick day rules) (2026), NHS Specialist Pharmacy Service
 
 ## Follow-up
 
-- Phone check tomorrow. Visit in one week with lithium level, kidney function, and electrolytes, or sooner as above. **S**
-- Next scheduled visit 2026-06-08: lithium level after the sick visit, prolactin, and the antipsychotic plan. **S**
+- Phone check tomorrow. Recheck visit in two days with lithium level, kidney function, and electrolytes, before lithium is restarted. Visit in one week, or sooner as above. **S**
+- Next scheduled visit 2026-06-08: four-week review: lithium level, prolactin, and the antipsychotic plan. **S**

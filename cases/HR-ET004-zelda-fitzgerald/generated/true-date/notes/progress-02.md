@@ -138,4 +138,4 @@ Items the monitoring protocol calls for at this visit. **S**
 ## Follow-up
 
 - Lithium level in 5 to 7 days at the laboratory. Visit in three weeks with lithium level, creatinine, electrolytes, prolactin, and the PHQ-9. Care coordinator weekly; dietitian next week. **S**
-- Next scheduled visit 1930-06-08: lithium level after the sick visit, prolactin, and the antipsychotic plan. **S**
+- Next scheduled visit 1930-06-08: four-week review: lithium level, prolactin, and the antipsychotic plan. **S**
