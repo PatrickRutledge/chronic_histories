@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ida McKinley — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Ida McKinley</h1>
+    <div>Case HR-ET090 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>8 June 1847 – 26 May 1907</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1975-06-08</div>
+        <div class="card"><div class="label">Index visit</div>2026-01-20 at age 50</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET090-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Treat the harm done by treatment. A 50-year-old woman with epilepsy has had no seizure for 14 months, but she is sleepy, falls, and has never been told what she takes. Find every sedating medicine from the bottles, including the one bought in a store. Know which can stop today and which must never stop suddenly. Read a drug level that lies inside the usual range next to the person in front of you. Replace phenobarbital with one less sedating medicine in the right order: build up the new one, then withdraw the old one slowly, and pause for illness. Look for the bone disease that long phenobarbital treatment brings, and give a bone tablet only when she can take it safely. Hand the medicines back to her: capacity is presumed, part of each visit is private, and the plan is written for her. The type and cause of her historical illness stay open.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET090&amp;title=%5BHR-ET090%5D%20Ida%20McKinley%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>8 June 1847</td><td>Born in Canton, Ohio.</td><td>CLM-0001, CLM-0002</td></tr>
+  <tr><td>1873</td><td>Deaths of her mother and her second daughter; seizures, headaches and trouble with walking begin.</td><td>CLM-0003, CLM-0005, CLM-0007, CLM-0008</td></tr>
+  <tr><td>25 June 1875 (one source: June 1876)</td><td>Death of her first daughter.</td><td>CLM-0004</td></tr>
+  <tr><td>January 1877</td><td>Placed in the care of a neurologist in Philadelphia for a rest cure.</td><td>CLM-0009</td></tr>
+  <tr><td>1888</td><td>Dangerous fever.</td><td>CLM-0010</td></tr>
+  <tr><td>Early 1890s</td><td>Bromides sent to her husband to give to her.</td><td>CLM-0011</td></tr>
+  <tr><td>1896</td><td>Campaign book says that she has no defined disease and walks with a cane.</td><td>CLM-0006, CLM-0012, CLM-0016</td></tr>
+  <tr><td>Autumn 1896</td><td>Run of seizures before the election.</td><td>CLM-0020</td></tr>
+  <tr><td>March 1897</td><td>Becomes first lady; receives guests seated.</td><td>CLM-0013, CLM-0014</td></tr>
+  <tr><td>Late 1899</td><td>More bromide, a run of seizures, depression, and use of a wheelchair.</td><td>CLM-0015</td></tr>
+  <tr><td>May 1901</td><td>Blood poisoning from an infected finger.</td><td>CLM-0017</td></tr>
+  <tr><td>September 1901</td><td>Fainting spells return for a day.</td><td>CLM-0018, CLM-0021</td></tr>
+  <tr><td>26 May 1907</td><td>Died in Canton after a stroke.</td><td>CLM-0019</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born on 8 June 1847 in Canton, Ohio.</strong><div class="muted">All sources that give a day agree.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">supports</span><br><a href="https://panewsarchive.psu.edu/lccn/sn86083421/1907-05-30/ed-1/seq-2.pdf" target="_blank" rel="noreferrer">Report of the death of Mrs. McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As a young woman she was active and in good health by most accounts: she took long daily walks at school and hiked in the Alps. She worked in her father&#39;s bank and was given charge of it when he was away.</strong><div class="muted">One report of 1907 says that delicate health ended her schooling. The later biographies do not.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">supports</span><br><a href="https://panewsarchive.psu.edu/lccn/sn86083421/1907-05-30/ed-1/seq-2.pdf" target="_blank" rel="noreferrer">Report of the death of Mrs. McKinley</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1873 her mother died in March, her second daughter was born in April after a hard birth, and the baby died in August. She was seriously ill at this time.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a> <span class="relationship">supports</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://archive.org/stream/sketchoflifeofmr00hart/sketchoflifeofmr00hart_djvu.txt" target="_blank" rel="noreferrer">Hartzell J. Sketch of the Life of Mrs. William McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her first daughter, Katie, died at the age of three and a half. The National First Ladies&#39; Library gives 25 June 1875. The book of 1896 gives June 1876, but the age that it states fits 1875.</strong><div class="muted">The cause of death is given in three different ways.</div></td>
+    <td>probable</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://archive.org/stream/sketchoflifeofmr00hart/sketchoflifeofmr00hart_djvu.txt" target="_blank" rel="noreferrer">Hartzell J. Sketch of the Life of Mrs. William McKinley</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a> <span class="relationship">disputes</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">context</span><br><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 1873 she had seizures, headaches and trouble with walking that lasted for many years.</strong><div class="muted">These are later accounts. No case notes were found.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a> <span class="relationship">supports</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The word epilepsy was kept out of print. The campaign book of 1896 says that she had &#39;no defined malady or disease&#39; and that the best specialists had failed to restore her health.</strong><div class="muted">The silence reflects how epilepsy was regarded then. It is not evidence against the diagnosis.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/sketchoflifeofmr00hart/sketchoflifeofmr00hart_djvu.txt" target="_blank" rel="noreferrer">Hartzell J. Sketch of the Life of Mrs. William McKinley</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later accounts name the illness epilepsy. They do not agree on its type or its cause: petit mal seizures, a blow to the head and back in 1873, or an illness of pregnancy.</strong><div class="muted">The seizures themselves are well attested. Their type and cause cannot be settled from these sources.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had phlebitis, an inflammation of the veins, in one or both legs.</strong><div class="muted">One biography blames the long rest prescribed for her in 1877. Another places the phlebitis at the birth in 1873.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a> <span class="relationship">supports</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span><br><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/mckinley-ida-saxton-1847-1907" target="_blank" rel="noreferrer">McKinley, Ida Saxton (1847-1907)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In January 1877 she was placed in the care of the neurologist Silas Weir Mitchell in Philadelphia, who treated women with long rest and isolation.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1888 she had a fever that nearly killed her.</strong><div class="muted">One later account. No cause is given.</div></td>
+    <td>probable</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From the early 1890s her husband was sent bromides, a sedative and seizure medicine, to give to her. They came from Dr John N. Bishop of New York. One biography says that they stopped the seizures and led to other medical problems.</strong><div class="muted">The two pages come from the same museum and differ on how well the medicine worked. No dose is recorded in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1896 it was printed that she had not walked without assistance for a score of years. She pointed callers to a gold-headed cane as one of her &#39;fast friends&#39;. Later biographies say that she was never permanently unable to walk: in 1897 she walked the length of the railway station in Washington unaided.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/sketchoflifeofmr00hart/sketchoflifeofmr00hart_djvu.txt" target="_blank" rel="noreferrer">Hartzell J. Sketch of the Life of Mrs. William McKinley</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In Washington she received guests from a chair and held a bouquet so that she need not shake hands. She sat beside her husband at dinners, in case of a seizure.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a> <span class="relationship">supports</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Medicine often left her dull. Accounts describe her eyes as &#39;dulled with sedative&#39; in 1897 and her as &#39;often drugged&#39; at receptions.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a> <span class="relationship">supports</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By late 1899 more bromide was being given to her, with a heavy toll. She had a run of seizures, then a time of depression, and used a wheelchair.</strong><div class="muted">Two pages from one museum. The depression is their word; no doctor&#39;s note was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She crocheted slippers by the thousand and gave them to be sold for charity.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1901 a small cut on her index finger became infected. She had a high fever and blood poisoning, and for almost two weeks in San Francisco her life was in danger.</strong><div class="muted">The month is taken from the order of events; the pages say that the journey began a month after the second inauguration.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In late September 1901 she had several &#39;fainting spells&#39; in one day after being free of them for some time.</strong></td>
+    <td>confirmed</td>
+    <td><a href="http://mckinleydeath.com/documents/newspapers/NDemocrat19-157a.htm" target="_blank" rel="noreferrer">Has Fainting Spells but Recovers Quickly</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died in Canton on 26 May 1907, at the age of 59. A newspaper of that week says that she had influenza and bronchitis about three weeks before, then a stroke that began in her left arm. The National Park Service says that she probably died of influenza.</strong><div class="muted">The date is certain. The stroke and the influenza may both have played a part.</div></td>
+    <td>confirmed</td>
+    <td><a href="http://mckinleydeath.com/documents/newspapers/NYT56-18020p.htm" target="_blank" rel="noreferrer">Mrs. McKinley Dies in Canton Cottage</a> <span class="relationship">supports</span><br><a href="https://panewsarchive.psu.edu/lccn/sn86083421/1907-05-30/ed-1/seq-2.pdf" target="_blank" rel="noreferrer">Report of the death of Mrs. McKinley</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a> <span class="relationship">context</span><br><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the autumn of 1896, about two months before the election, she had a run of seizures and stopped appearing in public for a time.</strong><div class="muted">Two pages from one museum. This was a relapse after the seizures had stopped for a time on bromides.</div></td>
+    <td>probable</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a> <span class="relationship">supports</span><br><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Later papers of her lifetime also avoided the word. A Canton newspaper of 1901 wrote of &#39;fainting spells&#39; that used to come daily. The New York Times wrote in 1907 that the doctors could not name her illness.</strong></td>
+    <td>confirmed</td>
+    <td><a href="http://mckinleydeath.com/documents/newspapers/NDemocrat19-157a.htm" target="_blank" rel="noreferrer">Has Fainting Spells but Recovers Quickly</a> <span class="relationship">supports</span><br><a href="http://mckinleydeath.com/documents/newspapers/NYT56-18020p.htm" target="_blank" rel="noreferrer">Mrs. McKinley Dies in Canton Cottage</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Focal epilepsy since the age of 25, cause unknown, with no seizure for 14 months at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005, CLM-0007, CLM-0020</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Daytime sleepiness and slow thinking from three sedating medicines taken together: phenobarbital, lorazepam and diphenhydramine</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011, CLM-0014</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Three falls in six months, with an unsteady walk</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Vitamin D deficiency</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Swelling of the left leg after an old deep vein clot (postthrombotic syndrome)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Osteoporosis without a fracture, linked to phenobarbital, little walking and the menopause</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Infection beside the nail of the left index finger, with a small abscess and spreading redness</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>8</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.8 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>236 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>105 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>8.7 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>134 U/L (high)<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>25-Hydroxyvitamin D3+25-Hydroxyvitamin D2 [Mass/volume] in Serum or Plasma</td>
+    <td>14 ng/mL (low)<div class="muted">Reference 30-50 ng/mL</div></td>
+    <td>http://loinc.org · 62292-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.8 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma</td>
+    <td>412 pg/mL<div class="muted">Reference 200-800 pg/mL</div></td>
+    <td>http://loinc.org · 2132-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>PHENobarbital [Mass/volume] in Serum or Plasma</td>
+    <td>36 ug/mL<div class="muted">Reference 15-40 ug/mL</div></td>
+    <td>http://loinc.org · 3948-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>Parathyrin.intact [Mass/volume] in Serum or Plasma</td>
+    <td>78 pg/mL (high)<div class="muted">Reference 10-65 pg/mL</div></td>
+    <td>http://loinc.org · 2731-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.1 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>DXA Femur [T-score] Bone density</td>
+    <td>-2.6 (low)<div class="muted">Reference -1.0 or higher is normal; -2.5 or lower is osteoporosis</div></td>
+    <td>http://loinc.org · 38263-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>DXA Lumbar spine [T-score] Bone density</td>
+    <td>-2.1 (low)<div class="muted">Reference -1.0 or higher is normal; -2.5 or lower is osteoporosis</div></td>
+    <td>http://loinc.org · 38267-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>PHENobarbital [Mass/volume] in Serum or Plasma</td>
+    <td>35 ug/mL<div class="muted">Reference 15-40 ug/mL</div></td>
+    <td>http://loinc.org · 3948-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>lamoTRIgine [Mass/volume] in Serum or Plasma</td>
+    <td>3.9 ug/mL<div class="muted">Reference 2.5-15 ug/mL</div></td>
+    <td>http://loinc.org · 6948-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>25-Hydroxyvitamin D3+25-Hydroxyvitamin D2 [Mass/volume] in Serum or Plasma</td>
+    <td>33 ng/mL<div class="muted">Reference 30-50 ng/mL</div></td>
+    <td>http://loinc.org · 62292-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.2 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Parathyrin.intact [Mass/volume] in Serum or Plasma</td>
+    <td>54 pg/mL<div class="muted">Reference 10-65 pg/mL</div></td>
+    <td>http://loinc.org · 2731-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.9 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>241 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>20 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>11.8 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.7 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.72 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>101 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>2.6 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>PHENobarbital [Mass/volume] in Serum or Plasma</td>
+    <td>9 ug/mL (low)<div class="muted">Reference 15-40 ug/mL</div></td>
+    <td>http://loinc.org · 3948-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>lamoTRIgine [Mass/volume] in Serum or Plasma</td>
+    <td>5.6 ug/mL<div class="muted">Reference 2.5-15 ug/mL</div></td>
+    <td>http://loinc.org · 6948-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>25-Hydroxyvitamin D3+25-Hydroxyvitamin D2 [Mass/volume] in Serum or Plasma</td>
+    <td>36 ng/mL<div class="muted">Reference 30-50 ng/mL</div></td>
+    <td>http://loinc.org · 62292-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.3 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>104 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.71 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>103 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>196 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>60 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>95 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>117 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-06</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-06</td>
+    <td>lamoTRIgine [Mass/volume] in Serum or Plasma</td>
+    <td>6.4 ug/mL<div class="muted">Reference 2.5-15 ug/mL</div></td>
+    <td>http://loinc.org · 6948-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-06</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-06</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>82 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-01-20</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Body weight</td><td>52 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Respiratory rate</td><td>12 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body weight</td><td>52.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Respiratory rate</td><td>13 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body weight</td><td>52.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body mass index (BMI) [Ratio]</td><td>21.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body weight</td><td>53.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>21.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Heart rate</td><td>92 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body temperature</td><td>37.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body weight</td><td>54 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>21.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body weight</td><td>54.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body mass index (BMI) [Ratio]</td><td>22.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body height</td><td>157 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body weight</td><td>55.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body mass index (BMI) [Ratio]</td><td>22.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Work: once ran a branch of a bank; now leads the board of a charity and crochets slippers for its sales</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives with family in a large house with stairs. A home care aide, hired by the household, keeps all medicines in a locked cabinet and hands them to her. She does not have a key and has not seen the dose sheet</li><li><span class="badge grade-S" title="Synthetic">S</span> Entertains often. She receives guests seated, with flowers in her hands so that no one offers a handshake</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: none. Tobacco: never. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Does not drive and does not wish to. A family member or the aide drives her</li><li><span class="badge grade-S" title="Synthetic">S</span> Privacy: friends are told that she has &#39;fainting spells&#39;. She wants to decide for herself who hears the word epilepsy</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Walks indoors with a cane and holds the furniture. Uses a wheelchair outside the house since the third fall</li><li><span class="badge grade-S" title="Synthetic">S</span> Washes and dresses alone. Crochet has gone from a pair of slippers in two days to a pair in two weeks, because she drops stitches and dozes</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Drowsy but easily roused; closed her eyes twice while others spoke. Knows the date and place. Slow with months backward but correct. Clear and dry when awake: &#39;I am told that I sleep well. I should like to be told that I wake well&#39;</li><li><span class="badge grade-S" title="Synthetic">S</span> Seen alone for part of the visit. Understands her illness and choices and can make her own decisions. Feels safe at home and says that people have been kind, but adds that no one asks her about her tablets. No thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Phenobarbital 64.8 mg tablet, one twice a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Diphenhydramine 50 mg capsule (store-bought sleep aid), one every night</li><li><span class="badge grade-S" title="Synthetic">S</span> Lorazepam 1 mg tablet, one before guests or outings, about twice a week</li><li><span class="badge grade-S" title="Synthetic">S</span> Vitamin D2 (ergocalciferol) 50,000 units (1.25 mg) capsule, one a week for eight weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Vitamin D3 (cholecalciferol) 2,000 units (0.05 mg) tablet, one a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Lamotrigine 25 mg tablets: two (50 mg) once a day, weeks 1 and 2</li><li><span class="badge grade-S" title="Synthetic">S</span> Lamotrigine 25 mg tablets: two (50 mg) twice a day, weeks 3 and 4</li><li><span class="badge grade-S" title="Synthetic">S</span> Lamotrigine 100 mg tablet, one twice a day, weeks 5 and 6</li><li><span class="badge grade-S" title="Synthetic">S</span> Lamotrigine 150 mg tablet, one twice a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Phenobarbital 97.2 mg tablet, one every night (first step down)</li><li><span class="badge grade-S" title="Synthetic">S</span> Phenobarbital 64.8 mg tablet, one every night (second step down)</li><li><span class="badge grade-S" title="Synthetic">S</span> Phenobarbital 32.4 mg tablet, one every night (third step down)</li><li><span class="badge grade-S" title="Synthetic">S</span> Phenobarbital 16.2 mg tablet, one every night (last step)</li><li><span class="badge grade-S" title="Synthetic">S</span> Cephalexin 500 mg capsule, one every 12 hours for seven days</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets: two every 6 hours if needed for fever or pain, no more than six tablets in 24 hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Alendronate 70 mg tablet, one a week, with a full glass of plain water, sitting or standing upright for 30 minutes</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Review of all medicines from the bottles and the household&#39;s own dose sheet: three sedating medicines found</li><li><span class="badge grade-S" title="Synthetic">S</span> Epworth Sleepiness Scale: 17 of 24 (11 or more means sleepy in the daytime)</li><li><span class="badge grade-S" title="Synthetic">S</span> Timed Up and Go test with a cane: 22 seconds (12 or more means a high risk of falling)</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood pressure lying and standing: 118/72 and 112/70 mm Hg; no drop that explains the falls</li><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: regular rhythm, 68 a minute; normal conduction</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan with a side view of the spine: low bone density in the osteoporosis range at the hip; no crushed bone in the spine</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the veins of the left leg: old scarring and leaking valves; no new clot</li><li><span class="badge grade-S" title="Synthetic">S</span> Home visit by the clinic pharmacist and nurse: medicines, dose sheet, rugs, lights and stairs checked</li><li><span class="badge grade-S" title="Synthetic">S</span> Epworth Sleepiness Scale: 13 of 24</li><li><span class="badge grade-S" title="Synthetic">S</span> Timed Up and Go test with a cane: 18 seconds</li><li><span class="badge grade-S" title="Synthetic">S</span> Abscess beside the nail of the left index finger opened and drained under a finger block; sample sent for culture</li><li><span class="badge grade-S" title="Synthetic">S</span> Epworth Sleepiness Scale: 8 of 24</li><li><span class="badge grade-S" title="Synthetic">S</span> Timed Up and Go test with a cane: 13 seconds</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Epworth Sleepiness Scale: 5 of 24</li><li><span class="badge grade-S" title="Synthetic">S</span> Timed Up and Go test without a cane: 10 seconds</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-09: Tdap vaccine (tetanus, diphtheria and whooping cough)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-04: Shingles vaccine (recombinant), first dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-04: Pneumococcal conjugate vaccine (PCV20)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-06: Shingles vaccine (recombinant), second dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-06: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1873: Serious illness after a hard birth <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> From 1873: Seizures, headaches and trouble with walking from this year on <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> From 1873: Epilepsy, as later accounts name the illness; type and cause not settled <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1870s: Phlebitis (inflamed leg veins) <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1888: Dangerous fever; cause not recorded in the cited source <span class="muted">(CLM-0010)</span></li><li><span class="badge grade-D" title="Documented">D</span> From the early 1890s: Sedation with bromides <span class="muted">(CLM-0011)</span></li><li><span class="badge grade-D" title="Documented">D</span> Autumn 1896: Run of seizures after a time without them <span class="muted">(CLM-0020)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died in March 1873; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> natural daughter: Died in August 1873, less than five months old; cause not recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> natural daughter: Died at three and a half, by most evidence in June 1875; sources differ on the cause</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Stay free of seizures while the medicines are simplified</td><td>2026-10-06</td><td>completed</td><td>No seizure in eight months; 22 months in all</td></tr>
+  <tr><td>Awake through the day: Epworth score of 10 or less</td><td>2026-07-14</td><td>completed</td><td>8 of 24, from 17</td></tr>
+  <tr><td>Keep her own medicines and know what each one is for</td><td>2026-07-14</td><td>completed</td><td>Holds the key, fills the box, and named every tablet, its dose and its purpose</td></tr>
+  <tr><td>Walk from one end of the railway station to the other, with no wheelchair and no fall</td><td>2026-10-06</td><td>completed</td><td>Done last month, with her cane folded in her bag</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Neurology consultation in two weeks: confirm the epilepsy, and advise how to simplify the medicines without losing seizure control</td><td>completed</td><td>GL-NICE-EPI-2022</td></tr>
+  <tr><td>Stop the night-time diphenhydramine and the lorazepam before guests today. No change in phenobarbital: stopping it suddenly could bring on dangerous seizures</td><td>completed</td><td>GL-FDA-DPH, GL-FDA-LOR, GL-BZD-TAPER-2025, GL-FDA-PB</td></tr>
+  <tr><td>She holds the key, a list of her medicines in plain words, and a weekly tablet box that she fills herself with the aide nearby. Part of every visit is with her alone</td><td>in-progress</td><td>GL-NICE-EPI-2022</td></tr>
+  <tr><td>Home visit by the clinic pharmacist and nurse within two weeks: remove the stopped medicines, replace the old dose sheet, and make floors and stairs safe</td><td>completed</td><td>GL-AAFP-FALLS-2017</td></tr>
+  <tr><td>Vitamin D 50,000 units once a week for eight weeks, then 2,000 units a day; bone density scan in two weeks</td><td>completed</td><td>GL-BHOF-2022, GL-ASM-BONE-2025, GL-CMID-2026</td></tr>
+  <tr><td>Balance and strength training with a physical therapist twice a week for twelve weeks; cane fitted to her height</td><td>completed</td><td>GL-AAFP-FALLS-2017</td></tr>
+  <tr><td>Lamotrigine, built up over six weeks to 150 mg twice a day, while phenobarbital stays the same</td><td>completed</td><td>GL-FDA-LTG, GL-NICE-EPI-2022</td></tr>
+  <tr><td>Written seizure plan for her and the household: first aid, call an ambulance at five minutes, and whom to telephone after any seizure. No sedative is kept at home for seizures</td><td>in-progress</td><td>GL-NICE-EPI-2022</td></tr>
+  <tr><td>Phenobarbital withdrawn in four-week steps: 97.2, 64.8, 32.4 and 16.2 mg at night, then none. Hold the step for fever, illness, lost sleep or any seizure</td><td>completed</td><td>GL-NICE-EPI-2022, GL-FDA-PB</td></tr>
+  <tr><td>One dose sheet in the house, printed by the clinic with a date. The aide has training from the clinic nurse and gives no medicine that is not on it</td><td>in-progress</td><td></td></tr>
+  <tr><td>Infected finger: drain, seven days of cephalexin, daily contact for three days, and no phenobarbital step until the next planned visit</td><td>completed</td><td>GL-AAFP-NAIL-2017, GL-FDA-CEPH, GL-NICE-EPI-2022</td></tr>
+  <tr><td>Alendronate 70 mg once a week, now that she is awake enough to sit upright for 30 minutes and her vitamin D is normal</td><td>in-progress</td><td>GL-BHOF-2022, GL-FDA-ALN, GL-CMID-2026</td></tr>
+  <tr><td>Vaccines: shingles in two doses, pneumococcal once, influenza and COVID-19 each autumn</td><td>in-progress</td><td>GL-CDC-IMZ-NOTES, GL-CDC-COVID</td></tr>
+  <tr><td>One seizure medicine for the long term, which she takes herself. Epilepsy review every year, bone scan in two years, and dental checks twice a year</td><td>in-progress</td><td>GL-NICE-EPI-2022, GL-CMID-2026, GL-BHOF-2022</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-01-20</strong> — New-patient visit for daytime sleepiness and falls in a woman whose seizures are controlled <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-03</strong> — Two-week review on the day of the neurology consultation: medicines, bone scan and blood tests <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-31</strong> — Ten-week review: new seizure medicine at full dose, first cut in phenobarbital <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-06-09</strong> — Same-day sick visit for a painful, swollen finger <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-07-14</strong> — Six-month review: phenobarbital near its end, and bone treatment <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-08-04</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-06</strong> — Eight-month review: one seizure medicine, walking, and who holds the medicines <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Neurology (epilepsy) referral</a></li><li><a href="notes/consult-01.md">Neurology (epilepsy) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Neurology (epilepsy) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Neurology (epilepsy) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://web.archive.org/web/20231227010153/http://archive.firstladies.org/biographies/firstladies.aspx?biography=25" target="_blank" rel="noreferrer">First Lady Biography: Ida McKinley</a></td>
+    <td>National First Ladies&#39; Library (page of December 2023 in the Internet Archive)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.nps.gov/fila/learn/historyculture/ida-mckinley-life.htm" target="_blank" rel="noreferrer">Ida McKinley: Perseverance through Hardship</a></td>
+    <td>National Park Service, First Ladies National Historic Site</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://firstladies.org/research/educational-resources/the-misconception-of-ida-mckinley" target="_blank" rel="noreferrer">Bohnak. Rethinking Ida McKinley (The Misconception of Ida McKinley)</a></td>
+    <td>National First Ladies Library and Museum</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://archive.org/stream/sketchoflifeofmr00hart/sketchoflifeofmr00hart_djvu.txt" target="_blank" rel="noreferrer">Hartzell J. Sketch of the Life of Mrs. William McKinley</a></td>
+    <td>Home Magazine Press, Washington (Internet Archive)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://web.archive.org/web/20210124211244/https://www.whitehouse.gov/about-the-white-house/first-families/ida-saxton-mckinley/" target="_blank" rel="noreferrer">Ida Saxton McKinley</a></td>
+    <td>The White House (page of January 2021 in the Internet Archive)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://millercenter.org/president/mckinley/essays/mckinley-1897-firstlady" target="_blank" rel="noreferrer">Ida McKinley</a></td>
+    <td>Miller Center, University of Virginia</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="http://mckinleydeath.com/documents/newspapers/NYT56-18020p.htm" target="_blank" rel="noreferrer">Mrs. McKinley Dies in Canton Cottage</a></td>
+    <td>New York Times, 27 May 1907, page 1 (transcription at McKinley Assassination Ink)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="http://mckinleydeath.com/documents/newspapers/NDemocrat19-157a.htm" target="_blank" rel="noreferrer">Has Fainting Spells but Recovers Quickly</a></td>
+    <td>News-Democrat, Canton, Ohio, 28 September 1901, page 1 (transcription at McKinley Assassination Ink)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://panewsarchive.psu.edu/lccn/sn86083421/1907-05-30/ed-1/seq-2.pdf" target="_blank" rel="noreferrer">Report of the death of Mrs. McKinley</a></td>
+    <td>The Somerset County Star, Salisbury (Elk Lick), Pennsylvania, 30 May 1907, page 2 (Pennsylvania Newspaper Archive)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/mckinley-ida-saxton-1847-1907" target="_blank" rel="noreferrer">McKinley, Ida Saxton (1847-1907)</a></td>
+    <td>Women in World History: A Biographical Encyclopedia (Encyclopedia.com)</td>
+    <td>biography</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check lamotrigine at 300 mg a day rather than the label&#39;s 500 mg for single treatment, the speed of the phenobarbital withdrawal, no emergency sedative at home, lorazepam stopped without a taper, and the finger infection treated at home.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Papers of her lifetime avoid the word epilepsy. The type and cause of her illness are graded R. No dose of bromide was found.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-9 scores 8, 6, 4 and 3, PHQ-2 score 1. The deaths of her children are stated briefly. No relative is given any part in the modern episode, and the aide is fictional.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET090&amp;title=%5BHR-ET090%5D%20Ida%20McKinley%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET090", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
