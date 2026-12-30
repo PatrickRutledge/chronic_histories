@@ -53,7 +53,7 @@ Not read, and nothing rests on them: the European (ESVS 2022) and the older Amer
 ## Editorial resolutions
 
 - **Birth year.** About 1797, approximate, is preferred: it is her own printed estimate and modern institutions use it. The later editions imply birth before 1778 and an age over one hundred; that is kept as a conflicting alternative. The synthetic birthday, 1 July, stands for an unknown month and day.
-- **First language.** It is written throughout as "that of the Netherlands", because the usual one-word name is also a nickname in another record and the repository's name check rejects it. The meaning is unchanged.
+- **First language.** Dutch, which the families who enslaved her spoke.
 - **The hand.** Often retold as an injury. The Narrative says only "a badly diseased hand", in 1826. No injury and no diagnosis are recorded here.
 - **When the ulcers began.** The Narrative documents an ulcer on one leg already in the winter of 1874 to 1875, with fever, and ulcers on both legs at her death. The synthetic index visit falls a year after the first of these. Which leg was affected is not recorded; the right leg is a synthetic choice.
 - **Paralysis.** Documented as she and a friend told it: the whole right side, in 1875. That it was a stroke is graded R, possible. The past stroke in the modern episode is synthetic.
