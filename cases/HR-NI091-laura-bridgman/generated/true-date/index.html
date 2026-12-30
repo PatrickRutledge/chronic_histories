@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laura Bridgman — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Laura Bridgman</h1>
+    <div>Case HR-NI091-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>21 December 1829 – 24 May 1889</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1829-12-21</div>
+        <div class="card"><div class="label">Index visit</div>1888-04-15 at age 58</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI091-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Treat an ordinary pneumonia in a 58-year-old deafblind woman as well as in anyone else, by working with her directly. Provide an interpreter who spells into her hand, at the clinic and at home. Ask for consent and check understanding in her own language. Decide between home and hospital by severity and by the real safety net. Give her the means to measure and report her own illness. Name and treat malnutrition when weak taste and smell narrow the diet. Recognize erysipelas early when the patient finds it by touch. Record a missed interpreter as a safety event and correct it.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI091-TD&amp;title=%5BHR-NI091-TD%5D%20Laura%20Bridgman%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>21 December 1829</td><td>Born in Hanover, New Hampshire.</td><td>CLM-0001</td></tr>
+  <tr><td>Early 1832</td><td>Scarlet fever; hearing, sight and most of smell lost.</td><td>CLM-0002, CLM-0003, CLM-0004, CLM-0005, CLM-0020</td></tr>
+  <tr><td>4 October 1837</td><td>Began her education at the Perkins Institution.</td><td>CLM-0006</td></tr>
+  <tr><td>11 September 1846</td><td>Weighed 79 pounds after a year of poor appetite and weakness.</td><td>CLM-0007, CLM-0009</td></tr>
+  <tr><td>Winter of 1852 to 1853</td><td>Stopped eating at her parents&#39; farm; recovered in Boston.</td><td>CLM-0008</td></tr>
+  <tr><td>January 1876</td><td>Ill and frail after the death of Dr. Howe.</td><td>CLM-0010</td></tr>
+  <tr><td>1878</td><td>Smell, taste, touch, eyes and ears examined.</td><td>CLM-0004, CLM-0013</td></tr>
+  <tr><td>15 April 1888</td><td>Wrote that she felt &#39;poorly &amp; so weary&#39;.</td><td>CLM-0011, CLM-0012, CLM-0014</td></tr>
+  <tr><td>9 September 1888</td><td>Wrote of her &#39;old aching eye&#39;.</td><td>CLM-0015</td></tr>
+  <tr><td>April 1889</td><td>Erysipelas of the face, twice.</td><td>CLM-0016, CLM-0017</td></tr>
+  <tr><td>24 May 1889</td><td>Died in Boston; lobar pneumonia at autopsy.</td><td>CLM-0018, CLM-0019</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born on 21 December 1829 on a farm in Hanover, New Hampshire. She was slightly built and had convulsions as a baby.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span><br><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At about two she had scarlet fever for three weeks. Both eyes and both ears were infected and drained. For seven weeks she could not swallow solid food, and two years passed before she could sit up all day.</strong><div class="muted">Her age at the illness is given as two years, two years and a few months, and two and a half.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The illness took her hearing and the sight of her left eye. The right eye saw large bright objects until she was about eight, and nothing after that.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span><br><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Smell was almost gone after the illness and taste was weak. In 1878, when tested, she could smell only strong odors and some fragrant flowers. She tasted sweet and salt best.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span><br><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Spilled fire burned her neck and chin while she was ill, and left a scar.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From October 1837 she was taught at the Perkins Institution in Boston. She learned words from raised letters, then learned to spell with her fingers and to read another person&#39;s spelling with her hand. She wrote letters and a journal for the rest of her life.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span><br><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the year up to 1846 her health failed. She became very thin, almost lost her appetite, and grew tired after half a mile where she had walked five or six. On 11 September 1846, at sixteen, she weighed 79 pounds. Late that year she was eating only bread and milk.</strong><div class="muted">About 36 kg. No cause was named.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After she moved back to her parents&#39; farm in the summer of 1852 she stopped eating, and by winter she was in bed and very weak. She recovered after returning to Boston.</strong><div class="muted">Both books call it homesickness.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span><br><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Whether her illnesses of 1846 and 1852 would be given a diagnosis today is not known. The sources describe loss of appetite and weight, and name no disease.</strong><div class="muted">A retrospective reading made for this record. No diagnosis is proposed.</div></td>
+    <td>possible</td>
+    <td><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After Dr. Samuel Gridley Howe, who had directed her education, died in January 1876, her health suffered and her friends doubted that she would live. She wrote in 1877 that she had had &#39;many ill spells&#39; and felt frail.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As an adult she was 5 feet 3 inches tall and weighed 98 pounds with her clothes on.</strong><div class="muted">About 160 cm and 44.5 kg, a body mass index of about 17. The figures come from people who knew her at Perkins.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had a runny nose all her life, and now and then a sore throat.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>An eye doctor who examined her in 1878 found both eyes small, sunken and blind.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 15 April 1888 she wrote to her mother, &#39;I feel poorly &amp; so weary beyond my strength, but am so ambitious which drives me along on working.&#39;</strong><div class="muted">The day on which this record&#39;s modern episode begins.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 9 September 1888 she wrote that she had felt almost ill with her &#39;old aching eye&#39; and had rested twice on her bed.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the winter of 1888 to 1889 she felt weak, had to rest for hours on some days, and had a sore throat for two weeks. She went on knitting lace for orders.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In early April 1889 her face and nose became sore and red. It was erysipelas, a skin infection, and it was mild. It came back about two weeks later.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The erysipelas spread over her face, and then her chest was affected. She died at Perkins on 24 May 1889, after about three weeks of illness.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/laurabridgmanscr02perk" target="_blank" rel="noreferrer">Newspaper notices of her death, May 1889, in: Laura Bridgman Scrapbook, volume 2</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The autopsy gave lobar pneumonia as the cause of death. The left kidney was slightly shrunken; the other organs looked healthy.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/laurabridgmanscr02perk" target="_blank" rel="noreferrer">Newspaper notices of her death, May 1889, in: Laura Bridgman Scrapbook, volume 2</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her two older sisters died of scarlet fever in the same outbreak. Her father died in November 1868. Her mother was living in 1888, in failing health.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Deafblind since an illness at age two; speaks by spelling with her fingers and reads spelling with her hand</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0002, CLM-0003</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pneumonia of the right lower lung, caught outside hospital</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Underweight, with a smaller appetite for two months</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Severe malnutrition by body mass index, from a narrow diet, weak taste and a recent infection</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Very weak smell and reduced taste since childhood</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Runny nose for most of her life</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Both eyes small and blind since childhood; sometimes ache</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0013</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Erysipelas of the nose and right cheek</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>13.8 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.3 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>318 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>137 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>3.8 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>14 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.58 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>105 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.2 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-15</td>
+    <td>Magnesium [Mass/volume] in Serum or Plasma</td>
+    <td>1.9 mg/dL<div class="muted">Reference 1.6-2.6 mg/dL</div></td>
+    <td>http://loinc.org · 19123-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.1 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>344 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Magnesium [Mass/volume] in Serum or Plasma</td>
+    <td>2 mg/dL<div class="muted">Reference 1.6-2.6 mg/dL</div></td>
+    <td>http://loinc.org · 19123-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>58 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma</td>
+    <td>342 pg/mL<div class="muted">Reference 200-800 pg/mL</div></td>
+    <td>http://loinc.org · 2132-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.8 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>16 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-04-29</td>
+    <td>Tissue transglutaminase IgA Ab [Units/volume] in Serum by Immunoassay</td>
+    <td>1 U/mL<div class="muted">Reference &lt;=4 U/mL</div></td>
+    <td>http://loinc.org · 46128-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-06-10</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-06-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.6 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-06-10</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-08-12</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-08-12</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.2%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-08-12</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>186 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-08-12</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>66 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-08-12</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>80 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-08-12</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>104 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-10-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1888-10-14</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1888-04-15</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Body weight</td><td>43 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Body mass index (BMI) [Ratio]</td><td>16.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Heart rate</td><td>104 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Respiratory rate</td><td>22 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Body temperature</td><td>38.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>94 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Body weight</td><td>42.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Body mass index (BMI) [Ratio]</td><td>16.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Systolic blood pressure</td><td>106 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-04-29</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Body weight</td><td>44.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Body mass index (BMI) [Ratio]</td><td>17.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-06-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Body weight</td><td>45.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Body mass index (BMI) [Ratio]</td><td>17.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-08-12</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Body weight</td><td>45.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Body mass index (BMI) [Ratio]</td><td>17.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Body temperature</td><td>37.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-09-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Body weight</td><td>47.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Body mass index (BMI) [Ratio]</td><td>18.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1888-10-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: makes knitted and crocheted lace to order, and helps in a sewing class. She has worked long days for a month to finish orders</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives in her own sunny room in a shared house with staff day and night. Several staff and housemates spell with their fingers. Medicare and Medicaid</li><li><span class="badge grade-S" title="Synthetic">S</span> Communication: English, spelled letter by letter into her hand; she answers by spelling. She reads braille quickly and sends messages from a braille keyboard and display. She does not want relatives, staff or friends to interpret at medical visits</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: none. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Diet: bread and milk at most meals, with some fruit. She dislikes meat. For two months she has eaten less than usual, and for five days about half of that</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Dresses, washes and keeps her room without help. Walks indoors alone by touch and outdoors with a guide. Usually walks half a mile; too tired for that this week</li><li><span class="badge grade-S" title="Synthetic">S</span> Tells the time by a watch without glass that she reads with her fingers. Manages her own mail and money with a braille display</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Tired but clear. Spells quickly, asks what each instrument is before it touches her, and gives exact days and hours. She spells, &#39;I thought it was only work. Then my bones had a fever&#39;</li><li><span class="badge grade-S" title="Synthetic">S</span> Spirits usually good. Sorry to have fallen behind with her orders. No thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Amoxicillin 500 mg capsules, two (1,000 mg) three times daily for five days</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, one if needed for fever or aching, no more than four in 24 hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Penicillin V 500 mg tablet, four times daily for five days</li><li><span class="badge grade-S" title="Synthetic">S</span> Sodium chloride 0.65 percent nose spray, two sprays in each nostril twice daily</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: a patch of pneumonia in the right lower lung; no fluid around the lung; heart of normal size</li><li><span class="badge grade-S" title="Synthetic">S</span> Rapid nose-swab test for COVID-19: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Rapid nose-swab test for influenza A and B: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Swallowing check at the bedside with water, yogurt and bread: no cough, no wet breath sounds, no food left in the mouth</li><li><span class="badge grade-S" title="Synthetic">S</span> Dietitian visits: six in five months, each with an interpreter</li><li><span class="badge grade-S" title="Synthetic">S</span> Physical therapy: eight visits for walking and strength, each with an interpreter</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan of hip and spine: normal (lowest T-score -0.9)</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram: no sign of cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Yearly stool test for hidden blood (FIT): negative</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1888-06-10: Pneumococcal conjugate vaccine PCV21, single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1888-08-12: Recombinant zoster vaccine, dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 1888-10-14: Recombinant zoster vaccine, dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 1888-10-14: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Early 1832: Scarlet fever at about age two, with infection of both eyes, both ears and the throat <span class="muted">(CLM-0002, CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> Early 1832: Burn of the neck and chin, with a scar <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> 11 September 1846: A year of poor appetite and weakness; weight 79 pounds at sixteen <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> Winter of 1852 to 1853: A winter without appetite, in bed and very weak; recovered after a change of home <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1876 to 1877: Long spell of frail health after a bereavement <span class="muted">(CLM-0010)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> sister: Two older sisters died of scarlet fever in the outbreak that made her deafblind</li><li><span class="badge grade-D" title="Documented">D</span> father: Died when she was 38; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> mother: Living, in failing health in old age</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Clear the pneumonia at home, without a hospital stay</td><td>1888-04-29</td><td>completed</td><td>Fever gone by the second day; no hospital stay</td></tr>
+  <tr><td>Walk one mile with a guide without stopping</td><td>1888-10-14</td><td>completed</td><td>Walks a mile and a quarter on five days a week</td></tr>
+  <tr><td>Reach 47.4 kg, a body mass index of 18.5</td><td>1888-10-14</td><td>completed</td><td>47.4 kg, up 4.6 kg from the lowest weight</td></tr>
+  <tr><td>Tell the clinic about a new illness within a day of the first sign</td><td>1888-10-14</td><td>completed</td><td>Wrote to the clinic twelve hours after her face became sore</td></tr>
+  <tr><td>Have a qualified interpreter at every contact with the health team</td><td>1888-10-14</td><td>completed</td><td>Present at all six clinic visits; missing at one home visit in the first week</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Deafblind rehabilitation consultation in two weeks: communication in illness, noticing illness early, swallowing, eating, strength, and safety at home</td><td>completed</td><td>GL-ADA-COMM, GL-NJ-DB-2026</td></tr>
+  <tr><td>Amoxicillin 1,000 mg three times daily for five days, first dose in the clinic; acetaminophen 500 mg if needed</td><td>completed</td><td>GL-CAP-2019, GL-FDA-AMOX, GL-FDA-APAP</td></tr>
+  <tr><td>Treatment at home with a safety net: staff check on her by touch every four hours, day and night, for two days; a nurse and an interpreter visit in two days; hospital the same day for faster breathing, confusion, fainting, or medicine that will not stay down</td><td>completed</td><td>GL-CAP-2019, GL-CURB65-2003, GL-CMID-2026</td></tr>
+  <tr><td>A qualified interpreter who spells into her hand at every visit, booked and paid for by the clinic, with double time. All plans in braille, and she explains each plan back in her own words</td><td>in-progress</td><td>GL-ADA-COMM, GL-NJ-DB-2026, GL-DB-HOSP-2024</td></tr>
+  <tr><td>Small meals every two to three hours while ill, with milk, eggs and soup, and about six cups of fluid a day. Weight at every visit</td><td>completed</td><td>GL-GLIM-2019, GL-DIET-2021</td></tr>
+  <tr><td>Interpreter bookings confirmed the day before by one named coordinator, with two back-up interpreters on a list. Letters traced in her palm only as a bridge until an interpreter arrives</td><td>in-progress</td><td>GL-ADA-COMM, GL-NJ-DB-2026, GL-AADB-HOSP</td></tr>
+  <tr><td>Illness plan: a thermometer and a finger oxygen meter that send readings to her braille display; four set questions to answer when she feels unwell; a message to the clinic the same day; a help button on her wrist; a card for ambulance and hospital staff</td><td>in-progress</td><td>GL-AADB-HOSP, GL-CMID-2026</td></tr>
+  <tr><td>Dietitian, six visits in five months: about 500 more calories a day from foods chosen for texture, warmth, sweetness and salt, and one supplement drink a day. Goal: 47.4 kg</td><td>completed</td><td>GL-GLIM-2019, GL-DIET-2021, GL-NIDCD-SMELL</td></tr>
+  <tr><td>Physical therapy, eight visits in twelve weeks: walking with a guide, and strength exercises taught by touch</td><td>completed</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Home safety: smoke, carbon monoxide and gas alarms that shake her bed and her wrist; dates in braille on opened food; an electric hob in place of gas</td><td>completed</td><td>GL-NIDCD-SMELL, GL-SMELL-2004</td></tr>
+  <tr><td>Pneumococcal vaccine (PCV21), one dose</td><td>completed</td><td>GL-CDC-PNEUMO, GL-CMID-2026</td></tr>
+  <tr><td>Bone density scan, mammogram and stool test, each explained in advance and done with an interpreter in the room; shingles vaccine, two doses</td><td>completed</td><td>GL-USPSTF-OSTEO-2025, GL-USPSTF-BREAST-2024, GL-USPSTF-CRC-2021, GL-CDC-RZV</td></tr>
+  <tr><td>Erysipelas treated at home with penicillin V for five days, the edge marked with a skin pen, and a nurse and interpreter the next day and on the third day</td><td>completed</td><td>GL-IDSA-SSTI-2014, GL-CDC-GAS, GL-FDA-PENV</td></tr>
+  <tr><td>Nose care: salt-water spray twice a day and petroleum jelly on the edges of the nostrils. A hot, tight or raised patch on the skin means same-day care</td><td>in-progress</td><td>GL-IDSA-SSTI-2014</td></tr>
+  <tr><td>Lasting plan: keep the added food and one supplement drink, weigh every two weeks, walk on five days a week, use the illness plan, and see the clinic every three months</td><td>in-progress</td><td>GL-GLIM-2019, GL-DIET-2021, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1888-04-15</strong> — New-patient visit for five days of tiredness, cough and fever <span class="muted">(ENC-001)</span></li>
+  <li><strong>1888-04-29</strong> — Two-week review after pneumonia, with a deafblind rehabilitation consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>1888-06-10</strong> — Eight-week review: recovery, weight and communication plan <span class="muted">(ENC-003)</span></li>
+  <li><strong>1888-08-12</strong> — Preventive visit <span class="muted">(ENC-004)</span></li>
+  <li><strong>1888-09-08</strong> — Same-day sick visit for a hot, raised patch on the face <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1888-10-14</strong> — Six-month care-plan review: weight, strength and illness plan <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Preventive Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Rehabilitation (deafblind services) referral</a></li><li><a href="notes/consult-01.md">Rehabilitation (deafblind services) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Preventive Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Rehabilitation (deafblind services) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Rehabilitation (deafblind services) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://archive.org/details/laurabridgmandr00hallgoog" target="_blank" rel="noreferrer">Howe M, Hall FH. Laura Bridgman: Dr. Howe&#39;s Famous Pupil and What He Taught Her</a></td>
+    <td>Little, Brown, Boston (Internet Archive scan)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://collections.nlm.nih.gov/catalog/nlm:nlmuid-8202700-bk" target="_blank" rel="noreferrer">Lamson MS. Life and Education of Laura Dewey Bridgman, the Deaf, Dumb, and Blind Girl</a></td>
+    <td>New England Publishing Company, Boston (National Library of Medicine digital collections)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://archive.org/details/anatomicalobserv00dona" target="_blank" rel="noreferrer">Donaldson HH. Anatomical Observations on the Brain and Several Sense-Organs of the Blind Deaf-Mute, Laura Dewey Bridgman</a></td>
+    <td>American Journal of Psychology 1890;3:293-342 and 1891;4:248-294 (Internet Archive scan)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://archive.org/details/laurabridgmanscr02perk" target="_blank" rel="noreferrer">Newspaper notices of her death, May 1889, in: Laura Bridgman Scrapbook, volume 2</a></td>
+    <td>Perkins School for the Blind (Internet Archive scan)</td>
+    <td>primary</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check pneumonia treated at home at a body mass index of 16.8, amoxicillin 3 g a day at 43 kg, five days of penicillin V for erysipelas of the face, and the diagnosis of severe malnutrition.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Her illnesses rest on two biographies that print her own letters and on the anatomical report with the autopsy (D). The illnesses of 1846 and 1852 are described without a diagnosis.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Two past periods of not eating are given in plain words, with one weight as printed and no diagnosis. No behavioral-health diagnosis; PHQ-2 scores 1, 0, 0 and 0.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI091-TD&amp;title=%5BHR-NI091-TD%5D%20Laura%20Bridgman%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI091-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
