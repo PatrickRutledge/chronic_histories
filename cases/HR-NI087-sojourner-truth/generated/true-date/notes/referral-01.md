@@ -33,7 +33,7 @@ The ulcer began as a scratch five months ago and has been covered with gauze onl
 
 - She was born Isabella, in Ulster County, New York, in or about 1797. No record of the day survives: births of enslaved people were rarely written down. **D**
 - She was enslaved from birth until she walked away with her infant daughter in 1826, a year before New York ended slavery. **D**
-- Her first language was that of the Netherlands, which the families who enslaved her spoke. When she was sold away at about nine she could speak no English. **D**
+- Her first language was Dutch, which the families who enslaved her spoke. When she was sold away at about nine she could speak no English. **D**
 - As a child, sold away from her family, she was beaten by an enslaver until her skin was cut open. She said that the scars remained for life. **D**
 - In 1826 she had what the Narrative calls a badly diseased hand, which limited her work. The man who enslaved her gave this as his reason for breaking his promise to free her early. **D**
 - She had five children; four survived infancy. **D**

@@ -76,8 +76,9 @@ try {
     $dir = New-ControlCase 'mention-mrn' { param($c) & $addMention $c; Add-SocialText $c 'Records filed under HR-ET007-SYN' }
     Assert-Control 'MRN of a figure named on purpose' (Invoke-Script $build @('-CaseDirectory', $dir)) "contains 'HR-ET007-SYN' from case HR-ET007"
 
-    # The reverse: ordinary words that contain another case's alias ("Ike", "Cash", "Grant") must not trip the check.
-    $dir = New-ControlCase 'no-leak' { param($c) Add-SocialText $c 'Likely to hike, cash a check, or grant a favor' }
+    # The reverse: ordinary words that contain another case's alias ("Ike", "Cash", "Grant"),
+    # or a language that is also an alias ("Dutch"), must not trip the check.
+    $dir = New-ControlCase 'no-leak' { param($c) Add-SocialText $c 'Likely to hike, cash a check, or grant a favor. Speaks Dutch' }
     $run = Invoke-Script $build @('-CaseDirectory', $dir)
     $results.Add([pscustomobject]@{ Control = 'ordinary words that contain an alias'; Result = $(if ($run.Exit -eq 0) { 'PASS' } else { 'FAIL' }); Detail = $(if ($run.Exit -eq 0) { 'not flagged' } else { 'flagged as leakage' }) })
 

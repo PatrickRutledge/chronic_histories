@@ -456,7 +456,9 @@ foreach ($file in $scanFiles) {
 
 # No other case's identity may appear in this case's files, except a figure the record names on
 # purpose in its documented history (identity.historical_mentions lists their case IDs). Another
-# case's MRN is never allowed.
+# case's MRN is never allowed. A nickname that is also the everyday name of a language is not searched
+# for on its own ("Dutch" is an alias in HR-ML008); that case's other names still are.
+$languageNames = @('Dutch')
 $mentioned = @($case.identity.historical_mentions | Where-Object { $_ })
 $others = @(foreach ($otherDir in Get-AllCaseDirectories $repoRoot) {
     $other = Get-Content -Raw -LiteralPath (Join-Path $otherDir 'case.json') | ConvertFrom-Json
@@ -466,7 +468,7 @@ $namesOf = { param($c) @(@($c.identity.display_name) + @($c.identity.aliases) | 
 $allNames = @(& $namesOf $case) + @($others | ForEach-Object { & $namesOf $_ })
 foreach ($other in $others) {
     $otherNames = & $namesOf $other
-    $markers = @($other.identity.synthetic_identity.mrn) + $(if ($mentioned -contains $other.case_id) { @() } else { $otherNames })
+    $markers = @($other.identity.synthetic_identity.mrn) + $(if ($mentioned -contains $other.case_id) { @() } else { @($otherNames | Where-Object { $languageNames -cnotcontains $_ }) })
     foreach ($marker in $markers) {
         # A name inside someone else's longer name ("Martin Luther" in "Martin Luther King Jr.") is not a match.
         $longer = @($allNames | Where-Object { $_.Length -gt $marker.Length -and $_.Contains($marker) -and $otherNames -notcontains $_ })
