@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Django Reinhardt — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Django Reinhardt</h1>
+    <div>Case HR-ML099-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>23 January 1910 – 16 May 1953</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1910-01-23</div>
+        <div class="card"><div class="label">Index visit</div>1946-04-14 at age 36</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML099-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> An old burn of the working hand in a 36-year-old guitarist. A sore that does not heal in a burn scar needs a biopsy, because skin cancer can grow there; most often, as here, the cause is rubbing over a bent knuckle. Look for the cause of the rubbing and remove it. Ask what the stiff fingers do before offering to straighten them: he uses them for chords, and an operation could take away more than it gives. Set out all the choices, no operation among them, and write down what would change the decision. Treat smoking at once and with medicine, because it slows healing. Hand therapy looks after the fingers that do most of the work. He does not read, so everything is spoken, shown and said back; a reminder sent as a text message fails and is recorded as a deviation. A fishhook in a numb scar shows why scars that cannot feel must be looked at.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML099-TD&amp;title=%5BHR-ML099-TD%5D%20Django%20Reinhardt%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>23 January 1910</td><td>Born in Liberchies, Belgium. His father left the family early.</td><td>CLM-0001, CLM-0016</td></tr>
+  <tr><td>About 1922</td><td>Began to earn his living as a musician. He did not go to school.</td><td>CLM-0002, CLM-0014, CLM-0015</td></tr>
+  <tr><td>26 October 1928</td><td>Burned in a caravan fire: back of the left hand and one leg. He refused amputation of the leg.</td><td>CLM-0003, CLM-0004, CLM-0005, CLM-0006, CLM-0009</td></tr>
+  <tr><td>January 1929</td><td>Probable operation on the hand in a private clinic.</td><td>CLM-0007, CLM-0008</td></tr>
+  <tr><td>1930</td><td>Playing again, with a new technique.</td><td>CLM-0010, CLM-0011, CLM-0012</td></tr>
+  <tr><td>By spring 1946</td><td>A leading jazz guitarist who smoked heavily and liked to fish.</td><td>CLM-0013, CLM-0017</td></tr>
+  <tr><td>November 1946</td><td>Toured the United States.</td><td>CLM-0018</td></tr>
+  <tr><td>Spring 1953</td><td>Headaches and numbness; he did not see a doctor.</td><td>CLM-0019</td></tr>
+  <tr><td>16 May 1953</td><td>Died at Fontainebleau of a brain hemorrhage.</td><td>CLM-0020</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Django Reinhardt was born Jean Reinhardt on 23 January 1910 in Liberchies, Belgium, into a Romani (Manouche) family.</strong><div class="muted">Anchors identity. The synthetic date of birth keeps 23 January.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.jazzmanouche.de/en/django-reinhardt-private-life-1-6-2/" target="_blank" rel="noreferrer">Django Reinhardt - private life (1/6)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He lived by music from his early teens, first on the banjo and then as a jazz guitarist known across Europe.</strong><div class="muted">Anchors the modern occupation: his hands are his living.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://thewalrus.ca/?p=32738" target="_blank" rel="noreferrer">Kirshner D. The Genius of Django</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 26 October 1928, aged 18, he was badly burned when a candle set fire to celluloid flowers in his caravan. Hospital administrative files show that he was in Lariboisière Hospital, Paris, from that day to 22 November. Later accounts often give 2 November as the date.</strong><div class="muted">The main anchor of the record. The hospital file fixes the date.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span><br><a href="https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2006x040x002/HSMx2006x040x002x0217.pdf" target="_blank" rel="noreferrer">Ségal A. Review of Pierre Marty, Django ressuscité (2005)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The back of the left hand was burned so deeply that bone could be seen, and one leg was burned from the knee to the flank.</strong><div class="muted">A deep burn of the back of the hand, which heals by scar.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span><br><a href="https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2006x040x002/HSMx2006x040x002x0217.pdf" target="_blank" rel="noreferrer">Ségal A. Review of Pierre Marty, Django ressuscité (2005)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Most accounts give the right leg. An army file of 1930 and one medical author give the left.</strong><div class="muted">The modern record uses the right thigh, as most sources do.</div></td>
+    <td>disputed</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span><br><a href="https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2006x040x002/HSMx2006x040x002x0217.pdf" target="_blank" rel="noreferrer">Ségal A. Review of Pierre Marty, Django ressuscité (2005)</a> <span class="relationship">disputes</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A surgeon advised amputation of the leg. He refused and was taken home, and was later treated at Saint-Louis Hospital. He kept the leg and walked again.</strong><div class="muted">Anchors his caution about operations, and shows that he weighed medical advice for himself.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The hand was probably operated on again in a private clinic in Paris in January 1929. The surgeon and the operation are not known.</strong><div class="muted">An earlier operation without a report. The modern team cannot know what was done.</div></td>
+    <td>probable</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span><br><a href="https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2006x040x002/HSMx2006x040x002x0217.pdf" target="_blank" rel="noreferrer">Ségal A. Review of Pierre Marty, Django ressuscité (2005)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He is often said to have spent eighteen months in bed or in the hospital. A French doctor who studied the case thinks this unlikely and supposes that he was treated as an outpatient.</strong><div class="muted">The length of the hospital stay is not settled.</div></td>
+    <td>disputed</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After the fire he was at first very low and almost silent. Asked what he was thinking of, he answered: &#39;à ma main&#39; (of my hand).</strong><div class="muted">A normal reaction to a grave injury, told by one early biographer. It passed as he began to play again.</div></td>
+    <td>probable</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The ring and little fingers of the left hand stayed bent for life. He taught himself a new way of playing, with the index and middle fingers for melodies and the two bent fingers pressed on the strings for some chords.</strong><div class="muted">The center of the record: the stiff fingers were not useless to him.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/24570018/" target="_blank" rel="noreferrer">Wininger M, Williams DJ. More with less: a comparative kinematical analysis of Django Reinhardt&#39;s adaptations to hand injury (PMID 24570018)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>A French doctor who studied photographs described a tight scar across the back of the hand, the middle joint of the ring finger fixed at about 90 degrees and that of the little finger at about 70, and a wide spread between the index and middle fingers. The thumb and the forearm looked normal.</strong><div class="muted">A reading of photographs long after his death, not an examination. The modern measurements start from it.</div></td>
+    <td>probable</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He seldom spoke of the injury and tended to hide the hand, sometimes in his trouser pocket. A French doctor also mentions a fear of fire.</strong><div class="muted">Anchors two parts of the modern plan: the pocket that rubs the sore, and fire safety at home.</div></td>
+    <td>probable</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He smoked heavily.</strong><div class="muted">Anchors the smoking thread. No count of cigarettes was found.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://thewalrus.ca/?p=32738" target="_blank" rel="noreferrer">Kirshner D. The Genius of Django</a> <span class="relationship">supports</span><br><a href="https://www.jazzmanouche.de/en/django-reinhardt-private-life-2-6-2/" target="_blank" rel="noreferrer">Django Reinhardt - private life (2/6)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He never went to school and could hardly read or write. He learned as an adult to sign his name.</strong><div class="muted">Anchors the communication plan: spoken and drawn, not written.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://thewalrus.ca/?p=32738" target="_blank" rel="noreferrer">Kirshner D. The Genius of Django</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>French was the language he used at work.</strong><div class="muted">Anchors the choice of a French interpreter.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father, a musician, left the family early. No illness of his is recorded in the source.</strong><div class="muted">Family history without health facts.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.jazzmanouche.de/en/django-reinhardt-private-life-1-6-2/" target="_blank" rel="noreferrer">Django Reinhardt - private life (1/6)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He liked fishing, billiards and painting.</strong><div class="muted">Anchors the modern sick visit and his leisure.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span><br><a href="https://thewalrus.ca/?p=32738" target="_blank" rel="noreferrer">Kirshner D. The Genius of Django</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In November 1946 he toured the United States and was photographed in New York with a guitar.</strong><div class="muted">Later than the modern episode in the shifted frame. He was playing at full strength eighteen years after the burn.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.loc.gov/resource/gottlieb.07301.0/" target="_blank" rel="noreferrer">Portrait of Django Reinhardt, Aquarium, New York, N.Y., ca. November 1946 (photograph by William P. Gottlieb)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1953 he complained of headaches and of numbness or trouble in his arms and hands. He did not want to see a doctor.</strong><div class="muted">Late sources without references. No blood pressure reading was found, so no diagnosis of high blood pressure is made.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span><br><a href="https://www.psaudio.com/blogs/copper/django-act-5" target="_blank" rel="noreferrer">Django, Act 5</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died on 16 May 1953 in the hospital at Fontainebleau, of a brain hemorrhage, at 43.</strong><div class="muted">History only.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.jazzmanouche.de/en/django-reinhardt-private-life-6-6-2/" target="_blank" rel="noreferrer">Django Reinhardt - private life (6/6)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sore that has not healed in the old burn scar, over the middle knuckle of the left ring finger</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Scar contracture of the left hand: ring and little fingers fixed in a bent position</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0010, CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Late effects of a deep burn: thin, tight scar on the back of the left hand, numb in patches and painful in the cold; scar on the right thigh and flank</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0003, CLM-0004, CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Tobacco use: about 25 cigarettes a day for 20 years</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0013</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Fishhook in the skin of the back of the left hand</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0017</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.4 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>8.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.92 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.3%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-14</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>2</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-04-28</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-05-26</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-05-26</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-06-24</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-07-21</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-07-21</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-09-08</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-09-08</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>3</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-09-08</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>2</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1946-10-13</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1946-04-14</td><td>Body height</td><td>174 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Body weight</td><td>73 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Body mass index (BMI) [Ratio]</td><td>24.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Body height</td><td>174 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Body weight</td><td>73.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Body mass index (BMI) [Ratio]</td><td>24.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-04-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Body height</td><td>174 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Body weight</td><td>73.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Body mass index (BMI) [Ratio]</td><td>24.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-05-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Body height</td><td>174 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Body weight</td><td>74 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Body mass index (BMI) [Ratio]</td><td>24.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-06-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Body height</td><td>174 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Body weight</td><td>74.7 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Body mass index (BMI) [Ratio]</td><td>24.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Respiratory rate</td><td>13 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-07-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Body height</td><td>174 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Body weight</td><td>75.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Body mass index (BMI) [Ratio]</td><td>24.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Respiratory rate</td><td>13 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-09-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Body height</td><td>174 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Body weight</td><td>75 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>24.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Respiratory rate</td><td>13 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1946-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Professional guitarist. Plays four or five evenings a week, two hours at a time, and practices most afternoons. An autumn concert tour abroad is planned</li><li><span class="badge grade-S" title="Synthetic">S</span> Smokes about 25 cigarettes a day, since he was 16; often holds the cigarette in the left hand. Has never tried a medicine to stop. Drinks wine two to four times a month, one or two glasses</li><li><span class="badge grade-S" title="Synthetic">S</span> Never went to school. Signs his name but does not read or write, and said so when asked in private. He wants things explained aloud, drawn, or recorded on his phone</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: French for health care, with a professional interpreter at every visit. He speaks Romani at home and was asked whether he would like a Romani interpreter; he chose French</li><li><span class="badge grade-S" title="Synthetic">S</span> Romani (Manouche). Asked what we should know, he said: &#39;Ask me, not my cousins, and don&#39;t guess.&#39; Family members come along when he wants them</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives with his partner and their small child in an apartment, and in a camper in summer. Uneasy near open flames since the fire; keeps no candles</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Right-handed; the left hand works the neck of the guitar. Plays melodies with the index and middle fingers and hooks the two bent fingers over the thin strings for chords. The hand now aches after 30 minutes of playing; it used to last two hours. Buttons, cutlery and driving are no trouble. Walks without a limp</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Friendly and quick; kept the left hand in his trouser pocket until asked, and was asked before it was touched. Left hand: pale, thin, shiny scar over the back, from the wrist to the ring and little fingers. Over the middle knuckle of the ring finger an open sore 8 by 6 mm, shallow, with a crust that bleeds when lifted; edge flat, not hard or raised; no pus, warmth or smell; no tendon or bone in view. Knuckles at the base of the ring and little fingers bend from 0 to 35 and 0 to 25 degrees. Middle joints fixed at 90 degrees (ring) and 70 degrees (little finger). Thumb, index and middle fingers move fully. Touch is missing in patches of the scar and normal at all fingertips. Fingers warm; they pale quickly in the cold. Grip 27 kg left, 46 kg right. No enlarged glands at the elbow or in the armpit. Scar of the right thigh and flank soft and closed. Heart and lungs normal; blood pressure normal</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> White petrolatum ointment, a thin layer on the sore and the thin scar</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 0.5 mg oral tablet, first week</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 1 mg oral tablet, one twice a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> X-ray of the left hand: ring and little fingers bent at the middle joint, the joint surfaces of both narrowed and partly fused; no bone infection, no foreign body, bone under the sore intact</li><li><span class="badge grade-S" title="Synthetic">S</span> Punch biopsy of the sore on the left ring finger, two samples of 3 mm, one from the edge and one from the base, under local anesthesia</li><li><span class="badge grade-S" title="Synthetic">S</span> Hand therapy, eight weekly sessions: bending of the knuckles at the base of the ring and little fingers, strength and rest for the index and middle fingers, scar massage once the skin had closed, playing posture</li><li><span class="badge grade-S" title="Synthetic">S</span> Removal of a small barbed fishhook from the back of the left hand under local anesthesia: point pushed through the skin, barb cut off, hook drawn back; the hook was complete</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 15 minutes, with his consent and an interpreter</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1939-05-14: Tdap vaccine, from the vaccination card he brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 1946-04-14: Pneumococcal vaccine (PCV20), one dose, advised for adults who smoke</li><li><span class="badge grade-S" title="Synthetic">S</span> 1946-06-24: Tdap vaccine, given for the fishhook wound seven years after the last dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1946-10-13: Influenza vaccine, this season&#39;s</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 26 October 1928: Deep burn of the back of the left hand and of one leg in a caravan fire at 18; four weeks in the hospital, then further treatment elsewhere <span class="muted">(CLM-0003, CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> Late 1928: Refused amputation of the burned leg; the leg healed and he walks without a limp <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> January 1929: Probable second operation on the left hand in a private clinic; no report exists <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> Winter 1928: Low and almost silent in the first time after the fire; better as he began to play again <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> By 1930: Ring and little fingers of the left hand bent and stiff since the burn; he taught himself to play with the rest <span class="muted">(CLM-0010)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Left the family early; no illness recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Closed skin over the knuckle</td><td>1946-07-21</td><td>completed</td><td>Met: closed since four weeks before the twelve-week review</td></tr>
+  <tr><td>Play a full evening again, and keep every chord he has</td><td>1946-10-13</td><td>completed</td><td>Met: two sets of an hour with a break, pain 1 of 10, all chords kept</td></tr>
+  <tr><td>No cigarettes</td><td>1946-10-13</td><td>completed</td><td>Met: none for 19 weeks</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Hand and burn surgery consultation within two weeks, for a biopsy of the sore and advice on the bent fingers</td><td>completed</td><td>GL-MARJOLIN-2025</td></tr>
+  <tr><td>Stop the rubbing: the hand stays out of the trouser pocket, a soft dressing by day, a loose cotton glove outdoors</td><td>in-progress</td><td></td></tr>
+  <tr><td>Ointment and a non-stick dressing twice a day; one photograph a week on his phone, always beside a coin</td><td>completed</td><td>GL-PETROLATUM-LABEL</td></tr>
+  <tr><td>Shorter playing: 20 minutes, then a 10-minute rest; no concert is cancelled unless the sore gets bigger</td><td>completed</td><td></td></tr>
+  <tr><td>Everything important is spoken in French, drawn or recorded on his phone, and he says it back. No letters or text messages without a call</td><td>in-progress</td><td>GL-ROMA-2018</td></tr>
+  <tr><td>Talk about stopping smoking and the medicines that help; he decides at the next visit</td><td>completed</td><td>GL-USPSTF-TOB-2021, GL-ATS-2020, GL-SMOKEHEAL-2012</td></tr>
+  <tr><td>Call the same day for redness that spreads, pus, fever, swelling of the whole finger, or a finger that suddenly cannot move as before</td><td>completed</td><td></td></tr>
+  <tr><td>Biopsy of the sore, two samples. The result is given by telephone in French within a week, by a person and not by message</td><td>completed</td><td>GL-MARJOLIN-2025</td></tr>
+  <tr><td>No operation on the ring and little fingers now. It is looked at again if the biopsy shows cancer, if the sore comes back or has not closed in 12 weeks, if pain stops him from playing, or if he asks</td><td>in-progress</td><td>GL-LASER-2021</td></tr>
+  <tr><td>Hand therapy once a week for eight weeks, with his guitar in the room</td><td>completed</td><td>GL-SPLINT-2012, GL-ORTHOSIS-2011</td></tr>
+  <tr><td>Varenicline for 12 weeks, with a date to stop smoking one week after the first tablet, and at least four talks about it</td><td>completed</td><td>GL-VARENICLINE-LABEL, GL-ATS-2020, GL-USPSTF-TOB-2021</td></tr>
+  <tr><td>Telephone call three days after every new stop date, made by a nurse with an interpreter. His chart now opens with &#39;Does not read: call&#39;</td><td>completed</td><td>GL-USPSTF-TOB-2021, GL-ROMA-2018</td></tr>
+  <tr><td>Soft silicone sleeve over the ring finger knuckle outdoors, when fishing and at night, from the day the skin has closed</td><td>in-progress</td><td></td></tr>
+  <tr><td>Fishing rules: barbs pressed flat, a glove on the left hand, and a look at the whole scar in good light each time he comes home</td><td>in-progress</td><td></td></tr>
+  <tr><td>Varenicline for 12 more weeks, 24 in all</td><td>completed</td><td>GL-VARENICLINE-LABEL, GL-ATS-2020</td></tr>
+  <tr><td>Prevention plan: blood tests for hepatitis B, hepatitis C and HIV once; influenza vaccine in the autumn; smoke alarms at home and in the camper</td><td>completed</td><td>GL-CDC-HBV, GL-USPSTF-HCV-2020, GL-USPSTF-HIV-2019, GL-CDC-IMZ-NOTES, GL-PREV-2026</td></tr>
+  <tr><td>Scar check once a month by himself and once a year here, for life. Any sore that is open for four weeks, bleeds or grows a raised edge is shown to a doctor, also on tour</td><td>in-progress</td><td>GL-MARJOLIN-2025</td></tr>
+  <tr><td>Tour kit: ointment, dressings, two silicone sleeves, warm gloves, a recorded message in French and English about his hand for any doctor, and a number that is answered by a person</td><td>in-progress</td><td>GL-ROMA-2018</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1946-04-14</strong> — New patient visit: a sore in an old burn scar on the left hand that has not healed in ten weeks, in a professional guitarist <span class="muted">(ENC-001)</span></li>
+  <li><strong>1946-04-28</strong> — Two-week review, with the hand and burn surgery consultation and a biopsy the same day; start of treatment to stop smoking <span class="muted">(ENC-002)</span></li>
+  <li><strong>1946-05-26</strong> — Four weeks after the biopsy: result, sore, hand therapy and smoking <span class="muted">(ENC-003)</span></li>
+  <li><strong>1946-06-24</strong> — Same-day sick visit for a fishhook in the back of the left hand <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>1946-07-21</strong> — Twelve-week review: closed skin, hand function, and longer treatment to stay off cigarettes <span class="muted">(ENC-005)</span></li>
+  <li><strong>1946-09-08</strong> — Periodic preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>1946-10-13</strong> — Six-month care-plan review before an autumn concert tour <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Hand and burn surgery referral</a></li><li><a href="notes/consult-01.md">Hand and burn surgery consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Hand and burn surgery referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Hand and burn surgery consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://djangobooks.com/forum/uploads/editor/zk/8sgtadfyg5ux.pdf" target="_blank" rel="noreferrer">Cougoul P. Brûlure et autorééducation. Le cas de Django Reinhardt (1910-1953) [Burn and self-rehabilitation: the case of Django Reinhardt]</a></td>
+    <td>French quarterly no. 66, 2010, Montauban; copy posted on the Djangobooks forum</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://numerabilis.u-paris.fr/ressources/pdf/sfhm/hsm/HSMx2006x040x002/HSMx2006x040x002x0217.pdf" target="_blank" rel="noreferrer">Ségal A. Review of Pierre Marty, Django ressuscité (2005)</a></td>
+    <td>Histoire des sciences médicales 40(2), 2006, pages 217-218; Numerabilis, Université Paris Cité</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/24570018/" target="_blank" rel="noreferrer">Wininger M, Williams DJ. More with less: a comparative kinematical analysis of Django Reinhardt&#39;s adaptations to hand injury (PMID 24570018)</a></td>
+    <td>Prosthetics and Orthotics International</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/reinhardt-django" target="_blank" rel="noreferrer">Reinhardt, Django</a></td>
+    <td>Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://thewalrus.ca/?p=32738" target="_blank" rel="noreferrer">Kirshner D. The Genius of Django</a></td>
+    <td>The Walrus</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.jazzmanouche.de/en/django-reinhardt-private-life-6-6-2/" target="_blank" rel="noreferrer">Django Reinhardt - private life (6/6)</a></td>
+    <td>Jazz-Manouche.de</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.jazzmanouche.de/en/django-reinhardt-private-life-2-6-2/" target="_blank" rel="noreferrer">Django Reinhardt - private life (2/6)</a></td>
+    <td>Jazz-Manouche.de</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.jazzmanouche.de/en/django-reinhardt-private-life-1-6-2/" target="_blank" rel="noreferrer">Django Reinhardt - private life (1/6)</a></td>
+    <td>Jazz-Manouche.de</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.loc.gov/resource/gottlieb.07301.0/" target="_blank" rel="noreferrer">Portrait of Django Reinhardt, Aquarium, New York, N.Y., ca. November 1946 (photograph by William P. Gottlieb)</a></td>
+    <td>Library of Congress</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://www.psaudio.com/blogs/copper/django-act-5" target="_blank" rel="noreferrer">Django, Act 5</a></td>
+    <td>Copper Magazine, issue 91, PS Audio</td>
+    <td>biography</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the choice of no operation, hand therapy without a splint, 24 weeks of varenicline, and no antibiotic after the fishhook.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1953; the recent-death rule does not apply. The main source is an article by a French doctor based on hospital archives and photographs. No medical record of his survives in the archives searched. Sources differ on the date of the fire, the leg, and the time in the hospital.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>No behavioral-health diagnosis other than tobacco use; no safety assessment is required. Disability is described without pity. The word Romani is used; an older word stands only in the title of one cited review. No real relative or physician has a part in the modern episode.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML099-TD&amp;title=%5BHR-ML099-TD%5D%20Django%20Reinhardt%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML099-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
