@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toussaint Louverture — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Toussaint Louverture</h1>
+    <div>Case HR-EN031 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>About 1743; the exact date is uncertain – 7 April 1803</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1968-05-20</div>
+        <div class="card"><div class="label">Index visit</div>2026-01-13 at age 57</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-EN031-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Assess an old, untreated face and jaw injury in a 57-year-old man with missing and loose teeth, pain on chewing and frequent headaches. Rule out giant cell arteritis on the first day, because new headache and jaw pain after 50 can threaten sight. Recognize that frequent ibuprofen feeds the headaches. Treat the source of dental infection without an antibiotic. Choose jaw exercise over a splint or operation, and replace teeth in a way the patient can live with. Check a retained metal object for lead and before any MRI. Tell influenza from pneumonia or an inhaled tooth fragment two weeks after dental surgery. Provide a professional interpreter everywhere, and correct the lapse when one was missing.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN031&amp;title=%5BHR-EN031%5D%20Toussaint%20Louverture%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>About 1743</td><td>Born enslaved on the Bréda plantation near Cap-Français, Saint-Domingue (now Haiti).</td><td>CLM-0001, CLM-0002, CLM-0011</td></tr>
+  <tr><td>By 1776</td><td>A free man.</td><td>CLM-0002</td></tr>
+  <tr><td>1791</td><td>Joined the rising against slavery, first as a healer.</td><td>CLM-0005</td></tr>
+  <tr><td>Mid-1790s</td><td>Wounded many times in the campaigns against British and Spanish forces: a ball in the right hip, and a cannonball blow to the head that cost him most of his teeth.</td><td>CLM-0006, CLM-0007, CLM-0008</td></tr>
+  <tr><td>June 1802</td><td>Arrested and deported to France; held in the Fort de Joux.</td><td>CLM-0012</td></tr>
+  <tr><td>20 October 1802</td><td>The commandant reported fever and five teeth pulled.</td><td>CLM-0013</td></tr>
+  <tr><td>30 October 1802</td><td>Headaches and pains reported; medical care refused.</td><td>CLM-0014</td></tr>
+  <tr><td>January to March 1803</td><td>Dry cough, fever, stomach pain, swollen face and a changed voice.</td><td>CLM-0015</td></tr>
+  <tr><td>7 April 1803</td><td>Died in the Fort de Joux; the post-mortem report named apoplexy and pleuropneumonia.</td><td>CLM-0016, CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born about 1743 on the Bréda plantation near Cap-Français in the French colony of Saint-Domingue, now Haiti. The exact date is uncertain; 20 May 1743 is the date printed by his memoir&#39;s first editor.</strong><div class="muted">His age at every event is uncertain by a few years.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/memoires-du-general-toussaint-louverture-ecrits-...-toussaint-louverture-bpt-6k-5470300x" target="_blank" rel="noreferrer">Mémoires du général Toussaint-L&#39;Ouverture écrits par lui-même, ed. Saint-Rémy [Memoirs of General Toussaint L&#39;Ouverture Written by Himself]. Paris, 1853</a> <span class="relationship">supports</span><br><a href="https://www.culture.gouv.fr/regions/drac-bourgogne-franche-comte/Actualite-a-la-Une/Les-220-ans-de-Toussaint-Louverture" target="_blank" rel="noreferrer">Les 220 ans de Toussaint Louverture [220 Years of Toussaint Louverture]</a> <span class="relationship">supports</span><br><a href="https://heritage.bnf.fr/france-ameriques/en/toussaint-louverture-destiny-and-contradictions" target="_blank" rel="noreferrer">Toussaint Louverture: Destiny and Contradictions</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was enslaved from birth and was free by the 1770s.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span><br><a href="https://www.culture.gouv.fr/regions/drac-bourgogne-franche-comte/Actualite-a-la-Une/Les-220-ans-de-Toussaint-Louverture" target="_blank" rel="noreferrer">Les 220 ans de Toussaint Louverture [220 Years of Toussaint Louverture]</a> <span class="relationship">supports</span><br><a href="https://heritage.bnf.fr/france-ameriques/en/toussaint-louverture-destiny-and-contradictions" target="_blank" rel="noreferrer">Toussaint Louverture: Destiny and Contradictions</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Tradition says that he was a sickly child, nicknamed for being thin as a stick, who made himself strong by swimming, running and riding.</strong><div class="muted">Told long afterwards; the cited historians call it legend.</div></td>
+    <td>disputed</td>
+    <td><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He grew up with the Fon language of his parents and with Haitian Creole, and learned French as a further language. As an adult he used Creole in speech and French in writing.</strong><div class="muted">How often he spoke Fon as an adult is debated.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span><br><a href="https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales-english-edition/article/what-language-did-toussaint-louverture-speak-the-fort-de-joux-memoir-and-the-origins-of-haitian-kreyol/88A9943D6A0A3E8D2A18CF82C6D84B0C" target="_blank" rel="noreferrer">Girard P. What Language Did Toussaint Louverture Speak? The Fort de Joux Memoir and the Origins of Haitian Kreyol</a> <span class="relationship">supports</span><br><a href="https://www.gresham.ac.uk/sites/default/files/transcript/2022-10-17-1800-HAZAREESINGH-T.pdf" target="_blank" rel="noreferrer">Hazareesingh S. Toussaint Louverture and the Haitian Revolution (lecture transcript, 17 October 2022)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He knew the healing plants of the island and first joined the rising of 1791 as a healer, not a fighter.</strong><div class="muted">Reason to ask about plant remedies.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.gresham.ac.uk/sites/default/files/transcript/2022-10-17-1800-HAZAREESINGH-T.pdf" target="_blank" rel="noreferrer">Hazareesingh S. Toussaint Louverture and the Haitian Revolution (lecture transcript, 17 October 2022)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In his memoir he wrote that a ball had struck him in the right hip and was still in his body.</strong><div class="muted">His own words. No examination of the hip survives.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoires-du-general-toussaint-louverture-ecrits-...-toussaint-louverture-bpt-6k-5470300x" target="_blank" rel="noreferrer">Mémoires du général Toussaint-L&#39;Ouverture écrits par lui-même, ed. Saint-Rémy [Memoirs of General Toussaint L&#39;Ouverture Written by Himself]. Paris, 1853</a> <span class="relationship">supports</span><br><a href="https://docsouth.unc.edu/neh/beard63/beard63.html" target="_blank" rel="noreferrer">Beard JR (ed. Redpath J). Toussaint L&#39;Ouverture: A Biography and Autobiography. Boston, 1863, with an English translation of his memoir and of the post-mortem report</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In his memoir he wrote that a cannonball had struck his head with great force and shaken his jaw so badly that most of his teeth fell out and the rest were still very loose.</strong><div class="muted">He gives no date. He tells it with his campaigns against British and Spanish forces in the 1790s.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoires-du-general-toussaint-louverture-ecrits-...-toussaint-louverture-bpt-6k-5470300x" target="_blank" rel="noreferrer">Mémoires du général Toussaint-L&#39;Ouverture écrits par lui-même, ed. Saint-Rémy [Memoirs of General Toussaint L&#39;Ouverture Written by Himself]. Paris, 1853</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/memoires-du-general-toussaint-louverture-ecrits-...-toussaint-louverture-bpt-6k-5470300x" target="_blank" rel="noreferrer">Mémoires du général Toussaint-L&#39;Ouverture écrits par lui-même, ed. Saint-Rémy [Memoirs of General Toussaint L&#39;Ouverture Written by Himself]. Paris, 1853</a> <span class="relationship">context</span><br><a href="https://docsouth.unc.edu/neh/beard63/beard63.html" target="_blank" rel="noreferrer">Beard JR (ed. Redpath J). Toussaint L&#39;Ouverture: A Biography and Autobiography. Boston, 1863, with an English translation of his memoir and of the post-mortem report</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span><br><a href="https://www.gresham.ac.uk/sites/default/files/transcript/2022-10-17-1800-HAZAREESINGH-T.pdf" target="_blank" rel="noreferrer">Hazareesingh S. Toussaint Louverture and the Haitian Revolution (lecture transcript, 17 October 2022)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He counted seventeen wounds in all, received on different occasions.</strong><div class="muted">His own count.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/memoires-du-general-toussaint-louverture-ecrits-...-toussaint-louverture-bpt-6k-5470300x" target="_blank" rel="noreferrer">Mémoires du général Toussaint-L&#39;Ouverture écrits par lui-même, ed. Saint-Rémy [Memoirs of General Toussaint L&#39;Ouverture Written by Himself]. Paris, 1853</a> <span class="relationship">supports</span><br><a href="https://docsouth.unc.edu/neh/beard63/beard63.html" target="_blank" rel="noreferrer">Beard JR (ed. Redpath J). Toussaint L&#39;Ouverture: A Biography and Autobiography. Boston, 1863, with an English translation of his memoir and of the post-mortem report</a> <span class="relationship">supports</span><br><a href="https://www.gresham.ac.uk/sites/default/files/transcript/2022-10-17-1800-HAZAREESINGH-T.pdf" target="_blank" rel="noreferrer">Hazareesingh S. Toussaint Louverture and the Haitian Revolution (lecture transcript, 17 October 2022)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Whether the jaw was broken is not known. A blow that loosens most of the teeth can also break the jaw, but no account describes a fracture.</strong><div class="muted">A retrospective reading made for this record.</div></td>
+    <td>possible</td>
+    <td><a href="https://archive.org/details/memoires-du-general-toussaint-louverture-ecrits-...-toussaint-louverture-bpt-6k-5470300x" target="_blank" rel="noreferrer">Mémoires du général Toussaint-L&#39;Ouverture écrits par lui-même, ed. Saint-Rémy [Memoirs of General Toussaint L&#39;Ouverture Written by Himself]. Paris, 1853</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He married twice and brought up several children, among them Placide, whom he adopted, Isaac and Saint-Jean.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span><br><a href="https://heritage.bnf.fr/france-ameriques/en/toussaint-louverture-destiny-and-contradictions" target="_blank" rel="noreferrer">Toussaint Louverture: Destiny and Contradictions</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His parents were Hippolyte, brought from West Africa in slavery, and Pauline, whom Hippolyte married on the plantation. The cited source gives no health history for either.</strong></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was arrested in June 1802, deported to France and held alone in the Fort de Joux, in the Jura mountains, until he died.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://heritage.bnf.fr/france-ameriques/en/toussaint-louverture-destiny-and-contradictions" target="_blank" rel="noreferrer">Toussaint Louverture: Destiny and Contradictions</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/documentsinedits00loui" target="_blank" rel="noreferrer">Documents inédits pour l&#39;histoire. Correspondance concernant l&#39;emprisonnement et la mort de Toussaint Louverture, ed. Moupeau [Unpublished Documents for History: Correspondence on the Imprisonment and Death of Toussaint Louverture]. Port-au-Prince, 1920</a> <span class="relationship">supports</span><br><a href="https://www.culture.gouv.fr/regions/drac-bourgogne-franche-comte/Actualite-a-la-Une/Les-220-ans-de-Toussaint-Louverture" target="_blank" rel="noreferrer">Les 220 ans de Toussaint Louverture [220 Years of Toussaint Louverture]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In October 1802 the commandant of the fort wrote that he had had several bouts of fever that month and had had five teeth pulled, and that a doctor and a surgeon had treated him with herb teas and other remedies.</strong><div class="muted">Contradicts later accounts that no doctor ever saw him there alive.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/documentsinedits00loui" target="_blank" rel="noreferrer">Documents inédits pour l&#39;histoire. Correspondance concernant l&#39;emprisonnement et la mort de Toussaint Louverture, ed. Moupeau [Unpublished Documents for History: Correspondence on the Imprisonment and Death of Toussaint Louverture]. Port-au-Prince, 1920</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At the end of October 1802 the commandant reported continual ailments from old pains, headaches, some fever and constant complaints of cold. He wrote that he would give him no doctor or surgeon, on the stated ground that Black people were made differently from Europeans.</strong><div class="muted">Care refused on a false belief about race.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/documentsinedits00loui" target="_blank" rel="noreferrer">Documents inédits pour l&#39;histoire. Correspondance concernant l&#39;emprisonnement et la mort de Toussaint Louverture, ed. Moupeau [Unpublished Documents for History: Correspondence on the Imprisonment and Death of Toussaint Louverture]. Port-au-Prince, 1920</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Letters from January to March 1803 describe body pains, fever, a very dry cough that became constant, stomach pain with vomiting, a swollen face, a left arm kept in a sling because of pain, and a changed voice.</strong><div class="muted">The letters are a jailer&#39;s observations, not a medical examination.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/documentsinedits00loui" target="_blank" rel="noreferrer">Documents inédits pour l&#39;histoire. Correspondance concernant l&#39;emprisonnement et la mort de Toussaint Louverture, ed. Moupeau [Unpublished Documents for History: Correspondence on the Imprisonment and Death of Toussaint Louverture]. Port-au-Prince, 1920</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was found dead in his chair by the fire on 7 April 1803. The post-mortem report found pus and congestion in the right lung and its lining, the lining stuck to most of the lung, engorged vessels and fluid in the head, and signs of long illness. The doctors gave apoplexy and pleuropneumonia as the causes.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/documentsinedits00loui" target="_blank" rel="noreferrer">Documents inédits pour l&#39;histoire. Correspondance concernant l&#39;emprisonnement et la mort de Toussaint Louverture, ed. Moupeau [Unpublished Documents for History: Correspondence on the Imprisonment and Death of Toussaint Louverture]. Port-au-Prince, 1920</a> <span class="relationship">supports</span><br><a href="https://docsouth.unc.edu/neh/beard63/beard63.html" target="_blank" rel="noreferrer">Beard JR (ed. Redpath J). Toussaint L&#39;Ouverture: A Biography and Autobiography. Boston, 1863, with an English translation of his memoir and of the post-mortem report</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>In modern terms the lung findings fit a severe pneumonia with infection of the lining of the lung. The head findings do not show clearly that he had a stroke.</strong><div class="muted">A retrospective reading made for this record; other explanations cannot be excluded.</div></td>
+    <td>possible</td>
+    <td><a href="https://archive.org/details/documentsinedits00loui" target="_blank" rel="noreferrer">Documents inédits pour l&#39;histoire. Correspondance concernant l&#39;emprisonnement et la mort de Toussaint Louverture, ed. Moupeau [Unpublished Documents for History: Correspondence on the Imprisonment and Death of Toussaint Louverture]. Port-au-Prince, 1920</a> <span class="relationship">derived_from</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Missing upper front teeth and loose neighboring teeth since a blow to the face six years before intake, with difficulty chewing</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pain in the left jaw on chewing and headaches on most days, cause under evaluation</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Round metal object in the soft tissue behind the right hip from an old wound, outside the joint</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Two infected roots left in the upper left jaw after the old injury, draining into the mouth</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Old fracture of the left jaw joint neck, healed slightly short, with a small change in the bite</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Painful chewing muscles on the left, a cause of temple headache</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Headache made more frequent by taking ibuprofen on about twenty days a month</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Influenza A with cough and a clear chest X-ray</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood by Westergren method</td>
+    <td>9 mm/h<div class="muted">Reference 0-15 mm/h</div></td>
+    <td>http://loinc.org · 4537-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.3 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>242 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.96 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>92 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Lead [Mass/volume] in Venous blood</td>
+    <td>2.1 ug/dL<div class="muted">Reference Below 5.0</div></td>
+    <td>http://loinc.org · 77307-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-27</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.4 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>205 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>1.9 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>88 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>168 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>56 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>82 mg/dL<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>96 mg/dL<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Lead [Mass/volume] in Venous blood</td>
+    <td>2 ug/dL<div class="muted">Reference Below 5.0</div></td>
+    <td>http://loinc.org · 77307-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-01-13</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body weight</td><td>62 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body mass index (BMI) [Ratio]</td><td>22.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Body weight</td><td>62.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Body mass index (BMI) [Ratio]</td><td>22.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body weight</td><td>61.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body mass index (BMI) [Ratio]</td><td>22.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Heart rate</td><td>96 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body temperature</td><td>38.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body weight</td><td>63 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body mass index (BMI) [Ratio]</td><td>23.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body weight</td><td>63.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>23.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body weight</td><td>64.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>23.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body weight</td><td>64.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>23.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: general and head of a regional administration. He speaks in public most weeks and travels long distances, often on horseback</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Haitian Creole for conversation, French for anything written. He asked for a professional Haitian Creole interpreter at every visit and does not want family to interpret</li><li><span class="badge grade-S" title="Synthetic">S</span> Born in Haiti. Lives with his wife and children. Private insurance with dental cover</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: none. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Plant remedies: drinks ginger and lemongrass teas and chews cloves for tooth pain; knows medicinal plants well and is glad to be asked</li><li><span class="badge grade-S" title="Synthetic">S</span> Violence and war in his past. Staff ask before touching his face or uncovering scars, explain each step, and stop when he raises a hand</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. Cuts meat small and avoids bread crust, raw fruit and nuts; meals take twice as long as his family&#39;s. Speech clear but with a whistle on s sounds. Rides and walks without hip pain</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, precise and courteous; follows the discussion closely through the interpreter and corrects details in French</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood steady, short of sleep; PHQ-2 score 1. No nightmares or flashbacks when asked</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 200 mg tablets, two at a time, bought without prescription and taken on about twenty days a month for headache and jaw pain; stopped at intake</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets, two for a bad headache, on no more than two days a week</li><li><span class="badge grade-S" title="Synthetic">S</span> Chlorhexidine 0.12 percent mouth rinse, 15 mL for 30 seconds twice a day, then spat out, from the day before the teeth were removed to six days after</li><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 400 mg three times a day with food for three days after the teeth were removed, then stop</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> X-ray of the right hip: one round metal object, 14 mm across, in the soft tissue behind the hip; joint normal and no metal inside it</li><li><span class="badge grade-S" title="Synthetic">S</span> Panoramic X-ray of the jaws: six upper teeth missing (four incisors, left canine, left first premolar), with two roots left under the gum; little bone around the right canine, right first premolar and left second premolar; lower teeth all present</li><li><span class="badge grade-S" title="Synthetic">S</span> Cone beam CT of the jaws and face: old healed fracture of the left jaw joint neck, 3 mm short; infection at the tips of both remaining roots; thin bone in the upper front jaw; no metal and no growth</li><li><span class="badge grade-S" title="Synthetic">S</span> Two infected roots removed from the upper left jaw through a small gum flap, under local anesthetic</li><li><span class="badge grade-S" title="Synthetic">S</span> Three upper teeth without bone support removed: right canine, right first premolar and left second premolar; every tooth and root counted and complete</li><li><span class="badge grade-S" title="Synthetic">S</span> Temporary partial upper denture fitted the same day, so that he left with front teeth</li><li><span class="badge grade-S" title="Synthetic">S</span> Influenza A test on a nose swab: positive</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: clear lungs, no fluid and no tooth fragment</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Tuberculosis blood test (interferon gamma release assay): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B triple panel: no infection and no immunity</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Permanent partial upper denture with a cobalt-chromium frame fitted, replacing nine teeth</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood, returned by post: negative</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-16: Tetanus, diphtheria and pertussis (Tdap) vaccine; last tetanus dose eleven years ago, never had Tdap</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-16: Pneumococcal conjugate vaccine PCV21, single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-14: Hepatitis B vaccine (Heplisav-B), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-14: Recombinant zoster vaccine, dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Influenza vaccine, this season</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Hepatitis B vaccine (Heplisav-B), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Recombinant zoster vaccine, dose 2 of 2</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-R" title="Retrospective">R</span> Childhood: Said by tradition to have been a thin and sickly child <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> Mid-1790s: Wounded in the right hip by a ball that was never removed <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> Mid-1790s: Struck on the head by a cannonball; jaw badly shaken, most teeth lost and the rest left loose <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> By 1800: Seventeen wounds in all, by his own count <span class="muted">(CLM-0008)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: No illness recorded; age and cause of death not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> mother: No illness recorded; age and cause of death not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Headache on fewer than ten days a month, with pain relievers on no more than two days a week</td><td>2026-04-14</td><td>completed</td><td>Headache on eight days in the past month; acetaminophen on five</td></tr>
+  <tr><td>Jaw pain on chewing at 2 out of 10 or less</td><td>2026-04-14</td><td>completed</td><td>Pain 2 out of 10</td></tr>
+  <tr><td>Eat an ordinary meal, with meat, bread and fruit, at the family table</td><td>2026-07-14</td><td>completed</td><td>Eats meat, bread and ripe fruit with the permanent denture; nuts still avoided</td></tr>
+  <tr><td>Regain the weight lost in the six months before intake (3 kg)</td><td>2026-10-13</td><td>completed</td><td>64.8 kg, up 2.8 kg; nearly met</td></tr>
+  <tr><td>Speak in public without covering his mouth</td><td>2026-10-13</td><td>completed</td><td>Speaks weekly without covering his mouth; no whistle on s sounds</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Oral and maxillofacial surgery consultation in two weeks, with a jaw scan the same morning: find the source of the pain and plan the repair of the teeth</td><td>completed</td><td>GL-TMD-BMJ-2023</td></tr>
+  <tr><td>Same-day blood tests for inflammation of the head arteries, because he is over 50 with new headaches and pain on chewing</td><td>completed</td><td>GL-GCA-2020</td></tr>
+  <tr><td>Stop ibuprofen now; keep a headache diary; acetaminophen for a bad headache on no more than two days a week</td><td>completed</td><td>GL-MOH-EAN-2020, GL-MOH-S1-2022, GL-OTC-APAP</td></tr>
+  <tr><td>X-ray of the right hip and a blood lead test for the metal left from the old wound. No MRI until a radiologist has seen the X-ray</td><td>completed</td><td>GL-MMWR-LEAD-2017, GL-MRI-BALLISTIC-2026</td></tr>
+  <tr><td>Professional Haitian Creole interpreter at every visit, and written plans in French</td><td>in-progress</td><td>GL-INTERP-2007</td></tr>
+  <tr><td>Ask before touching his face; explain each step; a raised hand stops everything</td><td>in-progress</td><td>GL-INTERP-2007</td></tr>
+  <tr><td>Soft food with protein at each meal until chewing is comfortable; weight at every visit</td><td>completed</td><td>GL-ADA-PARTIAL</td></tr>
+  <tr><td>Remove the two infected roots and three upper teeth that cannot be saved, under local anesthetic, in two weeks; fit a temporary partial denture the same day. No antibiotic</td><td>completed</td><td>GL-ADA-ABX-2019, GL-COCH-DRY-2022, GL-ADA-PAIN-2024, GL-FDA-CHX</td></tr>
+  <tr><td>Supervised jaw exercises and hands-on treatment with a physical therapist, eight sessions, and a daily home program. No bite splint and no jaw operation</td><td>completed</td><td>GL-TMD-BMJ-2023, GL-CONDYLE-2023</td></tr>
+  <tr><td>Permanent metal-framed partial upper denture once the gums have healed; implants kept open as a later choice</td><td>completed</td><td>GL-RPD-2024</td></tr>
+  <tr><td>Influenza care at home: rest, drinks, acetaminophen for fever for up to three days, telephone call in two days, and clear signs for emergency care</td><td>completed</td><td>GL-CDC-FLU-AV, GL-OSELT-2024, GL-CDC-FLU-SIGNS, GL-CDC-SICK</td></tr>
+  <tr><td>Interpreter booked by the clinic for every outside appointment, with the exercise sheet in French and a check that he can show each exercise</td><td>completed</td><td>GL-INTERP-2007</td></tr>
+  <tr><td>Screening for tuberculosis, hepatitis B, hepatitis C, HIV and bowel cancer, and vaccines by the adult schedule</td><td>completed</td><td>GL-USPSTF-LTBI-2023, GL-CDC-IGRA, GL-CDC-HBV, GL-USPSTF-HCV-2020, GL-USPSTF-HIV-2019, GL-USPSTF-CRC-2021, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Care of the denture and remaining teeth: denture out at night and kept in water, brushed daily, and dental checks every six months</td><td>in-progress</td><td>GL-ADA-PARTIAL, GL-RPD-2024</td></tr>
+  <tr><td>Blood lead test every year, and sooner for new hip pain or stiffness</td><td>in-progress</td><td>GL-MMWR-LEAD-2017</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-01-13</strong> — New-patient visit for missing and loose upper teeth, pain on chewing and frequent headaches, six years after a blow to the face <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-01-27</strong> — Two-week headache check, with jaw scan and oral surgery consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-02-24</strong> — Same-day sick visit for fever, cough and body aches, two weeks after teeth were removed <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>2026-04-14</strong> — Three-month review: healing, jaw exercises and headaches <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-06-16</strong> — Preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-07-14</strong> — Six-month review: permanent partial denture, chewing and test results <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-13</strong> — Nine-month care-plan review: teeth, jaw, headaches and the metal in the hip <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Oral and maxillofacial surgery (old jaw injury) referral</a></li><li><a href="notes/consult-01.md">Oral and maxillofacial surgery (old jaw injury) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Follow-up)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Oral and maxillofacial surgery (old jaw injury) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Oral and maxillofacial surgery (old jaw injury) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://docsouth.unc.edu/neh/beard63/beard63.html" target="_blank" rel="noreferrer">Beard JR (ed. Redpath J). Toussaint L&#39;Ouverture: A Biography and Autobiography. Boston, 1863, with an English translation of his memoir and of the post-mortem report</a></td>
+    <td>Documenting the American South, University of North Carolina at Chapel Hill</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://archive.org/details/memoires-du-general-toussaint-louverture-ecrits-...-toussaint-louverture-bpt-6k-5470300x" target="_blank" rel="noreferrer">Mémoires du général Toussaint-L&#39;Ouverture écrits par lui-même, ed. Saint-Rémy [Memoirs of General Toussaint L&#39;Ouverture Written by Himself]. Paris, 1853</a></td>
+    <td>Bibliothèque nationale de France copy, Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://archive.org/details/documentsinedits00loui" target="_blank" rel="noreferrer">Documents inédits pour l&#39;histoire. Correspondance concernant l&#39;emprisonnement et la mort de Toussaint Louverture, ed. Moupeau [Unpublished Documents for History: Correspondence on the Imprisonment and Death of Toussaint Louverture]. Port-au-Prince, 1920</a></td>
+    <td>University of California copy, Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://archive.org/details/626410" target="_blank" rel="noreferrer">Forsdick C, Høgsbjerg C. Toussaint Louverture: A Black Jacobin in the Age of Revolutions. London: Pluto Press</a></td>
+    <td>Pluto Press, open access (OAPEN), Internet Archive copy</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://heritage.bnf.fr/france-ameriques/en/toussaint-louverture-destiny-and-contradictions" target="_blank" rel="noreferrer">Toussaint Louverture: Destiny and Contradictions</a></td>
+    <td>Bibliothèque nationale de France, France in the Americas</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.gresham.ac.uk/sites/default/files/transcript/2022-10-17-1800-HAZAREESINGH-T.pdf" target="_blank" rel="noreferrer">Hazareesingh S. Toussaint Louverture and the Haitian Revolution (lecture transcript, 17 October 2022)</a></td>
+    <td>Gresham College, London</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.culture.gouv.fr/regions/drac-bourgogne-franche-comte/Actualite-a-la-Une/Les-220-ans-de-Toussaint-Louverture" target="_blank" rel="noreferrer">Les 220 ans de Toussaint Louverture [220 Years of Toussaint Louverture]</a></td>
+    <td>Ministry of Culture, France (Bourgogne-Franche-Comté)</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.cambridge.org/core/journals/annales-histoire-sciences-sociales-english-edition/article/what-language-did-toussaint-louverture-speak-the-fort-de-joux-memoir-and-the-origins-of-haitian-kreyol/88A9943D6A0A3E8D2A18CF82C6D84B0C" target="_blank" rel="noreferrer">Girard P. What Language Did Toussaint Louverture Speak? The Fort de Joux Memoir and the Origins of Haitian Kreyol</a></td>
+    <td>Annales. Histoire, Sciences Sociales (English edition), Cambridge University Press</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the exclusion of giant cell arteritis on blood tests and examination alone, no antibiotic for draining infected roots, no splint, three days of ibuprofen after stopping its overuse, and influenza treated without an antiviral.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The hip wound, the blow to the jaw and the loss of teeth are documented (D) in his own memoir. The five teeth pulled, the headaches and the last illness come from the fort&#39;s letters. A broken jaw and the modern reading of the post-mortem are retrospective (R). The birth date is approximate.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Slavery, war and detention are told plainly and briefly. No behavioral-health diagnosis; PHQ-2 1 and 0.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN031&amp;title=%5BHR-EN031%5D%20Toussaint%20Louverture%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-EN031", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

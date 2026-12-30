@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rosalind Franklin — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Rosalind Franklin</h1>
+    <div>Case HR-ML092 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>25 July 1920 – 16 April 1958</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1989-07-25</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-02 at age 36</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML092-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A 36-year-old scientist has finished surgery and chemotherapy for ovarian cancer, and nobody has offered her genetic testing. Every woman with epithelial ovarian cancer should have it at diagnosis; if it was missed, do it now, because the time to start maintenance treatment is short. Test the blood and the tumor, since they answer different questions. Then read an uncertain result honestly: a variant of uncertain significance is not a positive test, does not decide treatment, and is not a reason to test relatives. The tumor test can still open a maintenance treatment. State its benefit and its limits plainly. Relatives may have their own reasons for a risk assessment, and the patient decides what they are told. A sick visit for a nosebleed shows low platelets on niraparib, after a weekly blood test was missed. Treat early menopause, which is easy to forget. Answer the question &#39;Did my work cause this?&#39; with what is known.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML092&amp;title=%5BHR-ML092%5D%20Rosalind%20Franklin%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>25 July 1920</td><td>Born in London.</td><td>CLM-0001</td></tr>
+  <tr><td>March 1953</td><td>Moved to Birkbeck College, where she led a virus research group.</td><td>CLM-0002</td></tr>
+  <tr><td>Summer 1956</td><td>Abdominal pain and swelling on a working trip to the United States.</td><td>CLM-0003</td></tr>
+  <tr><td>4 September 1956</td><td>Operation in London: two tumors; ovarian cancer confirmed.</td><td>CLM-0004</td></tr>
+  <tr><td>October 1956</td><td>Second operation.</td><td>CLM-0005</td></tr>
+  <tr><td>January 1957</td><td>Back in her laboratory, feeling much better.</td><td>CLM-0005</td></tr>
+  <tr><td>1957</td><td>Long remissions between treatments; new grant for polio virus work.</td><td>CLM-0006, CLM-0007</td></tr>
+  <tr><td>End of 1957</td><td>Ill again; admitted to the Royal Marsden Hospital.</td><td>CLM-0008</td></tr>
+  <tr><td>January 1958</td><td>Back at work.</td><td>CLM-0008</td></tr>
+  <tr><td>16 April 1958</td><td>Died in London, aged 37.</td><td>CLM-0009, CLM-0014</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Rosalind Elsie Franklin was born in London on 25 July 1920, the second of five children in what the National Library of Medicine calls &#39;a prominent Anglo-Jewish family&#39;.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month. Her ancestry matters here only for genetic counseling.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Biographical Overview</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span><br><a href="https://embryo.asu.edu/pages/rosalind-elsie-franklin-1920-1958" target="_blank" rel="noreferrer">Rosalind Elsie Franklin (1920-1958)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was a chemist and X-ray crystallographer with a doctorate from Cambridge (1945). She studied coal, DNA and then viruses, and from 1953 led a virus research group at Birkbeck College, London.</strong><div class="muted">Anchors the modern occupation.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Envisioning Viruses, Birkbeck College, London, 1953-1958</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On a working trip to the United States in the summer of 1956 she had sharp abdominal pains and swelling, and found that she could not close the zip of her skirt.</strong><div class="muted">First symptoms, seven to nine months before the true-date index visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Envisioning Viruses, Birkbeck College, London, 1953-1958</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Back in London her doctor suspected ovarian cancer. An operation on 4 September 1956 found two tumors in her abdomen and confirmed it. She was 36.</strong><div class="muted">Anchors the modern history. The cell type and stage are not given in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Envisioning Viruses, Birkbeck College, London, 1953-1958</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span><br><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Biographical Overview</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had a second operation a month later and was back in her laboratory in January 1957 &#39;feeling much better&#39;.</strong><div class="muted">Anchors the return to work in the modern episode.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Envisioning Viruses, Birkbeck College, London, 1953-1958</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Through 1957, between operations and other treatments, she had long remissions and worked as much as she could. Her group published seven papers in 1956 and six in 1957, and that year she won a three-year American grant for work on the polio virus.</strong><div class="muted">Shows how she lived with the illness.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Envisioning Viruses, Birkbeck College, London, 1953-1958</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/scientists/rosalind-franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her treatment included chemotherapy, which one source calls experimental, and three operations in all. The sources read do not name the drugs.</strong><div class="muted">History only; the dates of the chemotherapy are not given.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://embryo.asu.edu/pages/rosalind-elsie-franklin-1920-1958" target="_blank" rel="noreferrer">Rosalind Elsie Franklin (1920-1958)</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/scientists/rosalind-franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At the end of 1957 she was ill again and was admitted to the Royal Marsden Hospital. She went back to work in January 1958.</strong><div class="muted">History only, after the true-date episode.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The cancer advanced again at the end of March 1958. She died in London on 16 April 1958, aged 37. The recorded causes were bronchopneumonia, widespread cancer and ovarian cancer.</strong><div class="muted">History only.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Envisioning Viruses, Birkbeck College, London, 1953-1958</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In her X-ray work she spent hours adjusting specimens in or near the beam and did not wear a lead apron, according to the scholar Lynne Osman Elkin, who reports a colleague&#39;s memory. No record of her dose was found.</strong><div class="muted">Anchors the modern question about her work. It rests on one interview.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.pbs.org/wgbh/nova/photo51/elkin.html" target="_blank" rel="noreferrer">Secret of Photo 51: Defending Franklin&#39;s Legacy (interview with Lynne Osman Elkin)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>It has often been suggested, and never shown, that her X-ray work caused or helped to cause her cancer.</strong><div class="muted">Often suggested and never shown. The scholar who thinks it likely also says that there is no proof. In atomic bomb survivors the link between radiation and ovarian cancer was positive but not statistically firm.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.pbs.org/wgbh/nova/photo51/elkin.html" target="_blank" rel="noreferrer">Secret of Photo 51: Defending Franklin&#39;s Legacy (interview with Lynne Osman Elkin)</a> <span class="relationship">context</span><br><a href="https://www.jnetics.org/?p=7911" target="_blank" rel="noreferrer">Forman J. Rosalind Franklin: The Scientist Time Almost Forgot</a> <span class="relationship">context</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Some modern writers think that she may have had an inherited risk of ovarian cancer, such as a BRCA variant. She was never tested, and nobody knows.</strong><div class="muted">A modern inference from her age, her ancestry and cancer in the family. It is not a result, and this record does not give her one.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.pbs.org/wgbh/nova/photo51/elkin.html" target="_blank" rel="noreferrer">Secret of Photo 51: Defending Franklin&#39;s Legacy (interview with Lynne Osman Elkin)</a> <span class="relationship">context</span><br><a href="https://www.jnetics.org/?p=7911" target="_blank" rel="noreferrer">Forman J. Rosalind Franklin: The Scientist Time Almost Forgot</a> <span class="relationship">context</span><br><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Other members of her family had cancer. The sources read do not say who or which cancer, except that one article mentions gynecological cancers without giving a source.</strong><div class="muted">Family history only, kept general on purpose.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a> <span class="relationship">supports</span><br><a href="https://www.pbs.org/wgbh/nova/photo51/elkin.html" target="_blank" rel="noreferrer">Secret of Photo 51: Defending Franklin&#39;s Legacy (interview with Lynne Osman Elkin)</a> <span class="relationship">supports</span><br><a href="https://www.jnetics.org/?p=7911" target="_blank" rel="noreferrer">Forman J. Rosalind Franklin: The Scientist Time Almost Forgot</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In public she said that she would soon be well. A friend who was a doctor wrote that in private &#39;she was indignant that there was not the technical skill available to avert death&#39;.</strong><div class="muted">Her private reaction, quoted once from the source.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/franklin-rosalind-1920-1958" target="_blank" rel="noreferrer">Franklin, Rosalind (1920-1958). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High-grade serous cancer of both ovaries, stage IIIB, with no visible disease left after two operations; six cycles of carboplatin and paclitaxel finished three weeks before intake</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0004, CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Ovarian cancer at 36 without genetic testing: neither the blood nor the tumor has been tested</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Anemia after chemotherapy, with tiredness: hemoglobin 10.6 g/dL at intake</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Early menopause after removal of both ovaries at 36: hot flushes and broken sleep</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low platelets caused by niraparib, with a nosebleed and bruises: 58 thousand at the sick visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.6 g/dL (low)<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>3.9 10*3/uL (low)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>2.1 10*3/uL<div class="muted">Reference 1.8-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>187 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5.1 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.68 mg/dL<div class="muted">Reference 0.5-1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>116 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>21 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.4 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Cancer Ag 125 [Units/volume] in Serum or Plasma</td>
+    <td>14 U/mL<div class="muted">Reference 0-35 U/mL</div></td>
+    <td>http://loinc.org · 10334-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-02</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.2 g/dL (low)<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>2.6 10*3/uL<div class="muted">Reference 1.8-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>221 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-17</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.4 g/dL (low)<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-17</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>3.7 10*3/uL (low)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-17</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>1.9 10*3/uL<div class="muted">Reference 1.8-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-17</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>58 10*3/uL (low)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-17</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-17</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>115 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.9 g/dL (low)<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>2.2 10*3/uL<div class="muted">Reference 1.8-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>131 10*3/uL (low)<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.69 mg/dL<div class="muted">Reference 0.5-1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>115 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.1 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>2.4 10*3/uL<div class="muted">Reference 1.8-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>172 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.71 mg/dL<div class="muted">Reference 0.5-1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>113 mL/min/1.73 m²<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>20 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>21 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.4 mg/dL<div class="muted">Reference 0.1-1.2 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Cancer Ag 125 [Units/volume] in Serum or Plasma</td>
+    <td>12 U/mL<div class="muted">Reference 0-35 U/mL</div></td>
+    <td>http://loinc.org · 10334-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.3 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.5 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>2.5 10*3/uL<div class="muted">Reference 1.8-7.7 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>166 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>196 mg/dL<div class="muted">Reference 100-199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>62 mg/dL<div class="muted">Reference 50-100 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>116 mg/dL (high)<div class="muted">Reference 0-99 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>90 mg/dL<div class="muted">Reference 0-149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.2%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-02</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Body weight</td><td>54.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Body mass index (BMI) [Ratio]</td><td>20.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-02</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body weight</td><td>55.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body mass index (BMI) [Ratio]</td><td>20.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Body weight</td><td>55 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Body mass index (BMI) [Ratio]</td><td>20.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body weight</td><td>55.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body weight</td><td>56.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body weight</td><td>56.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body mass index (BMI) [Ratio]</td><td>21.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> X-ray crystallographer; leads a virus research group. Back at work half days for two months. Several times a year she spends days at a synchrotron (a large X-ray source), two states away</li><li><span class="badge grade-S" title="Synthetic">S</span> Radiation at work: wears a personal dosimeter. Total on her record 0.9 mSv in five years; the yearly limit for workers is 50 mSv. She asks whether X-rays caused the cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Ashkenazi Jewish ancestry, asked because it matters for genetic testing. Not religious. No wishes about diet or timing of care</li><li><span class="badge grade-S" title="Synthetic">S</span> Privacy: she decides who is told what, including relatives. For now one friend knows everything. Colleagues know that she had an operation</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: lives alone in an apartment with an elevator; a friend is ten minutes away</li><li><span class="badge grade-S" title="Synthetic">S</span> Never smoked. One or two glasses of wine a week. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Non-prescription medicines: vitamin D daily; ibuprofen now and then for backache. No supplements</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent. Climbs three flights of stairs with one rest; walked in the mountains before the illness and wants to again. Tired by mid-afternoon. Hands steady, no numbness</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, exact and direct; asks for numbers and for the source of each. Mood &quot;impatient&quot;; affect full, briefly tearful when speaking of lost time. Thought clear. PHQ-9 6, mostly tiredness and sleep, with item 9 scored 0; no thoughts of suicide or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Cholecalciferol (vitamin D3) 25 mcg (1000 units) oral tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Niraparib 200 mg oral tablet, one daily at bedtime</li><li><span class="badge grade-S" title="Synthetic">S</span> Niraparib 100 mg oral tablet, one daily at bedtime</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two tablets if needed for backache, no more than six tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Estradiol 0.1% gel, 0.25 g packet (0.25 mg of estradiol), one packet a day on the skin of the upper thigh</li><li><span class="badge grade-S" title="Synthetic">S</span> Estradiol 0.1% gel, 0.5 g packet (0.5 mg of estradiol), one packet a day on the skin of the upper thigh</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Second operation by gynecologic oncology: removal of the womb with its neck and the omentum, which held deposits of up to 1.4 cm; no visible disease left. Both ovaries and tubes had been removed a month earlier</li><li><span class="badge grade-S" title="Synthetic">S</span> Genetic counseling before testing: family tree drawn from what she knows; what a positive, a negative and an uncertain result would each mean, for her and for relatives; her choices on who is told</li><li><span class="badge grade-S" title="Synthetic">S</span> Inherited (blood) gene panel for ovarian cancer: no harmful or likely harmful variant in any gene; the changes common in people of Ashkenazi Jewish ancestry were not found; one variant of uncertain significance in BRCA2</li><li><span class="badge grade-S" title="Synthetic">S</span> Tumor test on stored tissue: genomic instability present, so homologous recombination deficiency (HRD) positive; no harmful BRCA1 or BRCA2 change in the tumor</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the chest, abdomen and pelvis with contrast after chemotherapy: no sign of cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan of the spine and hip: lower than average for her age, not in the osteoporosis range (lowest Z-score -1.3, spine)</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 25 minutes, with her consent</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2021-05-10: Tdap vaccine, from the record she brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-05-11: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-20: Recombinant zoster vaccine, dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-14: Influenza vaccine, this season&#39;s</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Summer 1956: Sharp abdominal pains and swelling on a working trip <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> 4 September 1956: Operation: two tumors found, ovarian cancer confirmed <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> October 1956: Second operation, then back in the laboratory in the new year, feeling much better <span class="muted">(CLM-0005)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> family member: Cancer in other members of the family; the sources do not say who, or which cancer</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Have blood and tumor genetic results explained in time to decide on maintenance treatment</td><td>2026-03-23</td><td>completed</td><td>Both results explained six weeks after the last chemotherapy</td></tr>
+  <tr><td>Decide herself what relatives are told, with a clear written summary to give them</td><td>2026-05-11</td><td>completed</td><td>Has a one-page summary and has given it to the relatives she chose</td></tr>
+  <tr><td>Work full days and go to the synchrotron without missing a safety test</td><td>2026-07-20</td><td>completed</td><td>Full days since early summer; every weekly blood test after the restart was done</td></tr>
+  <tr><td>Sleep through most nights</td><td>2026-09-14</td><td>completed</td><td>Woken by hot flushes about one night a week</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Gynecologic oncology consultation within three weeks, with a CT scan and all genetic results ready for it</td><td>completed</td><td>GL-ASCO-GENE-2020, GL-ZEJULA-LABEL</td></tr>
+  <tr><td>Genetic counseling this week, then a blood test for BRCA1, BRCA2 and the other ovarian cancer genes; at the same time the stored tumor tissue is tested for BRCA changes and for genomic instability</td><td>completed</td><td>GL-ASCO-GENE-2020, GL-ASCO-PANEL-2024</td></tr>
+  <tr><td>Bone density scan and a plan for early menopause; cool bedroom, light layers and a fan until the hormone question is answered</td><td>completed</td><td>GL-POI-2024</td></tr>
+  <tr><td>Blood count again in three weeks; rest breaks and a daily walk for tiredness</td><td>completed</td><td>GL-ZEJULA-LABEL</td></tr>
+  <tr><td>Work may go on: keep wearing the dosimeter and keep the yearly dose record in her chart</td><td>in-progress</td><td>GL-DOSE-LIMIT, GL-ABOMB-2021</td></tr>
+  <tr><td>Niraparib 200 mg at bedtime as maintenance treatment, chosen because the tumor test is HRD positive and not because of the uncertain BRCA2 variant; planned for up to three years. Blood count weekly for the first month, then monthly for the next 11 months; blood pressure and pulse at home weekly for two months, then monthly</td><td>completed</td><td>GL-ZEJULA-LABEL, GL-ESMO-2026, GL-PRIMA-2024</td></tr>
+  <tr><td>The BRCA2 result is filed as uncertain, not positive: no treatment, surgery or testing of relatives is based on it. The genetics clinic asks the laboratory once a year whether it has been reclassified and tells her of any change</td><td>in-progress</td><td>GL-ASCO-GENE-2020, GL-ASCO-PANEL-2024</td></tr>
+  <tr><td>One-page summary for relatives, in her words, to give to whom she chooses: ovarian cancer at 36, Ashkenazi Jewish ancestry, no harmful variant found, and advice to ask their own doctor about a family risk assessment. The clinic contacts nobody itself</td><td>completed</td><td>GL-ASCO-GENE-2020, GL-USPSTF-BRCA-2019</td></tr>
+  <tr><td>Niraparib stopped; ibuprofen stopped; blood count every week until platelets reach 100 thousand; written plan for bleeding</td><td>completed</td><td>GL-ZEJULA-LABEL</td></tr>
+  <tr><td>Niraparib restarted at 100 mg at bedtime, with weekly blood counts for a month and then monthly. No further step down is possible: if platelets fall below 100 thousand again and do not recover, it stops</td><td>in-progress</td><td>GL-ZEJULA-LABEL</td></tr>
+  <tr><td>Blood tests can be drawn near the synchrotron: standing order at a laboratory there, booked with the travel, and the nurse checks each result on the day it is due</td><td>in-progress</td><td>GL-ZEJULA-LABEL</td></tr>
+  <tr><td>Visits every three to four months with an examination and CA-125; a CT scan for new symptoms, a finding, or a rising CA-125, and not as a routine</td><td>in-progress</td><td>GL-SGO-2017, GL-ESMO-ASIA-2025</td></tr>
+  <tr><td>Estradiol gel 0.25 mg a day for early menopause, raised in steps; no progestogen is needed without a womb; bone density again in about two years</td><td>in-progress</td><td>GL-POI-2024, GL-MHT-OC-2026, GL-DIVIGEL-LABEL</td></tr>
+  <tr><td>Prevention plan: vaccines without live virus, walking and strength exercise, cholesterol and glucose checked because of early menopause, and no screening test that does not fit her</td><td>in-progress</td><td>GL-CDC-IMZ-NOTES, GL-POI-2024, GL-PREV-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-02</strong> — New patient visit three weeks after chemotherapy for ovarian cancer: genetic testing that was never offered, low blood count, and early menopause <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-23</strong> — Three-week review with genetic and tumor results and the gynecologic oncology consultation the same day; decision on maintenance treatment <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-17</strong> — Same-day sick visit for a nosebleed and bruises on niraparib <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-05-11</strong> — Seven-week review of maintenance treatment: blood counts, dose, and what to tell relatives <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-07-20</strong> — Four-month treatment review: surveillance, blood pressure, and treatment of early menopause <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-09-14</strong> — Periodic preventive visit <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Care-plan review)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/referral-01.md">Gynecologic oncology (hereditary ovarian cancer) referral</a></li><li><a href="notes/consult-01.md">Gynecologic oncology (hereditary ovarian cancer) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Gynecologic oncology (hereditary ovarian cancer) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Gynecologic oncology (hereditary ovarian cancer) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Biographical Overview</a></td>
+    <td>National Library of Medicine, Profiles in Science</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://profiles.nlm.nih.gov/spotlight/kr/feature/viruses" target="_blank" rel="noreferrer">The Rosalind Franklin Papers: Envisioning Viruses, Birkbeck College, London, 1953-1958</a></td>
+    <td>National Library of Medicine, Profiles in Science</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://en.wikipedia.org/wiki/Rosalind_Franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a></td>
+    <td>Wikipedia (citing Maddox, Rosalind Franklin: The Dark Lady of DNA, 2002)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://embryo.asu.edu/pages/rosalind-elsie-franklin-1920-1958" target="_blank" rel="noreferrer">Rosalind Elsie Franklin (1920-1958)</a></td>
+    <td>Embryo Project Encyclopedia, Arizona State University</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.biography.com/scientists/rosalind-franklin" target="_blank" rel="noreferrer">Rosalind Franklin</a></td>
+    <td>Biography.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.pbs.org/wgbh/nova/photo51/elkin.html" target="_blank" rel="noreferrer">Secret of Photo 51: Defending Franklin&#39;s Legacy (interview with Lynne Osman Elkin)</a></td>
+    <td>NOVA, PBS</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/franklin-rosalind-1920-1958" target="_blank" rel="noreferrer">Franklin, Rosalind (1920-1958). Women in World History: A Biographical Encyclopedia</a></td>
+    <td>Encyclopedia.com (Gale)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.jnetics.org/?p=7911" target="_blank" rel="noreferrer">Forman J. Rosalind Franklin: The Scientist Time Almost Forgot</a></td>
+    <td>Jnetics</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the uncertain BRCA2 variant and advice to relatives, niraparib for a tumor with genomic instability and no BRCA variant, home care with platelets of 58, restart at 100 mg, estradiol gel after ovarian cancer, and the missed weekly blood count.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>She died in 1958; the recent-death rule does not apply. Maddox&#39;s biography was not read: its content reaches this record through Wikipedia.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>No genetic result is claimed for the real person or her family: the synthetic result is an uncertain variant. No battle words. No behavioral-health diagnosis; no safety assessment is required. The dispute over credit for DNA is left out.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML092&amp;title=%5BHR-ML092%5D%20Rosalind%20Franklin%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML092", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
