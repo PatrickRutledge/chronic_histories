@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Louis XIV — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Louis XIV</h1>
+    <div>Case HR-RE034 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>5 September 1638 – 1 September 1715</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1978-09-05</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-23 at age 47</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-RE034-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Open an abscess beside the anus on the day it is seen, and do not wait for plasters to do it. Give no antibiotic when there is no fever, spreading infection, diabetes or weak immunity. If the wound still leaks after some weeks, look for a fistula. Find out how much sphincter muscle it crosses before anyone cuts, because that decides between laying it open and an operation that spares the muscle. Measure continence before the first operation: here it was forgotten, and the clinic says so. Take a family history of bowel illness seriously, and know that naproxen raises stool calprotectin. Give honest healing figures, the surgeon&#39;s own included. Do not call a fistula healed before six dry months. The modern course is synthetic; the real operation of November 1686 cut the muscle and healed.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE034&amp;title=%5BHR-RE034%5D%20Louis%20XIV%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>5 September 1638</td><td>Born at Saint-Germain-en-Laye, France.</td><td>CLM-0001</td></tr>
+  <tr><td>May 1643</td><td>His father dies of a bowel illness; he becomes king at four.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>11 November 1647</td><td>Smallpox.</td><td>CLM-0004</td></tr>
+  <tr><td>Summer of 1658</td><td>Grave fever at Calais.</td><td>CLM-0005</td></tr>
+  <tr><td>20 January 1666</td><td>His mother dies of breast cancer.</td><td>CLM-0006</td></tr>
+  <tr><td>March 1682</td><td>First gout, in the left foot.</td><td>CLM-0007</td></tr>
+  <tr><td>Autumn of 1683</td><td>Small abscesses in the left armpit.</td><td>CLM-0008</td></tr>
+  <tr><td>January 1685</td><td>A hole in the upper jaw is closed with a hot iron.</td><td>CLM-0009, CLM-0010</td></tr>
+  <tr><td>15 January 1686</td><td>Notices a lump near the anus.</td><td>CLM-0011</td></tr>
+  <tr><td>16 to 23 February 1686</td><td>The abscess opens by itself and is then cut; gout in the right foot.</td><td>CLM-0012, CLM-0013, CLM-0014, CLM-0015</td></tr>
+  <tr><td>17 March 1686</td><td>A deep passage toward the anus is probed.</td><td>CLM-0016</td></tr>
+  <tr><td>21 May 1686</td><td>A red injection proves the fistula.</td><td>CLM-0017</td></tr>
+  <tr><td>Summer of 1686</td><td>Fevers every third day; waters and ointments are tested on others.</td><td>CLM-0018, CLM-0019, CLM-0020</td></tr>
+  <tr><td>30 September 1686</td><td>A little gout.</td><td>CLM-0021</td></tr>
+  <tr><td>18 November 1686</td><td>The fistula is laid open at Versailles.</td><td>CLM-0022, CLM-0024</td></tr>
+  <tr><td>January 1687</td><td>The wound heals after further cuts.</td><td>CLM-0023</td></tr>
+  <tr><td>1 September 1715</td><td>Dies at Versailles after an illness of the left leg.</td><td>CLM-0025, CLM-0026</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born at Saint-Germain-en-Laye on 5 September 1638.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikipedia.org/wiki/Louis_XIV" target="_blank" rel="noreferrer">Louis XIV</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father died in May 1643, aged 41, after six weeks of &#39;terrible colics and vomiting&#39; at the end of a chronic illness.</strong><div class="muted">Anchors the modern family history.</div></td>
+    <td>probable</td>
+    <td><a href="https://fr.wikipedia.org/wiki/Louis_XIII" target="_blank" rel="noreferrer">Louis XIII</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13214323/" target="_blank" rel="noreferrer">Bataille S, Charlier P. Revisiting the death of Louis XIV: a nephrological perspective (PMID 42186010)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later physicians have read his father&#39;s illness as Crohn&#39;s disease or as tuberculosis of the bowel. Neither can be proved.</strong><div class="muted">Anchors the modern search for bowel disease.</div></td>
+    <td>disputed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13214323/" target="_blank" rel="noreferrer">Bataille S, Charlier P. Revisiting the death of Louis XIV: a nephrological perspective (PMID 42186010)</a> <span class="relationship">supports</span><br><a href="https://fr.wikipedia.org/wiki/Louis_XIII" target="_blank" rel="noreferrer">Louis XIII</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 11 November 1647, aged nine, he fell ill with smallpox and was in great danger.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1658 he had a grave fever at Calais. His life was feared for.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His mother died of breast cancer on 20 January 1666, aged 64.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://fr.wikipedia.org/wiki/Anne_d%27Autriche_(1601-1666)" target="_blank" rel="noreferrer">Anne d&#39;Autriche (1601-1666) [Anne of Austria]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In March 1682 the outer side of his left ankle became red and swollen. His physician named it gout, &#39;in a man whose father and grandfather had been gouty&#39;. It came back in May 1682 and in September 1683, always on the left.</strong><div class="muted">Anchors the modern history of gout.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the autumn of 1683 three small boils or abscesses came up in his left armpit, broke and healed.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By January 1685 all his upper left teeth had been pulled. The jaw had broken with them and left a hole, so that what he drank ran out of his nose &#39;like a fountain&#39;. His surgeon closed it with a hot iron, applied 14 times on one day.</strong><div class="muted">Anchors the modern gap in his teeth.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Year after year his physicians gave him purges and enemas, often every few weeks.</strong><div class="muted">Anchors the modern weekly enema.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 15 January 1686 he complained of &#39;a small lump toward the perineum, beside the midline, two finger-widths from the anus&#39;, deep, hardly tender, without redness. He could still ride.</strong><div class="muted">Anchors the place and the slow start of the modern abscess.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span><br><a href="https://archive.org/stream/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733_djvu.txt" target="_blank" rel="noreferrer">Dionis P. Cours d&#39;opérations de chirurgie, English edition, chapter on the fistula in ano</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1686 the lump was treated with poultices of flour and linseed, plasters, and at the urging of courtiers with the plaster cloth of a lady of the court. From 16 February the pain kept him in bed. On the evening of 19 February it opened by itself, but did not empty.</strong><div class="muted">Anchors the remedies before the modern first visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His first surgeon had offered to open the abscess early. He was not allowed to.</strong><div class="muted">Dionis wrote years later. The journal does not mention the offer.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/stream/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733_djvu.txt" target="_blank" rel="noreferrer">Dionis P. Cours d&#39;opérations de chirurgie, English edition, chapter on the fistula in ano</a> <span class="relationship">supports</span><br><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 21 February 1686 gout attacked his right foot with redness, swelling and heat. He could not sleep or put the foot to the ground. He had no fever.</strong><div class="muted">Anchors the gout attack at the modern first visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 23 February 1686 the abscess was burned open with caustic stones and then cut with a lancet. Some pus came out.</strong><div class="muted">Anchors the date of the modern first visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In March 1686 a passage was found that ran four finger-widths deep toward the anus. A finger in the bowel felt no opening. It was probed again on 17 March.</strong><div class="muted">Anchors the modern fistula and the date of the consultation.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 21 May 1686 a red brew of St. John&#39;s wort was injected into the wound. All of it came out through the bowel, which proved a fistula. He put the probe in with one hand and felt its tip in the bowel with the other.</strong><div class="muted">An early test for a fistula, and an early case of a patient who examined himself.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1686 a fever came back every third day and stopped after cinchona bark.</strong><div class="muted">Not used in the modern episode.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Before he agreed to an operation, sick men were sent to the baths of Barèges and Bourbon at his cost, and others were lodged in Versailles to test the ointments and waters that people offered. None was cured.</strong><div class="muted">Anchors the modern question about waters and ointments.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733_djvu.txt" target="_blank" rel="noreferrer">Dionis P. Cours d&#39;opérations de chirurgie, English edition, chapter on the fistula in ano</a> <span class="relationship">supports</span><br><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His surgeon is said to have practised on patients in the hospitals of Paris before the operation. How many is disputed: the older accounts read here give no number, and modern ones say 75 and that several died.</strong><div class="muted">Told by the editor of 1862. Anchors the modern question about how often a surgeon has done an operation.</div></td>
+    <td>disputed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2025/07/03/louis-xivs-anorectal-fistula-and-its-influence-on-surgical-innovation/" target="_blank" rel="noreferrer">Louis XIV&#39;s anorectal fistula and its influence on surgical innovation</a> <span class="relationship">supports</span><br><a href="https://fr.wikipedia.org/wiki/Fistule_anale_de_Louis_XIV" target="_blank" rel="noreferrer">Fistule anale de Louis XIV [Anal fistula of Louis XIV]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 30 September 1686 he had &#39;a little gout&#39;.</strong><div class="muted">Anchors the date of the modern sick visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On the morning of 18 November 1686 at Versailles, Charles-François Félix laid the fistula open with a curved knife made for it and with scissors, through the wall of the bowel. There was no anesthesia. He is said not to have cried out, and held his council the same day.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span><br><a href="https://archive.org/stream/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733_djvu.txt" target="_blank" rel="noreferrer">Dionis P. Cours d&#39;opérations de chirurgie, English edition, chapter on the fistula in ano</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The wound was cut again on 9 December 1686 and in January 1687, with much pain and blood. The scar was firm by the middle of January 1687 and he rode again from 15 March. It never opened again.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Pierre Dionis, a surgeon of the court, wrote that the operation came into fashion, and that he had seen more than thirty people who wanted it without having a fistula.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/stream/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733_djvu.txt" target="_blank" rel="noreferrer">Dionis P. Cours d&#39;opérations de chirurgie, English edition, chapter on the fistula in ano</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 10 August 1715 his left leg began to hurt. His physician called it sciatica. Black marks followed, and the people of the time spoke of gangrene. He died at Versailles on 1 September 1715, aged 76.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.chateauversailles.fr/discover/history/key-dates/death-louis-xiv-1715" target="_blank" rel="noreferrer">The death of Louis XIV, 1715</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13214323/" target="_blank" rel="noreferrer">Bataille S, Charlier P. Revisiting the death of Louis XIV: a nephrological perspective (PMID 42186010)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Why the leg died is disputed. One study proposes calcified small arteries with diabetes or kidney disease. A reply thinks a deep infection of the soft tissue more likely.</strong></td>
+    <td>disputed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13214323/" target="_blank" rel="noreferrer">Bataille S, Charlier P. Revisiting the death of Louis XIV: a nephrological perspective (PMID 42186010)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13539707/" target="_blank" rel="noreferrer">Demas A. Comment: could Louis XIV&#39;s terminal illness have involved a necrotizing soft-tissue infection? (PMID 42687157)</a> <span class="relationship">disputes</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Abscess beside the anus, a lump for five weeks and painful for one</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011, CLM-0012, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Father died at 41 of a bowel illness that was never explained</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0002, CLM-0003</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gout: earlier attacks in the left foot, and one in the right foot at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007, CLM-0014</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hard stools, with an enema every week and purges in between</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Prediabetes</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Overweight</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Anal fistula through both sphincter muscles, in front, high enough that it cannot simply be cut open</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0016</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gout attack in the left big toe, the second attack in eight months</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0021</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>10.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.1 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>2.1 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>93 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>29 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.8% (high)<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>8.3 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-17</td>
+    <td>Calprotectin [Mass/mass] in Stool</td>
+    <td>96 ug/g (high)<div class="muted">Reference &lt;=50 ug/g</div></td>
+    <td>http://loinc.org · 38445-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-17</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-17</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-17</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-21</td>
+    <td>Calprotectin [Mass/mass] in Stool</td>
+    <td>34 ug/g<div class="muted">Reference &lt;=50 ug/g</div></td>
+    <td>http://loinc.org · 38445-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-21</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.4 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-27</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-27</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>196 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-27</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>43 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-27</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>160 mg/dL (high)<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-27</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>121 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>8.6 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>9.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>254 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>1.9 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>93 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-30</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>27 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>7.2 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.2 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>247 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>93 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>30 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-29</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.6%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-23</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Body weight</td><td>88.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Body mass index (BMI) [Ratio]</td><td>29.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Systolic blood pressure</td><td>132 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Body temperature</td><td>37.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body weight</td><td>87.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body mass index (BMI) [Ratio]</td><td>29.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Body weight</td><td>86 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Body mass index (BMI) [Ratio]</td><td>29.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Body weight</td><td>85.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Body mass index (BMI) [Ratio]</td><td>28.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Body weight</td><td>84.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Body mass index (BMI) [Ratio]</td><td>28.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Body weight</td><td>84.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Body mass index (BMI) [Ratio]</td><td>28.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Systolic blood pressure</td><td>134 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Heart rate</td><td>86 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Body temperature</td><td>36.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Body weight</td><td>83.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Body mass index (BMI) [Ratio]</td><td>28.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-29</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The lump, as told at the first visit: five weeks ago he felt a lump two finger-widths from the anus, toward the front. It did not hurt, and he went on riding. For a week it has throbbed, and he cannot sit. Four days ago it opened by itself through a pinhole, leaked all night and closed. No fever, no chills, no trouble passing urine</li><li><span class="badge grade-S" title="Synthetic">S</span> Remedies before the first visit: flour and linseed poultices, three ointments, a plaster cloth that friends swore by, and in the last three days a drawing paste that burned. &#39;Everyone has a cure,&#39; he says. &#39;Nobody has a lancet.&#39; He was told once that it should be opened, and said no</li><li><span class="badge grade-S" title="Synthetic">S</span> Bowels at the first visit: hard stools every second or third day. He takes an enema every week and herbal purges in between, since his youth. No diarrhea, no blood or slime, no belly pain, no weight loss, no mouth ulcers. Full control of gas and stool</li><li><span class="badge grade-S" title="Synthetic">S</span> The foot, as told at the first visit: two days ago the right big toe became red, hot and swollen; he limps in one slipper. He has had three such attacks, all in the left foot, two of them four years ago and one two and a half years ago</li><li><span class="badge grade-S" title="Synthetic">S</span> Work: king and head of a large household. He works at a fixed hour every day, mostly sitting, and rides or hunts on most days. Many people wait for news of his health. He came with eleven of them, and was seen alone with the doctor, a nurse and a French medical interpreter</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never; he dislikes the smell. Alcohol: two glasses of wine with water at dinner. No other drugs. Large meals with much meat and game, few vegetables</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: French. All visits with a French medical interpreter; written plans in French. Names of tests and tablets are written in both languages</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths and supports: keeps to a timetable to the minute, bears pain well, asks exact questions, has help at home day and night.</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> First visit: independent. Until a week ago he rode or walked for two hours a day. Now he can neither sit nor put weight on the right foot</li><li><span class="badge grade-S" title="Synthetic">S</span> First visit: examined on his side, with consent and a nurse present. Beside the midline, 3 cm in front of the anus, a red, tense, soft-centered swelling of 3 by 2.5 cm with a pinhole crust. A shallow burn of 1 cm from the paste. Skin around it red for less than 1 cm. A gentle finger in the bowel: normal, no lump, no high tenderness, good squeeze. Scrotum and urine opening normal. No other scars or tunnels in the skin; two old small scars in the left armpit. Belly soft. Temperature 37.1 °C</li><li><span class="badge grade-S" title="Synthetic">S</span> First visit: right big toe red, hot and swollen at its base joint, very tender to a touch; skin whole; ankle and knee normal. No white lumps in ears or elbows. Upper left teeth missing, gum closed</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Calm, upright, very polite. Gives the course of the illness day by day</li><li><span class="badge grade-S" title="Synthetic">S</span> PHQ-2 score 1. Embarrassed, though he says that he is not. Afraid of an illness like his father&#39;s. No thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Naproxen 250 mg tablets for the gout attack</li><li><span class="badge grade-S" title="Synthetic">S</span> Polyethylene glycol 3350, 17 g of powder in a glass of water</li><li><span class="badge grade-S" title="Synthetic">S</span> Sodium phosphate enema, bought without a prescription</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, two tablets every six hours if the wound hurts, no more than six in 24 hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Psyllium husk powder, one rounded teaspoon (7 g) in a full glass of water</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, two tablets every six hours if needed after the operation</li><li><span class="badge grade-S" title="Synthetic">S</span> Naproxen 250 mg tablets for the gout attack</li><li><span class="badge grade-S" title="Synthetic">S</span> Allopurinol 100 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Allopurinol 100 mg tablets, two daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Colchicine 0.6 mg tablet, one daily, to prevent attacks while allopurinol is built up</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Abscess opened under local anesthetic: about 15 mL of pus, one cavity, no gauze packing</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound inside the anal canal: a tract from the front of the canal through the inner muscle and through about 40 percent of the height of the outer muscle; both muscles whole; no new pocket of pus</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the fistula: one tract through both muscles, no side branch, no hidden pocket</li><li><span class="badge grade-S" title="Synthetic">S</span> Examination under anesthesia: inner opening found in front, soft drain (loose seton) laid through the tract; tissue from the tract without granulomas or cancer, tuberculosis test negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Colonoscopy into the last part of the small bowel, under the same anesthetic: normal lining, no polyp; all biopsies normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Tract tied off and divided between the two muscles (LIFT), seton removed; neither muscle cut</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the fistula 17 weeks after the second operation: a thin scar where the tract was; no fluid, no branch, no pocket</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-27: Tdap booster</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-27: Hepatitis B vaccine (Heplisav-B), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-29: Hepatitis B vaccine (Heplisav-B), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-29: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 11 November 1647: Smallpox, at nine <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> Summer of 1658: Grave fever, with recovery <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> Autumn of 1683: Small abscesses in the left armpit, healed <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> January 1685: Upper left teeth lost; a hole between mouth and nose, closed by cautery <span class="muted">(CLM-0009)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died at 41 after six weeks of colic and vomiting, at the end of a long illness that was never explained. Also gout</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died of breast cancer at 64</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>A closed, dry wound, and no new abscess</td><td>2027-01-15</td><td>active</td><td>Dry since the fourth week after the second operation; six dry months are not complete</td></tr>
+  <tr><td>Full control of gas and stool, as before the illness</td><td>2026-10-29</td><td>completed</td><td>Reached: score 0 of 24</td></tr>
+  <tr><td>He knows whether his bowel is ill like his father&#39;s</td><td>2026-05-21</td><td>completed</td><td>Reached: bowel lining and biopsies normal</td></tr>
+  <tr><td>One soft stool a day without enemas or purges</td><td>2026-08-27</td><td>completed</td><td>Reached</td></tr>
+  <tr><td>Back in the saddle</td><td>2026-10-29</td><td>completed</td><td>Reached: one hour every other day</td></tr>
+  <tr><td>Fewer gout attacks</td><td>2027-03-31</td><td>active</td><td>Two attacks in eight months; allopurinol started</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Colorectal surgery consultation in two to three weeks: does the abscess leave a fistula behind, and could a bowel disease be the cause</td><td>completed</td><td>GL-ASCRS-FISTULA-2022, GL-MERCK-ABSCESS, GL-CROHN-FISTULA-2023</td></tr>
+  <tr><td>Wound care: shower or warm bath after each stool and at least twice a day, dry pad, no packing, no paste, plaster or ointment</td><td>completed</td><td>GL-PPAC2-2022, GL-MERCK-ABSCESS</td></tr>
+  <tr><td>Go to the emergency department for fever of 38 °C or more, chills, spreading redness, growing pain or swelling, or if urine will not come</td><td>in-progress</td><td>GL-MERCK-ABSCESS, GL-ASCRS-FISTULA-2022</td></tr>
+  <tr><td>Enemas and herbal purges stopped; polyethylene glycol 17 g a day, water and vegetables for one soft stool a day</td><td>completed</td><td>GL-LABEL-ENEMA, GL-LABEL-PEG3350</td></tr>
+  <tr><td>Naproxen until the gout attack is over, cold packs on the toe, rest for the foot</td><td>completed</td><td>GL-ACR-GOUT-2020, GL-FDA-NAPROXEN</td></tr>
+  <tr><td>One list of all remedies. Nothing new goes on the skin or into the bowel before the clinic has seen it on the list</td><td>in-progress</td><td>GL-MERCK-ABSCESS</td></tr>
+  <tr><td>MRI of the pelvis, then under one anesthetic an examination, a soft drain through the tract, and a colonoscopy with biopsies</td><td>completed</td><td>GL-ASCRS-FISTULA-2022, GL-GARG-FISTULA-2024, GL-CROHN-FISTULA-2023, GL-MERCK-FISTULA</td></tr>
+  <tr><td>Continence score in French, now before the second operation, then six weeks and about four months after it</td><td>completed</td><td>GL-AFCOMS-2026, GL-CONTINENCE-SCORES-2021, GL-LIFT-CONTINENCE-2024</td></tr>
+  <tr><td>Second operation (LIFT) that closes the tract without cutting the muscles</td><td>completed</td><td>GL-ASCRS-FISTULA-2022, GL-GARG-FISTULA-2024, GL-FUSCHILLO-2025, GL-LIFT-CONTINENCE-2024</td></tr>
+  <tr><td>One rounded teaspoon of psyllium a day in a full glass of water, in place of polyethylene glycol</td><td>in-progress</td><td>GL-LABEL-PSYLLIUM</td></tr>
+  <tr><td>No riding until the surgeon has seen the closed wound; then at a walk, building up over weeks</td><td>completed</td><td>GL-LIFT-CONTINENCE-2024</td></tr>
+  <tr><td>Allopurinol 100 mg a day, raised step by step until uric acid is below 6 mg/dL, with colchicine 0.6 mg a day for three to six months</td><td>in-progress</td><td>GL-ACR-GOUT-2020, GL-FDA-ALLOPURINOL, GL-FDA-COLCHICINE</td></tr>
+  <tr><td>Surgeon&#39;s check and final word on healing when the wound has been dry for six months; seen the same week if it leaks, swells or hurts</td><td>in-progress</td><td>GL-AFCOMS-2026, GL-GARG-FISTULA-2024</td></tr>
+  <tr><td>Hemoglobin A1c and weight once a year; next colonoscopy in ten years, sooner if bowel signs appear</td><td>in-progress</td><td>GL-USPSTF-DIABETES-2021, GL-USPSTF-CRC-2021, GL-CROHN-FISTULA-2023</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-23</strong> — First visit, for a painful lump beside the anus <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-17</strong> — Three-week wound check on the day of the surgical consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-05-21</strong> — Spring review of wound, bowel and test results <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-07-30</strong> — Summer review <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-08-27</strong> — Yearly preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-09-30</strong> — Sick visit for a painful foot <span class="muted">(ENC-006, unscheduled)</span></li>
+  <li><strong>2026-10-29</strong> — Autumn care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Sick Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Colorectal surgery referral</a></li><li><a href="notes/consult-01.md">Colorectal surgery consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Sick Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Colorectal surgery referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Colorectal surgery consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://archive.org/stream/journaldelasant00vall/journaldelasant00vall_djvu.txt" target="_blank" rel="noreferrer">Vallot A, d&#39;Aquin A, Fagon G-C. Journal de la santé du roi Louis XIV de l&#39;année 1647 à l&#39;année 1711 [Journal of the health of King Louis XIV], with introduction, notes and appendix by J.-A. Le Roi</a></td>
+    <td>A. Durand, Paris; Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://archive.org/stream/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733/bim_eighteenth-century_cours-doperations-de-c_dionis-pierre_1733_djvu.txt" target="_blank" rel="noreferrer">Dionis P. Cours d&#39;opérations de chirurgie, English edition, chapter on the fistula in ano</a></td>
+    <td>Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13214323/" target="_blank" rel="noreferrer">Bataille S, Charlier P. Revisiting the death of Louis XIV: a nephrological perspective (PMID 42186010)</a></td>
+    <td>BMC Nephrology 2026;27:341</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13539707/" target="_blank" rel="noreferrer">Demas A. Comment: could Louis XIV&#39;s terminal illness have involved a necrotizing soft-tissue infection? (PMID 42687157)</a></td>
+    <td>BMC Nephrology 2026;27:518</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://en.chateauversailles.fr/discover/history/key-dates/death-louis-xiv-1715" target="_blank" rel="noreferrer">The death of Louis XIV, 1715</a></td>
+    <td>Château de Versailles</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://hekint.org/2025/07/03/louis-xivs-anorectal-fistula-and-its-influence-on-surgical-innovation/" target="_blank" rel="noreferrer">Louis XIV&#39;s anorectal fistula and its influence on surgical innovation</a></td>
+    <td>Hektoen International</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://fr.wikipedia.org/wiki/Fistule_anale_de_Louis_XIV" target="_blank" rel="noreferrer">Fistule anale de Louis XIV [Anal fistula of Louis XIV]</a></td>
+    <td>French Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://fr.wikipedia.org/wiki/Louis_XIV" target="_blank" rel="noreferrer">Louis XIV</a></td>
+    <td>French Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://fr.wikipedia.org/wiki/Louis_XIII" target="_blank" rel="noreferrer">Louis XIII</a></td>
+    <td>French Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://fr.wikipedia.org/wiki/Anne_d%27Autriche_(1601-1666)" target="_blank" rel="noreferrer">Anne d&#39;Autriche (1601-1666) [Anne of Austria]</a></td>
+    <td>French Wikipedia</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the abscess drained in the office without antibiotics, the colonoscopy because of the family history, the choice of LIFT, the missed continence score, the gout attack treated at home, and the decision not to call the fistula healed yet.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The entries of 1686 in the journal of his physicians were read whole in the edition of 1862. The number of practice operations, his father&#39;s illness and the cause of his death are shown as disputed.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-2 scores 1 and 0 with no thoughts of self-harm. An intimate illness, told in plain clinical words. War and religion are left out.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE034&amp;title=%5BHR-RE034%5D%20Louis%20XIV%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-RE034", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
