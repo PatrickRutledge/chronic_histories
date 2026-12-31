@@ -188,6 +188,18 @@ try {
     $ips | ConvertTo-Json -Depth 100 | Set-Content $ipsPath
     Assert-Control 'IPS required section missing' (Invoke-Script $validate @('-CaseDirectory', $dir)) 'IPS lacks required section 10160-0'
 
+    # CI checks the records in parts; a part that lost a record must not pass unnoticed.
+    $dir = New-Item -ItemType Directory -Force -Path (Join-Path $workRoot 'ci-parts') | ForEach-Object FullName
+    $ciRecords = Join-Path $PSScriptRoot 'ci_records.mjs'
+    0..2 | ForEach-Object { & node $ciRecords list $_ 3 | Set-Content (Join-Path $dir "part-$_.txt") }
+    $complete = & node $ciRecords verify $dir 2>&1 | Out-String
+    $completeExit = $LASTEXITCODE
+    $part = Join-Path $dir 'part-1.txt'
+    $lost, $kept = Get-Content $part
+    Set-Content $part $kept
+    $output = & node $ciRecords verify $dir 2>&1 | Out-String
+    Assert-Control 'record left out of the CI parts' ([pscustomobject]@{ Exit = $LASTEXITCODE; Output = $output }) "not checked by any part: $([regex]::Escape($lost))" { if ($completeExit -ne 0) { "the complete parts did not pass: $complete" } }
+
     if ($Conformance) {
         $dir = New-ControlCase 'ips-profile' $null
         [void](Invoke-Script $build @('-CaseDirectory', $dir))
