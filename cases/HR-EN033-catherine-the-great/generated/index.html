@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catherine the Great — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Catherine the Great</h1>
+    <div>Case HR-EN033 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>2 May 1729 – 17 November 1796</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1960-05-02</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-10 at age 65</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-EN033-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Heal a leg ulcer that has been open for fifteen months in a 65-year-old woman with obesity who sits for most of the day. Test the circulation, then start compression the same day. See that an antibiotic ointment is feeding the problem with a contact allergy. Scan the veins and find the scars of an old deep clot, for which compression, and not a procedure or a blood thinner, is the treatment. Confirm high blood pressure at home before treating it. Answer respectfully the old belief that an open sore protects the body. Notice slow healing at four weeks, and act on it. When the calf suddenly hurts, look for a new clot and compare the scan with the first one. Speak about weight without blame, and work in the patient&#39;s own language.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN033&amp;title=%5BHR-EN033%5D%20Catherine%20the%20Great%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>2 May 1729 (21 April, older calendar)</td><td>Born in Stettin, now Szczecin, Poland.</td><td>CLM-0001</td></tr>
+  <tr><td>1744</td><td>Came to Russia; learned Russian; nearly died of a chest illness with an abscess that burst.</td><td>CLM-0002, CLM-0003, CLM-0004</td></tr>
+  <tr><td>End of 1749</td><td>A tooth pulled with a piece of the lower jaw.</td><td>CLM-0005</td></tr>
+  <tr><td>December 1752 and summer 1753</td><td>Two pregnancies lost.</td><td>CLM-0006</td></tr>
+  <tr><td>1 October 1754 (20 September, older calendar)</td><td>Birth of her son; the next day severe pain down the left leg, with fever.</td><td>CLM-0007, CLM-0008</td></tr>
+  <tr><td>20 December 1757 (9 December, older calendar)</td><td>Birth of her daughter.</td><td>CLM-0009</td></tr>
+  <tr><td>1760</td><td>Death of her mother; her father had died some years before.</td><td>CLM-0024</td></tr>
+  <tr><td>1762</td><td>Became empress of Russia.</td><td>CLM-0023</td></tr>
+  <tr><td>23 October 1768 (12 October, older calendar)</td><td>Inoculated against smallpox by Thomas Dimsdale.</td><td>CLM-0010</td></tr>
+  <tr><td>About 1794</td><td>Leg swelling with sores that opened from time to time; daily routine described by her secretary.</td><td>CLM-0011, CLM-0012, CLM-0013, CLM-0014, CLM-0015</td></tr>
+  <tr><td>September 1796</td><td>Unable to speak for several minutes after bad news; heavy build described in these last years.</td><td>CLM-0016, CLM-0017</td></tr>
+  <tr><td>16 November 1796 (5 November, older calendar)</td><td>Found unconscious after a stroke.</td><td>CLM-0018, CLM-0019</td></tr>
+  <tr><td>17 November 1796 (6 November, older calendar)</td><td>Died in the Winter Palace, St Petersburg, aged 67.</td><td>CLM-0020, CLM-0021, CLM-0022</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born a German princess in Stettin, now Szczecin in Poland, on 2 May 1729. Russia used the older calendar, in which the day was 21 April.</strong><div class="muted">The sentence in the memoirs is probably a slip in counting. She was 14 or 15 in the illness of 1744.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She grew up speaking German, learned Russian after she came to Russia in 1744, and as empress had her mail and state papers in French and Russian. She joked in old age that her Russian spelling was poor.</strong><div class="muted">Reason to ask which language she wants for her care.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span><br><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1744, about two weeks after she reached Moscow, where she sat up at night with bare feet to learn Russian, she fell ill with fever and a severe pain in the right side, which she called pleurisy. She lay between life and death for 27 days and was bled sixteen times. An abscess burst, she brought it up, and she began to recover.</strong><div class="muted">A lung abscess is the likely modern name; that name is a later reading.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Afterwards she was, in her words, wasted to a skeleton, and her hair had fallen out. The next year she still had pains in the chest and was thin.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At the end of 1749 a surgeon pulled a painful tooth and took a piece of the lower jaw with it. She suffered a great deal for four weeks.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span><br><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She lost a pregnancy in December 1752 and another in the summer of 1753. After the second, part of the afterbirth was thought to have stayed behind, and she was in great danger for thirteen days.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her son was born on 1 October 1754 (20 September in the older calendar). The next day she had, in her words, an excruciating rheumatic pain from the hip down the thigh and left leg, which kept her from sleeping and brought on a violent fever.</strong><div class="muted">She does not say whether the leg swelled.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Pain down one leg with fever just after a birth can be the sign of a blood clot in the deep veins, and such a clot can lead to leg sores many years later. Whether this happened to her cannot be known: she describes no swelling, and other causes fit too.</strong><div class="muted">A reading made for this record. It is not found in the sources and is not a finding about her.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her daughter was born on 20 December 1757 (9 December in the older calendar) and died the next year.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 23 October 1768 (12 October in the older calendar) Thomas Dimsdale inoculated her against smallpox with fresh fluid matter, one puncture in each arm. She had shivering, fever, headache and back pain, then a few pustules and a sore throat, and was back in the capital in perfect health in three weeks.</strong><div class="muted">Inoculation gave a mild smallpox on purpose. It came before vaccination.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/download/b21354224/b21354224_djvu.txt" target="_blank" rel="noreferrer">Dimsdale T. Tracts on Inoculation, Written and Published at St. Petersburg in the Year 1768, by Command of Her Imperial Majesty, the Empress of All the Russias. London, 1781</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At about 65 she rose at eight, wrote every morning, and worked sitting at a small table. She drank one cup of coffee without cream, ate three or four dishes in moderation at midday, had one glass of wine and no supper.</strong><div class="muted">One admiring witness.</div></td>
+    <td>probable</td>
+    <td><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She read with spectacles and a magnifying glass, and said that long service to the state had dulled her sight.</strong></td>
+    <td>probable</td>
+    <td><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Until the age of 65 she was fairly healthy and vigorous, but at times swelling appeared on her legs and sores opened.</strong><div class="muted">The main evidence for her leg sores. Which leg, how large and how long are not recorded.</div></td>
+    <td>probable</td>
+    <td><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">supports</span><br><a href="https://ru.wikipedia.org/wiki/Роджерсон,_Джон_Сэмюэль" target="_blank" rel="noreferrer">Роджерсон, Джон Сэмюэль [Rogerson, John Samuel]</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her secretary wrote that these attacks helped to clear her body and so supported her health.</strong><div class="muted">A common belief of the time: an open sore was thought to drain harmful matter. Modern medicine does not support it.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cause of her leg sores is not known. Vein disease fits swelling with sores that open and close in a heavy, seated woman of her age, but leg sores had many causes in her century, and no examination survives.</strong></td>
+    <td>possible</td>
+    <td><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">derived_from</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/7031237/" target="_blank" rel="noreferrer">Loudon IS. Leg ulcers in the eighteenth and early nineteenth centuries. J R Coll Gen Pract 1981;31(226):263-273 (PMID 7031237)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>People who saw her in her last years describe her as of middle height and heavy.</strong></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/download/secretmemoirsofc00londiala/secretmemoirsofc00londiala_djvu.txt" target="_blank" rel="noreferrer">Masson CFP. Secret Memoirs of the Court of Petersburg, Particularly Towards the End of the Reign of Catharine II and the Commencement of That of Paul I. London</a> <span class="relationship">supports</span><br><a href="https://ru.wikisource.org/wiki/Последний_день_жизни_Императрицы_Екатерины_Второй_и_первый_день_царствования_Императора_Павла_Первого_(Ростопчин)" target="_blank" rel="noreferrer">Ростопчин Ф. В. Последний день жизни императрицы Екатерины Второй и первый день царствования императора Павла Первого [Rostopchin FV. The last day of the life of the Empress Catherine II and the first day of the reign of the Emperor Paul I]</a> <span class="relationship">supports</span><br><a href="https://ru.wikipedia.org/wiki/Роджерсон,_Джон_Сэмюэль" target="_blank" rel="noreferrer">Роджерсон, Джон Сэмюэль [Rogerson, John Samuel]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In September 1796, on hearing that the king of Sweden refused the marriage terms for her granddaughter, she could not speak a word for several minutes. For the next six weeks no change in her health was noticed.</strong><div class="muted">A short loss of speech can be a warning of stroke or a reaction to shock. The account does not allow a choice.</div></td>
+    <td>probable</td>
+    <td><a href="https://ru.wikisource.org/wiki/Последний_день_жизни_Императрицы_Екатерины_Второй_и_первый_день_царствования_Императора_Павла_Первого_(Ростопчин)" target="_blank" rel="noreferrer">Ростопчин Ф. В. Последний день жизни императрицы Екатерины Второй и первый день царствования императора Павла Первого [Rostopchin FV. The last day of the life of the Empress Catherine II and the first day of the reign of the Emperor Paul I]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Three days before her death she had a colic, which passed in a day.</strong></td>
+    <td>probable</td>
+    <td><a href="https://ru.wikisource.org/wiki/Последний_день_жизни_Императрицы_Екатерины_Второй_и_первый_день_царствования_Императора_Павла_Первого_(Ростопчин)" target="_blank" rel="noreferrer">Ростопчин Ф. В. Последний день жизни императрицы Екатерины Второй и первый день царствования императора Павла Первого [Rostopchin FV. The last day of the life of the Empress Catherine II and the first day of the reign of the Emperor Paul I]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On the morning of 16 November 1796 (5 November in the older calendar) she was found on the floor of a small room beside her bedroom in the Winter Palace, unconscious, with a purple face and noisy breathing. Her physician John Rogerson bled her. He and the other doctors judged that it was a stroke and that it was fatal.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.wikisource.org/wiki/Последний_день_жизни_Императрицы_Екатерины_Второй_и_первый_день_царствования_Императора_Павла_Первого_(Ростопчин)" target="_blank" rel="noreferrer">Ростопчин Ф. В. Последний день жизни императрицы Екатерины Второй и первый день царствования императора Павла Первого [Rostopchin FV. The last day of the life of the Empress Catherine II and the first day of the reign of the Emperor Paul I]</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died the next evening, 17 November 1796 (6 November in the older calendar), at a quarter past ten, aged 67.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ru.wikisource.org/wiki/Последний_день_жизни_Императрицы_Екатерины_Второй_и_первый_день_царствования_Императора_Павла_Первого_(Ростопчин)" target="_blank" rel="noreferrer">Ростопчин Ф. В. Последний день жизни императрицы Екатерины Второй и первый день царствования императора Павла Первого [Rostopchin FV. The last day of the life of the Empress Catherine II and the first day of the reign of the Emperor Paul I]</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>It was said after her death that she died only because the sores on her legs had closed. Rogerson is said to have warned that closing them would bring on a stroke.</strong><div class="muted">An old belief, not a finding. A healed leg sore does not cause a stroke.</div></td>
+    <td>disputed</td>
+    <td><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a> <span class="relationship">derived_from</span><br><a href="https://ru.wikipedia.org/wiki/Роджерсон,_Джон_Сэмюэль" target="_blank" rel="noreferrer">Роджерсон, Джон Сэмюэль [Rogerson, John Samuel]</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Rogerson wrote, as quoted in a later article, that her age and weight had made a stroke more likely, and that her brothers had died of the same thing.</strong><div class="muted">Second-hand, and not confirmed elsewhere for this record.</div></td>
+    <td>possible</td>
+    <td><a href="https://ru.wikipedia.org/wiki/Роджерсон,_Джон_Сэмюэль" target="_blank" rel="noreferrer">Роджерсон, Джон Сэмюэль [Rogerson, John Samuel]</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She became empress of Russia in the summer of 1762 and ruled until her death.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died while she was a young woman at the Russian court, and her mother died in 1760. The cited sources give no cause for either death.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Ulcer above the left inner ankle, 9.6 square centimeters, open for fifteen months, through the skin into fat; not infected at intake</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0013</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Chronic vein disease of both lower legs, with swelling and brown, hardened skin, worse on the left</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0013, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Damage to the deep veins of the left leg from an old clot (postthrombotic syndrome), with an ulcer</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007, CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure readings in the clinic, not yet confirmed at home</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure, stage 2, confirmed by home readings</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Obesity, class 1: body mass index 34.6 at intake</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Contact allergy rash around the ulcer from an antibiotic ointment with neomycin</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Small tear of the left calf muscle; a new clot was looked for and not found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Old clot damage in the deep veins of the left leg, ulcer healed: high risk that it will open again</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Area of wound</td>
+    <td>9.6 cm2 (abnormal)<div class="muted">Reference 0 when healed</div></td>
+    <td>http://loinc.org · 89260-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Ankle-brachial index</td>
+    <td>1.12<div class="muted">Reference 1.00 to 1.40 normal; 0.90 or below is peripheral artery disease</div></td>
+    <td>http://loinc.org · 77194-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Toe brachial index - left</td>
+    <td>0.82<div class="muted">Reference Above 0.70 normal</div></td>
+    <td>http://loinc.org · 77617-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.2 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>262 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>3.8 mg/L<div class="muted">Reference &lt;=5 mg/L</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.78 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>84 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.4-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>14 mg/g{creat}<div class="muted">Reference &lt;=29 mg/g{creat}</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>196 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>54 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>120 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>118 mg/dL (high)<div class="muted">Reference Goal at borderline or intermediate risk: below 100</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Area of wound</td>
+    <td>9.3 cm2 (abnormal)<div class="muted">Reference 0 when healed</div></td>
+    <td>http://loinc.org · 89260-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>4</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Area of wound</td>
+    <td>8.3 cm2 (abnormal)<div class="muted">Reference 0 when healed</div></td>
+    <td>http://loinc.org · 89260-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.82 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>79 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Area of wound</td>
+    <td>5.2 cm2 (abnormal)<div class="muted">Reference 0 when healed</div></td>
+    <td>http://loinc.org · 89260-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Fibrin D-dimer FEU [Mass/volume] in Platelet poor plasma</td>
+    <td>0.41 mg/L<div class="muted">Reference Below 0.50 mg/L FEU</div></td>
+    <td>http://loinc.org · 48065-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.1 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>255 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>77 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Area of wound</td>
+    <td>1.1 cm2 (abnormal)<div class="muted">Reference 0 when healed</div></td>
+    <td>http://loinc.org · 89260-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.81 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>80 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>180 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>56 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>110 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>102 mg/dL (high)<div class="muted">Reference Goal at borderline or intermediate risk: below 100</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-10</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body weight</td><td>92 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>34.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Systolic blood pressure</td><td>162 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Diastolic blood pressure</td><td>92 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body weight</td><td>91.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body mass index (BMI) [Ratio]</td><td>34.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Systolic blood pressure</td><td>154 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Diastolic blood pressure</td><td>90 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body weight</td><td>90.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body mass index (BMI) [Ratio]</td><td>34 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body weight</td><td>89.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body mass index (BMI) [Ratio]</td><td>33.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Systolic blood pressure</td><td>134 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body temperature</td><td>36.8 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body weight</td><td>87.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body mass index (BMI) [Ratio]</td><td>33 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body weight</td><td>87.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>32.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body weight</td><td>86.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>32.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: head of a large public office. She writes every morning from eight and sits about nine hours a day at a low table</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: speaks French and Russian every day and German from childhood. She reads English well but wants to talk about her health in French, with a professional medical interpreter by video at every visit and written plans in French</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: lives in an apartment with an elevator, with household help. Medicare since last spring, with a drug plan</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never smoked. Alcohol: one glass of wine with the midday meal. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: black coffee in the morning, one main meal at midday, no supper</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths: orderly days, curiosity about how things work, humor, and close friends</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all daily activities. Walks about 400 m before the left leg aches; Timed Up and Go 11 seconds; no falls in the past year; reads with glasses and a magnifier</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous and direct; gives an exact account and asks for reasons before she agrees to a plan</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood steady; PHQ-2 score 1</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Neomycin in antibiotic ointments: itchy, weeping contact rash</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Triamcinolone 0.1 percent ointment, thin layer on the rash twice a day for two weeks; not on the ulcer</li><li><span class="badge grade-S" title="Synthetic">S</span> Plain petrolatum ointment to the dry skin of both lower legs; not on the ulcer</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets, two up to three times a day as needed for leg pain, no more than 3,000 mg a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Lisinopril 10 mg with hydrochlorothiazide 12.5 mg, one tablet every morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Lisinopril 20 mg with hydrochlorothiazide 12.5 mg, one tablet every morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Pentoxifylline 400 mg extended-release, one tablet three times a day with meals, until the ulcer has closed</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ankle-brachial index, done before any compression: 1.12 on the left and 1.14 on the right, with normal pulse waves; left toe-brachial index 0.82</li><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG: sinus rhythm, 76 a minute; no sign of a thickened heart muscle</li><li><span class="badge grade-S" title="Synthetic">S</span> Left ankle ulcer cleaned and loose dead tissue removed; clean base, no bone or tendon seen</li><li><span class="badge grade-S" title="Synthetic">S</span> Vein scan of both legs. Left: the deep veins behind the knee and in the thigh are open but scarred, with thick walls and backward flow; no fresh clot; normal flow at the groin; the surface veins do not leak. Right: no old clot and no leaking vein</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart ultrasound: pumping function normal, ejection fraction 62 percent; heart muscle not thickened</li><li><span class="badge grade-S" title="Synthetic">S</span> Patch test at the allergy clinic: strong reaction to neomycin; none to rubber, lanolin, or the dressings and wrap in use</li><li><span class="badge grade-S" title="Synthetic">S</span> Eye examination with a view of the retina: no bleeding and no damage from high blood pressure; early cataracts that need no treatment now</li><li><span class="badge grade-S" title="Synthetic">S</span> Two punch biopsies of the ulcer, one from the edge and one from the base, under local anesthetic</li><li><span class="badge grade-S" title="Synthetic">S</span> Multilayer compression bandage to the left leg, toes to knee; toes warm and no new pain after ten minutes of walking</li><li><span class="badge grade-S" title="Synthetic">S</span> Vein scan of the left leg, compared with the first scan ten weeks before: no new clot, old scarring unchanged; a small tear with a little fluid between the calf muscles</li><li><span class="badge grade-S" title="Synthetic">S</span> Below-knee compression stockings measured and fitted, 30 to 40 mm Hg on the left and 20 to 30 mm Hg on the right, with a donning frame</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram of both breasts: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan of hip and spine: lowest T-score -0.7, normal</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-03-10: Tetanus, diphtheria and pertussis (Tdap) vaccine; last tetanus dose twelve years ago</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-28: Recombinant zoster vaccine, dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-25: Pneumococcal conjugate vaccine PCV21, single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-20: High-dose influenza vaccine, this season</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-20: Recombinant zoster vaccine, dose 2 of 2</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1744: Severe chest illness with an abscess in the right side that burst <span class="muted">(CLM-0003, CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> End of 1749: Tooth pulled with a piece of the lower jaw <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> December 1752 and summer 1753: Two pregnancies lost, the second with retained afterbirth <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1 October 1754: Birth of a son, followed by severe pain down the left leg with fever; cause not recorded <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> 1754: Clot in the deep veins of the left leg, as a possible reading of that pain <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 20 December 1757: Birth of a daughter <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> 23 October 1768: Inoculation against smallpox, with a mild illness and full recovery <span class="muted">(CLM-0010)</span></li><li><span class="badge grade-D" title="Documented">D</span> About 1794: Swelling of the legs with sores that opened from time to time; cause not recorded <span class="muted">(CLM-0013)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died while she was a young woman; age and cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died in 1760; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Leg pain at 3 out of 10 or less, and no itching</td><td>2026-04-28</td><td>completed</td><td>Pain 3 out of 10; the rash has gone</td></tr>
+  <tr><td>Blood pressure below 130/80 mm Hg</td><td>2026-07-28</td><td>completed</td><td>126/76 mm Hg in the clinic, 124/75 at home</td></tr>
+  <tr><td>Ulcer fully closed</td><td>2026-10-20</td><td>completed</td><td>Closed at about twenty-three weeks and still closed at seven months</td></tr>
+  <tr><td>Weight down by 5 percent, without hunger</td><td>2026-10-20</td><td>completed</td><td>86.6 kg, 5.9 percent below the first visit</td></tr>
+  <tr><td>Walk 1 km, and keep writing every morning</td><td>2026-10-20</td><td>completed</td><td>Walks 1.5 km; writes every morning, with a break each hour</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Vascular medicine consultation in two weeks, with a vein scan of both legs the same morning: find the cause of the ulcer and of its slow healing</td><td>completed</td><td>GL-AFP-VLU-2019</td></tr>
+  <tr><td>Compression from today, once the circulation test was normal: an adjustable wrap on the left leg, straps set to the 30 to 40 mm Hg marks, worn all day. Take it off and call at once for cold, blue or numb toes, or new severe pain</td><td>completed</td><td>GL-COCH-COMP-2012, GL-COMP-SAFE-2020, GL-WRAP-2019, GL-AFP-VLU-2019</td></tr>
+  <tr><td>Stop the antibiotic ointment for good. Triamcinolone 0.1 percent ointment on the rash twice a day for two weeks, plain non-stick dressings, and a patch test at the allergy clinic</td><td>completed</td><td>GL-AFP-CONTACT-2010, GL-ULCER-ALLERGY-2016, GL-FDA-TAC</td></tr>
+  <tr><td>Blood pressure at home, twice each morning and twice each evening for twelve days, with a checked upper-arm monitor and a large cuff; no medicine until the average is known</td><td>completed</td><td>GL-HTN-2025, GL-CUFF-2023, GL-CMID-2026</td></tr>
+  <tr><td>Every visit in French with a professional medical interpreter, and every plan written in French</td><td>in-progress</td><td>GL-PREV-2026</td></tr>
+  <tr><td>Tdap vaccine today</td><td>completed</td><td>GL-CDC-TETANUS, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Lisinopril 10 mg with hydrochlorothiazide 12.5 mg every morning; heart ultrasound and eye examination; potassium and kidney test at the next visit. Goal below 130/80 mm Hg</td><td>completed</td><td>GL-HTN-2025, GL-FDA-LISHCT, GL-FDA-AMLO, GL-CMID-2026</td></tr>
+  <tr><td>Up from the desk for five minutes every hour, ankle and calf exercises, and a daily walk with the leg compressed; less salt; a dietitian, with a first aim of losing 5 percent of body weight</td><td>in-progress</td><td>GL-MOBILITY-2020, GL-PTS-2016, GL-HTN-2025</td></tr>
+  <tr><td>Multilayer bandage in place of the wrap, changed every week by the wound nurse; two biopsies today; pentoxifylline 400 mg three times a day with meals until the ulcer closes</td><td>completed</td><td>GL-COCH-COMP-2012, GL-BIOPSY-2012, GL-COCH-PTX-2012, GL-FDA-PTX</td></tr>
+  <tr><td>Lisinopril 20 mg with hydrochlorothiazide 12.5 mg every morning</td><td>in-progress</td><td>GL-FDA-LISHCT, GL-HTN-2025</td></tr>
+  <tr><td>A four-week check that cannot be missed: the wound chart now works out the change in size and sends it to the doctor the same day</td><td>completed</td><td>GL-HEALRATE-2008, GL-AFP-VLU-2019</td></tr>
+  <tr><td>Calf tear: no exercises for one week, then a slow return; acetaminophen; no ibuprofen or naproxen with the blood pressure tablet; bandage stays on</td><td>completed</td><td>GL-AFP-DVT-2012, GL-FDA-LISHCT, GL-FDA-APAP</td></tr>
+  <tr><td>Stockings every day for life, 30 to 40 mm Hg on the left and 20 to 30 mm Hg on the right, off at night; same-day call for any break in the skin or new swelling</td><td>in-progress</td><td>GL-COCH-RECUR-2024, GL-PTS-2016, GL-AFP-VLU-2019</td></tr>
+  <tr><td>Bone density scan, mammogram, stool test for bowel cancer, and vaccines by the adult schedule</td><td>completed</td><td>GL-USPSTF-OSTEO-2025, GL-USPSTF-BREAST-2024, GL-USPSTF-CRC-2021, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Cholesterol again in one year, with a new talk about a statin</td><td>scheduled</td><td>GL-USPSTF-STATIN-2022, GL-PREVENT-2024, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-10</strong> — New-patient visit for an ulcer above the left ankle that has been open for fifteen months <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-24</strong> — Two-week ulcer and blood pressure check, with vein scan and vascular medicine consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-28</strong> — Seven-week review of the ulcer and blood pressure <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-06-02</strong> — Same-day sick visit for sudden pain in the left calf <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-07-28</strong> — Twenty-week review of the ulcer and blood pressure <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-08-25</strong> — Annual wellness visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-20</strong> — Seven-month care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Annual Wellness Visit, Initial</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Vascular medicine (venous leg ulcer) referral</a></li><li><a href="notes/consult-01.md">Vascular medicine (venous leg ulcer) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Annual Wellness Visit, Initial</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Vascular medicine (venous leg ulcer) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Vascular medicine (venous leg ulcer) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.gutenberg.org/ebooks/46407.txt.utf-8" target="_blank" rel="noreferrer">Memoirs of the Empress Catherine II. Written by Herself. With a Preface by A. Herzen. New York, 1859</a></td>
+    <td>Project Gutenberg (ebook 46407)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://archive.org/download/b21354224/b21354224_djvu.txt" target="_blank" rel="noreferrer">Dimsdale T. Tracts on Inoculation, Written and Published at St. Petersburg in the Year 1768, by Command of Her Imperial Majesty, the Empress of All the Russias. London, 1781</a></td>
+    <td>Internet Archive (Wellcome copy b21354224)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://mikv1.narod.ru/text/Gribocski.htm" target="_blank" rel="noreferrer">Грибовский А. М. Записки о императрице Екатерине Великой [Gribovsky AM. Notes on the Empress Catherine the Great], 1864, in the 1989 reprint</a></td>
+    <td>Online copy of the reprint (mikv1.narod.ru)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://ru.wikisource.org/wiki/Последний_день_жизни_Императрицы_Екатерины_Второй_и_первый_день_царствования_Императора_Павла_Первого_(Ростопчин)" target="_blank" rel="noreferrer">Ростопчин Ф. В. Последний день жизни императрицы Екатерины Второй и первый день царствования императора Павла Первого [Rostopchin FV. The last day of the life of the Empress Catherine II and the first day of the reign of the Emperor Paul I]</a></td>
+    <td>Russian Wikisource, from the Vorontsov Archive, volume 8, 1876</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://archive.org/download/secretmemoirsofc00londiala/secretmemoirsofc00londiala_djvu.txt" target="_blank" rel="noreferrer">Masson CFP. Secret Memoirs of the Court of Petersburg, Particularly Towards the End of the Reign of Catharine II and the Commencement of That of Paul I. London</a></td>
+    <td>Internet Archive (secretmemoirsofc00londiala)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/catherine-ii-great-1729-1796" target="_blank" rel="noreferrer">Ojala JA. Catherine II the Great (1729-1796). In: Women in World History</a></td>
+    <td>Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://ru.wikipedia.org/wiki/Роджерсон,_Джон_Сэмюэль" target="_blank" rel="noreferrer">Роджерсон, Джон Сэмюэль [Rogerson, John Samuel]</a></td>
+    <td>Russian Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/7031237/" target="_blank" rel="noreferrer">Loudon IS. Leg ulcers in the eighteenth and early nineteenth centuries. J R Coll Gen Pract 1981;31(226):263-273 (PMID 7031237)</a></td>
+    <td>Journal of the Royal College of General Practitioners (PubMed abstract)</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check compression on the first day, no blood thinner or clotting tests for scars of an old clot, a two-medicine tablet as the first blood pressure treatment, biopsy at seven weeks of proper treatment, off-label pentoxifylline, and the scan with a normal D-dimer at the sick visit.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Leg swelling and sores rest on one state secretary&#39;s recollections (D, probable). Their cause, and a clot after the birth of 1754, are readings (R, possible). The belief that closing the sores caused the stroke is marked disputed. Dates are given in both calendars.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Pregnancy losses are stated plainly and briefly. Weight is discussed without blame. Rumors about her death and private life are left out. No behavioral-health diagnosis; PHQ-2 1 and 0.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN033&amp;title=%5BHR-EN033%5D%20Catherine%20the%20Great%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-EN033", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
