@@ -96,4 +96,5 @@ Mental status: Alert, warm and exact; clear memory for dates and names. PHQ-2 sc
 - Carson JL, et al. Red Blood Cell Transfusion: 2023 AABB International Guidelines. JAMA 2023 (PMID 37824153) (2023), Association for the Advancement of Blood and Biotherapies (JAMA)
 - Clinical Overview of Latent Tuberculosis Infection (2026), Centers for Disease Control and Prevention
 - Clinical and Laboratory Diagnosis for Tuberculosis (2026), Centers for Disease Control and Prevention
+- Management of Adult Myelodysplastic Syndrome Guideline, East Midlands Cancer Network, tables 5a to 5c: the published IPSS-R points and risk groups (Greenberg et al., 2012) (2013), East Midlands Cancer Network (NHS)
 - CMID: Clinical Monitoring Intelligence Database, anemia and hypertension monographs (2026), Aether Forge
