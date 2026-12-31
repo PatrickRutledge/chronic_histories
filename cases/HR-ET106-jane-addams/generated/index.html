@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jane Addams — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Jane Addams</h1>
+    <div>Case HR-ET106 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>6 September 1860 – 21 May 1935</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1974-09-06</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-10 at age 51</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET106-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> New pain in a back that has been curved since childhood tuberculosis raises an old fear, and it deserves a careful answer: ask, examine the nerves, look at blood values and take an MRI. Then keep the ordinary cause in mind. In a woman past the menopause it can be a fracture from weak bone, at the vertebra next to the fused block. A tuberculosis blood test cannot tell old from new disease and is not needed when treatment is documented. A small solid curve is watched and not operated on. Measure breathing with the arm span once. Treat the bones, and check how a tablet will be taken by someone who lies flat because of pain: this one harmed her esophagus, and a yearly drip took its place. The modern course is synthetic; that she had a curved spine from childhood is in her own book, that the cause was tuberculosis is the view of her biographers.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET106&amp;title=%5BHR-ET106%5D%20Jane%20Addams%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>6 September 1860</td><td>Born in Cedarville, Illinois.</td><td>CLM-0001</td></tr>
+  <tr><td>January 1863</td><td>Her mother died.</td><td>CLM-0004</td></tr>
+  <tr><td>About 1865</td><td>Illness that left her with a curved spine, by later accounts tuberculosis.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>Early 1867</td><td>Her sister Martha died of typhoid fever.</td><td>CLM-0005</td></tr>
+  <tr><td>17 August 1881</td><td>Her father died.</td><td>CLM-0006</td></tr>
+  <tr><td>Spring 1882</td><td>In hospital under Dr. S. Weir Mitchell.</td><td>CLM-0007</td></tr>
+  <tr><td>Fall 1882</td><td>Operation on the spine, then six months in bed.</td><td>CLM-0008, CLM-0009, CLM-0010</td></tr>
+  <tr><td>February 1888</td><td>Sciatica in Rome.</td><td>CLM-0011</td></tr>
+  <tr><td>18 September 1889</td><td>Opened Hull-House.</td><td>CLM-0012</td></tr>
+  <tr><td>Fall 1895</td><td>Typhoid fever and an appendix operation.</td><td>CLM-0013</td></tr>
+  <tr><td>January 1910</td><td>Second operation on the abdomen.</td><td>CLM-0014</td></tr>
+  <tr><td>January 1916</td><td>Tuberculosis of a kidney found, with an operation in the spring.</td><td>CLM-0015, CLM-0016, CLM-0017, CLM-0018, CLM-0019</td></tr>
+  <tr><td>June 1923</td><td>Breast operation in Tokyo.</td><td>CLM-0020, CLM-0021</td></tr>
+  <tr><td>August 1926</td><td>First known attack of angina.</td><td>CLM-0022</td></tr>
+  <tr><td>21 May 1935</td><td>Died in Chicago.</td><td>CLM-0023</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Jane Addams was born in Cedarville, Illinois, on 6 September 1860. Her full name was Laura Jane Addams.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had a curved spine as a child. She wrote that at six she was &#39;a delicate little girl&#39; with &#39;the further disability of a curved spine&#39;, and that her back made her walk with her head held to one side.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/1325" target="_blank" rel="noreferrer">Addams J. Twenty Years at Hull-House, with Autobiographical Notes (1910)</a> <span class="relationship">supports</span><br><a href="https://www.neh.gov/article/jane-addams-hero-our-time" target="_blank" rel="noreferrer">Jane Addams: A Hero for Our Time</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The curve is put down to tuberculosis of the spine (Pott disease) in early childhood. One chronology dates the illness to 1865.</strong><div class="muted">Her biographers agree. No medical record from her childhood was found, and her own book speaks only of a curved spine and a &#39;spinal difficulty&#39;.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/thri/jane-addams.htm" target="_blank" rel="noreferrer">Jane Addams</a> <span class="relationship">supports</span><br><a href="https://www.neh.gov/article/jane-addams-hero-our-time" target="_blank" rel="noreferrer">Jane Addams: A Hero for Our Time</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother died in January 1863, seven months pregnant, of bleeding after a fall.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her sister Martha died of typhoid fever at 16, in 1867.</strong><div class="muted">The two chronologies give different months.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died of appendicitis in August 1881.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1881 and 1882, during her first year at the Woman&#39;s Medical College of Pennsylvania, her back grew worse, and she was treated in the hospital of Dr. S. Weir Mitchell.</strong><div class="muted">Sources name the reason differently: back pain, nervous prostration, neurasthenia.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/1325" target="_blank" rel="noreferrer">Addams J. Twenty Years at Hull-House, with Autobiographical Notes (1910)</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the fall of 1882 her brother-in-law, Dr. Harry Haldeman, operated on her back to straighten the spine.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span><br><a href="https://www.nps.gov/thri/jane-addams.htm" target="_blank" rel="noreferrer">Jane Addams</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After the operation she was &#39;literally bound to a bed in my sister&#39;s house for six months&#39;. Later she wore a support of steel and leather.</strong><div class="muted">Her own six months are used here; one article says two.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/1325" target="_blank" rel="noreferrer">Addams J. Twenty Years at Hull-House, with Autobiographical Notes (1910)</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://www.neh.gov/article/jane-addams-hero-our-time" target="_blank" rel="noreferrer">Jane Addams: A Hero for Our Time</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She wrote that the long illness left her &#39;in a state of nervous exhaustion with which I struggled for years&#39;.</strong><div class="muted">Her own words; no modern diagnosis is drawn from them.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/1325" target="_blank" rel="noreferrer">Addams J. Twenty Years at Hull-House, with Autobiographical Notes (1910)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>An attack of &#39;sciatic rheumatism&#39; kept her in bed in Rome for many weeks, with a trained nurse.</strong><div class="muted">The chronology&#39;s 1888 fits her second journey to Europe.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/1325" target="_blank" rel="noreferrer">Addams J. Twenty Years at Hull-House, with Autobiographical Notes (1910)</a> <span class="relationship">supports</span><br><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She opened Hull-House in Chicago with Ellen Gates Starr on 18 September 1889.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had typhoid fever in the fall of 1895, with a long recovery.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/1325" target="_blank" rel="noreferrer">Addams J. Twenty Years at Hull-House, with Autobiographical Notes (1910)</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In January 1910 she had an operation to repair damage from the earlier appendix operation.</strong><div class="muted">One source only.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1915 she had a daily slight fever and pus in the urine. In January 1916 her doctors told her that she had tuberculosis of a kidney.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/11350" target="_blank" rel="noreferrer">Harriet Park Thomas to Clara Jane Bryant Ford, December 9, 1915</a> <span class="relationship">supports</span><br><a href="https://digital.janeaddams.ramapo.edu/items/show/12124" target="_blank" rel="noreferrer">Harriet Park Thomas to Aletta Henriette Jacobs, January 25, 1916</a> <span class="relationship">supports</span><br><a href="https://digital.janeaddams.ramapo.edu/items/show/11639" target="_blank" rel="noreferrer">Jane Addams to Aletta Henriette Jacobs, February 13, 1916</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>One chronology speaks of diabetic complications of this illness.</strong><div class="muted">The letters read do not mention diabetes.</div></td>
+    <td>possible</td>
+    <td><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had an operation for the kidney in the spring of 1916. The Papers Project writes that the kidney was removed.</strong><div class="muted">No letter that describes the operation itself was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://janeaddams.ramapo.edu/2024/09/02/jane-addams-and-the-presidential-election-of-1916/" target="_blank" rel="noreferrer">Jane Addams and the Presidential Election of 1916</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://digital.janeaddams.ramapo.edu/items/show/12124" target="_blank" rel="noreferrer">Harriet Park Thomas to Aletta Henriette Jacobs, January 25, 1916</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>One historian thinks that the kidney disease may have come from the tuberculosis of her childhood.</strong><div class="muted">Medically possible after so many years, but not provable.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In June 1916 she wrote: &#39;I really feel very well when I make no exertion although I can quite easily throw myself into a bad backache.&#39;</strong><div class="muted">She was recovering from the kidney illness then; the letter does not name the cause of the backache.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/12512" target="_blank" rel="noreferrer">Jane Addams to Martha Ellen French, June 19, 1916</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In June 1923 her right breast was removed in a hospital in Tokyo because of a tumor.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/27054" target="_blank" rel="noreferrer">Jane Addams to Susan Mattie Hostetter Mackay, August 4, 1923</a> <span class="relationship">supports</span><br><a href="https://digital.janeaddams.ramapo.edu/items/show/28360" target="_blank" rel="noreferrer">Mary Rozet Smith to Esther Margaret Linn Hulbert, June 26-27, 1923</a> <span class="relationship">supports</span><br><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Whether that tumor was cancer is disputed. A letter written on the day says &#39;The tumor is benign&#39;. A later chronology speaks of breast cancer.</strong></td>
+    <td>disputed</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/28360" target="_blank" rel="noreferrer">Mary Rozet Smith to Esther Margaret Linn Hulbert, June 26-27, 1923</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had a first known attack of angina in Dublin in August 1926, an operation for an ovarian cyst in 1931 and a second heart attack by early 1934.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died in Chicago on 21 May 1935, three days after an operation at which cancer was found.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a> <span class="relationship">supports</span><br><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a> <span class="relationship">supports</span><br><a href="https://www.neh.gov/article/jane-addams-hero-our-time" target="_blank" rel="noreferrer">Jane Addams: A Hero for Our Time</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Old tuberculosis of the spine from early childhood, healed, with three vertebrae grown together</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0003</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Fixed forward curve at the lower end of the chest spine, left by the old disease</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0002</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>New pain below the curve for four weeks after lifting, with a wedge-shaped first lumbar vertebra of unknown age; cause to be found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Fresh fracture of the first lumbar vertebra from weak bone</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low vitamin D</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sore esophagus from the weekly bone tablet (alendronate)</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Osteoporosis, with a healed fracture of the first lumbar vertebra</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.6 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>262 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood by Westergren method</td>
+    <td>12 mm/h<div class="muted">Reference 0-20 mm/h</div></td>
+    <td>http://loinc.org · 4537-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.3 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.78 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>92 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.3 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>104 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>19 ng/mL (low)<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.9 mU/L<div class="muted">Reference 0.5-4 mU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>7</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Parathyrin.intact [Mass/volume] in Serum or Plasma</td>
+    <td>48 pg/mL<div class="muted">Reference 10-65 pg/mL</div></td>
+    <td>http://loinc.org · 2731-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>DXA Femur - left [T-score] Bone density</td>
+    <td>-2.6 (low)<div class="muted">Reference -2.5 or lower means osteoporosis</div></td>
+    <td>http://loinc.org · 80948-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>DXA Hip - left [T-score] Bone density</td>
+    <td>-2.2 (low)<div class="muted">Reference -2.5 or lower means osteoporosis</div></td>
+    <td>http://loinc.org · 80946-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>DXA Radius and Ulna [T-score] Bone density</td>
+    <td>-1.9 (low)<div class="muted">Reference -2.5 or lower means osteoporosis</div></td>
+    <td>http://loinc.org · 38265-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Forced vital capacity [Volume] Respiratory system by Spirometry</td>
+    <td>2.8 L<div class="muted">Reference Lower limit of normal 2.47 L for a woman of her age, worked out with her arm span of 165 cm</div></td>
+    <td>http://loinc.org · 19868-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>FVC measured/predicted</td>
+    <td>84%<div class="muted">Reference 74 percent is the lower limit of normal at her age</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>FEV1</td>
+    <td>2.3 L<div class="muted">Reference Lower limit of normal 1.98 L for a woman of her age, worked out with her arm span of 165 cm</div></td>
+    <td>http://loinc.org · 20150-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.5 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.74 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>98 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>32 ng/mL<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>2</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.76 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>95 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>36 ng/mL<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-17</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.4 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-17</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>4</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-10</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body weight</td><td>68 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body mass index (BMI) [Ratio]</td><td>26.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body weight</td><td>67.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body mass index (BMI) [Ratio]</td><td>26.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body weight</td><td>66.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body mass index (BMI) [Ratio]</td><td>26.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body weight</td><td>67.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body mass index (BMI) [Ratio]</td><td>26.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body weight</td><td>67.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>26.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body weight</td><td>67.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body mass index (BMI) [Ratio]</td><td>26.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Heads a settlement house in a large city and lives there with the other residents. Writes, sits on committees and travels to give talks. Speaks English</li><li><span class="badge grade-S" title="Synthetic">S</span> The old disease, by letters from two hospitals: tuberculosis of the spine at the age of 4, treated with tuberculosis medicines for twelve months and finished. At 22 an operation to straighten the back, with bone and without metal, and six months in bed</li><li><span class="badge grade-S" title="Synthetic">S</span> The new pain: four weeks ago she lifted a box of books from the floor and felt a crack below the old curve. 7 of 10 on getting up, turning in bed and coughing, 2 when she lies still. No fever, night sweats or weight loss. No numb or weak legs, bladder and bowels normal. She has gone on working</li><li><span class="badge grade-S" title="Synthetic">S</span> The old curve ached on long days for as long as she can remember. This pain is lower and sharper, and she says that she can tell them apart</li><li><span class="badge grade-S" title="Synthetic">S</span> Bones: last period at 46. One other broken bone, a wrist at 48, after a fall from standing height; no bone test was done then. No steroid tablets. Little milk or cheese. Her clothes have grown longer in the past year</li><li><span class="badge grade-S" title="Synthetic">S</span> Never smoked. No alcohol. No other drugs</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent. Since the injury she sleeps in a chair for part of the night, needs help with shoes, and has canceled two journeys. Carries her own bags and books as a rule</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Clear, quick and practical; mood steady. PHQ-9 score 6: poor sleep and tiredness from the pain, no thoughts of death or of harming herself. Stands with a small fixed forward curve in the lower chest spine and the head slightly to the right. Old scar over the curve, not tender. Sharp pain on tapping the first lumbar vertebra, below it. Lungs clear, chest moves evenly. Strength, feeling and reflexes in the legs normal and equal, toes point down; walks slowly on heels and toes. No fever, no swollen glands. Belly soft, old scars. Mouth and teeth healthy. Height 160 cm, arm span 165 cm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, two tablets three times a day for two weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, two tablets when needed</li><li><span class="badge grade-S" title="Synthetic">S</span> Alendronate 70 mg once a week</li><li><span class="badge grade-S" title="Synthetic">S</span> Vitamin D3 25 micrograms (1000 units), two tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Omeprazole 20 mg once a day for four weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Zoledronic acid 5 mg by drip into a vein, once a year</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Standing X-ray of the chest and lumbar spine: tenth to twelfth chest vertebrae grown together with a forward curve of 34 degrees; first lumbar vertebra wedge-shaped, front height reduced by a quarter, age unknown</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine test: no white cells, no blood, no protein</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the chest and lumbar spine: fresh fracture of the first lumbar vertebra; discs intact, no abscess, no mass; old fused segment quiet; spinal cord free, with normal signal</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan of the left hip and the left forearm</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test (spirometry), worked out with the arm span of 165 cm: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Protein electrophoresis of the blood, drawn at the two-week visit: no abnormal protein</li><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram, both breasts, on the day of the preventive visit: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood, handed in after the preventive visit: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV test, drawn at the preventive visit: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C test, drawn at the preventive visit: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Standing X-ray of the chest and lumbar spine: first lumbar vertebra healed, no further loss of height, no new fracture; old curve 34 degrees, unchanged</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-09: Shingles vaccine (Shingrix), first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-09: Pneumococcal vaccine (PCV20)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-01: Shingles vaccine (Shingrix), second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-01: Influenza vaccine for the new season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> From early childhood: Curved spine since early childhood <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> Early childhood: Tuberculosis of the spine as the cause of the curve <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> At the age of 22: Operation on the spine, then six months in bed <span class="muted">(CLM-0008, CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> At the age of 27: Sciatica that lasted for weeks <span class="muted">(CLM-0011)</span></li><li><span class="badge grade-D" title="Documented">D</span> At the age of 35: Typhoid fever, with an appendix operation during the illness <span class="muted">(CLM-0013)</span></li><li><span class="badge grade-D" title="Documented">D</span> At the age of 49: Second operation on the abdomen <span class="muted">(CLM-0014)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died of appendicitis</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died of bleeding after a fall during pregnancy</li><li><span class="badge grade-D" title="Documented">D</span> natural sister: Died of typhoid fever at 16</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Sleep in her own bed all night</td><td>2026-04-21</td><td>completed</td><td>Reached five weeks after the consultation</td></tr>
+  <tr><td>Stand and speak for an hour with pain of 3 or less</td><td>2026-09-01</td><td>completed</td><td>Reached: 1 of 10 after the last talk</td></tr>
+  <tr><td>No second fracture</td><td>2026-09-01</td><td>completed</td><td>None on X-ray; the goal goes on</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Orthopedic spine consultation in two weeks, with an MRI of the chest and lumbar spine the same morning</td><td>completed</td><td>GL-ESJ-TB-LATE-2013, GL-AAFP-FRACTURE-2016</td></tr>
+  <tr><td>Bone density scan and breathing test on the same day</td><td>completed</td><td>GL-BHOF-2022, GL-ISCD-2023, GL-ATS-SPIROMETRY-2019</td></tr>
+  <tr><td>Acetaminophen three times a day for two weeks; short walks several times a day, rest lying down when needed, no lifting</td><td>completed</td><td>GL-AAFP-FRACTURE-2016, GL-BHOF-2022, GL-LABEL-ACETAMINOPHEN</td></tr>
+  <tr><td>Same-day call for fever, weak or numb legs, unsteady walking, or trouble with bladder or bowels</td><td>in-progress</td><td>GL-ESJ-TB-LATE-2013, GL-CDC-TB-DISEASE</td></tr>
+  <tr><td>Medicine against further fractures: one alendronate tablet a week</td><td>completed</td><td>GL-ACP-2023, GL-BHOF-2022, GL-LABEL-ALENDRONATE</td></tr>
+  <tr><td>Vitamin D 2000 units a day, and 1200 mg of calcium a day from food</td><td>in-progress</td><td>GL-BHOF-2022</td></tr>
+  <tr><td>Physical therapist once a week for eight weeks from the sixth week after the visit: back strength, balance, and lifting with a straight back</td><td>completed</td><td>GL-AAFP-FRACTURE-2016, GL-BHOF-2022</td></tr>
+  <tr><td>Work changes: books and bags carried by others or on wheels, a lectern at the right height, a seat with support when traveling</td><td>in-progress</td><td>GL-BHOF-2022</td></tr>
+  <tr><td>Alendronate stopped for good; omeprazole and soft food until the esophagus has healed</td><td>completed</td><td>GL-LABEL-ALENDRONATE, GL-ALENDRONATE-ESOPHAGUS-2024, GL-LABEL-OMEPRAZOLE</td></tr>
+  <tr><td>Zoledronic acid 5 mg by drip once a year, after a check of calcium, vitamin D and kidneys each time</td><td>in-progress</td><td>GL-LABEL-ZOLEDRONIC-ACID, GL-BHOF-2022, GL-ACP-2023, GL-CMID-2026</td></tr>
+  <tr><td>The patient explains back how she will take a new medicine before she leaves with it</td><td>in-progress</td><td>GL-LABEL-ALENDRONATE</td></tr>
+  <tr><td>Missing screening tests and vaccines</td><td>completed</td><td>GL-USPSTF-AB, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Height every year on the same wall gauge; X-ray if she loses 2 cm or has new sharp pain. Bone density scan two years after the start</td><td>in-progress</td><td>GL-BHOF-2022, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-10</strong> — New-patient visit for new back pain with a curved spine since childhood <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-24</strong> — Two-week review of tests, with the orthopedic consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-17</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-04-21</strong> — Ten-week review of back pain and treatment <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-06-09</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-09-01</strong> — Review of pain, height and bone treatment <span class="muted">(ENC-004)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Orthopedics (spine) referral</a></li><li><a href="notes/consult-01.md">Orthopedics (spine) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Orthopedics (spine) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Orthopedics (spine) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.gutenberg.org/ebooks/1325" target="_blank" rel="noreferrer">Addams J. Twenty Years at Hull-House, with Autobiographical Notes (1910)</a></td>
+    <td>Project Gutenberg</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.louisewknight.com/uploads/2/4/9/5/24959466/chronology_of_the_life_of_jane_addams.pdf" target="_blank" rel="noreferrer">Jane Addams: A Chronology (1860-1935), compiled by Louise W. Knight</a></td>
+    <td>Louise W. Knight</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://janeaddams.ramapo.edu/about-jane-addams/chronology/" target="_blank" rel="noreferrer">Chronology</a></td>
+    <td>Jane Addams Papers Project, Ramapo College of New Jersey</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.nps.gov/thri/jane-addams.htm" target="_blank" rel="noreferrer">Jane Addams</a></td>
+    <td>U.S. National Park Service</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.neh.gov/article/jane-addams-hero-our-time" target="_blank" rel="noreferrer">Jane Addams: A Hero for Our Time</a></td>
+    <td>National Endowment for the Humanities</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/11350" target="_blank" rel="noreferrer">Harriet Park Thomas to Clara Jane Bryant Ford, December 9, 1915</a></td>
+    <td>Jane Addams Digital Edition, Ramapo College of New Jersey</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/12124" target="_blank" rel="noreferrer">Harriet Park Thomas to Aletta Henriette Jacobs, January 25, 1916</a></td>
+    <td>Jane Addams Digital Edition, Ramapo College of New Jersey</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/11639" target="_blank" rel="noreferrer">Jane Addams to Aletta Henriette Jacobs, February 13, 1916</a></td>
+    <td>Jane Addams Digital Edition, Ramapo College of New Jersey</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/12512" target="_blank" rel="noreferrer">Jane Addams to Martha Ellen French, June 19, 1916</a></td>
+    <td>Jane Addams Digital Edition, Ramapo College of New Jersey</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://janeaddams.ramapo.edu/2024/09/02/jane-addams-and-the-presidential-election-of-1916/" target="_blank" rel="noreferrer">Jane Addams and the Presidential Election of 1916</a></td>
+    <td>Jane Addams Papers Project, Ramapo College of New Jersey</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/28360" target="_blank" rel="noreferrer">Mary Rozet Smith to Esther Margaret Linn Hulbert, June 26-27, 1923</a></td>
+    <td>Jane Addams Digital Edition, Ramapo College of New Jersey</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://digital.janeaddams.ramapo.edu/items/show/27054" target="_blank" rel="noreferrer">Jane Addams to Susan Mattie Hostetter Mackay, August 4, 1923</a></td>
+    <td>Jane Addams Digital Edition, Ramapo College of New Jersey</td>
+    <td>primary</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check a bisphosphonate before a bone-building medicine after a fresh fracture, painful swallowing treated without endoscopy, and the timing of the drip.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Tuberculosis of the spine rests on biographers; the scholarly edition of her early letters could not be opened. The breast tumor of 1923 and the removal of the kidney are disputed or thinly sourced.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. The curve is described without pity; her own words about her body as a child are quoted sparingly. Nothing is said about her private life.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET106&amp;title=%5BHR-ET106%5D%20Jane%20Addams%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET106", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
