@@ -48,13 +48,13 @@ Reference ranges are typical adult female ranges chosen for the teaching record;
 
 - Insertion of intrauterine contraceptive device: SNOMED CT 65200003.
 - Advance care planning: SNOMED CT 713603004.
-- Encounter types: SNOMED CT 390906007 (follow-up encounter) for the four focused chronic-care visits, 86013001 (periodic reevaluation and management of healthy individual) for the preventive visit, and 185345009 (encounter for symptom) for the sick visit. The services are named in plain text as CPT 99395, 58300, and 99497; CPT is not used as a coded value.
+- Encounter types: SNOMED CT 390906007 (follow-up encounter) for the four focused chronic-care visits, 86013001 (periodic reevaluation and management of healthy individual) for the preventive visit, and 185345009 (encounter for symptom) for the sick visit. The lithium recheck two days after the sick visit also uses 390906007. The services are named in plain text as CPT 99395, 58300, and 99497; CPT is not used as a coded value.
 - Immunizations: CVX 140 (inactivated influenza).
 - No known allergy: SNOMED CT 716186003.
 
 ## Vital signs
 
-The seven visits use LOINC 8302-2, 29463-7, 39156-5, 8480-6, 8462-4, 8867-4, 9279-1, 8310-5, and 59408-5 with UCUM units.
+The eight visits use LOINC 8302-2, 29463-7, 39156-5, 8480-6, 8462-4, 8867-4, 9279-1, 8310-5, and 59408-5 with UCUM units.
 
 ## Review note
 

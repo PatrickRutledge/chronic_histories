@@ -1,41 +1,70 @@
-# Progress Note 07 — Focused Visit (Care-plan review)
+# Progress Note 07 — Preventive Visit
 
 > **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
 
 - Patient: Zelda Fitzgerald (real historical name used in a fictional teaching record)
 - Synthetic MRN: HR-ET004-SYN
-- Date: 2026-10-26
+- Date: 2026-09-14
 - Fictional facility: St. Posthumous Health Center
 - Fictional author: Margot Ellery, MD
 - Calendar frame: modern shifted
 
-- Visit type: Focused Visit (Care-plan review)
+- Visit type: Preventive Visit
+- Services: CPT 99395 (periodic preventive medicine, established patient, age 18 to 39) with CPT 58300 (insertion of an intrauterine device) and CPT 99497 (advance care planning), all on the same day
 
 ## Chief complaint
 
-Six-month review: maintenance treatment, lithium monitoring, and movement check. **S**
+Periodic adult preventive visit, with contraception. **S**
 
 ## History of present illness
 
-Ms. Fitzgerald returns six weeks after her preventive visit, about six months after the episode. She has had no manic, depressive, or psychotic symptoms. She takes lithium 300 mg twice daily and aripiprazole 10 mg daily. The intrauterine system has caused only light spotting. Her HPV, HIV, hepatitis C, chlamydia and gonorrhea tests from the preventive visit were all negative. She dances about four hours a day, has a full rest day each week, eats to plan, and her periods remain regular. She sleeps eight hours and has finished a short story. She asks whether she will need both medicines for life. She has had no thoughts of suicide or self-harm. **S**
+Ms. Fitzgerald is a 30-year-old dancer and writer, five weeks after her three-month review, who comes for her yearly preventive visit and to talk again about contraception. Her diagnosis was revised at the last visit to bipolar I disorder with psychotic features, now in full remission, on lithium and aripiprazole. She has had no manic, depressive, or psychotic symptoms since the spring. Her periods have been regular since July. She dances about three and a half hours a day, eats three meals and two snacks as she planned with the dietitian, and has gained a little weight, which she accepts. She sleeps eight hours. At the last visit she learned that lithium can affect a developing baby's heart and that valproate is avoided because of its risks in pregnancy; she does not want a pregnancy for at least two years and would like a long-acting method. She uses condoms with a new partner. Her PHQ-9 today is 3. **S**
 
 | Element | Detail |
 |---|---|
-| Mood and psychosis | No symptoms; PHQ-9 3 |
-| Medicines | Lithium 300 mg twice daily; aripiprazole 10 mg daily; levonorgestrel intrauterine system |
-| Results from the preventive visit | HPV, HIV, hepatitis C, chlamydia and gonorrhea tests negative |
-| Dance and periods | About four hours a day with a rest day; periods regular |
+| Visit | Periodic adult preventive visit, age 30 |
+| Mood and psychosis | No symptoms since the spring; lithium 300 mg twice daily and aripiprazole 10 mg daily |
+| Periods | Regular since July |
+| Dance and food | About three and a half hours a day; meals and snacks as planned |
+| Pregnancy plans | None for at least two years; would like a long-acting method |
+| Mood | PHQ-9 3; item 9 scored 0 |
+
+## Health risk assessment
+
+Completed by the patient on a tablet in the waiting room and reviewed with her by Dr. Ellery. **S**
+
+| Domain | Finding |
+|---|---|
+| Self-rated health | Good |
+| Psychosocial | Supported by her roommate, her dance class, and the coordinated specialty care team; writing every morning |
+| Substance use | AUDIT-C 1; no drugs |
+| Tobacco | Never smoked |
+| Physical activity | Dance about three and a half hours a day, with one full rest day a week |
+| Nutrition | Three meals and two snacks; calcium-rich foods daily; SCOFF 0 of 5 |
+| Sleep | About eight hours at regular times |
+| Sexual and reproductive health | One new partner; condoms; no pregnancy wanted for at least two years |
+| Safety at home | Feels safe; no one hurts, threatens, or controls her; no firearm in the home |
+| Road safety | Wears a seat belt |
+| Activities of daily living | Independent |
 
 ## Review of systems
 
 | System | Result | Finding |
 |---|---|---|
-| Constitutional | Negative | Energy good; weight up slightly as planned |
-| Genitourinary | Negative | Light spotting only; no pelvic pain; no increased urination |
-| Neurological | Negative | Faint tremor when tired; no restlessness or abnormal movements |
-| Psychiatric | Negative | Mood steady; no manic or psychotic symptoms; no thoughts of suicide or self-harm |
+| Constitutional | Negative | No fever or fatigue; weight up a little as planned |
+| Eyes | Negative | No vision change |
+| Ears, nose, mouth, and throat | Negative | No dry mouth or sore throat |
+| Cardiovascular | Negative | No chest pain, palpitations, or fainting |
+| Respiratory | Negative | No cough or breathlessness |
+| Gastrointestinal | Negative | No nausea or diarrhea |
+| Genitourinary | Negative | Regular periods; no increased thirst or urination; no discharge or pelvic pain |
+| Endocrine | Negative | No heat or cold intolerance; no breast discharge |
+| Musculoskeletal | Negative | No stress pain in the feet or shins |
+| Integumentary | Negative | No acne flare or rash on lithium |
+| Neurological | Negative | Faint fine tremor only when tired; no restlessness or stiffness |
+| Psychiatric | Negative | Mood steady; PHQ-9 score 3; no racing thoughts, voices, or thoughts of suicide or self-harm |
 
-4 systems reviewed. **S**
+12 systems reviewed. **S**
 
 ## Current medications
 
@@ -49,83 +78,86 @@ Ms. Fitzgerald returns six weeks after her preventive visit, about six months af
 
 ## Objective
 
-BP 110/70 mmHg; pulse 68 bpm; respirations 14/min; temperature 36.5 °C; oxygen saturation 99% on room air; weight 52.4 kg; BMI 19.2 kg/m². All vital signs are synthetic.
+BP 108/68 mmHg; pulse 68 bpm; respirations 14/min; temperature 36.6 °C; oxygen saturation 99% on room air; weight 51.9 kg; BMI 19.1 kg/m². All vital signs are synthetic.
 
-Sodium: 139 mmol/L; Potassium: 4 mmol/L; Creatinine: 0.79 mg/dL; eGFR: 103 mL/min/1.73 m²; Lithium (12-hour trough): 0.72 mmol/L; TSH: 3.1 mIU/L; PHQ-9: 3. All results are synthetic.
+PHQ-9: 3; AUDIT-C: 1. All results are synthetic.
 
 ## Change since baseline
 
-- Sodium: 139 mmol/L at baseline, 139 mmol/L at this visit **S**
-- Potassium: 4 mmol/L at baseline, 4 mmol/L at this visit **S**
-- Creatinine: 0.72 mg/dL at baseline, 0.79 mg/dL at this visit **S**
-- eGFR: 116 mL/min/1.73 m² at baseline, 103 mL/min/1.73 m² at this visit **S**
-- TSH: 2.1 mIU/L at baseline, 3.1 mIU/L at this visit **S**
 - PHQ-9: 11 at baseline, 3 at this visit **S**
+- AUDIT-C: 2 at baseline, 1 at this visit **S**
+
+## Immunizations given today
+
+- Influenza vaccine, 2026-2027 season **S**
 
 ## Physical examination
 
 | System | Finding |
 |---|---|
-| General | Well; weight 52.4 kg, BMI 19.2; blood pressure 110/70, pulse 68 |
-| Neck | Thyroid not enlarged |
-| Neurological | AIMS score 0: no abnormal movements of the face, lips, jaw, tongue, limbs, or trunk; faint fine postural tremor; no akathisia |
-| Psychiatric | Euthymic and engaged; organized; no psychotic or manic features |
+| Constitutional | Well; weight 51.9 kg, BMI 19.1; blood pressure 108/68 |
+| Neck | Thyroid not enlarged; no nodules |
+| Cardiovascular | Regular rhythm; no murmur |
+| Respiratory | Clear to auscultation bilaterally |
+| Abdomen | Soft and non-tender |
+| Pelvic | Normal external genitalia, vagina, and cervix; uterus normal in size and position; no adnexal tenderness. HPV test collected; levonorgestrel intrauterine system placed without difficulty after a negative urine pregnancy test; strings trimmed to 3 cm |
+| Skin | No rash or acne |
+| Neurological | Very faint fine postural tremor; no rigidity or abnormal movements |
+| Psychiatric | Bright, organized, and engaged; no psychotic or manic features |
 
 All examination findings are synthetic. **S**
 
 ## Assessment and plan
 
-1. **Bipolar I disorder with psychotic features, in full remission** (F31.74). Remission for about four months. Lithium 0.72 mmol/L; creatinine 0.79 mg/dL, eGFR 103; TSH 3.1 mIU/L, within range and slightly higher than at baseline. After a first manic episode with psychosis, lithium is continued for the long term to prevent recurrence; the antipsychotic can often be tapered slowly after six months or more of remission, with a written relapse plan. Safety reviewed: no thoughts of suicide or self-harm; the safety plan and psychiatric advance directive are current. **S**
-   - Continue lithium carbonate 300 mg twice daily.
-   - Continue aripiprazole 10 mg daily until Dr. Langford reviews a slow taper with her next month.
-   - Lithium level, creatinine and TSH every three to six months; calcium, glucose, A1c and lipids yearly; AIMS in six months.
+1. **Periodic adult preventive visit completed**. Health risk assessment reviewed and the prevention plan updated. A levonorgestrel intrauterine system was placed today at her choice, after counseling: lithium carries a small added risk of heart defects in a baby exposed early in pregnancy, valproate is avoided, and any future pregnancy should be planned with psychiatry. The device does not interact with lithium or aripiprazole. **S**
+   - Condoms as well with new partners, for infection protection.
+   - Folic acid 0.4 mg daily.
+   - Mild cramping expected for a few days; call for fever, severe pain, or if she cannot feel the strings.
+   - Next preventive visit in one year.
+2. **Bipolar I disorder with psychotic features, in full remission** (F31.74). Remission continues on lithium and aripiprazole. Safety reviewed: no thoughts of suicide or self-harm; the safety plan and the 988 Suicide & Crisis Lifeline are in her phone, and she has no firearm. She chose to write a psychiatric advance directive today. **S**
+   - Continue lithium carbonate 300 mg twice daily and aripiprazole 10 mg daily.
+   - Six-month review in six weeks with lithium level, kidney and thyroid tests, and the AIMS.
 
-## Protocol monitoring
+## Medication changes
 
-Items the monitoring protocol calls for at this visit. **S**
+- Started: Folic acid 0.4 mg oral tablet, one tablet by mouth daily **S**
 
-| Domain | Measure | Interval | Status | Detail |
-|---|---|---|---|---|
-| Medication safety | Antipsychotic dose, adherence, and response | Every visit | Completed today | Aripiprazole 10 mg; full adherence; taper to be reviewed with psychiatry |
-| Survey | Manic, depressive, and psychotic symptoms, and early warning signs | Every visit | Completed today | No manic, depressive, or psychotic symptoms |
-| Examination | Akathisia, parkinsonism, and sedation | Every visit in the first months and after any dose change | Completed today | None |
-| Examination | Abnormal Involuntary Movement Scale (AIMS) | Baseline, then every 6 months | Completed today | AIMS score 0 at six months; repeat in six months |
-| Examination | Weight and BMI | Every visit for 6 months after starting or changing an antipsychotic (CMID: baseline, 4, 8, and 12 weeks, then quarterly) | Completed today | 52.4 kg (BMI 19.2), up 1.6 kg from intake as planned; quarterly from now |
-| Examination | Blood pressure | Baseline, 12 weeks, then yearly | Completed today | 110/70 |
-| Laboratory | Fasting glucose and A1c | Baseline, 12 weeks to 4 months, then yearly | Up to date | Normal at three months; next in a year |
-| Laboratory | Fasting lipid panel | Baseline, 12 weeks to 4 months, then yearly | Up to date | Normal at three months; next in a year |
-| Laboratory | Lithium level (12-hour trough) | 5 to 7 days after starting and after any change until stable, then every 3 to 6 months | Completed today | 0.72 mmol/L; every three to six months from now |
-| Laboratory | Creatinine and eGFR on lithium | Baseline, every 2 to 3 months for 6 months, then every 6 to 12 months | Completed today | Creatinine 0.79 mg/dL, eGFR 103; sodium 139, potassium 4.0 mmol/L |
-| Laboratory | TSH on lithium | Baseline, once or twice in the first 6 months, then every 6 to 12 months | Completed today | 3.1 mIU/L; every six to twelve months from now |
-| Laboratory | Calcium on lithium | Baseline, then yearly | Up to date | Normal at three months; next in a year |
-| Medication safety | Lithium side effects and sick-day rules | At the start and every visit | Completed today | Faint tremor only; sick-day plan current |
-| Medication safety | Pregnancy prevention on lithium; valproate avoided | Before starting and at each visit until a reliable method is in place | Completed today | Levonorgestrel intrauterine system in place; folic acid daily |
-| Survey | Depression measure (PHQ-9) | Monthly during acute treatment, every 2 to 4 weeks in continuation, then periodically | Completed today | PHQ-9 3, from 11 at intake: remission |
-| Survey | Suicide-risk review, safety plan, lethal means, and the 988 Suicide & Crisis Lifeline | Every visit | Completed today | No thoughts of suicide or self-harm; safety plan and psychiatric advance directive current; the 988 Suicide & Crisis Lifeline in her phone |
-| Self-management | Sleep | Every visit | Completed today | Eight hours at regular times |
-| Self-management | Eating, exercise, and periods | Every visit while periods are absent or weight is low | Completed today | Periods regular; about four hours of dance a day with a rest day; SCOFF 0 at the preventive visit |
-| Self-management | Coordinated specialty care engagement | Ongoing, for up to two to three years | Completed today | Therapist every two weeks; peer specialist monthly |
+## Personalized prevention plan
 
-## Goal progress
+A written copy was given to the patient. **S**
 
-- No manic, depressive or psychotic episode and no readmission through six months. Outcome by 2026-10-26: No episode and no admission; lithium and aripiprazole continued. **S**
-- Lithium trough level 0.6 to 0.8 mmol/L with normal kidney and thyroid tests at six months. Outcome by 2026-10-26: Lithium 0.72 mmol/L; creatinine 0.79 mg/dL; TSH 3.1 mIU/L. **S**
-- Periods return and prolactin is normal by three months. Outcome by 2026-08-10: Periods returned five weeks after the switch to aripiprazole; prolactin 14 ng/mL. **S**
-- BMI at least 19, with food matched to her training, by six months. Outcome by 2026-10-26: BMI 19.2 at 52.4 kg, dancing about four hours a day. **S**
-- PHQ-9 score below 5 by six months. Outcome by 2026-10-26: PHQ-9 3. **S**
+| Service | Status | Detail |
+|---|---|---|
+| Blood pressure screening | Completed today | 108/68 mmHg |
+| Depression screening | Completed today | PHQ-9 score 3, from 11 at intake; item 9 scored 0 |
+| Unhealthy alcohol use screening | Completed today | AUDIT-C score 1 |
+| Eating and exercise screen | Completed today | SCOFF 0 of 5, from 1 at intake; regular periods; dancing about three and a half hours a day with a rest day; BMI 19.1 |
+| Cervical cancer screening | Ordered | Last cytology three years ago was normal; primary HPV test collected today, every five years if negative |
+| Contraception and pregnancy planning | Completed today | Levonorgestrel intrauterine system placed today; counseled that lithium carries a small added risk of heart defects early in pregnancy, that valproate is avoided because of birth defects and effects on a child's development, and to plan any pregnancy with psychiatry |
+| Folic acid | Completed today | 0.4 mg daily started for a person who could become pregnant |
+| Intimate partner violence screening | Completed today | Negative; she feels safe |
+| HIV and hepatitis C screening | Ordered | No result on record; once-in-a-lifetime tests drawn today with her agreement |
+| Chlamydia and gonorrhea screening | Ordered | Offered because of a new partner; urine test today |
+| Diabetes and cholesterol screening | Up to date | Not due by age; fasting glucose 86 mg/dL, A1c 5.1% and lipids normal at the 12-week antipsychotic check; yearly while on aripiprazole |
+| Influenza vaccine | Completed today | Given today |
+| COVID-19 vaccine | Declined | Discussed; she prefers to wait and will reconsider in the winter |
+| Tetanus, diphtheria, and pertussis | Up to date | Tdap six years ago |
+| HPV vaccine | Up to date | Series completed in adolescence |
+
+## Advance care planning
+
+Voluntary advance care planning discussion of about 18 minutes, with her consent. She chose to complete a psychiatric advance directive: if she becomes ill again, she wants her early warning signs (sleeping less, training for hours, racing thoughts) taken seriously at once, to continue lithium, to avoid valproate, to be treated near home, and to have paper and pencils so she can write. She named a health care agent, recorded in the confidential part of the chart and not named here. She chose not to record other treatment preferences today. The directive will be revisited yearly or after any episode. **S**
 
 ## Guideline basis
 
-- Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder (2018), CANMAT and ISBD (Bipolar Disorders)
-- The CANMAT and ISBD Guidelines for the Treatment of Bipolar Disorder: Summary and a 2023 Update of Evidence (2023), Focus (American Psychiatric Publishing)
-- The American Psychiatric Association Practice Guideline for the Treatment of Patients With Schizophrenia, Third Edition (2020), American Psychiatric Association (American Journal of Psychiatry)
-- Consensus development conference on antipsychotic drugs and obesity and diabetes (2004), American Diabetes Association, American Psychiatric Association, AACE, and NAASO (Diabetes Care)
-- Recovery After an Initial Schizophrenia Episode (RAISE): coordinated specialty care for first-episode psychosis (2026), National Institute of Mental Health
 - U.S. Selected Practice Recommendations for Contraceptive Use, 2024 (2024), Centers for Disease Control and Prevention (MMWR Recommendations and Reports)
 - VA/DoD Clinical Practice Guideline for Assessment and Management of Patients at Risk for Suicide (2024), United States Department of Veterans Affairs and Department of Defense
 - CMID: Clinical Monitoring Intelligence Database, depression, bipolar, and mood disorders monograph (2026), Aether Forge
+- Medicare Preventive Services reference: visit templates, screening cascades, and documentation elements (2026), Aether Forge
+- USPSTF A and B Recommendations (2026), U.S. Preventive Services Task Force
+- Adult Immunization Schedule by Medical Condition and Other Indication (2026), Centers for Disease Control and Prevention
 
 ## Follow-up
 
-- Psychiatry review with Dr. Langford next month about a slow aripiprazole taper. Visits every three months with lithium level, creatinine, and TSH. Calcium, glucose, A1c, lipids, and the AIMS as scheduled. **S**
-
+- HPV, HIV, hepatitis C, and sexual-health results by phone. Six-month review in six weeks with lithium level, creatinine, TSH, and the AIMS. Next preventive visit in one year. **S**
+- Next scheduled visit 2026-10-26: six-month review: maintenance treatment, lithium monitoring, and movement check. **S**

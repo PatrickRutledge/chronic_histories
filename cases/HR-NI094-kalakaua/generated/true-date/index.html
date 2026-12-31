@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalākaua — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Kalākaua</h1>
+    <div>Case HR-NI094-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>16 November 1836 – 20 January 1891</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1836-11-16</div>
+        <div class="card"><div class="label">Index visit</div>1890-03-03 at age 53</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI094-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A 53-year-old man has foamy urine and high blood pressure and feels well. Measure the albumin in the urine and do not stop at a dipstick. Ask for old results: a forgotten test from another clinic proved that the kidney disease was not new. &#39;Bright&#39;s disease&#39; was one name for many illnesses, so look for the cause, and say so when it is not proven. A sartan at full dose, an SGLT2 inhibitor, a statin and a blood pressure below 130/80 protect the kidneys and lower the risk of stroke. Check potassium two to four weeks after each increase of the sartan: a damaged blood sample is not a result, and a salt substitute can be pure potassium. Gout in a person with kidney disease is treated without ibuprofen or naproxen.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI094-TD&amp;title=%5BHR-NI094-TD%5D%20Kal%C4%81kaua%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>16 November 1836</td><td>Born in Honolulu.</td><td>CLM-0001</td></tr>
+  <tr><td>19 December 1863</td><td>Married Kapiʻolani.</td><td>CLM-0003</td></tr>
+  <tr><td>12 February 1874</td><td>Became king of the Hawaiian Islands.</td><td>CLM-0004</td></tr>
+  <tr><td>1877</td><td>Death of his brother Leleiohoku.</td><td>CLM-0006</td></tr>
+  <tr><td>1887</td><td>Death of his sister Likelike; his sister Liliʻuokalani noted the strain on his face that July.</td><td>CLM-0007, CLM-0008</td></tr>
+  <tr><td>25 November 1890</td><td>Sailed for California.</td><td>CLM-0009</td></tr>
+  <tr><td>5 January 1891</td><td>Stroke near Santa Barbara, by later accounts.</td><td>CLM-0010</td></tr>
+  <tr><td>18 January 1891</td><td>Bright&#39;s disease named to a reporter.</td><td>CLM-0011</td></tr>
+  <tr><td>20 January 1891</td><td>Died in San Francisco at 54.</td><td>CLM-0012, CLM-0013, CLM-0014</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Kalākaua was born in Honolulu on 16 November 1836, a son of the chiefs Caesar Kapaʻakea and Analea Keohokālole.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua" target="_blank" rel="noreferrer">Kalākaua</a> <span class="relationship">supports</span><br><a href="https://www.unofficialroyalty.com/kalakaua-king-of-the-hawaiian-islands/" target="_blank" rel="noreferrer">Kalākaua, King of the Hawaiian Islands</a> <span class="relationship">supports</span><br><a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii.html" target="_blank" rel="noreferrer">Hawaii&#39;s Story by Hawaii&#39;s Queen, chapters 8, 9, 28, 33 and 34</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At school he learned English beside Hawaiian. Illness kept him from finishing his schooling; the sources read do not name it.</strong><div class="muted">Past history. No link with his kidneys can be made.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua" target="_blank" rel="noreferrer">Kalākaua</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He married Kapiʻolani on 19 December 1863. They had no children.</strong><div class="muted">Social history.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua" target="_blank" rel="noreferrer">Kalākaua</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was king of the Hawaiian Islands from 12 February 1874.</strong><div class="muted">Social history: a life of public duty and long journeys.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua" target="_blank" rel="noreferrer">Kalākaua</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He played the ukulele and sang for his guests, wrote song lyrics, and brought the hula back into public celebration.</strong><div class="muted">Social history; used for goals in his own terms.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua" target="_blank" rel="noreferrer">Kalākaua</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His younger brother William Pitt Leleiohoku died in 1877. A later account gives rheumatic fever as the cause.</strong><div class="muted">Family history. Rheumatic fever is an illness that follows an infection; it does not run in families like high blood pressure.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.unofficialroyalty.com/kalakaua-king-of-the-hawaiian-islands/" target="_blank" rel="noreferrer">Kalākaua, King of the Hawaiian Islands</a> <span class="relationship">supports</span><br><a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii.html" target="_blank" rel="noreferrer">Hawaii&#39;s Story by Hawaii&#39;s Queen, chapters 8, 9, 28, 33 and 34</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His younger sister Miriam Likelike died in 1887.</strong><div class="muted">Family history. The cause is not given in the source.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.unofficialroyalty.com/kalakaua-king-of-the-hawaiian-islands/" target="_blank" rel="noreferrer">Kalākaua, King of the Hawaiian Islands</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On her return in July 1887 his sister Liliʻuokalani saw on his face &#39;traces of the terrible strain through which he had passed&#39;.</strong><div class="muted">Her own words about a political crisis. Strain is not a diagnosis, and no blood pressure is known.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii.html" target="_blank" rel="noreferrer">Hawaii&#39;s Story by Hawaii&#39;s Queen, chapters 8, 9, 28, 33 and 34</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>He sailed for California on 25 November 1890. His sister gives as reasons a meeting with his minister to Washington and his need of a change; two later accounts say that he was ill, and one that a doctor had advised treatment in San Francisco.</strong><div class="muted">Later history. Whether he already had signs of kidney disease when he left is not known.</div></td>
+    <td>disputed</td>
+    <td><a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii.html" target="_blank" rel="noreferrer">Hawaii&#39;s Story by Hawaii&#39;s Queen, chapters 8, 9, 28, 33 and 34</a> <span class="relationship">supports</span><br><a href="https://hdnpblog.wordpress.com/2018/01/21/king-kalakauas-death/" target="_blank" rel="noreferrer">King Kalakaua&#39;s Death</a> <span class="relationship">supports</span><br><a href="https://www.unofficialroyalty.com/kalakaua-king-of-the-hawaiian-islands/" target="_blank" rel="noreferrer">Kalākaua, King of the Hawaiian Islands</a> <span class="relationship">context</span><br><a href="https://en.wikipedia.org/wiki/Death_and_state_funerals_of_Kal%C4%81kaua" target="_blank" rel="noreferrer">Death and state funerals of Kalākaua</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later accounts say that he had a stroke near Santa Barbara, on 5 January 1891 by one of them, and was brought back to San Francisco.</strong><div class="muted">Later history. The accounts rest on newspapers that we did not see. No examination of that day is known to us.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Death_and_state_funerals_of_Kal%C4%81kaua" target="_blank" rel="noreferrer">Death and state funerals of Kalākaua</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua" target="_blank" rel="noreferrer">Kalākaua</a> <span class="relationship">supports</span><br><a href="https://www.unofficialroyalty.com/kalakaua-king-of-the-hawaiian-islands/" target="_blank" rel="noreferrer">Kalākaua, King of the Hawaiian Islands</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 18 January 1891 a member of his staff told a reporter that his illness was Bright&#39;s disease, with some fever but without convulsions, vomiting or smoky urine.</strong><div class="muted">Later history. A layman&#39;s report of what the doctors had looked for: signs of uremia and of blood in the urine.</div></td>
+    <td>confirmed</td>
+    <td><a href="http://www.thepalacehotelsf.com/1889_to_1894" target="_blank" rel="noreferrer">Palace Hotel Timeline: 1889 to 1894 (newspaper items of 5 December 1890 and 10, 19 and 20 January 1891)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was unconscious for most of his last days and died at the Palace Hotel in San Francisco on 20 January 1891, at 54. The newspaper gives 2:33 in the afternoon.</strong><div class="muted">Later history. Other sources give 2:30 and 2:35.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://nupepa-hawaii.com/2015/01/21/report-of-kalakauas-death-from-the-san-francisco-chronicle-1891/" target="_blank" rel="noreferrer">Report of Kalakaua&#39;s death from the San Francisco Chronicle, as reprinted in Ka Nupepa Elele, 31 January 1891, p. 2</a> <span class="relationship">supports</span><br><a href="http://www.thepalacehotelsf.com/1889_to_1894" target="_blank" rel="noreferrer">Palace Hotel Timeline: 1889 to 1894 (newspaper items of 5 December 1890 and 10, 19 and 20 January 1891)</a> <span class="relationship">supports</span><br><a href="https://history.state.gov/historicaldocuments/frus1891/d589" target="_blank" rel="noreferrer">Mr. Carter to Mr. Blaine, 21 January 1891 (Papers Relating to the Foreign Relations of the United States, 1891, document 589)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His doctors named Bright&#39;s disease as the cause of his death.</strong><div class="muted">The words of the time. Bright&#39;s disease was a name for almost any illness with albumin in the urine, so it does not tell which kidney disease he had.</div></td>
+    <td>confirmed</td>
+    <td><a href="http://www.thepalacehotelsf.com/1889_to_1894" target="_blank" rel="noreferrer">Palace Hotel Timeline: 1889 to 1894 (newspaper items of 5 December 1890 and 10, 19 and 20 January 1891)</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Death_and_state_funerals_of_Kal%C4%81kaua" target="_blank" rel="noreferrer">Death and state funerals of Kalākaua</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>A long-standing kidney disease with high blood pressure would explain both the stroke and the coma.</strong><div class="muted">A modern reading, not a proven one. No blood pressure and no kidney tissue report was found in the sources read. A paper of 2015 on his doctor&#39;s report could not be opened.</div></td>
+    <td>possible</td>
+    <td><a href="https://en.wikipedia.org/wiki/Death_and_state_funerals_of_Kal%C4%81kaua" target="_blank" rel="noreferrer">Death and state funerals of Kalākaua</a> <span class="relationship">derived_from</span><br><a href="http://www.thepalacehotelsf.com/1889_to_1894" target="_blank" rel="noreferrer">Palace Hotel Timeline: 1889 to 1894 (newspaper items of 5 December 1890 and 10, 19 and 20 January 1891)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td><strong>No urine test, blood pressure or treatment from the years before his last illness is known to us. The modern diagnosis, its treatment and its course are synthetic, and are set in the months before he sailed.</strong><div class="muted">States the limit of the evidence.</div></td>
+    <td>synthetic</td>
+    <td><a href="http://www.thepalacehotelsf.com/1889_to_1894" target="_blank" rel="noreferrer">Palace Hotel Timeline: 1889 to 1894 (newspaper items of 5 December 1890 and 10, 19 and 20 January 1891)</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Albumin in the urine (812 mg/g) with an eGFR of 58, not yet known to be lasting</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0013, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure, untreated: 158/94 mmHg in the clinic, 152/92 on average at home</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0014, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High LDL cholesterol, 148 mg/dL</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure with chronic kidney disease</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0013, CLM-0014, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Chronic kidney disease, stage G3a, with severely increased albumin (A3) at diagnosis; cause probably high blood pressure, not proven by a tissue sample</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0013, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High potassium, 5.4 mmol/L, from a potassium salt substitute while on losartan</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gout, first attack, right big toe</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Bicarbonate [Moles/volume] in Serum or Plasma</td>
+    <td>25 mmol/L<div class="muted">Reference 23-28 mmol/L</div></td>
+    <td>http://loinc.org · 1963-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>22 mg/dL (high)<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.44 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>58 mL/min/1.73 m² (low)<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4.1 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Fasting glucose [Mass/volume] in Serum or Plasma</td>
+    <td>96 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 1558-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>220 mg/dL (high)<div class="muted">Reference 100-199 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>148 mg/dL (high)<div class="muted">Reference 0-99 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>44 mg/dL<div class="muted">Reference 40-100 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>140 mg/dL<div class="muted">Reference 0-149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.8 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>232 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>812 mg/g (high)<div class="muted">Reference 0-29 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-03</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>2</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-24</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-24</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.6 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-24</td>
+    <td>Bicarbonate [Moles/volume] in Serum or Plasma</td>
+    <td>25 mmol/L<div class="muted">Reference 23-28 mmol/L</div></td>
+    <td>http://loinc.org · 1963-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-24</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.5 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-24</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>55 mL/min/1.73 m² (low)<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-24</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>745 mg/g (high)<div class="muted">Reference 0-29 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>5.4 mmol/L (high)<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Bicarbonate [Moles/volume] in Serum or Plasma</td>
+    <td>24 mmol/L<div class="muted">Reference 23-28 mmol/L</div></td>
+    <td>http://loinc.org · 1963-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.56 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>53 mL/min/1.73 m² (low)<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>402 mg/g (high)<div class="muted">Reference 0-29 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>82 mg/dL<div class="muted">Reference 0-99 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-07-14</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.6 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-07-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.58 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-07-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>52 mL/min/1.73 m² (low)<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-07-14</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>8.6 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-07-14</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>8.9 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.6 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Bicarbonate [Moles/volume] in Serum or Plasma</td>
+    <td>25 mmol/L<div class="muted">Reference 23-28 mmol/L</div></td>
+    <td>http://loinc.org · 1963-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>24 mg/dL (high)<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.55 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>53 mL/min/1.73 m² (low)<div class="muted">Reference 60-150 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>186 mg/g (high)<div class="muted">Reference 0-29 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>7.2 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-25</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-13</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1890-03-03</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Body weight</td><td>92.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Body mass index (BMI) [Ratio]</td><td>29.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Systolic blood pressure</td><td>158 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Diastolic blood pressure</td><td>94 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Body weight</td><td>92 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Body mass index (BMI) [Ratio]</td><td>29 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Diastolic blood pressure</td><td>84 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body weight</td><td>90.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body mass index (BMI) [Ratio]</td><td>28.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Body weight</td><td>89.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>28.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Systolic blood pressure</td><td>136 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Body temperature</td><td>37.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Body weight</td><td>88.7 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>28 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Body weight</td><td>88.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>27.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Asks to be called Kalākaua, and we checked the spelling with him. Native Hawaiian. Speaks Hawaiian and English; chooses English for his visits, with Hawaiian words where he likes. No interpreter needed</li><li><span class="badge grade-S" title="Synthetic">S</span> The story so far: for about four months his urine has been foamy, most of all in the morning. No blood in it, no burning, no swelling of face or legs, no breathlessness, no headache, no change in vision. He feels well. Two weeks ago a machine at a pharmacy showed 164/96. He borrowed a cuff and measured at home morning and evening for ten days: 152/92 on average</li><li><span class="badge grade-S" title="Synthetic">S</span> Had a work health check at another clinic about 16 months ago and never heard of the results. He has agreed that we ask for them</li><li><span class="badge grade-S" title="Synthetic">S</span> Takes ibuprofen 400 mg for a sore shoulder, about six days a month, bought at a store. No other medicines, no herbs, no supplements</li><li><span class="badge grade-S" title="Synthetic">S</span> Married, no children. Long days of public duty, late dinners and much travel. Plays the ukulele, sings and writes song lyrics in the evening</li><li><span class="badge grade-S" title="Synthetic">S</span> Does not smoke. One or two drinks two or three times a month; no other drugs. Eats out most days: soup, soy sauce, smoked and salted fish. Walks little on working days. Feels safe at home; has health insurance</li><li><span class="badge grade-S" title="Synthetic">S</span> His brother and his younger sister both died young. He knows of nobody in the family with kidney disease or on dialysis</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything; climbs three flights of stairs without stopping</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Friendly, at ease, clear and orderly; no thoughts of death or self-harm. Examination: heart regular, no murmur; chest clear; belly soft, no rushing sound over the kidney arteries; pulses full in both feet; no swelling of the legs; skin without rash; face, speech, strength, balance and feeling normal</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Losartan 50 mg tablet, one tablet once a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg tablet, one tablet once a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets, two every six hours if needed for a sore shoulder; no more than six in 24 hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Losartan 100 mg tablet, one tablet once a day (raised from 50 mg)</li><li><span class="badge grade-S" title="Synthetic">S</span> Atorvastatin 20 mg tablet, one tablet once a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Dapagliflozin 10 mg tablet, one tablet once a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Colchicine 0.6 mg tablets for a gout attack: two at once and one an hour later; from the next day one a day until the toe is well</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG: regular rhythm, rate 76, no atrial fibrillation, no sign of a thickened heart</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine test strip and microscope: protein 3+, no blood, no sugar, no white cells; no red cells and no casts</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound scan of the kidneys: right 10.7 cm, left 10.9 cm, smooth, no blockage, no cysts</li><li><span class="badge grade-S" title="Synthetic">S</span> Echocardiogram: normal pumping, wall thickness at the upper limit of normal, normal valves</li><li><span class="badge grade-S" title="Synthetic">S</span> Look at the backs of the eyes: small arteries slightly narrowed; no bleeding, no swelling</li><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG because of the potassium of 5.4: normal, no change from the first one</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation, about 15 minutes, with his consent</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1885-05-18: Tdap vaccine, by his own record</li><li><span class="badge grade-S" title="Synthetic">S</span> 1890-10-13: Influenza vaccine, this season&#39;s</li><li><span class="badge grade-S" title="Synthetic">S</span> 1890-10-13: Pneumococcal vaccine, PCV20, one dose</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> after 1850: An illness in his school years, not named, that ended his schooling <span class="muted">(CLM-0002)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> natural brother: Younger brother died in his early twenties; rheumatic fever by a later account</li><li><span class="badge grade-D" title="Documented">D</span> natural sister: Younger sister died in her thirties; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know whether the kidney problem is new or old, and what may cause it</td><td>1890-03-24</td><td>completed</td><td>Old: protein was found 16 months before the first visit. High blood pressure is the most likely cause, but this is not proven</td></tr>
+  <tr><td>Bring blood pressure below 130/80 at home and in the clinic</td><td>1890-08-25</td><td>completed</td><td>Reached: 122/74 in the clinic and 124/76 on average at home</td></tr>
+  <tr><td>Lower the albumin in the urine by half or more</td><td>1890-08-25</td><td>completed</td><td>Reached: from 812 to 186 mg/g</td></tr>
+  <tr><td>Know the signs of a stroke, and have two people near him who know them too</td><td>1890-05-12</td><td>completed</td><td>Reached: he and two people of his choice can name them</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Nephrology consultation in three weeks, with a kidney ultrasound, a heart scan and an eye examination the same morning; blood tests for other causes of albumin in the urine one week before</td><td>completed</td><td>GL-KDIGO-CKD-2024, GL-CMID-2026</td></tr>
+  <tr><td>Losartan 50 mg and amlodipine 5 mg once a day, both started today; home blood pressure morning and evening</td><td>completed</td><td>GL-KDIGO-CKD-2024, GL-ACC-HBP-2025, GL-CMID-2026, GL-LOS-LABEL, GL-AML-LABEL</td></tr>
+  <tr><td>Potassium and creatinine in three weeks, after the start of losartan</td><td>completed</td><td>GL-KDIGO-CKD-2024, GL-CMID-2026, GL-LOS-LABEL</td></tr>
+  <tr><td>Ask the other clinic for the results of 16 months ago</td><td>completed</td><td>GL-KDIGO-CKD-2024</td></tr>
+  <tr><td>Stop ibuprofen; acetaminophen for the shoulder. No naproxen, and ask before any medicine from a store</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-CMID-2026, GL-IBU-LABEL, GL-APAP-LABEL, GL-LOS-LABEL</td></tr>
+  <tr><td>Less salt: under 2 g of sodium a day. Food counseling, and at least 150 minutes of brisk walking a week</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-CMID-2026</td></tr>
+  <tr><td>Stroke signs on a card, FAST: face, arm, speech, time to call 911</td><td>completed</td><td>GL-MEDLINE-STROKE</td></tr>
+  <tr><td>Losartan raised to 100 mg once a day; potassium and creatinine two to four weeks later</td><td>completed</td><td>GL-KDIGO-CKD-2024, GL-CMID-2026, GL-LOS-LABEL</td></tr>
+  <tr><td>Atorvastatin 20 mg once a day</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-CMID-2026, GL-ATO-LABEL</td></tr>
+  <tr><td>No kidney biopsy for now. It is offered again if the albumin has not fallen by a third in three months, if blood appears in the urine, or if the eGFR falls by more than 30 percent</td><td>in-progress</td><td>GL-KDIGO-CKD-2024</td></tr>
+  <tr><td>Stop the salt substitute; season with herbs, lime and pepper. Potassium again in one week. Losartan goes on</td><td>completed</td><td>GL-KDIGO-CKD-2024, GL-LOS-LABEL, GL-NIDDK-FOOD, GL-MEDLINE-K</td></tr>
+  <tr><td>A blood sample that the laboratory cannot use counts as not done: it goes to the nurse the same day, and the patient is called back within two working days</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-PSNET-HEM-2017</td></tr>
+  <tr><td>Dapagliflozin 10 mg once a day. Pause it on days without eating or with vomiting, and for at least three days before an operation; call the clinic the same day about when to restart</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-DAPA-LABEL</td></tr>
+  <tr><td>Gout attack: colchicine, ice and rest for the foot. No ibuprofen and no naproxen</td><td>completed</td><td>GL-KDIGO-CKD-2024, GL-ACR-GOUT-2020, GL-COL-LABEL, GL-IBU-LABEL</td></tr>
+  <tr><td>No daily medicine against uric acid for now, his choice; allopurinol is offered again at once if there is a second attack. Colchicine is not kept at home: he calls first</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-ACR-GOUT-2020</td></tr>
+  <tr><td>Kidney blood tests, potassium and urine albumin every four months; nephrology again in six months</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-CMID-2026</td></tr>
+  <tr><td>Prevention: influenza and pneumococcal vaccines, a home stool test for bowel cancer, then hepatitis B and shingles vaccines</td><td>in-progress</td><td>GL-AAFP-IMZ, GL-USPSTF-CRC-2021, GL-PREV-2026</td></tr>
+  <tr><td>Travel sheet: diagnoses, medicines with doses, last results, stroke signs, and this clinic&#39;s number. Medicines in the hand luggage, with two weeks to spare</td><td>in-progress</td><td>GL-MEDLINE-STROKE, GL-KDIGO-CKD-2024</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1890-03-03</strong> — New patient visit: foamy urine and high blood pressure <span class="muted">(ENC-001)</span></li>
+  <li><strong>1890-03-24</strong> — Three-week review with kidney ultrasound, and the nephrology consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>1890-05-12</strong> — Ten-week review: blood pressure, potassium and urine albumin <span class="muted">(ENC-003)</span></li>
+  <li><strong>1890-07-14</strong> — Same-day sick visit for a hot, swollen big toe <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1890-08-25</strong> — Six-month review: kidney function and urine albumin <span class="muted">(ENC-004)</span></li>
+  <li><strong>1890-10-13</strong> — Periodic preventive visit <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Care-plan review)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/referral-01.md">Nephrology (protein in the urine) referral</a></li><li><a href="notes/consult-01.md">Nephrology (protein in the urine) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Nephrology (protein in the urine) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Nephrology (protein in the urine) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://nupepa-hawaii.com/2015/01/21/report-of-kalakauas-death-from-the-san-francisco-chronicle-1891/" target="_blank" rel="noreferrer">Report of Kalakaua&#39;s death from the San Francisco Chronicle, as reprinted in Ka Nupepa Elele, 31 January 1891, p. 2</a></td>
+    <td>nupepa-hawaii.com (transcription)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="http://www.thepalacehotelsf.com/1889_to_1894" target="_blank" rel="noreferrer">Palace Hotel Timeline: 1889 to 1894 (newspaper items of 5 December 1890 and 10, 19 and 20 January 1891)</a></td>
+    <td>The Palace Hotel, San Francisco: unofficial historical website</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://history.state.gov/historicaldocuments/frus1891/d589" target="_blank" rel="noreferrer">Mr. Carter to Mr. Blaine, 21 January 1891 (Papers Relating to the Foreign Relations of the United States, 1891, document 589)</a></td>
+    <td>Office of the Historian, U.S. Department of State</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://digital.library.upenn.edu/women/liliuokalani/hawaii/hawaii.html" target="_blank" rel="noreferrer">Hawaii&#39;s Story by Hawaii&#39;s Queen, chapters 8, 9, 28, 33 and 34</a></td>
+    <td>Lee and Shepard, 1898; A Celebration of Women Writers, University of Pennsylvania</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://en.wikipedia.org/wiki/Death_and_state_funerals_of_Kal%C4%81kaua" target="_blank" rel="noreferrer">Death and state funerals of Kalākaua</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://en.wikipedia.org/wiki/Kal%C4%81kaua" target="_blank" rel="noreferrer">Kalākaua</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.unofficialroyalty.com/kalakaua-king-of-the-hawaiian-islands/" target="_blank" rel="noreferrer">Kalākaua, King of the Hawaiian Islands</a></td>
+    <td>Unofficial Royalty</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://hdnpblog.wordpress.com/2018/01/21/king-kalakauas-death/" target="_blank" rel="noreferrer">King Kalakaua&#39;s Death</a></td>
+    <td>Hawaiʻi Digital Newspaper Project, University of Hawaiʻi at Mānoa Library</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check waiting with a kidney biopsy, high blood pressure as the likely but unproven cause, potassium of 5.4 mmol/L managed without stopping losartan, colchicine together with atorvastatin, and no uric acid medicine after the first gout attack.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1891; the recent-death rule does not apply. The paper of 2015 on his doctor&#39;s report could not be opened. The stroke rests on later accounts.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>No mental-health code and no safety assessment: PHQ-9 was 3. Claims about alcohol without a source were left out.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI094-TD&amp;title=%5BHR-NI094-TD%5D%20Kal%C4%81kaua%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI094-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
