@@ -113,4 +113,4 @@ All examination findings are synthetic. **S**
 ## Follow-up
 
 - Nurse calls tomorrow and on the third day. ALS clinic and primary care in five weeks, sooner if he is not back to himself in ten days. **S**
-- Next scheduled visit 2026-08-03: four months after diagnosis: poor sleep, weaker breathing, and the start of breathing support at night. **S**
+- Next scheduled visit 2026-08-03: four months after diagnosis: breathing, sleep, speech, swallowing, and hand function. **S**

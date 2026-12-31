@@ -134,4 +134,4 @@ Items the monitoring protocol calls for at this visit. **S**
 ## Follow-up
 
 - Liver tests in three weeks and at three months. ALS clinic and primary care in twelve weeks, sooner for a chest cold or trouble sleeping flat. **S**
-- Next scheduled visit 1948-08-03: four months after diagnosis: poor sleep, weaker breathing, and the start of breathing support at night. **S**
+- Next scheduled visit 1948-08-03: four months after diagnosis: breathing, sleep, speech, swallowing, and hand function. **S**

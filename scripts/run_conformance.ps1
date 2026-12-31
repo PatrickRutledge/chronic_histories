@@ -62,10 +62,16 @@ function Invoke-Schematron([string]$Phase, [string]$Instance, [string]$OutFile) 
     }
 }
 
-function Invoke-Fhir([string]$BundlePath, [string[]]$Extra, [string]$OutFile) {
+function Invoke-Fhir([string]$BundlePath, [string[]]$Extra, [string]$OutFile, [string]$ReportedName = (Split-Path -Leaf $BundlePath)) {
     Remove-Item -LiteralPath $OutFile -ErrorAction SilentlyContinue
     & java -Xmx3g -jar $fhirJar $BundlePath -version 4.0.1 @Extra -output $OutFile -output-style json 2>&1 | Out-Null
     if (-not (Test-Path -LiteralPath $OutFile)) { throw "FHIR validator produced no report: $OutFile" }
+    # The validator records the full local path of the file it read. Keep only the path of the case's own bundle,
+    # so that no user name or folder of this computer ends up in a published report.
+    $label = "$(Split-Path -Leaf (Split-Path -Parent $caseDir))/$(Split-Path -Leaf $caseDir)/generated/$ReportedName"
+    $text = [IO.File]::ReadAllText($OutFile)
+    $clean = [regex]::Replace($text, '(operationoutcome-file"\s*,\s*"valueString"\s*:\s*")[^"]*"', "`${1}$label`"")
+    [IO.File]::WriteAllText($OutFile, $clean)
     $outcome = Get-Content -Raw -LiteralPath $OutFile | ConvertFrom-Json
     return @($outcome.issue)
 }
@@ -112,7 +118,7 @@ if (-not $SkipFhir) {
     (Get-Content -Raw -LiteralPath $bundle) -replace '"http://hl7\.org/fhir/us/core/StructureDefinition/[^"]+"', '"http://hl7.org/fhir/StructureDefinition/Resource"' |
         Set-Content -LiteralPath $baseBundle
     try {
-        $base = Invoke-Fhir $baseBundle @() (Join-Path $reports 'fhir-r4-base.json')
+        $base = Invoke-Fhir $baseBundle @() (Join-Path $reports 'fhir-r4-base.json') 'fhir-bundle.json'
     } finally { Remove-Item -LiteralPath $baseBundle -ErrorAction SilentlyContinue }
     $core = Invoke-Fhir $bundle @('-ig', "hl7.fhir.us.core#$UsCoreVersion") (Join-Path $reports 'fhir-us-core.json')
     $declared = (Select-String -LiteralPath $bundle -Pattern 'us/core/StructureDefinition/').Count

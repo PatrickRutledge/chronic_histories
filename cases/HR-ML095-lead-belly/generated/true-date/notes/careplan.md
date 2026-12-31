@@ -47,7 +47,7 @@
 - 1948-03-16: New patient: a guitarist's right hand has been getting weaker for nine months, and a wrist operation is already booked **S**
 - 1948-03-30: Two-week visit with the neuromuscular neurology consultation, nerve and muscle tests, the diagnosis, and the start of treatment and voice recording **S**
 - 1948-05-11: Six weeks after diagnosis: riluzole safety, genetic result, breathing and cough, voice bank, and playing with a weaker hand **S**
-- 1948-08-03: Four months after diagnosis: poor sleep, weaker breathing, and the start of breathing support at night **S**
+- 1948-08-03: Four months after diagnosis: breathing, sleep, speech, swallowing, and hand function **S**
 - 1948-09-14: Periodic adult preventive visit with advance care planning **S**
 - 1948-10-19: Care-plan review nearly seven months after diagnosis: breathing support, swallowing, and the feeding tube decision **S**
 
