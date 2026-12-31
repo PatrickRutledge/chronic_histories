@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agatha Christie — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Agatha Christie</h1>
+    <div>Case HR-ML106 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>15 September 1890 – 12 January 1976</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1989-09-15</div>
+        <div class="card"><div class="label">Index visit</div>2026-05-05 at age 36</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML106-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Work up a sudden loss of memory and identity, with travel, in a 36-year-old woman after a blow to the head, a death and the end of a marriage. Look for injury, seizure, drugs and metabolic causes before giving it a psychiatric name, also when months have passed and the first hospital stopped at a CT scan. Diagnose dissociative amnesia with fugue on positive features, tell the patient that she is believed, and say honestly that the evidence is debated. Assess suicide risk first and at every visit, with a safety plan. Treat the depression with therapy and a medicine, measured by the PHQ-9. Do not hunt for memories with hypnosis, and act when a therapist does. Tell a new gap in memory caused by a night-time cold medicine from a return of the illness.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML106&amp;title=%5BHR-ML106%5D%20Agatha%20Christie%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>15 September 1890</td><td>Born in Torquay, England.</td><td>CLM-0001</td></tr>
+  <tr><td>November 1901</td><td>Death of her father.</td><td>CLM-0002</td></tr>
+  <tr><td>About 1910</td><td>Recovering from influenza when she began to write stories.</td><td>CLM-0003</td></tr>
+  <tr><td>1914 to 1918</td><td>Worked as a nurse in Torquay during the First World War.</td><td>CLM-0004</td></tr>
+  <tr><td>August 1919</td><td>Birth of her only child.</td><td>CLM-0005</td></tr>
+  <tr><td>1922</td><td>Severe pain in the right shoulder and arm on a world tour, gone after some weeks.</td><td>CLM-0006</td></tr>
+  <tr><td>5 April 1926</td><td>Death of her mother.</td><td>CLM-0008</td></tr>
+  <tr><td>Summer 1926</td><td>Exhaustion, sleeplessness and a moment when she could not recall her own name; news that her marriage was ending.</td><td>CLM-0009, CLM-0010, CLM-0011</td></tr>
+  <tr><td>3 December 1926</td><td>Car crash with injuries to the head and chest; then eleven days missing.</td><td>CLM-0012, CLM-0014, CLM-0028</td></tr>
+  <tr><td>14 December 1926</td><td>Found in Harrogate; two doctors reported a genuine loss of memory. The cause is still discussed.</td><td>CLM-0015, CLM-0017, CLM-0018, CLM-0019, CLM-0020</td></tr>
+  <tr><td>Early 1927</td><td>Treatment in London, return of her memory, and convalescence in the Canary Islands.</td><td>CLM-0016, CLM-0021</td></tr>
+  <tr><td>1928</td><td>Told a newspaper about the lost days; divorce. She married again in 1930.</td><td>CLM-0013, CLM-0022</td></tr>
+  <tr><td>1946</td><td>Described her dislike of alcohol and smoking.</td><td>CLM-0007</td></tr>
+  <tr><td>About 1971</td><td>Fall with a broken hip.</td><td>CLM-0023</td></tr>
+  <tr><td>1974</td><td>Heart attack and a serious fall; decline in her last years. Dementia was proposed much later, from a study of her words.</td><td>CLM-0024, CLM-0025, CLM-0026</td></tr>
+  <tr><td>12 January 1976</td><td>Died at home in Wallingford, aged 85.</td><td>CLM-0027</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born in Torquay, England, on 15 September 1890.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died in November 1901, when she was 11, of pneumonia and long-standing kidney disease.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As a young woman she was in bed recovering from influenza one winter when her mother suggested that she write a story.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>During the First World War she worked as a nurse at her local hospital in Torquay.</strong></td>
+    <td>confirmed</td>
+    <td><a href="http://news.bbc.co.uk/onthisday/low/dates/stories/january/12/newsid_4440000/4440120.stm" target="_blank" rel="noreferrer">1976: Crime writer Agatha Christie dies</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her only child was born in August 1919.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1922, on a tour of the world, she had an ache in the neck and shoulder and then almost unbearable pain in the right shoulder and arm, worst about five in the morning. She called it neuritis. An ointment from a doctor burned the skin and helped little. After four days in the hot sulphur springs at Banff the pain left her.</strong><div class="muted">Nerve pain from the neck is a likely modern reading. No examination survives.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In adult life she disliked the taste of alcohol and did not like smoking.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother, aged 72, had very bad bronchitis, seemed to improve, and died on 5 April 1926.</strong><div class="muted">She supposed that the lungs were affected. No certificate was seen.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1926 she cleared her mother&#39;s house alone, working ten or eleven hours a day, with sleepless nights and a deep loneliness. She wrote that for the first time in her life she was really ill.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>That summer she was about to sign a check and could not remember her own name. A day or two later she wept because the car would not start. Looking back, she called these warnings of a nervous breakdown.</strong><div class="muted">A short loss of her own name under strain, some months before the longer one.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1926 her husband told her that he loved someone else, and he wanted a divorce.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a> <span class="relationship">supports</span><br><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On the night of 3 December 1926 her car ran off the road at Newlands Corner in Surrey. She remembered that her head hit something. She had injuries to the head and chest.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span><br><a href="https://www.theguardian.com/books/2022/aug/27/mystery-of-agatha-christie-disappearance" target="_blank" rel="noreferrer">Worsley L. The mystery of Agatha Christie&#39;s disappearance (headline shortened)</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1928 she told a newspaper that in those days she had been quite satisfied in her mind as to who she was, and had thought that the missing woman in the press was someone else.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>For eleven days no one knew where she was. She was staying at a hotel in Harrogate, a spa town in the north of England, under another surname and as a visitor from Cape Town.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span><br><a href="http://news.bbc.co.uk/onthisday/low/dates/stories/january/12/newsid_4440000/4440120.stm" target="_blank" rel="noreferrer">1976: Crime writer Agatha Christie dies</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was found on 14 December 1926 and taken to her sister&#39;s home in the north of England. Two doctors, a family doctor and the neurologist Donald Core, reported a genuine loss of memory.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a> <span class="relationship">supports</span><br><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was then treated in Harley Street, London, for her loss of memory. Her memory and her sense of who she was came back.</strong><div class="muted">How complete the recovery was is not recorded. The sources do not name the doctor.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The Harley Street doctor may have been William Brown, who used hypnosis to bring back memories.</strong><div class="muted">An inference by two historians, not a record of treatment.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>According to a biographer, the psychiatrist who saw her believed that she had had a concussion.</strong><div class="muted">Second-hand; no medical record is known.</div></td>
+    <td>possible</td>
+    <td><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Two historians of psychiatry conclude that the evidence is consistent with dissociative amnesia presenting as a fugue state. They add that without medical records this cannot be certain. The biographer Janet Morgan also believes it was a fugue.</strong><div class="muted">The reading that best fits her own statements and those of the doctors who saw her.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Other explanations have been put forward: a nervous breakdown in which she knew what she was doing, a wish to distress or shame her husband, or a stunt for publicity. None is established.</strong><div class="muted">Listed so that every version is shown. She said that she had lost her memory, and the doctors who examined her agreed.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">context</span><br><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a> <span class="relationship">context</span><br><a href="https://www.theguardian.com/books/2022/aug/27/mystery-of-agatha-christie-disappearance" target="_blank" rel="noreferrer">Worsley L. The mystery of Agatha Christie&#39;s disappearance (headline shortened)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Early in 1927, looking very pale, she went with her daughter and her secretary to the Canary Islands to complete her recovery. She came back about three months later.</strong><div class="muted">The newspaper and her own book differ by a few weeks on the start of the journey.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span><br><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The marriage ended in divorce in 1928. In 1930 she married the archaeologist Max Mallowan.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>About 1971 she fell and broke a hip.</strong></td>
+    <td>probable</td>
+    <td><a href="http://tinyurl.com/27jhwr8" target="_blank" rel="noreferrer">Lancashire I, Hirst G. Vocabulary Changes in Agatha Christie&#39;s Mysteries as an Indication of Dementia: A Case Study</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1974 she had a heart attack and a serious fall, and afterwards she could no longer write.</strong></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In her last years friends found her thin and frail, and she did not always make sense in conversation. She was never assessed for dementia.</strong></td>
+    <td>probable</td>
+    <td><a href="http://tinyurl.com/27jhwr8" target="_blank" rel="noreferrer">Lancashire I, Hirst G. Vocabulary Changes in Agatha Christie&#39;s Mysteries as an Indication of Dementia: A Case Study</a> <span class="relationship">supports</span><br><a href="https://www.theguardian.com/books/2009/apr/03/agatha-christie-alzheimers-research" target="_blank" rel="noreferrer">Flood A. Study claims Agatha Christie had Alzheimer&#39;s</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Two researchers who counted the words in her novels propose that the changes in the last ones point to dementia. This is an opinion from her writing, not a medical finding.</strong><div class="muted">Low mood, pain and a broken hip could also change a writer&#39;s work.</div></td>
+    <td>possible</td>
+    <td><a href="http://tinyurl.com/27jhwr8" target="_blank" rel="noreferrer">Lancashire I, Hirst G. Vocabulary Changes in Agatha Christie&#39;s Mysteries as an Indication of Dementia: A Case Study</a> <span class="relationship">supports</span><br><a href="https://www.theguardian.com/books/2009/apr/03/agatha-christie-alzheimers-research" target="_blank" rel="noreferrer">Flood A. Study claims Agatha Christie had Alzheimer&#39;s</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died at home in Wallingford, England, on 12 January 1976, aged 85, after several years of poor health. The sources name no disease.</strong></td>
+    <td>confirmed</td>
+    <td><a href="http://news.bbc.co.uk/onthisday/low/dates/stories/january/12/newsid_4440000/4440120.stm" target="_blank" rel="noreferrer">1976: Crime writer Agatha Christie dies</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In her own later account she said that in December 1926 she had thought of ending her life.</strong><div class="muted">Recorded for safety only. Nothing further is described in this record.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Loss of memory for eleven days five months ago, with travel, after a car crash; gaps remain, and the cause has not been worked out</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012, CLM-0014, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Major depression, first episode, moderate (PHQ-9 14 at intake), with passing thoughts of death</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009, CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Grief: her mother died a year ago</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>End of a marriage: living apart, divorce expected</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Probable concussion in a car crash five months ago; headaches gone within a month</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012, CLM-0018</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Dissociative amnesia with fugue: sudden loss of memory and identity, with travel, under severe strain</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0019</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Common cold</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Drowsiness and a patchy morning after two doses of a night-time cold medicine with a sedating antihistamine</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>14</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>11</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Total score [MoCA]</td>
+    <td>27</td>
+    <td>http://loinc.org · 72172-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.1 g/dL<div class="muted">Reference 12-15.5 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>248 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.74 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>107 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>92 mg/dL<div class="muted">Reference 70 to 139, not fasting</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>17 U/L<div class="muted">Reference 7-35 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.8 mIU/L<div class="muted">Reference 0.4-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma</td>
+    <td>436 pg/mL<div class="muted">Reference 200-900 pg/mL</div></td>
+    <td>http://loinc.org · 2132-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>13</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>11</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>9</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>6</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 135-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.76 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>104 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>98 mg/dL<div class="muted">Reference 70 to 139, not fasting</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-22</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>3</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-05-05</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body weight</td><td>58.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body mass index (BMI) [Ratio]</td><td>20.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body weight</td><td>58.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body mass index (BMI) [Ratio]</td><td>20.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body weight</td><td>59.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body weight</td><td>60.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body mass index (BMI) [Ratio]</td><td>21.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body weight</td><td>60.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>21.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body temperature</td><td>37.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body weight</td><td>61.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body mass index (BMI) [Ratio]</td><td>21.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body weight</td><td>62 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body mass index (BMI) [Ratio]</td><td>22 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: novelist. She has not been able to work on a book since last summer</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: a rented apartment, with her young child. Living apart from her husband. A close friend comes most days</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never smoked. Alcohol: none, she dislikes the taste. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Privacy: newspapers wrote about her disappearance. Her chart is marked private, and staff speak about her care only with her or with the friend she has named</li><li><span class="badge grade-S" title="Synthetic">S</span> Safety at home: asked alone, she says that no one hurts, threatens or controls her. No firearms</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths: her child, her friends, music, walking, and curiosity about people</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in daily activities. Works out money and letters slowly and leaves mail unopened. Has not driven since the crash</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous, quiet. Knows her name, the date and where she is. Speech slow, thinking clear. No false beliefs, voices or periods of excitement</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood low, tearful when she speaks of her mother. PHQ-9 score 14, GAD-7 score 11, MoCA score 27 of 30</li></ul></section>
+    <section><h2>Structured safety assessment</h2><div class="grid"><div class="card"><div class="label">Current ideation</div>present</div><div class="card"><div class="label">Intent</div>absent</div><div class="card"><div class="label">Plan</div>absent</div><div class="card"><div class="label">Disposition</div>Passing thoughts, on a few days in the past two weeks, that it would be easier not to wake up. No intent, no plan and no preparation. She had thoughts of ending her life five months ago. She knows of no attempt; because some days are lost to memory, this cannot be certain, and her risk is treated as raised. Depression, loss, the end of a marriage and an unexplained loss of memory add to it. Her child, her friend, her wish for treatment and a home without firearms or stored medicines lower it. No sign of psychosis or mania. Outpatient care is safe with these steps: a written safety plan made today, a copy for her friend with her consent, the 988 Suicide &amp; Crisis Lifeline (call or text 988), a nurse call in three days and then every week, psychiatry in two weeks, and any new medicine supplied two weeks at a time. Same-day emergency assessment for intent, a plan, a new loss of memory or identity, or sudden distress as memories come back</div></div><p class="muted">This assessment is synthetic and does not convert historical behavior into a present-day fact.</p></section>
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Sertraline 50 mg, one tablet every morning; two weeks supplied at a time</li><li><span class="badge grade-S" title="Synthetic">S</span> Sertraline 100 mg, one tablet every morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Night-time cold caplets, bought without a prescription: acetaminophen 325 mg, dextromethorphan 10 mg and doxylamine 6.25 mg in each; two caplets, taken twice in one night, now stopped</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets, two up to every six hours as needed for sore throat or aches, no more than six tablets a day, for up to five days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Urine screen for drugs: negative. Urine pregnancy test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain with thin slices through the memory areas: normal; no scar, no old bleeding, no shrinkage</li><li><span class="badge grade-S" title="Synthetic">S</span> EEG in sleep after a short night, followed by a 24-hour recording at home: normal awake and asleep, no epileptic activity</li><li><span class="badge grade-S" title="Synthetic">S</span> Cognitive behavioral therapy, sixteen weekly sessions with the second therapist, completed</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-27: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> About 1910: Influenza as a young woman, with a winter&#39;s rest in bed <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> August 1919: Birth of her only child <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1922: Severe pain in the right shoulder and arm, called neuritis, gone after some weeks; cause not recorded <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> Summer 1926: Exhaustion and sleeplessness after her mother&#39;s death, and a moment when she could not recall her own name <span class="muted">(CLM-0009, CLM-0010)</span></li><li><span class="badge grade-D" title="Documented">D</span> 3 December 1926: Car crash with injuries to the head and chest <span class="muted">(CLM-0012)</span></li><li><span class="badge grade-D" title="Documented">D</span> 3 to 14 December 1926: Eleven days away from home under another name, reported by two doctors as a genuine loss of memory <span class="muted">(CLM-0014, CLM-0015)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> December 1926: Dissociative amnesia with fugue, as a later reading of those days <span class="muted">(CLM-0019)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died in 1901 of pneumonia and long-standing kidney disease</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died in 1926, at 72, after severe bronchitis; exact cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Stay safe, and use the safety plan when dark thoughts come</td><td>2026-07-28</td><td>completed</td><td>No suicidal thoughts for eight weeks; plan reviewed at every visit</td></tr>
+  <tr><td>PHQ-9 at 7 or below, half of the first score</td><td>2026-07-28</td><td>completed</td><td>PHQ-9 7</td></tr>
+  <tr><td>PHQ-9 at 4 or below</td><td>2026-10-27</td><td>completed</td><td>PHQ-9 3</td></tr>
+  <tr><td>Know what caused the lost days, and be at peace with what stays blank</td><td>2026-10-27</td><td>completed</td><td>Physical causes excluded; most days pieced together; one night still blank</td></tr>
+  <tr><td>Write again, one page a day to begin with</td><td>2026-10-27</td><td>completed</td><td>Writes every weekday morning; a new book is half finished</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Psychiatry consultation in two weeks: the cause of the lost memory, treatment of the depression, and safety</td><td>completed</td><td>GL-DA-2014, GL-MERCK-DA, GL-ACP-MDD-2023</td></tr>
+  <tr><td>Tests before the lost memory is given a name: MRI of the brain, EEG in sleep with a 24-hour recording, blood tests, and a urine screen for drugs</td><td>completed</td><td>GL-MERCK-DA, GL-TEA-2018, GL-TBI-2025</td></tr>
+  <tr><td>Written safety plan with a copy for her friend; the 988 Suicide &amp; Crisis Lifeline (call or text 988); a nurse call in three days, then every week for eight weeks, and less often after that</td><td>completed</td><td>GL-SAFETY-2018, GL-CSSRS-2011, GL-988, GL-CMID-2026</td></tr>
+  <tr><td>No driving until the tests are read and the memory loss is explained; after that, by decision at a visit</td><td>completed</td><td></td></tr>
+  <tr><td>In case it happens again: a card in her wallet and a lock-screen note with her name, this clinic and her friend&#39;s number, and location sharing with her friend, by her own choice</td><td>in-progress</td><td></td></tr>
+  <tr><td>Chart marked private; care discussed only with her and with the friend she has named</td><td>in-progress</td><td></td></tr>
+  <tr><td>Sertraline 50 mg every morning, two weeks supplied at a time; review at four weeks</td><td>completed</td><td>GL-ACP-MDD-2023, GL-FDA-SERT, GL-CMID-2026</td></tr>
+  <tr><td>Weekly cognitive behavioral therapy for depression, grief and the end of the marriage. Memories are left to come back in their own time; no hypnosis and no drug interview</td><td>completed</td><td>GL-ACP-MDD-2023, GL-MERCK-DA, GL-MEMDEBATE-2023</td></tr>
+  <tr><td>New therapist, with the method of treatment written in the letter and a first visit within a week; a weekly call from psychiatry until then</td><td>completed</td><td>GL-ACP-MDD-2023, GL-MERCK-DA</td></tr>
+  <tr><td>Sertraline 100 mg every morning</td><td>in-progress</td><td>GL-FDA-SERT, GL-CMID-2026</td></tr>
+  <tr><td>Driving again: short daytime trips on roads she knows for two weeks, then as before</td><td>completed</td><td>GL-FDA-SERT</td></tr>
+  <tr><td>Before any medicine without a prescription, a call to the pharmacist: no sedating antihistamine, no dextromethorphan with sertraline</td><td>in-progress</td><td>GL-FDA-NIGHTCOLD, GL-FDA-SERT, GL-SS-2025</td></tr>
+  <tr><td>Sertraline goes on for at least nine more months, to be stopped slowly and never at a hard anniversary; reviews every three months, with a list of early warning signs</td><td>scheduled</td><td>GL-FDA-SERT, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-05-05</strong> — New-patient visit for eleven days of lost memory five months ago, with low mood <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-05-19</strong> — Two-week review of brain tests, memory, mood and safety, with psychiatry consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-06-16</strong> — Six-week review of mood, memory, medicine and safety <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-07-28</strong> — Twelve-week review of mood, memory and driving <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-08-25</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-09-22</strong> — Yearly preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-27</strong> — Six-month care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Psychiatry (dissociative amnesia) referral</a></li><li><a href="notes/consult-01.md">Psychiatry (dissociative amnesia) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Psychiatry (dissociative amnesia) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Psychiatry (dissociative amnesia) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.agathachristie.com/stories/an-autobiography" target="_blank" rel="noreferrer">Christie A. An Autobiography. London: Collins, 1977</a></td>
+    <td>Collins; publisher&#39;s page on the official Agatha Christie website</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.rcpsych.ac.uk/news-and-features/blogs/detail/history-archives-and-library-blog/2022/11/28/disappearance-agatha-christie" target="_blank" rel="noreferrer">Hilton C, Jones E. 1926: History, psychiatry and Agatha Christie</a></td>
+    <td>Royal College of Psychiatrists, History, Archives and Library blog</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.theguardian.com/books/2022/aug/27/mystery-of-agatha-christie-disappearance" target="_blank" rel="noreferrer">Worsley L. The mystery of Agatha Christie&#39;s disappearance (headline shortened)</a></td>
+    <td>The Guardian</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="http://tinyurl.com/27jhwr8" target="_blank" rel="noreferrer">Lancashire I, Hirst G. Vocabulary Changes in Agatha Christie&#39;s Mysteries as an Indication of Dementia: A Case Study</a></td>
+    <td>Rotman Research Institute conference, Toronto, March 2009</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="http://news.bbc.co.uk/onthisday/low/dates/stories/january/12/newsid_4440000/4440120.stm" target="_blank" rel="noreferrer">1976: Crime writer Agatha Christie dies</a></td>
+    <td>BBC News, On This Day</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://en.wikipedia.org/wiki/Agatha_Christie" target="_blank" rel="noreferrer">Agatha Christie</a></td>
+    <td>English Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://en.wikipedia.org/wiki/Disappearance_of_Agatha_Christie" target="_blank" rel="noreferrer">Disappearance of Agatha Christie</a></td>
+    <td>English Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.theguardian.com/books/2009/apr/03/agatha-christie-alzheimers-research" target="_blank" rel="noreferrer">Flood A. Study claims Agatha Christie had Alzheimer&#39;s</a></td>
+    <td>The Guardian</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check outpatient care with passive thoughts of death, MRI and EEG five months after the event, combined treatment from the start, the return to driving at twelve weeks, and the sick visit with a sedating cold medicine on sertraline.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The episode of December 1926 is documented (D) from her own statements and the doctors&#39; report, mostly through later writers. Its cause is a reading (R). Every proposed explanation is listed; none is adopted as fact. Late dementia is an opinion from a study of her novels (R).</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>The record says only that she thought of ending her life. No method, place detail or quotation is linked to it, and one source headline is shortened for that reason. A safety plan and the 988 Suicide &amp; Crisis Lifeline are in the plan. Nothing is said about living relatives, and no plot is revealed.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML106&amp;title=%5BHR-ML106%5D%20Agatha%20Christie%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML106", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
