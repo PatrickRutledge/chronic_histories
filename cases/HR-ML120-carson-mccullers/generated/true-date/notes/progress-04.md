@@ -88,7 +88,7 @@ All examination findings are synthetic. **S**
    - Stop the antibiotic now.
    - No warfarin tonight and tomorrow evening. No vitamin K: the guideline advises against it as a routine between 4.5 and 10 without bleeding, and with her valve the INR should not fall too far.
    - INR in two days at home by the nurse; warfarin 5 mg starts again that evening if it is 3.5 or lower. Then INR after another five days and once a week for three weeks.
-   - Home, because there is no bleeding, no blow to the head, no headache, a steady pulse, blood pressure and blood count, and a family member stays with her for the two days.
+   - Home, because there is no bleeding, no blow to the head, no headache, a steady pulse, blood pressure and blood count, and a friend stays with her for the two days.
    - Hospital today if there had been any bleeding, a headache, a fall on the head, a new stroke sign, a fall in hemoglobin of 1 g/dL or more, or an INR above 10. The same signs send her there from home: 911.
 2. **Bladder infection, treated** (N30.00). No symptoms for two days and a clean urine strip. Three days of this antibiotic are enough for an uncomplicated infection; she has had four. **S**
    - No further antibiotic.

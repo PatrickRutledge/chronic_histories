@@ -86,7 +86,7 @@ All examination findings are synthetic. **S**
 2. **Starting warfarin safely** (Z79.01). Hemoglobin, platelets, liver and kidney tests were normal two weeks ago, the pregnancy test was negative and an intrauterine system is in place. Aspirin, sertraline and alcohol all add to bleeding. **S**
    - Visiting nurse measures the INR from a fingertip every day until it is in range, then once a week.
    - Aspirin stops when the INR has been in range twice.
-   - Two weeks' supply at a time, kept by a family member and handed out for one week.
+   - Two weeks' supply at a time, kept by a friend whom she trusts and handed out for one week.
    - No ibuprofen or similar tablets. Call before taking any new medicine.
    - 911: a bad headache, a blow to the head, bleeding that does not stop, black stools, any new stroke sign.
 3. **Penicillin against another attack of rheumatic fever** (Z79.2). She never had any. With a damaged valve it is advised for ten years after the last attack or until 40, whichever is longer; for her that means 40. **S**
@@ -115,7 +115,7 @@ Items the monitoring protocol calls for at this visit. **S**
 | Laboratory | INR before warfarin | Once | Completed today | 1.0, from a fingertip |
 | Laboratory | Sodium two weeks after starting sertraline | At two weeks; our own choice | Completed today | 138 mmol/L |
 | Survey | PHQ-9 | At the start and at least once a month in the first phase of treatment | Completed today | 13, from 15 |
-| Survey | Suicide risk | Every visit | Completed today | No thoughts, intent or plan; medicines kept by a family member |
+| Survey | Suicide risk | Every visit | Completed today | No thoughts, intent or plan; medicines kept by a friend whom she trusts |
 | Examination | Blood pressure | Every visit; goal below 130/80 | Completed today | 116/72 |
 | Examination | Field of vision | Once after a stroke at the back of the brain; our own choice | Completed today | Gap in the upper right quarter of both eyes |
 | Self-management | Tobacco and alcohol | Every visit | Completed today | 45 cigarettes a day; two or three glasses on most evenings |
