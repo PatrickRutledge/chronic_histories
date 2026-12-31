@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anna Pavlova — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Anna Pavlova</h1>
+    <div>Case HR-ET099-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>12 February 1881 (31 January, Old Style) – 23 January 1931</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1881-02-12</div>
+        <div class="card"><div class="label">Index visit</div>1930-06-16 at age 49</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET099-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Look for fluid around the lung when pneumonia does not clear after some days of antibiotics or when pain in the side begins. Do an ultrasound, take a sample, and measure its pH: at 7.2 or below the fluid needs a drain the same day, even when it is not pus. When a drain stops, check and flush the tube before thinking of enzymes or an operation. Count the antibiotic days. Pain tablets such as ibuprofen can hide fever and are linked with trouble in the space around the lung. In a dancer, avoid fluoroquinolones when there is a choice, because of the tendons. Bring her back to the stage in steps, and treat the knee and the low weight on the way. A flush order that was never written is recorded as a deviation. Whether earlier drainage would have saved the real Pavlova cannot be known.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET099-TD&amp;title=%5BHR-ET099-TD%5D%20Anna%20Pavlova%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>12 February 1881</td><td>Born in St. Petersburg, two months early.</td><td>CLM-0001, CLM-0002</td></tr>
+  <tr><td>About 1883</td><td>Her father of record dies.</td><td>CLM-0004</td></tr>
+  <tr><td>1891</td><td>Accepted by the Imperial Ballet School.</td><td>CLM-0003</td></tr>
+  <tr><td>Late 1890s and after</td><td>Known as a very thin young dancer.</td><td>CLM-0005</td></tr>
+  <tr><td>From 1910</td><td>Begins twenty years of tours.</td><td>CLM-0006</td></tr>
+  <tr><td>1920s</td><td>Often stays on her feet when unwell.</td><td>CLM-0008</td></tr>
+  <tr><td>End of the season, spring 1930</td><td>Trouble with a knee.</td><td>CLM-0007</td></tr>
+  <tr><td>August to December 1930</td><td>The knee still hurts during the British tour.</td><td>CLM-0009</td></tr>
+  <tr><td>About 10 to 16 January 1931</td><td>Train accident near Dijon, pain in the left side, rehearsals in a cold studio.</td><td>CLM-0010, CLM-0011</td></tr>
+  <tr><td>17 January 1931</td><td>Pleurisy of the left side found in The Hague; pneumonia recognized later.</td><td>CLM-0012, CLM-0013</td></tr>
+  <tr><td>22 January 1931</td><td>Fluid drained from the chest; serum, oxygen and injections for the heart.</td><td>CLM-0014, CLM-0015</td></tr>
+  <tr><td>23 January 1931</td><td>Dies in The Hague shortly after midnight.</td><td>CLM-0016, CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born in St. Petersburg on 12 February 1881 (31 January in the Russian calendar of the time).</strong><div class="muted">Newspapers of 1931 made her about four years younger. One article says &#39;probably&#39; because the year is worked out from her entry into the ballet school.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a> <span class="relationship">supports</span><br><a href="https://petipasociety.com/anna-pavlova/" target="_blank" rel="noreferrer">Anna Pavlova</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/NPTG19310123" target="_blank" rel="noreferrer">Passing of World-Famed Ballerina</a> <span class="relationship">disputes</span><br><a href="https://archive.org/details/NPCM19310123" target="_blank" rel="noreferrer">Death of Famous Russian Ballerina (Reuter)</a> <span class="relationship">disputes</span><br><a href="https://time.com/archive/6746490/music-death-of-a-swan/" target="_blank" rel="noreferrer">Music: Death of a Swan</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born two months early and was a sickly child. As a small girl she was sent to live in Ligovo, outside the city, because the air was thought healthier.</strong><div class="muted">Told in later reference works. No doctor&#39;s report from her childhood was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a> <span class="relationship">supports</span><br><a href="https://www.historyhit.com/culture/who-was-famed-ballerina-anna-pavlova/" target="_blank" rel="noreferrer">Anna Pavlova: The Most Influential Ballerina in History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The Imperial Ballet School did not take her at the first attempt and accepted her at ten, in 1891. A popular article says that she had looked too weak and sickly; a reference work says that she was too young.</strong><div class="muted">The reason for the first refusal is disputed.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.historyhit.com/culture/who-was-famed-ballerina-anna-pavlova/" target="_blank" rel="noreferrer">Anna Pavlova: The Most Influential Ballerina in History</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a> <span class="relationship">disputes</span><br><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Matvei Pavlov, a soldier and her father of record, died when she was two years old. Several works say that another man was her father.</strong><div class="muted">The cause of his death is not recorded in the cited sources.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As a young dancer she was described as &#39;a very thin girl, slightly above average height&#39;, with a very arched instep. Some critics objected to her thinness.</strong><div class="muted">Anchors the attention to nutrition. No weight or illness of eating is recorded.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 1910 she toured with her own company for about twenty years, over some 350,000 miles. One article speaks of ten performances a week.</strong><div class="muted">Anchors the modern work history and the plan for touring.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a> <span class="relationship">supports</span><br><a href="https://time.com/archive/6746490/music-death-of-a-swan/" target="_blank" rel="noreferrer">Music: Death of a Swan</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Toward the end of the season before the summer of 1930 she was troubled by a bad knee, and she hoped that the summer&#39;s rest would cure it.</strong><div class="muted">Neither source names the side or a diagnosis. The modern diagnosis is synthetic.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her husband wrote that if she &#39;happened to have anything the matter&#39; she often &#39;remained up and about&#39;.</strong><div class="muted">Anchors the modern plan for illness on tour. It is reported here as history, not as a judgment of her.</div></td>
+    <td>probable</td>
+    <td><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From the first rehearsals in August 1930 the knee still hurt. During the British tour she gripped a colleague&#39;s hands so hard in the wings that her nails left marks.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On the night journey to Paris in January 1931 her train stopped suddenly near Dijon. A colleague wrote that a suitcase fell on her left side and that she went out into the snow barefoot in silk pajamas. Time magazine wrote that she waited for hours in an unheated train.</strong><div class="muted">Her husband was not on that train.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span><br><a href="https://time.com/archive/6746490/music-death-of-a-swan/" target="_blank" rel="noreferrer">Music: Death of a Swan</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In Paris she rehearsed for three or four days in a cold, drafty studio, saying that exercise would make the pain in her side go away.</strong></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She felt unwell on Friday 16 January 1931, had a high fever that evening, and travelled to The Hague the next morning. The doctor called to her hotel found pleurisy on the left side, and a second doctor agreed on Sunday.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Dr. Zalewski, who had treated her for some years, came from Paris. He held that pneumonia had begun some days earlier without her noticing it, and that pleurisy then set in.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span><br><a href="https://www.delpher.nl/nl/kranten/view?identifier=ddd:010279304:mpeg21:p013&amp;coll=ddd" target="_blank" rel="noreferrer">In memoriam Anna Pavlova, de groote Russische danseres [In memory of Anna Pavlova, the great Russian dancer]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On Thursday 22 January 1931 her back was pierced and a considerable amount of fluid was removed, because it had gathered in large quantity and prevented breathing. She was given serum against pneumococcus, injections to support the heart, and oxygen.</strong><div class="muted">This is the link to the modern episode: fluid around the left lung after an unnoticed pneumonia. It was drained on the sixth day after the first doctor&#39;s visit. Nobody can say whether earlier drainage would have saved her; there were no antibiotics.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">supports</span><br><a href="https://www.delpher.nl/nl/kranten/view?identifier=ddd:010279304:mpeg21:p013&amp;coll=ddd" target="_blank" rel="noreferrer">In memoriam Anna Pavlova, de groote Russische danseres [In memory of Anna Pavlova, the great Russian dancer]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later writers say that she was offered an operation and refused it. Her husband&#39;s letter of 1931 describes the draining of fluid and no refusal, and Time wrote in 1931 that operations and injections were useless.</strong><div class="muted">The refusal was not found in any source from 1931 that was read.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.historyhit.com/culture/who-was-famed-ballerina-anna-pavlova/" target="_blank" rel="noreferrer">Anna Pavlova: The Most Influential Ballerina in History</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">disputes</span><br><a href="https://time.com/archive/6746490/music-death-of-a-swan/" target="_blank" rel="noreferrer">Music: Death of a Swan</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died in her hotel in The Hague shortly after midnight on 23 January 1931, aged 49.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span><br><a href="https://www.delpher.nl/nl/kranten/view?identifier=ddd:010279304:mpeg21:p013&amp;coll=ddd" target="_blank" rel="noreferrer">In memoriam Anna Pavlova, de groote Russische danseres [In memory of Anna Pavlova, the great Russian dancer]</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The fatal illness was pneumonia with pleurisy. Whether the fluid was infected is not recorded in the accounts of 1931 that were read.</strong><div class="muted">No report of an examination of the fluid or of the body was found. The modern chemistry of the fluid is synthetic.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a> <span class="relationship">supports</span><br><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a> <span class="relationship">supports</span><br><a href="https://time.com/archive/6746490/music-death-of-a-swan/" target="_blank" rel="noreferrer">Music: Death of a Swan</a> <span class="relationship">disputes</span><br><a href="https://www.delpher.nl/nl/kranten/view?identifier=ddd:010279304:mpeg21:p013&amp;coll=ddd" target="_blank" rel="noreferrer">In memoriam Anna Pavlova, de groote Russische danseres [In memory of Anna Pavlova, the great Russian dancer]</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Infected fluid around the left lung after pneumonia (complicated parapneumonic effusion)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pneumonia of the left lower lobe, not cleared after five days of amoxicillin</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sharp pain in the left side on breathing in</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pain at the front of the right knee for about ten weeks</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Daily ibuprofen for the knee for ten weeks, continued during the fever</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Kneecap pain with load (patellofemoral pain), right knee</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low body weight, lower after the illness</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>COVID-19, mild</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>7</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>17.2 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.1 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>468 10*3/uL (high)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.1 g/dL (low)<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>21.4 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>13 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>110 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>135 mmol/L (low)<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-16</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>4</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>13.1 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.6 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>452 10*3/uL (high)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>14.2 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>110 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-18</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>3.8 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.2 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>398 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.8 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>FEV1 measured/predicted</td>
+    <td>79% (low)<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 20152-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>FVC measured/predicted</td>
+    <td>77% (low)<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-07</td>
+    <td>FEV1/FVC</td>
+    <td>81%<div class="muted">Reference &gt;=70%</div></td>
+    <td>http://loinc.org · 19926-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-08-18</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-08-18</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-08-18</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>1.1 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-22</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-22</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-22</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-22</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>46 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-22</td>
+    <td>FEV1 measured/predicted</td>
+    <td>95%<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 20152-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-22</td>
+    <td>FVC measured/predicted</td>
+    <td>96%<div class="muted">Reference 80-120%</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-22</td>
+    <td>FEV1/FVC</td>
+    <td>80%<div class="muted">Reference &gt;=70%</div></td>
+    <td>http://loinc.org · 19926-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-10-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-10-20</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>188 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-10-20</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>72 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-10-20</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>80 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-10-20</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>100 mg/dL<div class="muted">Reference Near-optimal 100 to 129</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-10-20</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.2%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1930-06-16</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Body weight</td><td>48.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>18.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Heart rate</td><td>112 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Respiratory rate</td><td>24 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Body temperature</td><td>38.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>93 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Body weight</td><td>48.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Body mass index (BMI) [Ratio]</td><td>18.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Systolic blood pressure</td><td>106 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Diastolic blood pressure</td><td>64 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Heart rate</td><td>94 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Respiratory rate</td><td>20 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Body temperature</td><td>38.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-18</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>95 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Body weight</td><td>46.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Body mass index (BMI) [Ratio]</td><td>17.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Systolic blood pressure</td><td>104 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Diastolic blood pressure</td><td>64 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Body weight</td><td>48.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Body mass index (BMI) [Ratio]</td><td>18.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Heart rate</td><td>92 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Body temperature</td><td>38.2 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-18</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Body weight</td><td>49.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Body mass index (BMI) [Ratio]</td><td>18.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Systolic blood pressure</td><td>106 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Diastolic blood pressure</td><td>64 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Heart rate</td><td>60 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Respiratory rate</td><td>13 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-22</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Body weight</td><td>50.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>19 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Heart rate</td><td>58 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Respiratory rate</td><td>13 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> How it began: eight days ago, on tour, she had a chill, a cough and a fever after a night in a cold train. Three days later an urgent care clinic in another city found a small shadow in the left lung and gave her amoxicillin. She took every dose. The fever dropped for a day and came back. For three days a sharp pain in the left side has stopped each deep breath. A colleague brought her here from the morning class. A little yellow sputum, no blood. No vomiting, choking, blackout, calf pain or weight loss before this week</li><li><span class="badge grade-S" title="Synthetic">S</span> Work: principal dancer and head of her own touring company; up to eight performances a week this season, often after a night of travel. She answers for the wages of thirty people. She tends to stay on her feet when she is ill</li><li><span class="badge grade-S" title="Synthetic">S</span> The knee: pain at the front of the right knee for about ten weeks, on deep bends, landings and stairs. No blow, swelling, locking or giving way. She takes ibuprofen three times a day for it, &#39;so that I can count on it&#39;, and went on with it during the fever</li><li><span class="badge grade-S" title="Synthetic">S</span> Food and body: a light breakfast, little on performance days, a good supper after the show. Usual weight 50 kg, steady for years. Monthly periods until last year, now every five to seven weeks. No vomiting, laxatives or fear of food. No broken bones</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: a glass of champagne after a first night, less than once a month. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Russian first; good English. A qualified Russian interpreter is offered at each visit and used for consent</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths and supports: discipline; knows her body well; a loyal company and good friends; does not live alone.</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Two weeks ago she danced a full evening. Now breathless after one flight of stairs, sleeps propped up on her left side, and walks with her arm pressed to her ribs. Independent in washing and dressing</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest: the left side moves less, is dull to tapping up to the lower tip of the shoulder blade, and has almost no breath sounds there; harsh breath sounds just above. No bruise or tender rib. Heart fast and regular, no murmur. Belly soft. Calves soft and equal. Teeth sound. Right knee: no swelling or warmth, full movement, stable; pain behind the kneecap on squatting, equal strength on straight leg raise</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, knows the date and the place, answers in short phrases between breaths. No confusion</li><li><span class="badge grade-S" title="Synthetic">S</span> Impatient, then frightened. PHQ-2 score 1. No thoughts of death or self-harm. &#39;I have a performance tomorrow,&#39; she says, and a little later, &#39;I have not, have I?&#39;</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 400 mg (two 200 mg tablets) three times a day for the knee, bought without a prescription; stopped at the first visit</li><li><span class="badge grade-S" title="Synthetic">S</span> Amoxicillin 1 g three times a day from an urgent care clinic in another city; replaced at the first visit</li><li><span class="badge grade-S" title="Synthetic">S</span> Ampicillin-sulbactam 3 g by vein every six hours in the hospital</li><li><span class="badge grade-S" title="Synthetic">S</span> Azithromycin 500 mg once a day for three days</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 1,000 mg (two 500 mg tablets) every eight hours as needed for pain or fever, no more than six tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Enoxaparin 40 mg under the skin once a day in the hospital, to prevent clots</li><li><span class="badge grade-S" title="Synthetic">S</span> Amoxicillin-clavulanate 875 mg/125 mg twice a day at the start of a meal, to day 21 of treatment</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 1,000 mg (two 500 mg tablets) every eight hours as needed for fever, no more than six tablets a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: shadow in the left lower lobe and fluid up to the middle of the left lung; right lung clear; no broken rib, no air outside the lung</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the left chest: fluid 6 cm deep with a few thin strands</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine pregnancy test before imaging: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Sample of the fluid under ultrasound: straw-colored and slightly cloudy, not pus. pH 7.11 in a blood-gas syringe, glucose 41 mg/dL, lactate dehydrogenase 1,480 U/L, protein 4.6 g/dL, 14,200 white cells per microliter, nine in ten of them neutrophils. Gram stain: no bacteria. Sent for culture in a plain tube and in blood culture bottles, and for cancer cells</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart tracing (ECG): fast regular rhythm; QTc 416 ms</li><li><span class="badge grade-S" title="Synthetic">S</span> Drain (12 French) placed in the left chest under ultrasound, in the hospital the same afternoon; 780 mL ran out in the first four hours. X-ray afterwards: drain in good position, no air outside the lung</li><li><span class="badge grade-S" title="Synthetic">S</span> Legionella antigen in urine, sent because of her recent travel: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the left chest, two hours after the drain was flushed free: 1.5 cm of fluid left, no closed pockets</li><li><span class="badge grade-S" title="Synthetic">S</span> Drain removed on the fifth day, after 60 mL in 24 hours and no fever since the flush. X-ray: lung expanded, small amount of fluid, no air outside the lung</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: pneumonia cleared; slight blunting of the angle at the left base; no air outside the lung</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the left chest: no fluid</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test (spirometry), good effort</li><li><span class="badge grade-S" title="Synthetic">S</span> Talk with a sports dietitian, first of four</li><li><span class="badge grade-S" title="Synthetic">S</span> Physical therapy for the right knee: hip, trunk and thigh exercises three times a week for eight weeks, with a two-week pause during COVID-19</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: no new shadow and no new fluid; the blunted angle at the left base is unchanged</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the left chest: no fluid</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test (spirometry), good effort</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: lungs clear; faint blunting of the angle at the left base</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood (FIT): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1930-10-20: Influenza vaccine, this season</li><li><span class="badge grade-S" title="Synthetic">S</span> 1930-10-20: COVID-19 vaccine, this season</li><li><span class="badge grade-S" title="Synthetic">S</span> 1930-10-20: Tetanus, diphtheria and pertussis vaccine (Tdap)</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Birth in 1881 and early childhood: Born two months early; a sickly child. Illnesses not named in the cited sources <span class="muted">(CLM-0002)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Father of record died when she was two; cause not recorded in the cited sources. Who her natural father was is disputed</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Fever gone and the space around the lung dry</td><td>1930-07-07</td><td>completed</td><td>Reached: no fever since the third day, no fluid on ultrasound</td></tr>
+  <tr><td>Full class without pain in the side</td><td>1930-09-22</td><td>completed</td><td>Reached, two weeks later than planned because of COVID-19</td></tr>
+  <tr><td>Knee pain of 2 of 10 or less while dancing, without ibuprofen</td><td>1930-09-22</td><td>completed</td><td>Reached: 2 of 10 on landings</td></tr>
+  <tr><td>Back to her usual weight of 50 kg through regular meals</td><td>1930-10-20</td><td>completed</td><td>Reached: 50.4 kg</td></tr>
+  <tr><td>Dance a leading role again</td><td>1930-10-20</td><td>completed</td><td>Reached: four performances a week</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Pulmonology consultation on the ward on the third day; the lung specialist on call agreed to the drain and the admission by telephone today</td><td>completed</td><td>GL-BTS-PLEURAL-2023, GL-ATSIDSA-CAP-2019</td></tr>
+  <tr><td>Hospital admission today, with a small drain (12 French) placed under ultrasound this afternoon, because the pH of the fluid is 7.11</td><td>completed</td><td>GL-BTS-PLEURAL-2023, GL-BTS-PROCEDURES-2023, GL-MERCK-EFFUSION</td></tr>
+  <tr><td>Blood cultures, then ampicillin-sulbactam 3 g by vein every six hours and azithromycin 500 mg a day; no levofloxacin or its relatives, because of her tendons</td><td>completed</td><td>GL-ATSIDSA-CAP-2019, GL-BTS-PLEURAL-2023, GL-FDA-AMPSULBACTAM, GL-FDA-LEVOFLOXACIN</td></tr>
+  <tr><td>Ibuprofen stopped today; acetaminophen for pain and fever</td><td>completed</td><td>GL-NSAID-CAP-2019, GL-NSAID-COHORT-2017, GL-NSAID-PLEURAL-2017, GL-FDA-ACETAMINOPHEN</td></tr>
+  <tr><td>Enoxaparin 40 mg every evening while she is in bed most of the day; food with protein at each meal</td><td>completed</td><td>GL-FDA-ENOXAPARIN, GL-BTS-PLEURAL-2023</td></tr>
+  <tr><td>No class, rehearsal or performance until the infection is under control; a letter to the company says only that she is unfit for work</td><td>completed</td><td>GL-BTS-PLEURAL-2023</td></tr>
+  <tr><td>Antibiotics for 21 days in all, counted from the first dose: by vein until she goes home, then amoxicillin-clavulanate</td><td>completed</td><td>GL-BTS-PLEURAL-2023, GL-SLIM-2023, GL-FDA-AMOXCLAV</td></tr>
+  <tr><td>Drain orders written as one set when a drain goes in: a 30 mL saline flush every eight hours, pain relief, clot prevention and an X-ray, read aloud when the patient changes ward</td><td>completed</td><td>GL-BTS-PROCEDURES-2023</td></tr>
+  <tr><td>Return to dance in five steps of at least a week each: walking and breathing exercises; floor barre; standing barre; center work and small jumps; full class with partner work. Each step only if the one before brought no fever, side pain or unusual breathlessness</td><td>completed</td><td>GL-BTS-PLEURAL-2023, GL-BALLET-LOAD-2021</td></tr>
+  <tr><td>Knee treatment: hip, trunk and thigh exercises three times a week for eight weeks with a physical therapist who knows dance; fewer deep bends and landings; no daily ibuprofen</td><td>completed</td><td>GL-AAFP-PFP-2019, GL-COCHRANE-PFP-2015</td></tr>
+  <tr><td>Nutrition plan with a sports dietitian: food within an hour of waking, a meal three hours before a show and a snack after class; weight looked at once a month and by us only</td><td>in-progress</td><td>GL-IOC-REDS-2023</td></tr>
+  <tr><td>COVID-19 at home: rest, fluids, acetaminophen; a call from the nurse in two days; back to dance one step lower than before</td><td>completed</td><td>GL-CDC-COVID-TREATMENT, GL-CDC-COVID-RISK, GL-CDC-PRECAUTIONS</td></tr>
+  <tr><td>Stage plan: no more than four performances a week in the first two months, then six at most, with one full day of rest; big rises in weekly hours avoided</td><td>in-progress</td><td>GL-BALLET-LOAD-2021</td></tr>
+  <tr><td>Illness card for tours, in Russian and English: with fever or new pain in the side, no ibuprofen and no performance, and an X-ray the same day. An understudy is named for every role, so that she can stop</td><td>in-progress</td><td>GL-ATSIDSA-CAP-2019, GL-NSAID-CAP-2019</td></tr>
+  <tr><td>Mammogram and stool test for hidden blood before the preventive visit</td><td>completed</td><td>GL-USPSTF-BREAST-2024, GL-USPSTF-CRC-2021</td></tr>
+  <tr><td>Pneumococcal and shingles vaccines when she turns fifty</td><td>scheduled</td><td>GL-CDC-IMZ-NOTES</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1930-06-16</strong> — Same-day visit for fever and pain in the left side that did not clear with tablets <span class="muted">(ENC-001)</span></li>
+  <li><strong>1930-06-18</strong> — Third-day review on the ward, with the pulmonology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>1930-07-07</strong> — Three-week review of the chest, the knee and the first steps back to class <span class="muted">(ENC-003)</span></li>
+  <li><strong>1930-08-18</strong> — Same-day sick visit for fever and cough <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>1930-09-22</strong> — Fourteen-week review of the chest, the knee and the return to the stage <span class="muted">(ENC-005)</span></li>
+  <li><strong>1930-10-20</strong> — Preventive visit <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Care-plan review)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/referral-01.md">Pulmonology referral</a></li><li><a href="notes/consult-01.md">Pulmonology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Pulmonology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Pulmonology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://web.archive.org/web/20210127221512/http://www.adolphbolm.com/html/Articles/Contemporaries/DAndre.html" target="_blank" rel="noreferrer">Dandré V. Letter of 2 February 1931 with a description of her last days</a></td>
+    <td>Adolph Bolm archive (adolphbolm.com), read in the Internet Archive copy</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://archive.org/details/sim_dance-magazine_dance-magazine_1956-01_30_1_0" target="_blank" rel="noreferrer">Kirsanova N. The Night That Pavlova Died</a></td>
+    <td>Dance Magazine, January 1956, pages 31 to 33, Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.delpher.nl/nl/kranten/view?identifier=ddd:010279304:mpeg21:p013&amp;coll=ddd" target="_blank" rel="noreferrer">In memoriam Anna Pavlova, de groote Russische danseres [In memory of Anna Pavlova, the great Russian dancer]</a></td>
+    <td>De Indische Courant, 28 February 1931, page 13, Delpher</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://time.com/archive/6746490/music-death-of-a-swan/" target="_blank" rel="noreferrer">Music: Death of a Swan</a></td>
+    <td>Time, 2 February 1931</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/pavlova-anna-1881-1931" target="_blank" rel="noreferrer">Pavlova, Anna (1881-1931)</a></td>
+    <td>Women in World History: A Biographical Encyclopedia, at Encyclopedia.com</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/dance-biographies/anna-matveyevna-pavlova" target="_blank" rel="noreferrer">Anna Matveyevna Pavlova (several articles, among them the Encyclopedia of Modern Europe)</a></td>
+    <td>Gale, at Encyclopedia.com</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.historyhit.com/culture/who-was-famed-ballerina-anna-pavlova/" target="_blank" rel="noreferrer">Anna Pavlova: The Most Influential Ballerina in History</a></td>
+    <td>History Hit</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://petipasociety.com/anna-pavlova/" target="_blank" rel="noreferrer">Anna Pavlova</a></td>
+    <td>The Marius Petipa Society</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://archive.org/details/NPTG19310123" target="_blank" rel="noreferrer">Passing of World-Famed Ballerina</a></td>
+    <td>Hong Kong Telegraph, 23 January 1931, Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://archive.org/details/NPCM19310123" target="_blank" rel="noreferrer">Death of Famous Russian Ballerina (Reuter)</a></td>
+    <td>China Mail, 23 January 1931, Internet Archive</td>
+    <td>primary</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the code for infected fluid that is not pus, 21 days of antibiotics, no levofloxacin, care of COVID-19 at home without an antiviral, and the steps back to dance.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Her husband&#39;s letter of 1931 was read in an archived web copy. Other accounts disagree on the operation and on her age; the disagreements are shown.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-2 scores 1, 1, 0 and 0. Weight is described in clinical words only.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET099-TD&amp;title=%5BHR-ET099-TD%5D%20Anna%20Pavlova%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET099-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

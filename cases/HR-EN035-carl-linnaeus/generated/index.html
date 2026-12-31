@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carl Linnaeus — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Carl Linnaeus</h1>
+    <div>Case HR-EN035 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>23 May 1707 – 10 January 1778</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1958-05-23</div>
+        <div class="card"><div class="label">Index visit</div>2026-01-13 at age 67</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-EN035-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Recognize mild cognitive impairment after small strokes in a man whose arm recovered in a day and whose thinking did not. Ask what is missing in daily life: tablets, stove, bills, car. When blood pressure is high in a person who forgets, count the tablets before adding a drug. Name the cause and the stage in plain words. Judge capacity for one decision at a time, and respect a choice that carries some risk. Treat sudden confusion as a stroke until it is shown to be something else, and then look for the medicine from the shop. Keep a person teaching with the right aids. Speak with the helper alone. The modern diagnosis is synthetic; his real strokes are documented, their cause is not.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN035&amp;title=%5BHR-EN035%5D%20Carl%20Linnaeus%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>23 May 1707</td><td>Born at Råshult, Sweden.</td><td>CLM-0001</td></tr>
+  <tr><td>1733 and 1748</td><td>His mother and later his father die; causes not recorded.</td><td>CLM-0002</td></tr>
+  <tr><td>June and July 1750</td><td>Grave illness with pain, called gout by some and sciatic pain by others. He credits strawberries with the cure.</td><td>CLM-0003, CLM-0004, CLM-0005</td></tr>
+  <tr><td>About 1757</td><td>Is said to have begun to push his feet along instead of lifting them.</td><td>CLM-0010</td></tr>
+  <tr><td>1763</td><td>First signs of bladder trouble, or of a stone.</td><td>CLM-0006</td></tr>
+  <tr><td>May 1764</td><td>The Uppsala fever, or pleurisy.</td><td>CLM-0007</td></tr>
+  <tr><td>October 1770</td><td>Three weeks of severe constipation.</td><td>CLM-0008</td></tr>
+  <tr><td>1771</td><td>Gives the ginkgo tree its scientific name.</td><td>CLM-0015</td></tr>
+  <tr><td>1773</td><td>Throat infection, then pain in the back and along the sciatic nerve.</td><td>CLM-0009</td></tr>
+  <tr><td>3 May 1774</td><td>Stroke during a lecture in the botanic garden. How severe it was is disputed.</td><td>CLM-0011, CLM-0012, CLM-0014</td></tr>
+  <tr><td>Christmas 1774</td><td>Revives over plants sent from Surinam.</td><td>CLM-0013</td></tr>
+  <tr><td>1775</td><td>Reports of his health in this year disagree.</td><td>CLM-0016</td></tr>
+  <tr><td>1776</td><td>Asks to retire and is refused.</td><td>CLM-0017</td></tr>
+  <tr><td>Autumn or winter of 1776</td><td>A second stroke with paralysis of the right side and lost names.</td><td>CLM-0018</td></tr>
+  <tr><td>First half and summer of 1777</td><td>Dependent on others. Improves during a summer at Hammarby.</td><td>CLM-0019, CLM-0020</td></tr>
+  <tr><td>December 1777</td><td>The sledge trip to Säfja.</td><td>CLM-0021</td></tr>
+  <tr><td>10 January 1778</td><td>Dies in Uppsala.</td><td>CLM-0022, CLM-0023</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born on 23 May 1707 at Råshult in Småland, Sweden. The Swedish calendar of the time gave 13 May.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.uu.se/om-uu/historia/carl-von-linne/linne-online/linnes-liv/barnet-linne" target="_blank" rel="noreferrer">Barnet Linné; Linnés familj i Småland [Linnaeus as a child; his family in Småland]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His mother lived from 1688 to 1733 and his father from 1674 to 1748. The cited sources give no cause for either death.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.uu.se/om-uu/historia/carl-von-linne/linne-online/linnes-liv/barnet-linne" target="_blank" rel="noreferrer">Barnet Linné; Linnés familj i Småland [Linnaeus as a child; his family in Småland]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His physician friend wrote that he had toothache in his younger years, and in middle age severe pain in one half of the head and violent gout.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">supports</span><br><a href="https://www.uu.se/om-uu/historia/carl-von-linne/linne-online/linnes-liv/den-dode-linne" target="_blank" rel="noreferrer">Den adlade Linné; Den döde Linné [Linnaeus ennobled; Linnaeus after his death]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He fell ill on 15 June 1750, and on 15 July there was &#39;no hope of life&#39;. What it was is told differently. His own notes say that it turned into podagra, gout of the foot. In a talk recorded in 1771 he called it rheumatism, &#39;malum ischiadicum&#39;, which is pain along the sciatic nerve. A biographer of 1834 thought rheumatism more likely than gout.</strong></td>
+    <td>disputed</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He believed that wild strawberries had cured him in 1750, and he ate them every summer as long as they lasted.</strong><div class="muted">His own belief, not a treatment. Milder attacks came back in the next two summers.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span><br><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He had signs of a stone in the urinary tract. One account places them in the years when he was writing Species Plantarum, and another places the first signs of bladder trouble in 1763.</strong></td>
+    <td>probable</td>
+    <td><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">supports</span><br><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1764 he fell ill with the &#39;Uppsala fever&#39;, with a headache that held for 16 hours. Other accounts call the illness of that spring pleurisy, or a malignant fever with spots. He was in bed for most of May and June.</strong></td>
+    <td>disputed</td>
+    <td><a href="https://runeberg.org/linnebref/1-5/0132.html" target="_blank" rel="noreferrer">Bref och skrifvelser af och till Carl von Linné [Letters to and from Carl von Linné], part 1, volume 5: letters to Abraham Bäck</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">disputes</span><br><a href="https://lakartidningen.se/digitala-arkivet/digitala-arkivet-1999/febris-upsaliensis-i-slutet-av-1700-talet-mystisk-farsot-var-nara-att-anda-linnr/" target="_blank" rel="noreferrer">Tallerud B. Febris upsaliensis i slutet av 1700-talet: mystisk farsot var nära att ända Linné [The Uppsala fever: a mysterious epidemic nearly ended Linnaeus]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In October 1770 he wrote that he had been &#39;in the jaws of death&#39; with constipation. For three weeks his bowels moved only three times.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/linnebref/1-5/0132.html" target="_blank" rel="noreferrer">Bref och skrifvelser af och till Carl von Linné [Letters to and from Carl von Linné], part 1, volume 5: letters to Abraham Bäck</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1773 he had a throat infection and then terrible pain in the lower back, which settled as pain along the sciatic nerve.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>From about the age of 50 he is said to have pushed his feet forward instead of lifting them. A physician writing in 2022 asks whether this was hydrocephalus, too much fluid in the hollows of the brain.</strong><div class="muted">One modern article, with a question mark. Anchors the look at his walking and at the hollows of the brain on the modern MRI.</div></td>
+    <td>possible</td>
+    <td><a href="https://lakartidningen.se/kultur/linnes-sista-exkursion/" target="_blank" rel="noreferrer">Fällmar D. Linnés sista exkursion [Linnaeus&#39;s last excursion]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In early May 1774, aged 66, he had a stroke while lecturing in the botanic garden of the university. One biography gives the day as 3 May.</strong><div class="muted">Anchors the modern stroke eight months before the first visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span><br><a href="https://runeberg.org/floralking/0211.html" target="_blank" rel="noreferrer">Alberg A. The Floral King: a Life of Linnæus, page 199</a> <span class="relationship">supports</span><br><a href="https://www.uu.se/om-uu/historia/carl-von-linne/linne-online/linnes-liv/den-dode-linne" target="_blank" rel="noreferrer">Den adlade Linné; Den döde Linné [Linnaeus ennobled; Linnaeus after his death]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>How severe the stroke of 1774 was is disputed. His friend called it dangerous: he took it for a message of death and was heavy and slow in every movement for the whole year. A biographer of 1834 called it slight, and an article of 2022 says that he lost the ability to write and to name his plants.</strong><div class="muted">The older sources place the lost names after a second stroke in 1776. Anchors the modern slowness and the trouble with names.</div></td>
+    <td>disputed</td>
+    <td><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">disputes</span><br><a href="https://lakartidningen.se/kultur/linnes-sista-exkursion/" target="_blank" rel="noreferrer">Fällmar D. Linnés sista exkursion [Linnaeus&#39;s last excursion]</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Around Christmas 1774 several hundred plants from Surinam, kept in spirits, were sent to him by the king. His friend wrote that they gave him &#39;as it were new life&#39;. He described them in print.</strong><div class="muted">Anchors his work at the modern first visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>It was said that anger over the printing of private letters brought on the stroke of 1774.</strong><div class="muted">Hearsay in one biography. The friend who described the stroke gives no such cause.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1771 he gave the ginkgo tree its scientific name.</strong><div class="muted">Anchors his modern question about ginkgo extract.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://species.wikimedia.org/wiki/Ginkgo_biloba" target="_blank" rel="noreferrer">Ginkgo biloba</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Accounts of 1775 disagree. One biography says that he felt &#39;quite hale and sound&#39;. Another places in that year his own diary note that he limps, can hardly walk, speaks unclearly and can scarcely write; his friend places the same note in 1776.</strong></td>
+    <td>disputed</td>
+    <td><a href="https://runeberg.org/floralking/0211.html" target="_blank" rel="noreferrer">Alberg A. The Floral King: a Life of Linnæus, page 199</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">disputes</span><br><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1776 he asked to give up his posts. The king refused and doubled his salary.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the autumn or winter of 1776 another stroke paralyzed his right side. He could not remember the names of the most familiar things, and his speech lost its thread.</strong><div class="muted">The sources differ on the season. One chapter list in the biography of 1834 says 1775. This stroke is not foretold in the modern notes.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the first half of 1777 he could not dress, eat or move about without help, and at times he had forgotten his own name. He still had clear moments, when old students came or natural history was talked of.</strong><div class="muted">Anchors the modern use of plants and old students as support.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He spent the summer of 1777 at his farm, Hammarby, about ten kilometers from Uppsala. He was carried out to his garden and his collections every day that the weather allowed, and came back in the autumn in better health.</strong><div class="muted">The source gives the distance as one Swedish mile. Anchors the modern summer at a farmhouse.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1777 his driver had orders never to take him beyond the town gates. He made the man drive him to his other farm at Säfja by sledge. When he did not come home, people were sent out in every direction. He was found lying before the fire, quite content, with his little pipe in his mouth.</strong><div class="muted">Anchors the modern pipe and the evening when he could not be found.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span><br><a href="https://lakartidningen.se/kultur/linnes-sista-exkursion/" target="_blank" rel="noreferrer">Fällmar D. Linnés sista exkursion [Linnaeus&#39;s last excursion]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died on 10 January 1778, aged 70. A former student gives the hour as eight in the morning; another biography said noon.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.uu.se/om-uu/historia/carl-von-linne/linne-online/linnes-liv/den-dode-linne" target="_blank" rel="noreferrer">Den adlade Linné; Den döde Linné [Linnaeus ennobled; Linnaeus after his death]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">supports</span><br><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The cause of his death is told differently. A former student names several causes and puts a sore of the urinary bladder first. His son wrote of a &#39;gouty suppression of urine&#39; that ended in gangrene. His physician friend describes the paralysis, a tertian fever and painful urination with pus.</strong><div class="muted">The machine text of page 75 is faulty at &#39;dysurie&#39;. It was read here as painful urination, not as dysentery.</div></td>
+    <td>disputed</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a> <span class="relationship">disputes</span><br><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a> <span class="relationship">disputes</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Slower thinking, lost names and lost order since a small stroke eight months before the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011, CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure, above the goal</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>About half of the daily tablets not taken, because he forgets them</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High LDL cholesterol, found at the time of the stroke and treated since</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pipe smoking every day</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Heavy and slow walk since the stroke</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Mild cognitive impairment from small strokes (mild vascular cognitive impairment): planning, speed and recall</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Disease of the small arteries of the brain, with two small old strokes</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Confusion on two nights, caused by a sleep tablet and a night-time cold medicine</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Slow urine stream and an incompletely emptied bladder, caused by the same medicines</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Common cold</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Total score [MoCA]</td>
+    <td>22</td>
+    <td>http://loinc.org · 72172-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.9 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>228 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>82 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma</td>
+    <td>430 pg/mL<div class="muted">Reference 200-800 pg/mL</div></td>
+    <td>http://loinc.org · 2132-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>188 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>50 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>130 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>112 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>18 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>140 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>51 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>115 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-24</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>66 mg/dL<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.8 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>74 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Total score [MoCA]</td>
+    <td>24</td>
+    <td>http://loinc.org · 72172-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.7 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>231 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>82 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>136 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>52 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>110 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>62 mg/dL<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-01-13</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body weight</td><td>72.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body mass index (BMI) [Ratio]</td><td>27.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Systolic blood pressure</td><td>154 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Diastolic blood pressure</td><td>88 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body weight</td><td>72.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body mass index (BMI) [Ratio]</td><td>27.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Systolic blood pressure</td><td>144 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Diastolic blood pressure</td><td>84 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body weight</td><td>72 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body mass index (BMI) [Ratio]</td><td>27.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body weight</td><td>71.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body mass index (BMI) [Ratio]</td><td>27.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body temperature</td><td>37.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body weight</td><td>71.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>27.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body weight</td><td>71 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body mass index (BMI) [Ratio]</td><td>27.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body weight</td><td>70.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>27 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The stroke: last spring, while he was teaching students in the botanic garden, his words stopped and his right hand dropped the plant. Within a day the hand was good again. Since then he feels heavy and slow</li><li><span class="badge grade-S" title="Synthetic">S</span> Hospital letter: MRI showed one small fresh stroke, 11 mm across, deep on the left side, and some pale patches in the white matter. CT pictures of the neck and brain arteries showed no important narrowing. Heart ultrasound normal; three days of heart monitoring normal. LDL 148 mg/dL. Aspirin with clopidogrel for 21 days, then clopidogrel alone. MoCA was not done</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: a town house beside the garden, and a farmhouse ten kilometers out where he spends the summers. A former student lives in the house, runs the collection and helps him; he comes to the visits with Professor Linnaeus&#39;s consent</li><li><span class="badge grade-S" title="Synthetic">S</span> Work: professor of botany. He still lectures twice a week and is describing several hundred plants that reached him from Surinam before the holidays. &#39;They have given me a new life,&#39; he says</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: a pipe, four bowls a day for forty years. Two burn marks on his desk since the summer. Alcohol: a glass of wine on Sundays. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Swedish is his first language; he is fluent in English and wants no interpreter. He was tested in Swedish and likes written plans in Swedish</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths and supports: order is his gift. He labels everything and trusts what is written down. Old students visit often, and talk about plants makes him quicker</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Washes, dresses and eats alone. Cooks simple meals; left the stove on twice in a month. Pays bills late and paid one twice. The pharmacy record shows five refills in eight months, and tablets from the autumn are still in the bottles. Still drives; a new scrape on the car that he cannot explain</li><li><span class="badge grade-S" title="Synthetic">S</span> Walks alone, heavily, with short steps; Timed Up and Go 13.5 seconds. Rises from a chair without his arms. No fall. Lifts both feet clear of the floor</li><li><span class="badge grade-S" title="Synthetic">S</span> Face even, speech clear with pauses for words. Strength full; right hand slightly slower at finger tapping. Reflexes a little brisk on the right. Feeling, sight and hearing for ordinary speech normal. Heart regular, no murmur; neck arteries quiet</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous, proud. MoCA 22 of 30, tested in Swedish: lost three points on delayed recall and one each on trails, the clock, serial sevens, repeating numbers backward and word fluency. Two of the three missed words came back with a hint</li><li><span class="badge grade-S" title="Synthetic">S</span> Low at times. &#39;I took it for a message of death,&#39; he says of the stroke. PHQ-9 score 7: tired and poor sleep, two points each; little interest, low mood and poor concentration, one point each. No thoughts of death or self-harm in the past two weeks</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Clopidogrel 75 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Atorvastatin 40 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 10 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg with diphenhydramine 25 mg tablet, bought without a prescription, two at bedtime</li><li><span class="badge grade-S" title="Synthetic">S</span> Night-time cold liquid with acetaminophen, dextromethorphan and doxylamine, bought without a prescription, 30 mL at bedtime</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG: regular sinus rhythm; no thickening of the heart muscle</li><li><span class="badge grade-S" title="Synthetic">S</span> Neuropsychological testing, two sessions of ninety minutes: slow speed, poor planning and switching; learns lists slowly but recognizes most words when he sees them; names familiar plants, some only after a hint; knowledge and judgment strong</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain: the small stroke of last spring on the left side, now a scar; a second small scar on the right side that was not there last spring; many pale patches in the deep white matter; no bleeding; memory centers of normal size; fluid spaces of normal width</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart monitor worn for 30 days: no atrial fibrillation</li><li><span class="badge grade-S" title="Synthetic">S</span> Driving test on the road with an authorized evaluator: missed two signs and turned across traffic too late; advised to stop driving</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain, same morning: no new stroke and no bleeding; otherwise as in the winter</li><li><span class="badge grade-S" title="Synthetic">S</span> Bladder scan after passing water: 210 mL left</li><li><span class="badge grade-S" title="Synthetic">S</span> Bladder scan after passing water, one week later: 35 mL left</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood (FIT): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the abdominal aorta: normal width, no aneurysm</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-09: Pneumococcal conjugate vaccine (PCV20)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-09: Shingles vaccine (recombinant), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-20: Shingles vaccine (recombinant), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-20: Influenza vaccine, high dose, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 3 May 1774: Stroke during a lecture in the botanic garden, then heaviness in every movement for the rest of the year; how severe it was is disputed <span class="muted">(CLM-0011, CLM-0012)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1773: Lower back pain that settled along the sciatic nerve <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> October 1770: Severe constipation for three weeks <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> May 1764: Fever, called the Uppsala fever by him and pleurisy by others <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> June and July 1750: Painful illness called gout or sciatic pain <span class="muted">(CLM-0004)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died at about 45; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> father: Died at about 74; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Give him a clear answer about what is wrong with his thinking, and in writing</td><td>2026-02-03</td><td>completed</td><td>Given at the consultation, in Swedish</td></tr>
+  <tr><td>Take at least nine of ten tablets</td><td>2026-03-24</td><td>completed</td><td>Reached: 47 of 49 days</td></tr>
+  <tr><td>Average blood pressure at home below 130/80 mm Hg</td><td>2026-06-09</td><td>completed</td><td>Reached: 126/75 mm Hg</td></tr>
+  <tr><td>Spend the summer in the country safely, in the way that he chose</td><td>2026-07-21</td><td>completed</td><td>Partly reached: one evening when he could not be found, without harm; the plan was changed with him</td></tr>
+  <tr><td>Finish the book on the Surinam plants and go on teaching with help</td><td>2026-10-20</td><td>completed</td><td>Reached: the book is with the printer, and he teaches once a week</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Memory neurology consultation in three weeks, to find the cause and the stage of the change in his thinking</td><td>completed</td><td>GL-CMID-2026, GL-AHA-PSCI-2023</td></tr>
+  <tr><td>Tests before that visit: longer testing of memory and planning, in Swedish, and a new MRI of the brain, because he is slower now than after the stroke</td><td>completed</td><td>GL-CMID-2026, GL-MERCK-VCI, GL-ESO-EAN-PSCI-2021</td></tr>
+  <tr><td>One weekly tablet box, filled by the pharmacy, with all tablets at breakfast, and an alarm. No new blood pressure medicine until he is taking the first one</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Blood pressure at home with an upper-arm cuff that stores its own readings; aim below 130/80 mm Hg</td><td>in-progress</td><td>GL-CMID-2026, GL-AHA-HBP-2025, GL-AAFP-STROKE-2022</td></tr>
+  <tr><td>No driving until he has passed a test on the road</td><td>completed</td><td>GL-CMID-2026, GL-AHA-REHAB-2026</td></tr>
+  <tr><td>Home safety now: a stove that switches itself off, smoke alarms tested, and the pipe only out of doors, away from the dried plants</td><td>in-progress</td><td>GL-CMID-2026, GL-MERCK-VCI</td></tr>
+  <tr><td>Stop smoking: advice at each visit, the free quitline 1-800-QUIT-NOW, and nicotine replacement or tablets offered</td><td>in-progress</td><td>GL-USPSTF-TOB-2021, GL-CDC-QUIT, GL-CMID-2026</td></tr>
+  <tr><td>Call 911 at once for a drooping face, a weak arm, sudden confusion, or sudden trouble speaking, seeing or walking</td><td>in-progress</td><td>GL-CDC-STROKE-SIGNS, GL-CMID-2026</td></tr>
+  <tr><td>Clopidogrel 75 mg and atorvastatin 40 mg every day, without a gap; no second blood thinner</td><td>in-progress</td><td>GL-AAFP-STROKE-2022, GL-FDA-CLOPIDOGREL, GL-FDA-ATORVASTATIN</td></tr>
+  <tr><td>Heart monitor for 30 days, because the MRI shows a second small stroke</td><td>completed</td><td>GL-CMID-2026</td></tr>
+  <tr><td>No ginkgo extract and no memory medicine; brisk walking on five days a week and occupational therapy for daily tasks in their place</td><td>in-progress</td><td>GL-NCCIH-GINKGO, GL-ESO-EAN-PSCI-2021, GL-AAN-MCI-2018, GL-AHA-PSCI-2023</td></tr>
+  <tr><td>Teaching with aids: written lectures, a list of names on the desk, one task at a time, and a colleague beside him on field walks</td><td>in-progress</td><td>GL-AHA-PSCI-2023, GL-AAN-MCI-2018</td></tr>
+  <tr><td>Amlodipine raised to 10 mg daily</td><td>in-progress</td><td>GL-FDA-AMLODIPINE, GL-CMID-2026</td></tr>
+  <tr><td>Car sold; rides from colleagues and a taxi account</td><td>completed</td><td>GL-CMID-2026, GL-AHA-REHAB-2026</td></tr>
+  <tr><td>No sleep or cold medicine from the shop without a call to the pharmacist; a red card on the medicine cupboard says so in Swedish</td><td>in-progress</td><td>GL-BEERS-2023, GL-MERCK-DELIRIUM, GL-AAFP-RETENTION-2018</td></tr>
+  <tr><td>Summer at the farmhouse on his own terms: no night helper, but the tablet box, a daily call at nine, and a written list of what would change the plan</td><td>completed</td><td>GL-AAFP-CAPACITY-2018, GL-CAPACITY-2016</td></tr>
+  <tr><td>Shingles vaccine twice, pneumococcal vaccine, influenza vaccine each autumn; stool test for hidden blood every year; one ultrasound of the aorta</td><td>in-progress</td><td>GL-CDC-IMZ-NOTES, GL-USPSTF-CRC-2021, GL-USPSTF-AAA-2019</td></tr>
+  <tr><td>A locator watch that he chose himself. If he is missing: search at once, and call 911 after 15 minutes</td><td>in-progress</td><td>GL-ALZ-WANDERING, GL-CMID-2026</td></tr>
+  <tr><td>The clinic speaks with his helper alone every three months; a paid evening helper on three evenings a week</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Review every six months: thinking, daily tasks, mood, falls, tablets and blood pressure; MoCA once a year</td><td>in-progress</td><td>GL-CMID-2026, GL-AAN-MCI-2018</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-01-13</strong> — New-patient visit for slower thinking and lost names since a small stroke last spring <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-03</strong> — Three-week review on the day of the memory neurology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-24</strong> — Ten-week review of thinking, tablets, blood pressure and driving <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-04-28</strong> — Same-day sick visit <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-06-09</strong> — Annual wellness visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-07-21</strong> — Six-month review during his summer in the country <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-20</strong> — Nine-month care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Neurology (memory) referral</a></li><li><a href="notes/consult-01.md">Neurology (memory) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Follow-up)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Neurology (memory) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Neurology (memory) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://runeberg.org/abclinne/0073.html" target="_blank" rel="noreferrer">Bäck A. Åminnelse-tal öfver välborne Herr Carl von Linné [Memorial address on Carl von Linné], pages 73 to 75</a></td>
+    <td>Stockholm, 1779 (scan and text at Project Runeberg)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://runeberg.org/linneant/0172.html" target="_blank" rel="noreferrer">Linnæus C, edited by Afzelius A. Egenhändiga anteckningar af Carl Linnæus om sig sjelf [Carl Linnaeus&#39;s own notes on himself]</a></td>
+    <td>Uppsala, 1823 (scan and text at Project Runeberg)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://runeberg.org/linnebref/1-5/0132.html" target="_blank" rel="noreferrer">Bref och skrifvelser af och till Carl von Linné [Letters to and from Carl von Linné], part 1, volume 5: letters to Abraham Bäck</a></td>
+    <td>Edited by Fries TM. Aktiebolaget Ljus, Stockholm, 1911 (scan and text at Project Runeberg)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.gutenberg.org/ebooks/34160.txt.utf-8" target="_blank" rel="noreferrer">MacGillivray W. Lives of Eminent Zoologists, from Aristotle to Linnaeus, second edition</a></td>
+    <td>Oliver and Boyd, Edinburgh, 1834 (text at Project Gutenberg)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://runeberg.org/floralking/0211.html" target="_blank" rel="noreferrer">Alberg A. The Floral King: a Life of Linnæus, page 199</a></td>
+    <td>1888 (scan and text at Project Runeberg)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://lakartidningen.se/kultur/linnes-sista-exkursion/" target="_blank" rel="noreferrer">Fällmar D. Linnés sista exkursion [Linnaeus&#39;s last excursion]</a></td>
+    <td>Läkartidningen, 7 July 2022</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://lakartidningen.se/digitala-arkivet/digitala-arkivet-1999/febris-upsaliensis-i-slutet-av-1700-talet-mystisk-farsot-var-nara-att-anda-linnr/" target="_blank" rel="noreferrer">Tallerud B. Febris upsaliensis i slutet av 1700-talet: mystisk farsot var nära att ända Linné [The Uppsala fever: a mysterious epidemic nearly ended Linnaeus]</a></td>
+    <td>Läkartidningen, 1999</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.uu.se/om-uu/historia/carl-von-linne/linne-online/linnes-liv/barnet-linne" target="_blank" rel="noreferrer">Barnet Linné; Linnés familj i Småland [Linnaeus as a child; his family in Småland]</a></td>
+    <td>Uppsala University, Linné online</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.uu.se/om-uu/historia/carl-von-linne/linne-online/linnes-liv/den-dode-linne" target="_blank" rel="noreferrer">Den adlade Linné; Den döde Linné [Linnaeus ennobled; Linnaeus after his death]</a></td>
+    <td>Uppsala University, Linné online</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://species.wikimedia.org/wiki/Ginkgo_biloba" target="_blank" rel="noreferrer">Ginkgo biloba</a></td>
+    <td>Wikispecies, Wikimedia Foundation</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the stage of the impairment, the care at home after two nights of confusion, the capacity assessment, and the choice of codes.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Swedish pages were read as uncorrected machine text. The illnesses of 1750 and 1764, the severity of the first stroke, the year of the second and the cause of death are shown as disputed.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-9 scores 7, 4 and 3 with no thoughts of self-harm. Loss of memory is described plainly and without pity.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN035&amp;title=%5BHR-EN035%5D%20Carl%20Linnaeus%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-EN035", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
