@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Puyi — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Puyi</h1>
+    <div>Case HR-ML115 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>7 February 1906 – 17 October 1967</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1970-02-07</div>
+        <div class="card"><div class="label">Index visit</div>2026-05-19 at age 56</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML115-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Take one or two days of visible, painless blood in the urine seriously after it has stopped. Look at the kidneys, the ureters and the bladder, and do not settle for an infection or the prostate without proof. Find a small kidney cancer while it can be removed and the rest of the kidney kept. Know the bleeding that can come one to three weeks after such an operation: it is an emergency for the hospital, not for the office. Give warnings in the patient&#39;s language and have them said back; here one was given only in English, and he waited five hours. Tell the patient first and tell him everything. Read the labels of herbs without scorn. Treat smoking and blood pressure, which feed the disease. The modern episode is synthetic. His blood in the urine, the loss of the left kidney and his death from kidney cancer are documented; the type of the cancer is not.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML115&amp;title=%5BHR-ML115%5D%20Puyi%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>7 February 1906</td><td>Born; becomes emperor of China in December 1908.</td><td>CLM-0001</td></tr>
+  <tr><td>1921</td><td>Severe short sight is found; he wears glasses from then on. His mother dies in September.</td><td>CLM-0003, CLM-0002</td></tr>
+  <tr><td>1932 to 1945</td><td>Head of the state of Manchukuo under Japanese control. Takes many medicines, by his own account.</td><td>CLM-0004, CLM-0005</td></tr>
+  <tr><td>1950 to 1959</td><td>Held in a prison for war criminals; one long fever; learns to measure blood pressure.</td><td>CLM-0006, CLM-0007, CLM-0008</td></tr>
+  <tr><td>3 February 1951</td><td>His father dies.</td><td>CLM-0009</td></tr>
+  <tr><td>4 December 1959</td><td>Pardoned.</td><td>CLM-0006</td></tr>
+  <tr><td>February 1960</td><td>Starts work at the botanical garden in Beijing; from March 1961 in the historical archive.</td><td>CLM-0010, CLM-0011</td></tr>
+  <tr><td>Mid-May 1962</td><td>First blood in the urine; it stops.</td><td>CLM-0012</td></tr>
+  <tr><td>Late summer 1964</td><td>Blood in the urine returns and is taken for inflammation of the prostate.</td><td>CLM-0013</td></tr>
+  <tr><td>November and December 1964</td><td>In hospital; the cause is not found.</td><td>CLM-0014</td></tr>
+  <tr><td>6 March 1965</td><td>Two papillary growths are found in the bladder and later burned off.</td><td>CLM-0015</td></tr>
+  <tr><td>23 May 1965</td><td>Admitted again; the left kidney and ureter are removed for a tumor.</td><td>CLM-0016, CLM-0017, CLM-0018, CLM-0019</td></tr>
+  <tr><td>11 December 1965</td><td>Cancer cells in the urine; a tumor of the right kidney is reported. He declines a proposal to remove it.</td><td>CLM-0017, CLM-0020</td></tr>
+  <tr><td>20 December 1966</td><td>In hospital with kidney failure.</td><td>CLM-0021</td></tr>
+  <tr><td>17 October 1967</td><td>Dies in Beijing.</td><td>CLM-0022</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born on 7 February 1906 and was put on the throne of China in December 1908, before he was three. He was the last emperor of the Qing dynasty.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Puyi" target="_blank" rel="noreferrer">Puyi</a> <span class="relationship">supports</span><br><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His mother died by suicide on 30 September 1921, when he was fifteen.</strong><div class="muted">Known here only through encyclopedia pages.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Zaifeng,_Prince_Chun" target="_blank" rel="noreferrer">Zaifeng, Prince Chun</a> <span class="relationship">supports</span><br><a href="https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA" target="_blank" rel="noreferrer">溥仪 [Puyi]</a> <span class="relationship">context</span><br><a href="https://zh.wikipedia.org/wiki/%E8%BD%BD%E6%B2%A3" target="_blank" rel="noreferrer">载沣 [Zaifeng, his father]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1921 his tutor noticed that he could not see well at a distance. An eye doctor found severe short sight, and he wore glasses from then on. In 1960 they were of 700 degrees, that is, minus 7 diopters.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a> <span class="relationship">supports</span><br><a href="https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA" target="_blank" rel="noreferrer">溥仪 [Puyi]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 1932 to 1945 he was head of the state of Manchukuo, which was under Japanese control.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Puyi" target="_blank" rel="noreferrer">Puyi</a> <span class="relationship">supports</span><br><a href="https://www.scmp.com/article/739333/secrets-last-emperor" target="_blank" rel="noreferrer">O&#39;Neill M. Secrets of the last emperor</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In his memoir he said that in those years he had been &#39;addicted to drugs, both Western and Chinese&#39;, taken by mouth, on the skin and by injection. He meant medicines, not opium.</strong><div class="muted">His own words, written in custody. No list of the medicines was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.scmp.com/article/739333/secrets-last-emperor" target="_blank" rel="noreferrer">O&#39;Neill M. Secrets of the last emperor</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Puyi" target="_blank" rel="noreferrer">Puyi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 1950 to 1959 he was held in a prison for war criminals in China. He was pardoned on 4 December 1959.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Puyi" target="_blank" rel="noreferrer">Puyi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>During his detention he fell ill with a high fever that lasted half a month. The cause and the date are not given.</strong></td>
+    <td>probable</td>
+    <td><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In prison he joined the medical group and learned to measure blood pressure.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father died on 3 February 1951, by one account after years of illness and a chill.</strong></td>
+    <td>probable</td>
+    <td><a href="https://zh.wikipedia.org/wiki/%E8%BD%BD%E6%B2%A3" target="_blank" rel="noreferrer">载沣 [Zaifeng, his father]</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Zaifeng,_Prince_Chun" target="_blank" rel="noreferrer">Zaifeng, Prince Chun</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1960 he began to work as a gardener at the botanical garden in Beijing. In March 1961 he became a researcher and editor of historical papers.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Puyi" target="_blank" rel="noreferrer">Puyi</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the 1960s he smoked cigarettes. How many is not recorded.</strong><div class="muted">One scene in one memoir. The amount in the modern record is synthetic.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.aisixiang.com/data/69483.html" target="_blank" rel="noreferrer">沈美娟：沈醉见证溥仪的最后七年 [Shen Meijuan: Shen Zui&#39;s witness of Puyi&#39;s last seven years]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the middle of May 1962 he passed a little blood in the urine. By one account a doctor found nothing and gave him vitamin K, and a doctor of Chinese medicine called it &#39;bladder heat&#39; and gave three doses of herbs, after which it stopped.</strong><div class="muted">Blood in the urine without pain needs a search for its source even when it stops by itself. This is the center of the modern episode.</div></td>
+    <td>probable</td>
+    <td><a href="https://m.163.com/dy/article_cambrian/JEL5S2O20543K6D6.html" target="_blank" rel="noreferrer">Article on his illness and the &#39;heche pills&#39; of his last days</a> <span class="relationship">supports</span><br><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the late summer of 1964, after a journey, blood came back in his urine from time to time, without pain. It was taken for inflammation of the prostate and treated with injections to stop bleeding.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span><br><a href="https://m.fx361.com/news/2011/1208/3809462.html" target="_blank" rel="noreferrer">末代皇帝溥仪之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span><br><a href="https://m.163.com/dy/article_cambrian/JEL5S2O20543K6D6.html" target="_blank" rel="noreferrer">Article on his illness and the &#39;heche pills&#39; of his last days</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In November 1964 he was admitted to hospital with blood in the urine. Premier Zhou Enlai asked that the cause be found. On 22 December he was moved to Peking Union Medical College Hospital, which could not yet name the disease.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span><br><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a> <span class="relationship">supports</span><br><a href="https://m.fx361.com/news/2011/1208/3809462.html" target="_blank" rel="noreferrer">末代皇帝溥仪之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 6 March 1965, after specialists had been called in, an examination of the bladder found two small papillary growths above the opening of the right ureter. They were later burned off.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span><br><a href="https://m.163.com/dy/article_cambrian/JEL5S2O20543K6D6.html" target="_blank" rel="noreferrer">Article on his illness and the &#39;heche pills&#39; of his last days</a> <span class="relationship">supports</span><br><a href="http://news.sina.com.cn/o/2017-12-06/doc-ifypnqvn0727823.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪竟死于这种癌症 [The last emperor died of this cancer]</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 23 May 1965 he was admitted again. A tumor was found in the left kidney, and the left kidney and left ureter were removed.</strong><div class="muted">The removal is well attested. The day of the operation was not found.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span><br><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a> <span class="relationship">supports</span><br><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a> <span class="relationship">supports</span><br><a href="http://news.sina.com.cn/o/2017-12-06/doc-ifypnqvn0727823.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪竟死于这种癌症 [The last emperor died of this cancer]</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The laboratory called the tumor an epithelial cell cancer with signs of spread. On 11 December 1965 cancer cells were again found in his urine, and a tumor of the right kidney was reported.</strong></td>
+    <td>probable</td>
+    <td><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a> <span class="relationship">supports</span><br><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cancer may have come from the lining of the urinary tract and not from the kidney tissue. Papillary growths in the bladder, removal of the ureter with the kidney, and cancer cells in the urine would fit that. No source names the type.</strong><div class="muted">A later reading made for this record. The modern episode is a different, synthetic tumor of the kidney tissue.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">context</span><br><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The doctors were guarded in what they told him, as someone close to him had asked them to be. He read a laboratory slip by chance and understood what he had.</strong><div class="muted">It anchors the modern plan: he is asked what he wants to know, and he is told first.</div></td>
+    <td>probable</td>
+    <td><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a> <span class="relationship">supports</span><br><a href="https://m.163.com/dy/article_cambrian/JEL5S2O20543K6D6.html" target="_blank" rel="noreferrer">Article on his illness and the &#39;heche pills&#39; of his last days</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A doctor suggested removing the right kidney too and giving him a kidney from another person. He wrote that he was firmly against it, and that one remaining kidney could be kept in order with Chinese medicine.</strong><div class="muted">Quoted in the source without a date.</div></td>
+    <td>probable</td>
+    <td><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1966 he was admitted with swelling, uremia, acid blood and anemia.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in Beijing on 17 October 1967. The notice in the People&#39;s Daily named kidney cancer, uremia and anemic heart disease, and the hour 2:30 in the morning. Sources disagree on the hospital and the hour.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.aisixiang.com/data/69483.html" target="_blank" rel="noreferrer">沈美娟：沈醉见证溥仪的最后七年 [Shen Meijuan: Shen Zui&#39;s witness of Puyi&#39;s last seven years]</a> <span class="relationship">supports</span><br><a href="https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA" target="_blank" rel="noreferrer">溥仪 [Puyi]</a> <span class="relationship">supports</span><br><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a> <span class="relationship">supports</span><br><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a> <span class="relationship">disputes</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Blood in the urine, visible and painless, twice in five days before the first visit; stopped by itself</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cigarette smoking, 15 a day for 30 years (about 22 pack-years) at the first visit; the main reason not to wait with the search for a tumor</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised blood pressure at the first visit, 152/94 mm Hg, not yet confirmed at home</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Severe short sight of both eyes, corrected with glasses</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0003</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Solid mass of 3.2 cm in the lower part of the left kidney, seen on the scan; nature not known until it is examined</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure, confirmed at home</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Clear cell cancer of the left kidney, 3.2 cm, grade 2, stage pT1a, removed whole with the rest of the kidney kept</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Bleeding from the left kidney two weeks after part of it was removed</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Anemia after blood loss, with normal iron stores</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Erythrocytes [#/area] in Urine sediment by Microscopy high power field</td>
+    <td>40 /[HPF] (high)<div class="muted">Reference &lt;=2 /[HPF]</div></td>
+    <td>http://loinc.org · 13945-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.8 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>236 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.98 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>91 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>74 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Erythrocytes [#/area] in Urine sediment by Microscopy high power field</td>
+    <td>12 /[HPF] (high)<div class="muted">Reference &lt;=2 /[HPF]</div></td>
+    <td>http://loinc.org · 13945-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.2 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Erythrocytes [#/area] in Urine sediment by Microscopy high power field</td>
+    <td>8 /[HPF] (high)<div class="muted">Reference &lt;=2 /[HPF]</div></td>
+    <td>http://loinc.org · 13945-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.4 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.18 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>72 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>96 ng/mL<div class="muted">Reference 24-336 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-08</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Erythrocytes [#/area] in Urine sediment by Microscopy high power field</td>
+    <td>1 /[HPF]<div class="muted">Reference &lt;=2 /[HPF]</div></td>
+    <td>http://loinc.org · 13945-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>241 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.12 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>77 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>14 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-05-19</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body weight</td><td>65.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body mass index (BMI) [Ratio]</td><td>22.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Systolic blood pressure</td><td>152 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Diastolic blood pressure</td><td>94 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body weight</td><td>65 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>22 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Systolic blood pressure</td><td>148 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Diastolic blood pressure</td><td>90 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body weight</td><td>62.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body mass index (BMI) [Ratio]</td><td>21.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Systolic blood pressure</td><td>104 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Heart rate</td><td>108 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Respiratory rate</td><td>20 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body temperature</td><td>36.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body weight</td><td>62.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Systolic blood pressure</td><td>134 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body weight</td><td>64 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body mass index (BMI) [Ratio]</td><td>21.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body weight</td><td>65.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>22.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The complaint: five days ago his urine was the color of red wine for a day, and again the day before yesterday. The whole stream was red. No pain, no burning, no clots, no fever. No injury, no stone, no blood thinner, no beets. Today it looks clear, and he nearly did not come</li><li><span class="badge grade-S" title="Synthetic">S</span> What he has taken: three doses of a herbal powder for &#39;bladder heat&#39;, on the advice of a neighbor. The label says Ba Zheng San and lists Mu Tong. At home a drawer of tonics, vitamins and pills, nineteen packets, four of them without a label</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: 15 cigarettes a day for 30 years, the first within half an hour of waking. He has never tried to stop, and would like to. Alcohol: a small glass on feast days. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Work: three mornings a week in the greenhouse of a botanical garden, otherwise at a desk with old papers for a historical archive</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Mandarin. He reads English and speaks some, and wants a professional interpreter for anything that matters. No relative interprets</li><li><span class="badge grade-S" title="Synthetic">S</span> What he wants to know: everything, first, and from the doctor. &#39;Do not send the news around me through other people.&#39; He may be told by telephone with an interpreter on the line. He wishes to be called Mr. Puyi</li><li><span class="badge grade-S" title="Synthetic">S</span> Past: he spent years of his life in confinement. He asks us to say what will be done before we do it, and to leave the door unlocked</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all daily tasks. Walks an hour without a stop and climbs three flights of stairs. Loses keys and buttons things wrongly, and laughs about it</li><li><span class="badge grade-S" title="Synthetic">S</span> Slim, well. Belly soft, no lump felt, no tenderness over the kidneys. Bladder empty. Outer genitals normal, no swollen veins on the left. Prostate, examined with his consent: small, smooth, not tender. Heart regular, no murmur; lungs clear; no swelling of the legs. Dipstick: much blood, no protein, no nitrite, no white cells</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, polite, anxious. Asks many exact questions about tests and writes the answers down</li><li><span class="badge grade-S" title="Synthetic">S</span> PHQ-9 score 4, for poor sleep and worry since the bleeding; no thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 0.5 mg tablet, first week: one a day for three days, then one twice a day for four days</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 1 mg tablet, one twice a day after food, from the second week</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, two every six hours if needed after the operation, no more than six in 24 hours</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Urine culture from the first visit: no growth</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the urinary tract with contrast: a solid mass of 3.2 cm in the lower part of the left kidney that takes up contrast, half of it bulging out of the surface. Kidney vein clear, no enlarged lymph nodes. Nothing in the lining of either kidney, ureter or the bladder. Right kidney, liver and adrenal glands normal</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the chest at the same session: no nodule, no enlarged lymph node</li><li><span class="badge grade-S" title="Synthetic">S</span> Cystoscopy: normal bladder and urethra; clear urine from both ureters; prostate not enlarged</li><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG: regular sinus rhythm, no sign of a thickened heart</li><li><span class="badge grade-S" title="Synthetic">S</span> Removal of the tumor with a rim of the left kidney by robot-assisted keyhole surgery; blood flow stopped for 19 minutes; the rest of the kidney kept. Home on the second day</li><li><span class="badge grade-S" title="Synthetic">S</span> Through a thin tube in the groin, a ballooned branch of the left kidney artery (1.6 cm) was closed with metal coils. The bleeding stopped</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B screening: surface antigen, core antibody and surface antibody all negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody screening: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV antigen and antibody screening: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Tuberculosis blood test (interferon-gamma release assay): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Fecal immunochemical test for bowel cancer: negative</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-08: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-08: Shingles vaccine (recombinant), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Influenza vaccine, this season</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Tetanus, diphtheria and pertussis vaccine (Tdap)</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1921: Severe short sight, found at fifteen <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1932 to 1945: Heavy use of medicines by mouth, on the skin and by injection, by his own account <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1950s, undated: High fever for half a month, cause not recorded <span class="muted">(CLM-0007)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died at 67, by one account after years of illness; the disease is not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died by suicide when he was fifteen</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>The source of the bleeding is known, whatever it is</td><td>2026-06-09</td><td>completed</td><td>Reached within three weeks</td></tr>
+  <tr><td>No cigarette for three months</td><td>2026-10-13</td><td>active</td><td>Almost reached: twelve weeks without one</td></tr>
+  <tr><td>Blood pressure below 130/80 mm Hg</td><td>2026-09-08</td><td>completed</td><td>Reached: 126/78 mm Hg</td></tr>
+  <tr><td>Kidney function kept: eGFR above 60</td><td>2026-10-13</td><td>completed</td><td>Reached: eGFR 77, from 91 at the first visit</td></tr>
+  <tr><td>Back in the greenhouse three mornings a week</td><td>2026-10-13</td><td>completed</td><td>Reached, without heavy lifting for the first weeks</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Urology consultation in three weeks with a look into the bladder, although the bleeding has stopped</td><td>completed</td><td>GL-AAFP-HEMATURIA-2026, GL-CMID-2026</td></tr>
+  <tr><td>CT of the kidneys, ureters and bladder with contrast, and of the chest, within two weeks. Urine culture and a search for cancer cells in the urine today. No antibiotic unless the culture asks for one</td><td>completed</td><td>GL-AAFP-HEMATURIA-2026, GL-EAU-RCC-DIAG</td></tr>
+  <tr><td>Stop the herbal powder and every packet without a readable label. The pharmacist goes through the whole drawer with him and an interpreter</td><td>completed</td><td>GL-ARISTOLOCHIC-2014</td></tr>
+  <tr><td>Varenicline for 12 weeks, and 12 more if he succeeds; stop day in the second week; a call from the tobacco nurse every two weeks</td><td>in-progress</td><td>GL-USPSTF-TOBACCO, GL-FDA-VARENICLINE</td></tr>
+  <tr><td>Blood pressure at home, morning and evening, for the three weeks before the next visit</td><td>completed</td><td>GL-AAFP-HTN-2026, GL-CMID-2026</td></tr>
+  <tr><td>He hears every result first, from a doctor, with a professional interpreter</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Removal of the tumor with the rest of the left kidney kept, by robot-assisted keyhole surgery in two weeks</td><td>completed</td><td>GL-EAU-RCC-TREAT, GL-AUA-RENAL-1-2021</td></tr>
+  <tr><td>Amlodipine 5 mg every morning; goal below 130/80 mm Hg</td><td>in-progress</td><td>GL-AAFP-HTN-2026, GL-FDA-AMLODIPINE, GL-CMID-2026</td></tr>
+  <tr><td>Emergency department by ambulance for bleeding from the operated kidney, with a call from doctor to doctor</td><td>completed</td><td>GL-PSEUDOANEURYSM-2025, GL-EMBOLIZATION-2020</td></tr>
+  <tr><td>Every discharge paper about bleeding, fever and pain now goes out in the language of the patient, is read aloud with an interpreter, and is said back by the patient</td><td>in-progress</td><td>GL-PSEUDOANEURYSM-2025</td></tr>
+  <tr><td>No ibuprofen or similar tablets; acetaminophen by the label if something hurts. A new herb or tonic only after the pharmacist has read the label</td><td>in-progress</td><td>GL-CMID-2026, GL-ARISTOLOCHIC-2014, GL-LABEL-ACETAMINOPHEN</td></tr>
+  <tr><td>CT of the chest and abdomen six months after the operation, then at 18 and 30 months; kidney function, blood count and urine at the same times and once a year</td><td>scheduled</td><td>GL-EAU-RCC-FOLLOW, GL-AUA-RENAL-2-2021, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-05-19</strong> — Blood in the urine that has stopped <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-06-09</strong> — Three-week review on the day of the urology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-07-07</strong> — Same-day visit for new bleeding <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>2026-07-28</strong> — Ten-week review <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-09-08</strong> — Preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-10-13</strong> — Care-plan review at five months <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Urology referral</a></li><li><a href="notes/consult-01.md">Urology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Urology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Urology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://paper.people.com.cn/hqrw/html/2015-09/16/content_1665981.htm" target="_blank" rel="noreferrer">末代皇帝溥仪，特赦第一人 [Puyi, the last emperor, first to be pardoned]</a></td>
+    <td>环球人物 [Global People] magazine, People&#39;s Daily Online</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.waou.com.mo/2012/10/15/%E6%9C%AB%E4%BB%A3%E7%9A%87%E5%B8%9D%E6%BA%A5%E5%84%80%E4%B9%8B%E6%AD%BB/" target="_blank" rel="noreferrer">末代皇帝溥儀之死 [The death of the last emperor Puyi]</a></td>
+    <td>新華澳報 [Jornal San Wa Ou], Macau</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.aisixiang.com/data/69483.html" target="_blank" rel="noreferrer">沈美娟：沈醉见证溥仪的最后七年 [Shen Meijuan: Shen Zui&#39;s witness of Puyi&#39;s last seven years]</a></td>
+    <td>爱思想 [Aisixiang]</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="http://jishi.cntv.cn/20111230/100361_1.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪 [The last emperor Puyi], part &#39;exchanging kidneys&#39;</a></td>
+    <td>中国网络电视台 [China Network Television]</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://m.163.com/dy/article_cambrian/JEL5S2O20543K6D6.html" target="_blank" rel="noreferrer">Article on his illness and the &#39;heche pills&#39; of his last days</a></td>
+    <td>NetEase (163.com), by a self-publishing author</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://m.fx361.com/news/2011/1208/3809462.html" target="_blank" rel="noreferrer">末代皇帝溥仪之死 [The death of the last emperor Puyi]</a></td>
+    <td>炎黄世界 [Yanhuang World] 2011, number 9 (参考网)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="http://news.sina.com.cn/o/2017-12-06/doc-ifypnqvn0727823.shtml" target="_blank" rel="noreferrer">末代皇帝溥仪竟死于这种癌症 [The last emperor died of this cancer]</a></td>
+    <td>健康时报 [Health Times], on Sina News</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.scmp.com/article/739333/secrets-last-emperor" target="_blank" rel="noreferrer">O&#39;Neill M. Secrets of the last emperor</a></td>
+    <td>South China Morning Post</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://en.wikipedia.org/wiki/Puyi" target="_blank" rel="noreferrer">Puyi</a></td>
+    <td>Wikipedia (English)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA" target="_blank" rel="noreferrer">溥仪 [Puyi]</a></td>
+    <td>Wikipedia (Chinese)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://zh.wikipedia.org/wiki/%E8%BD%BD%E6%B2%A3" target="_blank" rel="noreferrer">载沣 [Zaifeng, his father]</a></td>
+    <td>Wikipedia (Chinese)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://en.wikipedia.org/wiki/Zaifeng,_Prince_Chun" target="_blank" rel="noreferrer">Zaifeng, Prince Chun</a></td>
+    <td>Wikipedia (English)</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the partial nephrectomy without a biopsy, the bleeding two weeks later and its emergency path, the single blood pressure medicine, and the scan schedule.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The bleeding, the lost left kidney and the cause of death are documented (D), mostly through Chinese magazines and newspapers; no book or hospital paper was read. The type of the cancer is not named in any source; a reading as cancer of the urinary lining is R.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-9 scores 4, 7 and 3 with no thoughts of self-harm. The mother&#39;s suicide is stated in one line without method. Political offices and prison are one plain line each; marriages and childlessness are left out.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML115&amp;title=%5BHR-ML115%5D%20Puyi%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML115", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
