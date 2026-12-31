@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lise Meitner — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Lise Meitner</h1>
+    <div>Case HR-ML109 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>7 November 1878 – 27 October 1968</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1936-11-07</div>
+        <div class="card"><div class="label">Index visit</div>2026-01-20 at age 89</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML109-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A hip broken in a fall from standing height is osteoporosis and needs a bone medicine within weeks, also at 89. Before choosing, work out the creatinine clearance with the real weight: in a small, very old woman it can be too low for a bisphosphonate while the eGFR looks normal. Denosumab is then possible, but it is a commitment: calcium checks, no gap, and a plan for what follows. The rest of the recovery is not a medicine: leg strength, balance, food, no sleeping tablet, no tobacco, and above all hearing, because a plan that the patient has not heard cannot work. The modern course is synthetic; that she broke her hip in 1967, recovered well and was growing deaf is documented.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML109&amp;title=%5BHR-ML109%5D%20Lise%20Meitner%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>7 November 1878</td><td>Born in Vienna.</td><td>CLM-0001</td></tr>
+  <tr><td>December 1910</td><td>Her father died.</td><td>CLM-0017</td></tr>
+  <tr><td>August 1915</td><td>Vaccinated against cholera; X-ray nurse in a military hospital.</td><td>CLM-0005, CLM-0008</td></tr>
+  <tr><td>28 January 1916</td><td>Eczema on both hands.</td><td>CLM-0006, CLM-0007</td></tr>
+  <tr><td>December 1922</td><td>Her mother died.</td><td>CLM-0018</td></tr>
+  <tr><td>1938</td><td>Fled from Germany; exile in Sweden.</td><td>CLM-0004</td></tr>
+  <tr><td>11 February 1939</td><td>Paper that explained and named nuclear fission.</td><td>CLM-0002</td></tr>
+  <tr><td>1960</td><td>Moved to Cambridge; growing deafness in the years that followed.</td><td>CLM-0009, CLM-0016</td></tr>
+  <tr><td>December 1964</td><td>Heart attack after a journey to the United States.</td><td>CLM-0010, CLM-0011</td></tr>
+  <tr><td>1966</td><td>Prize of the US Atomic Energy Commission.</td><td>CLM-0003</td></tr>
+  <tr><td>1967</td><td>Fell and broke her hip; good recovery.</td><td>CLM-0012, CLM-0013</td></tr>
+  <tr><td>Last years of her life</td><td>Several small strokes by later accounts; date unknown.</td><td>CLM-0014, CLM-0015</td></tr>
+  <tr><td>27 October 1968</td><td>Died in Cambridge after two months in a nursing home.</td><td>CLM-0019, CLM-0020</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Lise Meitner was born in Vienna in November 1878, the third of eight children. She kept 7 November as her birthday. The birth register of the Jewish community of Vienna has 17 November.</strong><div class="muted">Only the day is uncertain; it does not change any clinical statement.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/PTO.v21.i12.101_1.online.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner Dies; Nuclear-Physics Pioneer. Physics Today, December 1968, p. 101</a> <span class="relationship">supports</span><br><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was a physicist. In early 1939 she and Otto Robert Frisch published the physical explanation of the splitting of the uranium nucleus and named it nuclear fission.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/PTO.v21.i12.101_1.online.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner Dies; Nuclear-Physics Pioneer. Physics Today, December 1968, p. 101</a> <span class="relationship">supports</span><br><a href="https://lms-stuhr.de/wp-content/uploads/2019/11/A-Meitner.pdf" target="_blank" rel="noreferrer">Kerner C. Das Geheimnis einer Pfütze [The secret of a puddle]. Die Zeit, 23 October 2008, no. 44</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The Nobel Prize in Chemistry of 1944 for the discovery of nuclear fission went to Otto Hahn alone. In 1966 she shared a prize of the US Atomic Energy Commission with Hahn and Fritz Strassmann.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://lms-stuhr.de/wp-content/uploads/2019/11/A-Meitner.pdf" target="_blank" rel="noreferrer">Kerner C. Das Geheimnis einer Pfütze [The secret of a puddle]. Die Zeit, 23 October 2008, no. 44</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/PTO.v21.i12.101_1.online.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner Dies; Nuclear-Physics Pioneer. Physics Today, December 1968, p. 101</a> <span class="relationship">supports</span><br><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1938 she had to flee from Germany because of her Jewish descent; she lived in Sweden until 1960.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://www.jta.org/archive/lise-meitner-dead-at-89-nuclear-physicist-fled-from-nazi-germany" target="_blank" rel="noreferrer">Lise Meitner Dead at 89, Nuclear Physicist Fled from Nazi Germany. Daily bulletin, 29 October 1968</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1915, before she left Vienna for a military hospital as a volunteer X-ray nurse, she was vaccinated against cholera.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://austriaca.at/0xc1aa5572_0x00248a3b.pdf" target="_blank" rel="noreferrer">Lemmerich J (ed.). Bande der Freundschaft: Lise Meitner - Elisabeth Schiemann, kommentierter Briefwechsel 1911-1947 [Bonds of Friendship: annotated letters]</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In January 1916 she had eczema on both hands. She could not help in the operating room and worked only in the X-ray room. The leading skin specialist in Lemberg (today Lviv) treated her; her hands were almost well, but she was not allowed to wash them with water.</strong><div class="muted">Her letter gives no cause.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://austriaca.at/0xc1aa5572_0x00248a3b.pdf" target="_blank" rel="noreferrer">Lemmerich J (ed.). Bande der Freundschaft: Lise Meitner - Elisabeth Schiemann, kommentierter Briefwechsel 1911-1947 [Bonds of Friendship: annotated letters]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The editor of her letters suggests that the eczema may have come from setting the X-ray tube with her own hand in the beam, as many doctors did then, or just as well from the chemicals for developing the plates.</strong><div class="muted">Both are the editor&#39;s ideas, not her statement.</div></td>
+    <td>possible</td>
+    <td><a href="https://austriaca.at/0xc1aa5572_0x00248a3b.pdf" target="_blank" rel="noreferrer">Lemmerich J (ed.). Bande der Freundschaft: Lise Meitner - Elisabeth Schiemann, kommentierter Briefwechsel 1911-1947 [Bonds of Friendship: annotated letters]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As an X-ray nurse she worked without any protection against radiation. Later she worked with radioactive substances for decades.</strong><div class="muted">No measured dose is given in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://austriaca.at/0xc1aa5572_0x00248a3b.pdf" target="_blank" rel="noreferrer">Lemmerich J (ed.). Bande der Freundschaft: Lise Meitner - Elisabeth Schiemann, kommentierter Briefwechsel 1911-1947 [Bonds of Friendship: annotated letters]</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Growing deafness after 1960 made it gradually more difficult for her to follow lectures and discussions.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After a strenuous visit to the United States at Christmas 1964 she had a heart attack.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">supports</span><br><a href="https://www.aps.org/apsnews/2015/02/1939-meitner-frisch-nuclear-fission" target="_blank" rel="noreferrer">This Month in Physics History: Meitner and Frisch on nuclear fission. APS News, February 2015</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After the heart attack she spent some months in a nursing home, by her nephew&#39;s account, and came home much weaker. A later summary speaks of one week in a sanatorium in Cambridge.</strong><div class="muted">Her nephew lived near her; his account comes first here.</div></td>
+    <td>disputed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1967 she fell and broke her hip bone, and made a good recovery.</strong><div class="muted">The month, the side and the treatment are not recorded in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://www.aps.org/apsnews/2015/02/1939-meitner-frisch-nuclear-fission" target="_blank" rel="noreferrer">This Month in Physics History: Meitner and Frisch on nuclear fission. APS News, February 2015</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After that she did not travel any more and gradually gave up all other activity.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Later authors write that she had several small strokes in her last years, and that she became forgetful but did not suffer from it. Her nephew&#39;s memoir does not mention strokes.</strong><div class="muted">No date is given, so the modern episode does not contain a stroke or a memory illness.</div></td>
+    <td>probable</td>
+    <td><a href="https://lms-stuhr.de/wp-content/uploads/2019/11/A-Meitner.pdf" target="_blank" rel="noreferrer">Kerner C. Das Geheimnis einer Pfütze [The secret of a puddle]. Die Zeit, 23 October 2008, no. 44</a> <span class="relationship">supports</span><br><a href="https://www.aps.org/apsnews/2015/02/1939-meitner-frisch-nuclear-fission" target="_blank" rel="noreferrer">This Month in Physics History: Meitner and Frisch on nuclear fission. APS News, February 2015</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was a heavy smoker for decades. One author writes that she had to give it up for good after the small strokes.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://lms-stuhr.de/wp-content/uploads/2019/11/A-Meitner.pdf" target="_blank" rel="noreferrer">Kerner C. Das Geheimnis einer Pfütze [The secret of a puddle]. Die Zeit, 23 October 2008, no. 44</a> <span class="relationship">supports</span><br><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was slight in figure and liked walking tours.</strong><div class="muted">No height or weight is recorded.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father, Philipp Meitner, died in December 1910.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother, Hedwig Meitner, died of the effects of a cancer in December 1922.</strong><div class="muted">Only one source was read for this; the kind of cancer is not named.</div></td>
+    <td>probable</td>
+    <td><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She lived in her own flat in Cambridge, near relatives. For the last two months she was in a nursing home there.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died in Cambridge on 27 October 1968, a few days before her ninetieth birthday.</strong><div class="muted">The sources read name no cause of death.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a> <span class="relationship">supports</span><br><a href="https://aip.brightspotcdn.com/PTO.v21.i12.101_1.online.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner Dies; Nuclear-Physics Pioneer. Physics Today, December 1968, p. 101</a> <span class="relationship">supports</span><br><a href="https://lms-stuhr.de/wp-content/uploads/2019/11/A-Meitner.pdf" target="_blank" rel="noreferrer">Kerner C. Das Geheimnis einer Pfütze [The secret of a puddle]. Die Zeit, 23 October 2008, no. 44</a> <span class="relationship">supports</span><br><a href="https://www.jta.org/archive/lise-meitner-dead-at-89-nuclear-physicist-fled-from-nazi-germany" target="_blank" rel="noreferrer">Lise Meitner Dead at 89, Nuclear Physicist Fled from Nazi Germany. Daily bulletin, 29 October 1968</a> <span class="relationship">disputes</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Broken left hip from osteoporosis: fell from standing height, fixed with a nail the next day; seven weeks ago at the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Risk of falling again: one fall in the past year, slow walk, weak legs</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hears poorly on both sides, worse in the past two years; not yet tested</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cigarettes for more than 60 years, ten a day at the first visit; dependent on nicotine</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Poor sleep since the operation, with a sleeping tablet (zolpidem) every night</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Lost 3.5 kg since the fracture</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0016</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Heart attack three years ago, treated with a stent; no chest pain since, normal pumping of the heart</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hearing loss of the inner ear on both sides, moderate to severe; hearing aids</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Abscess at the root of a lower right molar</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Osteoporosis with a healed hip fracture, treated with denosumab every six months</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0012</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.1 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>92 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>294 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.85 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>65 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.3 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Magnesium [Mass/volume] in Serum or Plasma</td>
+    <td>2 mg/dL<div class="muted">Reference 1.6-2.6 mg/dL</div></td>
+    <td>http://loinc.org · 19123-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>134 U/L (high)<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Parathyrin.intact [Mass/volume] in Serum or Plasma</td>
+    <td>54 pg/mL<div class="muted">Reference 10-65 pg/mL</div></td>
+    <td>http://loinc.org · 2731-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>24 ng/mL (low)<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>66 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>DXA Femur - right [T-score] Bone density</td>
+    <td>-3.2 (low)<div class="muted">Reference -1.0 or higher is normal; -2.5 or lower is osteoporosis</div></td>
+    <td>http://loinc.org · 80947-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>DXA Lumbar spine [T-score] Bone density</td>
+    <td>-2.3 (low)<div class="muted">Reference -1.0 or higher is normal; -2.5 or lower is osteoporosis</div></td>
+    <td>http://loinc.org · 38267-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-03</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.7 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>65 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.2 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Magnesium [Mass/volume] in Serum or Plasma</td>
+    <td>2 mg/dL<div class="muted">Reference 1.6-2.6 mg/dL</div></td>
+    <td>http://loinc.org · 19123-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>108 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>33 ng/mL<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - right --500 Hz</td>
+    <td>40 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89025-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - right --1000 Hz</td>
+    <td>45 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89017-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - right --2000 Hz</td>
+    <td>60 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89019-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - right --4000 Hz</td>
+    <td>75 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89023-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - left --500 Hz</td>
+    <td>45 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89024-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - left --1000 Hz</td>
+    <td>50 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89016-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - left --2000 Hz</td>
+    <td>65 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89018-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hearing threshold Ear - left --4000 Hz</td>
+    <td>80 dB (high)<div class="muted">Reference 25 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89022-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Total score [Mini-Cog]</td>
+    <td>4</td>
+    <td>http://loinc.org · 72233-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.87 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>64 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.3 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.4 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>38 ng/mL<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-01-20</td><td>Body height</td><td>155 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Body weight</td><td>46.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Body mass index (BMI) [Ratio]</td><td>19.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Systolic blood pressure</td><td>132 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body height</td><td>155 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body weight</td><td>46.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body mass index (BMI) [Ratio]</td><td>19.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Systolic blood pressure</td><td>130 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Body height</td><td>155 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Body weight</td><td>47.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Body mass index (BMI) [Ratio]</td><td>19.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body height</td><td>155 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body weight</td><td>47.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body mass index (BMI) [Ratio]</td><td>19.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body temperature</td><td>36.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body height</td><td>155 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body weight</td><td>48.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>20.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Systolic blood pressure</td><td>130 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body height</td><td>155 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body weight</td><td>49.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body mass index (BMI) [Ratio]</td><td>20.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Physicist, retired. Lives alone in a second-floor flat with an elevator. A neighbor has a key and looks in every evening. She speaks German, Swedish and English and wants the visits in English</li><li><span class="badge grade-S" title="Synthetic">S</span> The fall: seven weeks ago in her study in the evening. She turned to pick up a journal, caught her foot in the reading-lamp cord and fell on her left side. No faint, no dizziness, no blow to the head. She lay for 20 minutes until the neighbor came. One fall in the past year</li><li><span class="badge grade-S" title="Synthetic">S</span> Hospital and rehabilitation, by letter: nail in the left thigh bone the next day, full weight allowed from the start. One night of confusion after the operation, then clear. Hemoglobin 9.6 g/dL and LDL cholesterol 64 mg/dL on leaving the hospital. Injections against clots ended after 35 days. Home one week ago</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing: worse for two years. She asks people to repeat, has given up concerts and avoids the telephone. She heard little of what was said in the hospital and nodded. No hearing aids, no pain, no spinning, no ringing</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: since her twenties, for a long time 20 or more a day, now ten. First one about 45 minutes after waking. None in the hospital for five days, then again. She has never tried to stop and says that at her age it hardly pays</li><li><span class="badge grade-S" title="Synthetic">S</span> Sleep: the hospital gave her a tablet on the second night, and it was never stopped. She is unsteady when she gets up at night to pass urine, once or twice</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: coffee and toast in the morning, soup at noon, little in the evening because carrying a plate with a walker is hard. About 800 mg of calcium a day. Weight before the fracture 50 kg. A glass of wine about twice a month</li><li><span class="badge grade-S" title="Synthetic">S</span> X-rays and radioactive substances: handled for decades. Never radiation treatment</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Before the fall: walked two miles a day without a stick, did her own shopping. Now: walks indoors with a walker, dresses and washes herself with a stool, cannot carry food, has not been outside alone. A physical therapist comes twice a week</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Clear, exact and dryly humorous when she can hear; memory and attention good in conversation. We spoke face to face in a quiet room with a pocket amplifier, and she repeated the plan. PHQ-2 score 1. Slim; blood pressure 132/70 sitting, 126/70 after standing for three minutes, no dizziness. Scar on the left hip closed and dry. Left hip bends to 95 degrees, mild ache at the end of the movement; legs the same length. Left thigh muscle weaker than the right. Walks with the walker, short steps on the left. Timed Up and Go 22 seconds. Cannot rise from a chair without using her arms, so the chair stand test counts 0. Ear canals clear. Heart regular, no murmur; lungs clear. Calves soft and equal. Feeling and reflexes normal, no weakness of face or arms. Vision with glasses 20/30. Mouth: her own teeth, an old crown on a lower right molar, no sores. Back straight, no pain on tapping the spine; 3 cm shorter than in her passport</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Aspirin 81 mg, one tablet a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Atorvastatin 40 mg, one tablet a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Zolpidem 5 mg, one tablet every night, started in the hospital</li><li><span class="badge grade-S" title="Synthetic">S</span> Zolpidem 5 mg every second night for one week, then stop</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, one tablet when needed for pain, no more than four a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Vitamin D3 25 micrograms (1000 units), one tablet a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Calcium carbonate 1250 mg (500 mg of calcium), one tablet a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Denosumab 60 mg injection under the skin every six months</li><li><span class="badge grade-S" title="Synthetic">S</span> Nicotine 2 mg lozenges for twelve weeks, fewer from week seven on</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Left hip fracture fixed with a long nail in the thigh bone</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan of the right hip and the lower spine, with a side view of the spine</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing test</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing aids fitted on both sides</li><li><span class="badge grade-S" title="Synthetic">S</span> Root canal treatment of a lower right molar</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2019-05-14: Tdap vaccine</li><li><span class="badge grade-S" title="Synthetic">S</span> 2020-02-11: Shingles vaccine, first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2020-06-09: Shingles vaccine, second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2023-04-18: Pneumococcal conjugate vaccine (PCV20)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2025-10-07: Influenza vaccine, high dose, last season</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-04: RSV vaccine, one dose</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> January 1916: Eczema on both hands during her work as an X-ray nurse; almost healed with treatment <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> From 1915 on: Work without protection against X-rays, then decades with radioactive substances <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> After 1960: Growing deafness <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> December 1964: Heart attack, followed by a stay in a nursing home <span class="muted">(CLM-0010, CLM-0011)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1967: Broken hip after a fall <span class="muted">(CLM-0012)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died of the effects of a cancer; kind and age not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> father: Died in December 1910; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Walk outdoors to the river, about half a mile, with a stick</td><td>2026-06-16</td><td>completed</td><td>Reached; she goes three times a week</td></tr>
+  <tr><td>No second fall</td><td>2026-08-04</td><td>completed</td><td>None in six months; one stumble, caught at the rail</td></tr>
+  <tr><td>Follow a conversation with two people at a table</td><td>2026-06-16</td><td>completed</td><td>Reached with the hearing aids; a restaurant is still hard</td></tr>
+  <tr><td>Weight back to at least 49 kg</td><td>2026-08-04</td><td>completed</td><td>49.4 kg</td></tr>
+  <tr><td>No cigarettes</td><td>2026-08-04</td><td>completed</td><td>None for six months</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Geriatrics consultation in two weeks, with a bone density scan the same morning</td><td>completed</td><td>GL-SFP-2020, GL-CMID-2026</td></tr>
+  <tr><td>Look for other causes of weak bones: blood tests for calcium, vitamin D, parathyroid, thyroid and kidneys</td><td>completed</td><td>GL-CMID-2026, GL-BHOF-2022</td></tr>
+  <tr><td>Vitamin D 1000 units and one calcium tablet a day</td><td>in-progress</td><td>GL-BHOF-2022</td></tr>
+  <tr><td>Sleeping tablet: every second night for one week, then stop. Lamp and clear path to the bathroom, no coffee after noon</td><td>completed</td><td>GL-BEERS-2023, GL-LABEL-ZOLPIDEM</td></tr>
+  <tr><td>Physical therapy at home twice a week, with leg-strength and balance exercises every day</td><td>in-progress</td><td>GL-SFP-2020, GL-HOME-EXERCISE-2024, GL-USPSTF-AB</td></tr>
+  <tr><td>Food: a nourishing drink twice a day between meals, something with protein at each meal, meals brought to the table by a cart instead of by hand</td><td>completed</td><td>GL-ESPEN-2022</td></tr>
+  <tr><td>Hearing test. Until then: talk face to face, one person at a time, and everything important in writing</td><td>completed</td><td>GL-AAFP-HEARING-2019</td></tr>
+  <tr><td>Home visit by an occupational therapist: cords, rugs, light, grab bars; an alarm button on the wrist</td><td>completed</td><td>GL-BHOF-2022, GL-USPSTF-AB</td></tr>
+  <tr><td>Denosumab 60 mg under the skin every six months, first dose at the two-week review. Calcium before each dose and 10 to 14 days after it</td><td>in-progress</td><td>GL-LABEL-DENOSUMAB, GL-SFP-2020, GL-BHOF-2022, GL-CMID-2026</td></tr>
+  <tr><td>Never let more than seven months pass between two injections. If the treatment ever ends, another bone medicine must follow</td><td>in-progress</td><td>GL-CMID-2026, GL-LABEL-DENOSUMAB, GL-DENOSUMAB-STOP-2022</td></tr>
+  <tr><td>No cigarettes from the two-week review on; nicotine lozenges 2 mg for twelve weeks, and a letter or visit in the first week instead of a call</td><td>completed</td><td>GL-LABEL-LOZENGE, GL-MERCK-SMOKING, GL-USPSTF-AB</td></tr>
+  <tr><td>Every appointment and every change by letter and text message, never by voice call alone; she confirms in writing</td><td>in-progress</td><td>GL-AAFP-HEARING-2019</td></tr>
+  <tr><td>Hearing aids for both sides, a telephone that shows the words, and a signal light for the door</td><td>completed</td><td>GL-AAFP-HEARING-2019, GL-HEARING-FALLS-2026</td></tr>
+  <tr><td>Dentist told in writing about denosumab: save teeth where possible, do not pause the injections, dental check every six months</td><td>in-progress</td><td>GL-ADA-BONE-MEDICINE</td></tr>
+  <tr><td>Balance and strength group twice a week, and home exercises for good</td><td>in-progress</td><td>GL-USPSTF-AB, GL-HOME-EXERCISE-2024</td></tr>
+  <tr><td>Next bone density scan one to two years after the start of treatment</td><td>scheduled</td><td>GL-BHOF-2022, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-01-20</strong> — New-patient visit one week after coming home from rehabilitation for a broken hip <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-03</strong> — Two-week review of tests, with the geriatrics consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-03</strong> — Six-week review: walking, hearing and blood tests, three months after the fracture <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-04-21</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-06-16</strong> — Subsequent annual wellness visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-08-04</strong> — Six-month review of bones, falls and life at home <span class="muted">(ENC-004)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Geriatrics (recovery after hip fracture) referral</a></li><li><a href="notes/consult-01.md">Geriatrics (recovery after hip fracture) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Geriatrics (recovery after hip fracture) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Geriatrics (recovery after hip fracture) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://aip.brightspotcdn.com/0a/53/3dabc01f896ab29df72d7f7a904a/lise-meitner-1878-1968.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner, 1878-1968. Biographical Memoirs of Fellows of the Royal Society 1970;16:405-420</a></td>
+    <td>Royal Society; copy at the American Institute of Physics</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://aip.brightspotcdn.com/PTO.v21.i12.101_1.online.pdf" target="_blank" rel="noreferrer">Frisch OR. Lise Meitner Dies; Nuclear-Physics Pioneer. Physics Today, December 1968, p. 101</a></td>
+    <td>American Institute of Physics</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.jta.org/archive/lise-meitner-dead-at-89-nuclear-physicist-fled-from-nazi-germany" target="_blank" rel="noreferrer">Lise Meitner Dead at 89, Nuclear Physicist Fled from Nazi Germany. Daily bulletin, 29 October 1968</a></td>
+    <td>Jewish Telegraphic Agency</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://austriaca.at/0xc1aa5572_0x00248a3b.pdf" target="_blank" rel="noreferrer">Lemmerich J (ed.). Bande der Freundschaft: Lise Meitner - Elisabeth Schiemann, kommentierter Briefwechsel 1911-1947 [Bonds of Friendship: annotated letters]</a></td>
+    <td>Austrian Academy of Sciences Press</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://lms-stuhr.de/wp-content/uploads/2019/11/A-Meitner.pdf" target="_blank" rel="noreferrer">Kerner C. Das Geheimnis einer Pfütze [The secret of a puddle]. Die Zeit, 23 October 2008, no. 44</a></td>
+    <td>Die Zeit; school copy, Lise-Meitner-Schule Stuhr</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://epub.jku.at/obvulihs/download/pdf/5457062" target="_blank" rel="noreferrer">Tax J. Auf den Spuren von Pionierinnen [On the trail of women pioneers]. Diploma thesis</a></td>
+    <td>JKU Linz (university library)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.aps.org/apsnews/2015/02/1939-meitner-frisch-nuclear-fission" target="_blank" rel="noreferrer">This Month in Physics History: Meitner and Frisch on nuclear fission. APS News, February 2015</a></td>
+    <td>American Physical Society</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the choice of denosumab, its start with vitamin D at 24 ng/mL, the tooth abscess treated without an antibiotic at 89, and smoking stopped one week after the sleeping tablet.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Heart attack, deafness, hip fracture and nursing home rest on her nephew&#39;s memoir. The small strokes rest on later authors without a date. No hospital notes and no death certificate were found.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Exile is told in one factual line, the prize of 1944 neutrally. Deafness and age are described without pity.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML109&amp;title=%5BHR-ML109%5D%20Lise%20Meitner%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML109", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
