@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gerty Cori — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Gerty Cori</h1>
+    <div>Case HR-ML116-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>15 August 1896 – 26 October 1957</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1896-08-15</div>
+        <div class="card"><div class="label">Index visit</div>1947-06-09 at age 50</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML116-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Recognize a disease of the bone marrow behind a new anemia: a large spleen, night sweats, teardrop cells and young cells in the blood, with full iron stores. Name primary myelofibrosis by its criteria, and score its risk. Choose a JAK inhibitor with the anemia in mind. Type the blood fully before the first transfusion. Send fever during a JAK inhibitor to hospital when the numbers are bad. Open the door to a transplant center early without pushing the patient through it. Keep a scientist at her work. And do not let a patient who is a physician become her own postman: here a low blood count went to her and not to the clinic. The modern episode is synthetic. Her marrow disease, the transfusions and ten years of work with the illness are documented; its cause is not known.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML116-TD&amp;title=%5BHR-ML116-TD%5D%20Gerty%20Cori%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>15 August 1896</td><td>Born in Prague.</td><td>CLM-0001</td></tr>
+  <tr><td>1920</td><td>Doctor of medicine; marries Carl Cori.</td><td>CLM-0002</td></tr>
+  <tr><td>1920 to 1922</td><td>Works at a children&#39;s hospital in Vienna; xerophthalmia from poor food, healed.</td><td>CLM-0003</td></tr>
+  <tr><td>1922</td><td>Moves to Buffalo, New York. Early work includes X-rays.</td><td>CLM-0004, CLM-0005</td></tr>
+  <tr><td>1931</td><td>Moves to St. Louis; research fellow on a token salary.</td><td>CLM-0006</td></tr>
+  <tr><td>1936</td><td>Birth of her only child.</td><td>CLM-0007</td></tr>
+  <tr><td>Summer 1947</td><td>First symptoms; a disease of the bone marrow with anemia is found the same year. Full professor in July.</td><td>CLM-0009, CLM-0010, CLM-0011, CLM-0012, CLM-0013</td></tr>
+  <tr><td>10 December 1947</td><td>Receives the Nobel Prize in Stockholm.</td><td>CLM-0013</td></tr>
+  <tr><td>1947 to 1957</td><td>Treatments in several countries, transfusions with antibodies, removal of the spleen; goes on working.</td><td>CLM-0014, CLM-0015, CLM-0016, CLM-0017, CLM-0018, CLM-0019</td></tr>
+  <tr><td>26 October 1957</td><td>Dies at home in St. Louis.</td><td>CLM-0020</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born on 15 August 1896 in Prague, then in Austria-Hungary, the eldest of three sisters in a Jewish family. Her father was a chemist who managed sugar refineries.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.nobelprize.org/prizes/medicine/1947/cori-gt/biographical/" target="_blank" rel="noreferrer">Gerty Cori: Biographical (from Nobel Lectures, Physiology or Medicine 1942-1962)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11472862/" target="_blank" rel="noreferrer">Tahir S, Tahir S, Ganti L. Breaking Barriers: The Life and Legacy of Gerty Cori in Biochemical Research. Cureus 2024;16:e69409 (PMID 39403641)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/11616221/" target="_blank" rel="noreferrer">Larner J. Gerty Theresa Cori: August 8, 1896-October 26, 1957. Biogr Mem Natl Acad Sci 1992;61:111-135 (PMID 11616221)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She studied medicine at the German University of Prague and became a doctor of medicine in 1920. The same year she married her fellow student Carl Cori.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.nobelprize.org/prizes/medicine/1947/cori-gt/biographical/" target="_blank" rel="noreferrer">Gerty Cori: Biographical (from Nobel Lectures, Physiology or Medicine 1942-1962)</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 1920 to 1922 she worked at a children&#39;s hospital in Vienna. Food was scarce. By one account she refused the supplements offered to staff because the patients needed them more. She developed xerophthalmia, an eye disease from lack of vitamin A, and recovered on a better diet.</strong><div class="muted">The only illness recorded before the marrow disease.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori/" target="_blank" rel="noreferrer">Carl Ferdinand Cori and Gerty Theresa Cori</a> <span class="relationship">supports</span><br><a href="https://www.amphilsoc.org/blog/nobel-prize-biochemist-gerty-t-cori" target="_blank" rel="noreferrer">Nobel Prize Biochemist Gerty T. Cori</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1922 the couple moved to Buffalo, New York, where both worked at the state institute for cancer research. They became citizens in 1928.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.nobelprize.org/prizes/medicine/1947/cori-gt/biographical/" target="_blank" rel="noreferrer">Gerty Cori: Biographical (from Nobel Lectures, Physiology or Medicine 1942-1962)</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In her early working years she studied the effects of X-rays on the skin and on the metabolism of organs, and was herself exposed.</strong><div class="muted">No dose is known. One source places this work in Buffalo, the other in her first job after medical school.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span><br><a href="https://www.amphilsoc.org/blog/nobel-prize-biochemist-gerty-t-cori" target="_blank" rel="noreferrer">Nobel Prize Biochemist Gerty T. Cori</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1931 they moved to Washington University in St. Louis. A rule against employing two members of one family meant that she was taken on as a research fellow at a tenth of her husband&#39;s salary. She became associate professor in 1943.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11472862/" target="_blank" rel="noreferrer">Tahir S, Tahir S, Ganti L. Breaking Barriers: The Life and Legacy of Gerty Cori in Biochemical Research. Cureus 2024;16:e69409 (PMID 39403641)</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori/" target="_blank" rel="noreferrer">Carl Ferdinand Cori and Gerty Theresa Cori</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her only child was born in 1936. She worked until she was admitted to the maternity hospital and was back in the laboratory three days after the birth.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11472862/" target="_blank" rel="noreferrer">Tahir S, Tahir S, Ganti L. Breaking Barriers: The Life and Legacy of Gerty Cori in Biochemical Research. Cureus 2024;16:e69409 (PMID 39403641)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She loved skiing and mountain climbing.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori/" target="_blank" rel="noreferrer">Carl Ferdinand Cori and Gerty Theresa Cori</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1947 she began to feel the first symptoms of her illness.</strong><div class="muted">This is the starting point of the modern episode. No source opened says what the first symptoms were.</div></td>
+    <td>probable</td>
+    <td><a href="https://jewishvirtuallibrary.org/jsource/biography/cori.html" target="_blank" rel="noreferrer">Gerty Theresa Radnitz Cori</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The disease was found in 1947: a disease of the bone marrow with severe anemia. The anemia lasted ten years.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/corimem.htm" target="_blank" rel="noreferrer">Gerty Cori Memorabilia, Missouri Women in the Health Sciences</a> <span class="relationship">supports</span><br><a href="https://www.amphilsoc.org/blog/nobel-prize-biochemist-gerty-t-cori" target="_blank" rel="noreferrer">Nobel Prize Biochemist Gerty T. Cori</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/legacy-exhibits/oral/transcripts/cori.html" target="_blank" rel="noreferrer">Oral History Transcript: Carl F. Cori (interview of 18 October 1982)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Her disease was primary myelofibrosis in today&#39;s terms.</strong><div class="muted">Myelosclerosis is an older name for the same disease. No marrow report was found, and one source calls the anemia unidentified.</div></td>
+    <td>probable</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori/" target="_blank" rel="noreferrer">Carl Ferdinand Cori and Gerty Theresa Cori</a> <span class="relationship">supports</span><br><a href="https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/" target="_blank" rel="noreferrer">Women who changed science: Gerty Cori</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The X-rays of her early work may have caused or favored the disease.</strong><div class="muted">A theory that cannot be tested. Radiation has been linked to myelofibrosis only in a small number of patients.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.amphilsoc.org/blog/nobel-prize-biochemist-gerty-t-cori" target="_blank" rel="noreferrer">Nobel Prize Biochemist Gerty T. Cori</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She became full professor in July 1947. In December she received the Nobel Prize in Physiology or Medicine in Stockholm, with her husband and Bernardo Houssay. She was the first American woman to receive this prize.</strong><div class="muted">One source puts the promotion two months after the prize; the university library&#39;s date is used.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/HoussayMemCori.htm" target="_blank" rel="noreferrer">Houssay BA. Memorial to Gerty Theresa Cori, 15 December 1957</a> <span class="relationship">supports</span><br><a href="https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/" target="_blank" rel="noreferrer">Women who changed science: Gerty Cori</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The couple looked for a treatment in many countries, and she tried several, some with harmful side effects.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She came to depend on blood transfusions. The whole blood of that time made her body form antibodies, and transfusions made her very ill.</strong><div class="muted">It anchors the plan in the modern episode to type her blood fully before the first transfusion.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span><br><a href="https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/" target="_blank" rel="noreferrer">Women who changed science: Gerty Cori</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At some point her spleen was removed.</strong><div class="muted">The year was not found. That it prolonged her working years is the author&#39;s opinion.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span><br><a href="https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/" target="_blank" rel="noreferrer">Women who changed science: Gerty Cori</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She kept working in the laboratory with her own hands, more or less until the year that she died. In this time she identified four types of glycogen storage disease in children.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beckerexhibits.wustl.edu/legacy-exhibits/oral/transcripts/cori.html" target="_blank" rel="noreferrer">Oral History Transcript: Carl F. Cori (interview of 18 October 1982)</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/HoussayMemCori.htm" target="_blank" rel="noreferrer">Houssay BA. Memorial to Gerty Theresa Cori, 15 December 1957</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the later years she needed help to get from room to room, and at times her husband carried her in the laboratory.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/" target="_blank" rel="noreferrer">Women who changed science: Gerty Cori</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In public she rarely spoke of her illness. To a friend she once said: &#39;If something like this happens to you, it would be better if a ton of bricks fell on you.&#39;</strong><div class="muted">A sentence about despair. It is quoted once and nothing is concluded from it.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died at home in St. Louis on 26 October 1957, aged 61, of the marrow disease. One source names kidney failure.</strong><div class="muted">The date is certain. The last cause is given by one source only.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/corimem.htm" target="_blank" rel="noreferrer">Gerty Cori Memorabilia, Missouri Women in the Health Sciences</a> <span class="relationship">supports</span><br><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/HoussayMemCori.htm" target="_blank" rel="noreferrer">Houssay BA. Memorial to Gerty Theresa Cori, 15 December 1957</a> <span class="relationship">supports</span><br><a href="https://www.amphilsoc.org/blog/nobel-prize-biochemist-gerty-t-cori" target="_blank" rel="noreferrer">Nobel Prize Biochemist Gerty T. Cori</a> <span class="relationship">supports</span><br><a href="https://jewishvirtuallibrary.org/jsource/biography/cori.html" target="_blank" rel="noreferrer">Gerty Theresa Radnitz Cori</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Anemia with breathlessness, hemoglobin 9.3 g/dL at the first visit, cause not known then</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009, CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Enlarged spleen, 7 cm below the ribs at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Drenching night sweats for two months before the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Past work with X-rays without proper shielding, in her late twenties</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Primary myelofibrosis, overt stage, with a JAK2 V617F mutation; DIPSS 3 points, intermediate-2 risk</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Anemia caused by the marrow disease</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pneumonia of the right lower lung during treatment with a JAK inhibitor, treated in hospital</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Weakened defense against infection from the JAK inhibitor</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>9.3 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>13.2 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>412 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Reticulocytes/Erythrocytes in Blood</td>
+    <td>1.4%<div class="muted">Reference 0.5-1.5%</div></td>
+    <td>http://loinc.org · 4679-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>186 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>540 U/L (high)<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>6.8 mg/dL<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.78 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>92 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>30 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-09</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-30</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>8.9 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-30</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>12.8 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-30</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>9.1 10*3/uL (high)<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-30</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>398 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-06-30</td>
+    <td>Erythropoietin (EPO) [Units/volume] in Serum or Plasma</td>
+    <td>164 mU/mL (high)<div class="muted">Reference 4-26 mU/mL</div></td>
+    <td>http://loinc.org · 15061-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-07-28</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>6.8 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-07-28</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>15.9 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-07-28</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>246 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>8</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>8.7 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>10.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>7 10*3/uL<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>231 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>430 U/L (high)<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>34 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>36 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-08-25</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>84 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-09-22</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-09-22</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>9.4 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-09-22</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>222 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-09-22</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>30 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-09-22</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>33 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-09-22</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.2 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>9.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>214 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>352 U/L (high)<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>6.2 mg/dL<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>28 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>30 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1947-10-27</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>89 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1947-06-09</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Body weight</td><td>55.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>21.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Heart rate</td><td>98 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Body temperature</td><td>37.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Body weight</td><td>54.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Body mass index (BMI) [Ratio]</td><td>21.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Heart rate</td><td>96 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Body temperature</td><td>37 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-06-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Body weight</td><td>54.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Systolic blood pressure</td><td>102 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Diastolic blood pressure</td><td>60 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Heart rate</td><td>118 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Respiratory rate</td><td>24 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Body temperature</td><td>38.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-07-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>91 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Body weight</td><td>54.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>21.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Heart rate</td><td>90 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Body weight</td><td>55.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Body mass index (BMI) [Ratio]</td><td>21.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-09-22</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Body weight</td><td>57 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Body mass index (BMI) [Ratio]</td><td>22.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1947-10-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The complaint at the first visit: on a mountain walk four weeks earlier she had to stop at every bend, which had never happened to her. By the visit she stopped on the second flight of stairs. She was tired by noon. She was full after half a plate, with a weight under the left ribs. For two months she had woken in a wet nightshirt and had had to change it. She had lost 3 kg since the winter without trying</li><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit no bleeding: no black stools, no blood in the urine, no bruises. Last period 14 months before that visit. She eats meat twice a week. No fever, no journey to the tropics</li><li><span class="badge grade-S" title="Synthetic">S</span> Work: a biochemist who runs a laboratory and does her own experiments at the bench; before the treatment, six days a week. The laboratory is on the third floor</li><li><span class="badge grade-S" title="Synthetic">S</span> X-rays: in her late twenties she worked for some years with an X-ray machine. There was little shielding and no badge. She has never had radiation as a treatment</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: a glass of wine on Sundays. No drugs. Tobacco habits of the real person were not found in the sources read</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: German is her first language and she works in English. An interpreter was offered; she does not need one, but wants the word for a diagnosis in both languages</li><li><span class="badge grade-S" title="Synthetic">S</span> How she wants to be treated: as a patient. She is a physician herself and will want to see every slide, but she asks us not to leave decisions or results with her because of it. She wishes to be called Dr. Cori</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit independent in all daily tasks. Two flights of stairs with a stop; before the illness, a day in the mountains</li><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit pale and slim. Spleen felt 7 cm below the left ribs, firm, not tender; liver edge 1 cm below the right ribs. No enlarged lymph nodes. No bruises or tiny skin bleeds. Tongue normal. Heart fast and regular with a soft flow murmur; lungs clear; no swelling of the legs. No joint swelling. Skin of the hands normal</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, quick, dry humor. Asks what we think before we have said it</li><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit PHQ-9 score 5, for tiredness and broken sleep; no thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Momelotinib 200 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Momelotinib 150 mg tablet, one daily, restarted at a lower dose after the pneumonia</li><li><span class="badge grade-S" title="Synthetic">S</span> Momelotinib 200 mg tablet, one daily, full dose again</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the abdomen: spleen 17 cm long, liver slightly enlarged, veins of the liver and spleen open, no enlarged lymph nodes</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone marrow biopsy from the hip bone. The needle drew no fluid (dry tap). The core shows a crowded marrow with clusters of large, abnormal platelet-forming cells and dense fiber, grade 2 of 3; blasts below 5 percent</li><li><span class="badge grade-S" title="Synthetic">S</span> Gene tests on blood: JAK2 V617F found; no BCR::ABL1; none of the high-risk changes in ASXL1, EZH2, SRSF2, IDH1 or IDH2</li><li><span class="badge grade-S" title="Synthetic">S</span> Chromosome analysis: normal female pattern</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B screening: surface antigen, core antibody and surface antibody all negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody screening: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV antigen and antibody screening: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Tuberculosis blood test (interferon-gamma release assay): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood type O, Rh positive; antibody screen negative; full type of the other blood groups recorded, among them K negative and E negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray in the hospital: shadow in the right lower lung, no fluid</li><li><span class="badge grade-S" title="Synthetic">S</span> Transfusion of two units of red cells in the hospital, one at a time, matched for K and E as well as ABO and Rh; no reaction</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Screening mammogram, both breasts: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Fecal immunochemical test for bowel cancer: negative</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1947-06-30: Shingles vaccine (recombinant), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 1947-06-30: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1947-09-22: Shingles vaccine (recombinant), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 1947-09-22: Influenza vaccine, this season, inactivated</li><li><span class="badge grade-S" title="Synthetic">S</span> 1947-10-27: Hepatitis B vaccine (HepB-CpG), dose 1 of 2</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1920 to 1922: Xerophthalmia from lack of vitamin A in a time of hunger, healed without lasting damage <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1920s: Work with X-rays in her early years; dose not known <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1936: Birth of one child; back at work after three days <span class="muted">(CLM-0007)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Chemist; illnesses and cause of death not recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> sister: Two younger sisters; no illness recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>The cause of the anemia has a name</td><td>1947-06-30</td><td>completed</td><td>Reached within three weeks</td></tr>
+  <tr><td>Hemoglobin of 10 g/dL or more without transfusion</td><td>1947-10-27</td><td>completed</td><td>Reached: 10.2 g/dL, no blood for nearly thirteen weeks</td></tr>
+  <tr><td>Burden of symptoms cut by half</td><td>1947-10-27</td><td>completed</td><td>Reached: total symptom score 19, from 46 before treatment</td></tr>
+  <tr><td>At the bench at least four days a week</td><td>1947-10-27</td><td>completed</td><td>Reached: five days, two of them short</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Hematology consultation within three weeks, with a bone marrow biopsy and gene tests before it</td><td>completed</td><td>GL-PMF-CRITERIA-2025, GL-CMID-2026</td></tr>
+  <tr><td>Ultrasound of the abdomen within a week of the first visit</td><td>completed</td><td>GL-PMF-CRITERIA-2025</td></tr>
+  <tr><td>No iron tablets: her stores are full</td><td>completed</td><td>GL-CMID-2026</td></tr>
+  <tr><td>The X-ray work goes into the chart with years and circumstances, and the word cause is not used</td><td>completed</td><td>GL-MF-CAUSES-2014</td></tr>
+  <tr><td>Every result goes to the clinic and is told to her by a clinician; she is never the only one who has it</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Momelotinib 200 mg once a day, with a blood count after two and four weeks and then monthly, and liver tests monthly for six months</td><td>in-progress</td><td>GL-FDA-MOMELOTINIB, GL-ONKOPEDIA-MF-2025, GL-MF-ANEMIA-2024</td></tr>
+  <tr><td>Red cells by transfusion below 7 g/dL, or above it for chest pain, breathlessness at rest or fainting: one unit at a time, matched for K and E as well</td><td>in-progress</td><td>GL-AABB-2023, GL-MF-ANTIBODIES-2023</td></tr>
+  <tr><td>Visit to a transplant center for advice and a donor search. Nothing is decided by going</td><td>in-progress</td><td>GL-EBMT-ELN-2024, GL-ONKOPEDIA-MF-2025</td></tr>
+  <tr><td>Fever of 38 degrees or more: a call at any hour and a visit the same day</td><td>in-progress</td><td>GL-FDA-MOMELOTINIB, GL-MF-INFECTION-2025</td></tr>
+  <tr><td>Work: a stool at the bench, the key to the freight elevator, and two mornings a week at home. A letter to her institute says what she needs and not why</td><td>in-progress</td><td></td></tr>
+  <tr><td>Blood drawn at her institute is ordered under the clinic&#39;s number. The nurse looks for each due count on the day after and calls the laboratory if it is missing</td><td>in-progress</td><td>GL-FDA-MOMELOTINIB</td></tr>
+  <tr><td>Travel plan for the lecture abroad: blood count in the week before, aisle seat, walks and water on the flight, medicine for the whole journey and a spare week in the hand luggage, a letter with diagnosis, blood type and phone numbers</td><td>scheduled</td><td>GL-CAA-ANEMIA, GL-FDA-MOMELOTINIB</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1947-06-09</strong> — Breathless on stairs, tired and full after a few bites <span class="muted">(ENC-001)</span></li>
+  <li><strong>1947-06-30</strong> — Three-week review on the day of the hematology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>1947-07-28</strong> — Same-day visit for fever and cough <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>1947-08-25</strong> — Eight-week review <span class="muted">(ENC-004)</span></li>
+  <li><strong>1947-09-22</strong> — Preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>1947-10-27</strong> — Care-plan review at four and a half months <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Hematology referral</a></li><li><a href="notes/consult-01.md">Hematology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Hematology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Hematology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://beckerexhibits.wustl.edu/legacy-exhibits/oral/transcripts/cori.html" target="_blank" rel="noreferrer">Oral History Transcript: Carl F. Cori (interview of 18 October 1982)</a></td>
+    <td>Bernard Becker Medical Library, Washington University School of Medicine</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm" target="_blank" rel="noreferrer">Gerty Theresa Cori (1896-1957), Missouri Women in the Health Sciences</a></td>
+    <td>Bernard Becker Medical Library, Washington University School of Medicine</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/corimem.htm" target="_blank" rel="noreferrer">Gerty Cori Memorabilia, Missouri Women in the Health Sciences</a></td>
+    <td>Bernard Becker Medical Library, Washington University School of Medicine</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://beckerexhibits.wustl.edu/mowihsp/bios/HoussayMemCori.htm" target="_blank" rel="noreferrer">Houssay BA. Memorial to Gerty Theresa Cori, 15 December 1957</a></td>
+    <td>Bernard Becker Medical Library, Washington University School of Medicine</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/" target="_blank" rel="noreferrer">Women who changed science: Gerty Cori</a></td>
+    <td>NobelPrize.org</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.nobelprize.org/prizes/medicine/1947/cori-gt/biographical/" target="_blank" rel="noreferrer">Gerty Cori: Biographical (from Nobel Lectures, Physiology or Medicine 1942-1962)</a></td>
+    <td>NobelPrize.org</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957" target="_blank" rel="noreferrer">Cori, Gerty T. (1896-1957), Women in World History</a></td>
+    <td>Gale, on Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.amphilsoc.org/blog/nobel-prize-biochemist-gerty-t-cori" target="_blank" rel="noreferrer">Nobel Prize Biochemist Gerty T. Cori</a></td>
+    <td>American Philosophical Society</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori/" target="_blank" rel="noreferrer">Carl Ferdinand Cori and Gerty Theresa Cori</a></td>
+    <td>Science History Institute</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11472862/" target="_blank" rel="noreferrer">Tahir S, Tahir S, Ganti L. Breaking Barriers: The Life and Legacy of Gerty Cori in Biochemical Research. Cureus 2024;16:e69409 (PMID 39403641)</a></td>
+    <td>Cureus</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://jewishvirtuallibrary.org/jsource/biography/cori.html" target="_blank" rel="noreferrer">Gerty Theresa Radnitz Cori</a></td>
+    <td>Jewish Virtual Library</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/11616221/" target="_blank" rel="noreferrer">Larner J. Gerty Theresa Cori: August 8, 1896-October 26, 1957. Biogr Mem Natl Acad Sci 1992;61:111-135 (PMID 11616221)</a></td>
+    <td>National Academy of Sciences, catalog record at PubMed</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check momelotinib as the first treatment, its pause and restart around the pneumonia, the transfusion matching, the transplant timing, and hospital care for the pneumonia.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The marrow disease, the anemia of ten years and the work until the last year are documented (D). Transfusions with antibodies and removal of the spleen rest mainly on one encyclopedia. The name primary myelofibrosis and the link with X-rays are R. No hospital paper was found.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-9 scores 5, 8 and 4 with no thoughts of self-harm. One documented sentence of despair is quoted once and marked sensitive. Unequal pay is stated as a fact.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML116-TD&amp;title=%5BHR-ML116-TD%5D%20Gerty%20Cori%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML116-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
