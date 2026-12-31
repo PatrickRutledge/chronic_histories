@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucrezia Borgia — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Lucrezia Borgia</h1>
+    <div>Case HR-RE030-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>27 April 1480 (proleptic Gregorian) – 4 July 1519 (proleptic Gregorian)</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1480-04-27</div>
+        <div class="card"><div class="label">Index visit</div>1508-04-20 at age 27</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-RE030-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Treat fever in the days after a birth as an infection until shown otherwise, not as milk coming in. Screen for sepsis in two steps, give antibiotics within the hour and look for organ harm. Know the signs of an infected womb, exclude the other sources, and choose clindamycin with gentamicin. Take two blood cultures first, and see what a late second one costs. Keep mother and baby together and nursing. Test diarrhea after clindamycin for C. difficile. Then care for what is left: low iron, fear, grief for earlier losses, a search for their cause without blame, and a plan for the next birth.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE030-TD&amp;title=%5BHR-RE030-TD%5D%20Lucrezia%20Borgia%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>27 April 1480 (18 April 1480, Julian)</td><td>Born, probably at Subiaco near Rome.</td><td>CLM-0001</td></tr>
+  <tr><td>early 1498 (Julian)</td><td>Letters speak of a birth; not agreed.</td><td>CLM-0012</td></tr>
+  <tr><td>February 1499 (Julian)</td><td>Lost a pregnancy after a fall.</td><td>CLM-0002</td></tr>
+  <tr><td>10 November 1499 (1 November 1499, Julian)</td><td>Birth of her son Rodrigo.</td><td>CLM-0003</td></tr>
+  <tr><td>July 1500 (Julian)</td><td>Fever after the attack on her second husband.</td><td>CLM-0004</td></tr>
+  <tr><td>July 1502 (Julian)</td><td>Fever in pregnancy during an epidemic.</td><td>CLM-0005</td></tr>
+  <tr><td>15 September 1502 (5 September 1502, Julian)</td><td>Stillborn daughter at seven months, then a life-threatening fever; cured by early October.</td><td>CLM-0006, CLM-0007</td></tr>
+  <tr><td>summer 1503 (Julian)</td><td>Two bouts of tertian fever.</td><td>CLM-0019</td></tr>
+  <tr><td>1504</td><td>Probably another loss.</td><td>CLM-0008</td></tr>
+  <tr><td>29 September 1505 (19 September 1505, Julian)</td><td>Birth of Alessandro and five hours of fever; the child lived about a month.</td><td>CLM-0009</td></tr>
+  <tr><td>January 1507 (Julian)</td><td>Loss of a pregnancy at about six weeks.</td><td>CLM-0010</td></tr>
+  <tr><td>14 April 1508 (4 April 1508, Julian)</td><td>Birth of a healthy son, Ercole.</td><td>CLM-0011</td></tr>
+  <tr><td>7 May 1508 (27 April 1508, Julian)</td><td>Found very well three weeks after the birth.</td><td>CLM-0013</td></tr>
+  <tr><td>4 September 1509 (25 August 1509, Julian)</td><td>Birth of Ippolito; more children followed. She governed while her husband was away.</td><td>CLM-0014, CLM-0018</td></tr>
+  <tr><td>24 June 1519 (14 June 1519, Julian)</td><td>Birth of Isabella Maria after two months of illness.</td><td>CLM-0015</td></tr>
+  <tr><td>4 July 1519 (24 June 1519, Julian)</td><td>Died in Ferrara, ten days after the birth.</td><td>CLM-0016, CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Lucrezia Borgia was born on 18 April 1480 (Julian calendar), a daughter of Rodrigo Borgia, later Pope Alexander VI, and Vannozza Catanei.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1499 she fell while running down a hill, another woman fell on her, and she lost a pregnancy, a girl.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 4, The Tragic Duchess of Bisceglie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 1 November 1499 she bore a son, Rodrigo. When she left Rome for Ferrara at the start of 1502 he stayed behind, in the care of a guardian.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In July 1500, after an attempt to kill her second husband, she was ill with a fever.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 4, The Tragic Duchess of Bisceglie</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In July 1502, in the sixth month or so of a hard pregnancy, she fell ill with fever while an epidemic of fever was in Ferrara. By early September she had sweats and chills every day.</strong><div class="muted">The month of pregnancy is counted back from a birth at seven months.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 8, A New Life</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 5 September 1502 (Julian) a daughter was stillborn at seven months. Lucrezia was then so ill that her physicians feared for her life. Two days later they bled her from the right foot. She relapsed on 13 September and was thought cured by early October.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 8, A New Life</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The illness of 1502 has been called puerperal fever, the old name for infection after birth. Its beginning two months before the birth, during an epidemic, means that another fever may have come first or stood beside it.</strong><div class="muted">The second sentence is this record&#39;s own remark. No test can decide.</div></td>
+    <td>possible</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 8, A New Life</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1504 she probably lost another pregnancy. The only written trace is a letter of condolence and hope from the poet Pietro Bembo.</strong></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 10, The Dark Marquis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 19 September 1505 (Julian) she bore a son, Alessandro, at Reggio. An hour later her legs were cold, and a fever followed that lasted five hours. The child was weak and died about a month old.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 11, Duchess of Ferrara</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In mid-January 1507 she lost a pregnancy of about six weeks. It was put down to standing for hours, carriage rides, a walk in masks and steep stairs, and her husband blamed her.</strong><div class="muted">Shown because blame after a loss still matters to care. No source shows that these things caused it.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 13, Horrors and Tears</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 4 April 1508 (Julian) she bore a healthy son, Ercole.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 13, Horrors and Tears</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Some letters of early 1498 say that she had borne a child. A boy known as the Infante Romano was born about then; who his parents were is not agreed.</strong><div class="muted">Not counted among her births in this record.</div></td>
+    <td>disputed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 4, The Tragic Duchess of Bisceglie</a> <span class="relationship">derived_from</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 27 April 1508 (Julian), three weeks after the birth, a visitor found her very well.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 13, Horrors and Tears</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 25 August 1509 (Julian) she bore another son, Ippolito, after a hard pregnancy. Three more children followed from 1514 to 1516, and a last in 1519.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 14, The Years of War, 1509-12</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In spring 1519 she was pregnant, weak and could not eat. On 14 June (Julian) she bore a daughter, Isabella Maria. In her last letter she wrote: &#39;I gave birth to a daughter, and hoped then to find relief from my sufferings, but I did not.&#39;</strong><div class="muted">Gregorovius writes in his own text that the child was stillborn; Bradford, after the ambassadors&#39; letters, says that she was alive and very weak.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 17, The End</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/borgiastheirenem0000hibb" target="_blank" rel="noreferrer">Hibbert C. The Borgias and Their Enemies, 1431-1519, chapter The Death of the Duchess</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After the birth she had a little fever. By 20 June she was in danger, with fits, a nosebleed, loss of speech and loss of sight. She died in Ferrara on the night of 24 June 1519 (Julian), at 39. Her husband wrote of continual fever for several days.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 17, The End</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Her last illness is usually read as an infection after childbirth.</strong><div class="muted">She was ill for two months before the birth. Bradford adds that the &#39;catarro&#39; of her husband&#39;s letter may have been tuberculosis.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">derived_from</span><br><a href="https://archive.org/details/borgiastheirenem0000hibb" target="_blank" rel="noreferrer">Hibbert C. The Borgias and Their Enemies, 1431-1519, chapter The Death of the Duchess</a> <span class="relationship">derived_from</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/31255674/" target="_blank" rel="noreferrer">Cavaillon JM, Chretien F. From septicemia to sepsis 3.0: from Ignaz Semmelweis to Louis Pasteur (PMID 31255674)</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As duchess of Ferrara she ran affairs of state in her husband&#39;s absence.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 14, The Years of War, 1509-12</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 11, Duchess of Ferrara</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In summer 1503 she had two bouts of tertian fever, a fever that returns every other day, and recovered.</strong><div class="muted">Tertian fever often meant malaria. The source does not say so of her.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 9, The Heavens Conspire</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died in August 1503 after about a week of fever and vomiting.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 9, The Heavens Conspire</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a> <span class="relationship">supports</span><br><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Infection of the lining of the womb after a vaginal birth (postpartum endometritis)</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006, CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Two earlier fevers after birth, one of them life-threatening, and earlier pregnancy losses</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0002, CLM-0006, CLM-0009, CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low blood count after birth (hemoglobin 9.4 g/dL)</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Iron deficiency anemia</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Diarrhea from C. difficile after antibiotics, first episode</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Repeated pregnancy loss, cause looked for</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0002, CLM-0006, CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Birth spacing with a progestin-only pill</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>19.4 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>9.4 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>82 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>286 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>14.8 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Lactate [Moles/volume] in Venous blood</td>
+    <td>1.4 mmol/L<div class="muted">Reference 0.7-1.8 mmol/L</div></td>
+    <td>http://loinc.org · 2519-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>aPTT in Platelet poor plasma by Coagulation assay</td>
+    <td>30 s<div class="muted">Reference 25-35 s</div></td>
+    <td>http://loinc.org · 14979-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>137 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>3.7 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.66 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>123 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-20</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>18 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-21</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>15.2 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-21</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>9.1 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-21</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>292 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-21</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>13.6 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.64 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-04-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>124 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>9.8 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>80 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>388 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>14 ng/mL (low)<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Iron saturation [Mass Fraction] in Serum or Plasma</td>
+    <td>9% (low)<div class="muted">Reference 20-50%</div></td>
+    <td>http://loinc.org · 2502-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.68 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>122 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-05</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>8</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>11.8 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.7 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-20</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>3.6 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-05-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>121 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-06-30</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.2 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-06-30</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>85 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-06-30</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>23 ng/mL (low)<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-06-30</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.6 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-06-30</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-08-25</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-08-25</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-10-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.2 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-10-20</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>88 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-10-20</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>48 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1508-10-20</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1508-04-20</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Body weight</td><td>62 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Body mass index (BMI) [Ratio]</td><td>24.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Systolic blood pressure</td><td>104 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Diastolic blood pressure</td><td>62 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Heart rate</td><td>118 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Respiratory rate</td><td>20 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Body temperature</td><td>38.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Body weight</td><td>62.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Body mass index (BMI) [Ratio]</td><td>24.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Heart rate</td><td>94 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Body temperature</td><td>37.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-04-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Body weight</td><td>60.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Body mass index (BMI) [Ratio]</td><td>23.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Body weight</td><td>58.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Body mass index (BMI) [Ratio]</td><td>23 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Heart rate</td><td>90 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Body temperature</td><td>37.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-05-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Body weight</td><td>58.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Body mass index (BMI) [Ratio]</td><td>22.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-06-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Body weight</td><td>58 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>22.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Body weight</td><td>57.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>22.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1508-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Runs a large household and stands in for her husband in public affairs; on leave since the birth</li><li><span class="badge grade-S" title="Synthetic">S</span> Married. A healthy newborn son at home. An older son lives far away with a guardian, and she misses him</li><li><span class="badge grade-S" title="Synthetic">S</span> Breastfeeds, day and night. Two women of the household help her; one sleeps in the next room</li><li><span class="badge grade-S" title="Synthetic">S</span> Never smoked. No wine since the pregnancy began. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Roman Catholic; faith steadies her. Speaks Italian and Spanish at home and is at ease in English; no interpreter wanted</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths and supports: quick to laugh, writes many letters, loves music and dancing, loyal friends</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent before the birth. Today she needs an arm to walk, because of chills and pain</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert and fully oriented, speaks in whole sentences. Frightened: after an earlier birth she had a fever that nearly killed her. No mood score today, since she is too ill for one; asked directly, no thoughts of death or of harming herself or the baby</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Clindamycin 900 mg into a vein every eight hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Gentamicin 300 mg into a vein once a day (5 mg/kg, kidney function normal)</li><li><span class="badge grade-S" title="Synthetic">S</span> Enoxaparin 40 mg under the skin once a day while on the ward</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, two every six hours as needed, no more than six tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Ferrous sulfate 325 mg tablet (65 mg of iron), one every other morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Vancomycin 125 mg capsule, one four times a day for ten days</li><li><span class="badge grade-S" title="Synthetic">S</span> Ferrous sulfate 325 mg tablet (65 mg of iron), one every other morning, restarted</li><li><span class="badge grade-S" title="Synthetic">S</span> Norethindrone 0.35 mg tablet, one a day at the same hour, without a break</li><li><span class="badge grade-S" title="Synthetic">S</span> Folic acid 0.4 mg tablet, one a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Blood culture taken before the first antibiotic dose</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine test by dipstick without white cells or nitrite; catheter urine sent for culture</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the pelvis through the vagina: womb large and tender under the probe, a little fluid in the cavity, no piece of placenta, no abscess</li><li><span class="badge grade-S" title="Synthetic">S</span> Admission to the postpartum ward, with the baby</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for C. difficile: antigen and toxins A and B positive</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood taken for the three antiphospholipid tests (lupus anticoagulant, anticardiolipin, anti-beta-2 glycoprotein I)</li><li><span class="badge grade-S" title="Synthetic">S</span> Three-dimensional ultrasound of the womb through the vagina: normal shape, no wall inside the cavity, thin lining</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1507-10-14: Influenza vaccine, last season</li><li><span class="badge grade-S" title="Synthetic">S</span> 1508-02-10: Tdap vaccine, in the pregnancy</li><li><span class="badge grade-S" title="Synthetic">S</span> 1508-10-20: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> February 1499 (Julian): Lost a pregnancy, a girl, after a fall <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> 10 November 1499: Birth of a living son <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> 15 September 1502: Daughter stillborn at seven months, with a life-threatening fever before and after the birth; recovered in about a month <span class="muted">(CLM-0005, CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> summer 1503: Two bouts of a fever that returned every other day; recovered <span class="muted">(CLM-0019)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1504: Probably another loss, known only from a letter <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 29 September 1505: Birth of a weak son who died about a month old; five hours of fever just after the birth <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> January 1507 (Julian): Lost a pregnancy at about six weeks; she was blamed for it <span class="muted">(CLM-0010)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: No illness recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> father: Died after about a week of fever and vomiting</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>No fever, a womb that no longer hurts, and home with the baby</td><td>1508-05-05</td><td>completed</td><td>No fever since the second day; home on the fourth day, with the baby</td></tr>
+  <tr><td>Breastfeeding goes on through the illness</td><td>1508-06-30</td><td>completed</td><td>She never stopped; the baby gains weight</td></tr>
+  <tr><td>Normal blood count and full iron stores</td><td>1508-10-20</td><td>completed</td><td>Hemoglobin 13.2 g/dL and ferritin 48 ng/mL</td></tr>
+  <tr><td>She knows when to call, and trusts that a call is right</td><td>1508-10-20</td><td>completed</td><td>She called on the third day of the diarrhea, and can say the fever rule by heart</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Obstetrics consultation the next morning on the ward; the obstetric team on duty admits her today</td><td>completed</td><td>GL-CMQCC-2020, GL-SMFM-67-2023</td></tr>
+  <tr><td>Sepsis screen at the door, then blood tests for organ harm; antibiotics within the hour without waiting for the results</td><td>completed</td><td>GL-CMQCC-2020, GL-SMFM-67-2023</td></tr>
+  <tr><td>Clindamycin 900 mg every eight hours and gentamicin 300 mg once a day into a vein, until she has had no fever for at least 24 to 48 hours</td><td>completed</td><td>GL-CMQCC-2020, GL-COCHRANE-ENDOM-2015, GL-FDA-CLINDAMYCIN, GL-FDA-GENTAMICIN</td></tr>
+  <tr><td>One liter of fluid into a vein now; pulse, blood pressure, temperature and breathing every 30 minutes until the lactate is known, then every two hours; urine measured</td><td>completed</td><td>GL-CMQCC-2020</td></tr>
+  <tr><td>Clot prevention on the ward: walking, and enoxaparin 40 mg once a day</td><td>completed</td><td>GL-FDA-ENOXAPARIN</td></tr>
+  <tr><td>Baby stays with her, and breastfeeding goes on; his stools and mouth are watched while she has antibiotics</td><td>completed</td><td>GL-CMQCC-2020, GL-FDA-CLINDAMYCIN</td></tr>
+  <tr><td>New ward rule: two blood cultures from two places before the first dose, with the vein team called at once if the first try fails, and never a delay of the antibiotic beyond the hour</td><td>in-progress</td><td>GL-CMQCC-2020</td></tr>
+  <tr><td>Written fever plan for home: 38.0 °C or more in the first weeks after a birth means a call the same hour, whatever the reason seems to be</td><td>completed</td><td>GL-CDC-HEARHER, GL-CMQCC-2020</td></tr>
+  <tr><td>Iron tablet every other morning until three months after the blood count is normal</td><td>completed</td><td>GL-AAFP-IDA-2025, GL-AAFP-IDA-2013, GL-CMID-2026</td></tr>
+  <tr><td>Counseling every two weeks for fear after the illness and grief for the children she lost</td><td>completed</td><td>GL-USPSTF-PERINATAL-2019, GL-ACOG-OCC10-2020</td></tr>
+  <tr><td>Vancomycin capsules for ten days; soap and water, and a cleaner that kills spores; no test after recovery</td><td>completed</td><td>GL-IDSA-CDI-2021, GL-CDC-CDIFF, GL-FDA-VANCOMYCIN</td></tr>
+  <tr><td>Antibiotic alert in the chart: diarrhea from C. difficile after clindamycin. Any later antibiotic only for a clear reason, with a stool test for new diarrhea</td><td>in-progress</td><td>GL-CDC-CDIFF</td></tr>
+  <tr><td>Search for a cause of the losses: antiphospholipid tests, thyroid test and an ultrasound of the shape of the womb</td><td>completed</td><td>GL-ESHRE-RPL-2022</td></tr>
+  <tr><td>Progestin-only pill until she wishes for another child</td><td>in-progress</td><td>GL-CDC-USMEC-2024, GL-CDC-USSPR-2024, GL-FDA-NORETHINDRONE</td></tr>
+  <tr><td>Folic acid 0.4 mg a day</td><td>in-progress</td><td>GL-USPSTF-FOLIC-2023</td></tr>
+  <tr><td>Plan for a next pregnancy: a first visit as soon as the test is positive, a birth plan that names the earlier infections, few internal examinations once the waters have broken, and the fever plan for home</td><td>in-progress</td><td>GL-CMQCC-2020, GL-COCHRANE-ENDOM-2015, GL-ESHRE-RPL-2022</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1508-04-20</strong> — Same-day visit six days after a birth: fever, chills and pain in the lower belly <span class="muted">(ENC-001)</span></li>
+  <li><strong>1508-04-21</strong> — Review on the ward the next morning, with the obstetrics consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>1508-05-05</strong> — Review three weeks after the birth <span class="muted">(ENC-003)</span></li>
+  <li><strong>1508-05-20</strong> — Same-day sick visit <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>1508-06-30</strong> — Full postpartum visit eleven weeks after the birth: recovery, mood, blood count, birth spacing and the earlier losses <span class="muted">(ENC-005)</span></li>
+  <li><strong>1508-08-25</strong> — Preventive visit: screening, vaccines, mood and advance care planning <span class="muted">(ENC-006)</span></li>
+  <li><strong>1508-10-20</strong> — Six-month care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Obstetrics (infection after childbirth) referral</a></li><li><a href="notes/consult-01.md">Obstetrics (infection after childbirth) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Obstetrics (infection after childbirth) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Obstetrics (infection after childbirth) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.gutenberg.org/files/20804/20804-h/20804-h.htm" target="_blank" rel="noreferrer">Gregorovius F. Lucretia Borgia, According to Original Documents and Correspondence of Her Day (translated by J. L. Garner)</a></td>
+    <td>Project Gutenberg, from the edition of D. Appleton, New York</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.treccani.it/enciclopedia/lucrezia-borgia-duchessa-di-ferrara_(Dizionario-Biografico)/" target="_blank" rel="noreferrer">Tamalio R. Lucrezia Borgia, duchessa di Ferrara [Lucrezia Borgia, duchess of Ferrara]</a></td>
+    <td>Dizionario Biografico degli Italiani, volume 66, Istituto della Enciclopedia Italiana (Treccani)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 4, The Tragic Duchess of Bisceglie</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 8, A New Life</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 9, The Heavens Conspire</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 10, The Dark Marquis</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 11, Duchess of Ferrara</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 13, Horrors and Tears</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 14, The Years of War, 1509-12</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://archive.org/details/lucreziaborgiali0000brad_d4i2" target="_blank" rel="noreferrer">Bradford S. Lucrezia Borgia: Life, Love and Death in Renaissance Italy, chapter 17, The End</a></td>
+    <td>Viking, 2004</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://archive.org/details/borgiastheirenem0000hibb" target="_blank" rel="noreferrer">Hibbert C. The Borgias and Their Enemies, 1431-1519, chapter The Death of the Duchess</a></td>
+    <td>Harcourt, 2008</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/31255674/" target="_blank" rel="noreferrer">Cavaillon JM, Chretien F. From septicemia to sepsis 3.0: from Ignaz Semmelweis to Louis Pasteur (PMID 31255674)</a></td>
+    <td>Microbes and Infection 2019;21:213-221</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check two antibiotics without ampicillin at the start, enoxaparin on the ward, vancomycin before fidaxomicin while nursing, and treatment of the diarrhea at home.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Births, losses and fevers rest on a modern biography that quotes ambassadors&#39; letters, on Gregorovius and on the Italian national biography. No fever is recorded after the birth of 1508; this episode is synthetic.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Stillbirth, infant death and losses are described briefly and without blame. The old rumors about her family are left out.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE030-TD&amp;title=%5BHR-RE030-TD%5D%20Lucrezia%20Borgia%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-RE030-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
