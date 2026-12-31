@@ -89,6 +89,8 @@ A case ID is never reused for a different person.
 
 ### Fixed
 
+- One FHIR validator report in each of 85 records (`generated/conformance/fhir-r4-base.json`) held the path of a temporary file on the computer that built it. It now names the record's own `fhir-bundle.json`, and `scripts/run_conformance.ps1` writes it that way from now on. No result changed.
+- Lead Belly (`HR-ML095`): the name of the August visit no longer gives away, in earlier notes, symptoms that begin later.
 - Betsi Cadwaladr (`HR-NI034`): the note now says bezlotoxumab "is no longer marketed in the United States" instead of giving the year it was withdrawn, so the true-date version no longer shifts that year as if it were an episode date.
 - Three SNOMED CT procedure codes carried a display that is an inactive description in the international edition, which IPS validation reports as an error. US Core validation had accepted them. Each now uses the current preferred term: 79544006 "Radical excision of axillary lymph nodes" (Edward Brooke, `HR-ML014`), 443271005 "Positron emission tomography with computed tomography of whole body using fluorodeoxyglucose (18-F)" (Yul Brynner, `HR-ML020`, and Jesse Owens, `HR-ML042`), and 83735008 "Endoscopic retrograde cholangiopancreatography with insertion of biliary stent" (Lorraine Hansberry, `HR-ML034`). Every SNOMED code and display in the dataset was then checked against tx.fhir.org, and no others were found.
 - The NPI scan no longer flags ten-digit SNOMED CT codes that pass the NPI check digit by chance (about one in ten do): numbers a record uses as a coded `code` value are skipped, and a new control proves it. Free-text numbers are still checked.
