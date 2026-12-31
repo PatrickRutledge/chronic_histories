@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richard III — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Richard III</h1>
+    <div>Case HR-RE036 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>11 October 1452 (proleptic Gregorian) – 31 August 1485 (proleptic Gregorian)</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1994-10-11</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-09 at age 31</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-RE036-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> An adult with a large curve of the spine needs measurements, not pity and not alarm. Measure the curve standing and compare it with old films. Work out breathing tests with the arm span: the curve shortens the body, and a report based on standing height can call small lungs normal. Then talk about the operation openly, with its aim, its risks and the weak points of the evidence. Exercise is the main treatment of the ache, sport is allowed, bones and mood are checked once, and influenza is treated early because the reserve is smaller. The modern course is synthetic; that he had a severe curve from his teens is documented by his skeleton, while its effect on his breathing is disputed.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE036&amp;title=%5BHR-RE036%5D%20Richard%20III%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>2 October 1452</td><td>Born at Fotheringhay Castle.</td><td>CLM-0001</td></tr>
+  <tr><td>30 December 1460</td><td>His father was killed in battle.</td><td>CLM-0002</td></tr>
+  <tr><td>About 1463 to 1470</td><td>The curve of the spine probably began, in the years of his training as a knight.</td><td>CLM-0003, CLM-0004, CLM-0005, CLM-0006</td></tr>
+  <tr><td>6 July 1483</td><td>Crowned at Westminster Abbey.</td><td>CLM-0007</td></tr>
+  <tr><td>April 1484</td><td>His son died.</td><td>CLM-0009</td></tr>
+  <tr><td>Spring 1484</td><td>Described by a visitor to his court.</td><td>CLM-0008</td></tr>
+  <tr><td>16 March 1485</td><td>His wife died.</td><td>CLM-0010</td></tr>
+  <tr><td>22 August 1485</td><td>Killed at the Battle of Bosworth.</td><td>CLM-0011, CLM-0012</td></tr>
+  <tr><td>September 2012</td><td>His skeleton was found in Leicester; study of the bones and soil followed.</td><td>CLM-0013, CLM-0014, CLM-0015, CLM-0016, CLM-0017, CLM-0018, CLM-0019, CLM-0020, CLM-0021</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Richard III was born at Fotheringhay Castle on 2 October 1452. His mother was Cecily Neville, who had twelve children.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/timeline/" target="_blank" rel="noreferrer">Timeline of the life of Richard III</a> <span class="relationship">supports</span><br><a href="https://richardiii.net/richard-iii-his-world/his-family/cecily-neville-duchess-of-york-mother/" target="_blank" rel="noreferrer">Cecily Neville, Duchess of York (mother)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father was killed at the Battle of Wakefield on 30 December 1460.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/timeline/" target="_blank" rel="noreferrer">Timeline of the life of Richard III</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He had a severe sideways curve of the chest part of the spine (scoliosis), to the right and twisted. His skeleton shows it.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a> <span class="relationship">supports</span><br><a href="https://www.eurekalert.org/news-releases/851593" target="_blank" rel="noreferrer">3-D representation of Richard III&#39;s spine: news release on the study in the Lancet of May 2014</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/25238931/" target="_blank" rel="noreferrer">Appleby J, et al. Perimortem trauma in King Richard III: a skeletal analysis. Lancet 2015 (abstract)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4268703/" target="_blank" rel="noreferrer">King TE, et al. Identification of the remains of King Richard III. Nature Communications 2014;5:5631</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The curve probably began after the age of about ten, in his last years of growth. Its cause is unknown; today it would be called adolescent idiopathic scoliosis.</strong><div class="muted">Worked out from the bones; no writer of his time describes the beginning.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.cam.ac.uk/research/news/scientists-use-3d-scans-to-uncover-the-truth-about-richard-iiis-spinal-condition" target="_blank" rel="noreferrer">Scientists use 3D scans to uncover the truth about Richard III&#39;s spinal condition</a> <span class="relationship">supports</span><br><a href="https://www.eurekalert.org/news-releases/851593" target="_blank" rel="noreferrer">3-D representation of Richard III&#39;s spine: news release on the study in the Lancet of May 2014</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a> <span class="relationship">supports</span><br><a href="https://www.nbcnews.com/news/amp/wbna55289566" target="_blank" rel="noreferrer">How Twisted Was King Richard III&#39;s Spine? New Models Reveal His Condition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The study team thought that his curve was unlikely to have been inherited. No family member with a curved spine is named in the sources read.</strong><div class="muted">This cannot be settled: idiopathic scoliosis has inherited and other causes that are not fully known.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.cam.ac.uk/research/news/scientists-use-3d-scans-to-uncover-the-truth-about-richard-iiis-spinal-condition" target="_blank" rel="noreferrer">Scientists use 3D scans to uncover the truth about Richard III&#39;s spinal condition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>He was trained as a knight in Yorkshire in the years when the curve probably began.</strong></td>
+    <td>probable</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13539363/" target="_blank" rel="noreferrer">The Oral Microbiome of King Richard III of England. American Journal of Biological Anthropology 2026</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was crowned at Westminster Abbey on 6 July 1483.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/timeline/" target="_blank" rel="noreferrer">Timeline of the life of Richard III</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Nikolaus von Poppelau, a visitor to his court in 1484, described him as lean, with delicate arms and legs, and three fingers taller than himself. He mentioned no curved back.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/physicality/" target="_blank" rel="noreferrer">Physicality</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His only son with his wife, Anne Neville, died in April 1484 after a short illness. The Crowland chronicle says that the parents were almost out of their minds for a long time.</strong><div class="muted">Grief, not an illness.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-family/edward-of-middleham/the-death-of-edward-of-middleham-prince-of-wales/" target="_blank" rel="noreferrer">The Death of Edward of Middleham, Prince of Wales</a> <span class="relationship">supports</span><br><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/timeline/" target="_blank" rel="noreferrer">Timeline of the life of Richard III</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His wife, Anne Neville, died on 16 March 1485.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/timeline/" target="_blank" rel="noreferrer">Timeline of the life of Richard III</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was killed at the Battle of Bosworth on 22 August 1485, aged 32.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/timeline/" target="_blank" rel="noreferrer">Timeline of the life of Richard III</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/25238931/" target="_blank" rel="noreferrer">Appleby J, et al. Perimortem trauma in King Richard III: a skeletal analysis. Lancet 2015 (abstract)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The skeleton has eleven injuries from the time of death and no healed injury from earlier life.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/25238931/" target="_blank" rel="noreferrer">Appleby J, et al. Perimortem trauma in King Richard III: a skeletal analysis. Lancet 2015 (abstract)</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His skeleton was found in Leicester in 2012 and identified by its place, age, curved spine, injuries and DNA.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4268703/" target="_blank" rel="noreferrer">King TE, et al. Identification of the remains of King Richard III. Nature Communications 2014;5:5631</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The curve measured 65 to 85 degrees by one report of the study and 70 to 90 degrees by another (Cobb angle, estimated for life).</strong><div class="muted">Both ranges are large curves. A skeleton can only give an estimate.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.eurekalert.org/news-releases/851593" target="_blank" rel="noreferrer">3-D representation of Richard III&#39;s spine: news release on the study in the Lancet of May 2014</a> <span class="relationship">supports</span><br><a href="https://www.nbcnews.com/news/amp/wbna55289566" target="_blank" rel="noreferrer">How Twisted Was King Richard III&#39;s Spine? New Models Reveal His Condition</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Without the curve he would have been about 173 cm (5 feet 8 inches) tall. The curve made him look some inches shorter and probably set his right shoulder higher than the left. Head and neck were not tilted.</strong></td>
+    <td>probable</td>
+    <td><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a> <span class="relationship">supports</span><br><a href="https://www.eurekalert.org/news-releases/851593" target="_blank" rel="noreferrer">3-D representation of Richard III&#39;s spine: news release on the study in the Lancet of May 2014</a> <span class="relationship">supports</span><br><a href="https://www.nbcnews.com/news/amp/wbna55289566" target="_blank" rel="noreferrer">How Twisted Was King Richard III&#39;s Spine? New Models Reveal His Condition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His leg bones were normal and equal, and there is no sign that he limped.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.eurekalert.org/news-releases/851593" target="_blank" rel="noreferrer">3-D representation of Richard III&#39;s spine: news release on the study in the Lancet of May 2014</a> <span class="relationship">supports</span><br><a href="https://www.cam.ac.uk/research/news/scientists-use-3d-scans-to-uncover-the-truth-about-richard-iiis-spinal-condition" target="_blank" rel="noreferrer">Scientists use 3D scans to uncover the truth about Richard III&#39;s spinal condition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Whether the curve affected his breathing is disputed. The first report said that it may have caused shortness of breath and pain. The later study found it unlikely that he tolerated exercise less well.</strong><div class="muted">No record from his life mentions breathlessness or back pain.</div></td>
+    <td>disputed</td>
+    <td><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a> <span class="relationship">supports</span><br><a href="https://www.cam.ac.uk/research/news/scientists-use-3d-scans-to-uncover-the-truth-about-richard-iiis-spinal-condition" target="_blank" rel="noreferrer">Scientists use 3D scans to uncover the truth about Richard III&#39;s spinal condition</a> <span class="relationship">disputes</span><br><a href="https://www.nbcnews.com/news/amp/wbna55289566" target="_blank" rel="noreferrer">How Twisted Was King Richard III&#39;s Spine? New Models Reveal His Condition</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Writers after his death described his body in hostile portraits. Thomas More called him &#39;croke backed&#39;, with the left shoulder much higher than the right and a withered left arm.</strong><div class="muted">The words are the writers&#39;. The skeleton shows a sideways curve with the right shoulder probably higher.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://scholarsbank.uoregon.edu/xmlui/bitstream/1794/801/1/kingrichard.pdf" target="_blank" rel="noreferrer">More T. The History of King Richard the Third (text of 1557, Renascence Editions)</a> <span class="relationship">supports</span><br><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/physicality/" target="_blank" rel="noreferrer">Physicality</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>One modern review still uses the word &#39;hunchback&#39; for the finding. The study team called the effect on his appearance slight and said that clothing and armor could have hidden it.</strong></td>
+    <td>disputed</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/31900841/" target="_blank" rel="noreferrer">King Richard III revisited. Forensic Science, Medicine and Pathology 2020 (abstract)</a> <span class="relationship">disputes</span><br><a href="https://www.cam.ac.uk/research/news/scientists-use-3d-scans-to-uncover-the-truth-about-richard-iiis-spinal-condition" target="_blank" rel="noreferrer">Scientists use 3D scans to uncover the truth about Richard III&#39;s spinal condition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Eggs of the roundworm Ascaris lumbricoides were found in soil from the grave where his bowel had been. The study team took this as an infection in life.</strong><div class="muted">Reports differ on whether a few eggs also lay in the soil around the grave. No illness from worms is recorded.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.nbcnews.com/sciencemain/bowels-richard-iiis-remains-riddled-roundworms-8c11067779" target="_blank" rel="noreferrer">Into the bowels: Richard III&#39;s remains riddled with roundworms</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His teeth show widespread gum disease (generalized periodontitis).</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13539363/" target="_blank" rel="noreferrer">The Oral Microbiome of King Richard III of England. American Journal of Biological Anthropology 2026</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sideways curve of the chest spine to the right (scoliosis), known since the age of 13, cause unknown</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0003, CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Ache beside the right shoulder blade for about a year, worse by evening</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0003</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Short of breath with hard effort for about a year; cause to be found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Lung volume a little below normal because of the shape of the chest</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0003</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low vitamin D</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Influenza A</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gum disease (periodontitis), found and treated by the dentist</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0021</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.1 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>242 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>117 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>17 ng/mL (low)<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Forced vital capacity [Volume] Respiratory system by Spirometry</td>
+    <td>3.5 L<div class="muted">Reference Lower limit of normal 3.16 L for a man of his age, worked out with his standing height of 164 cm</div></td>
+    <td>http://loinc.org · 19868-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>FEV1</td>
+    <td>2.9 L<div class="muted">Reference Lower limit of normal 2.67 L for a man of his age, worked out with his standing height of 164 cm</div></td>
+    <td>http://loinc.org · 20150-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Forced vital capacity [Volume] Respiratory system by Spirometry</td>
+    <td>3.6 L (low)<div class="muted">Reference Lower limit of normal 3.71 L for a man of his age, worked out with his arm span of 174 cm</div></td>
+    <td>http://loinc.org · 19868-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>FVC measured/predicted</td>
+    <td>75% (low)<div class="muted">Reference 78 percent is the lower limit of normal at his age</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>FEV1</td>
+    <td>3 L (low)<div class="muted">Reference Lower limit of normal 3.08 L for a man of his age, worked out with his arm span of 174 cm</div></td>
+    <td>http://loinc.org · 20150-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-24</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>4</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.92 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>114 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>DXA Femur [Z-score] Bone density</td>
+    <td>-1.5<div class="muted">Reference Above -2.0 is within the expected range for age</div></td>
+    <td>http://loinc.org · 80934-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>3</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>25-hydroxyvitamin D3 [Mass/volume] in Serum or Plasma</td>
+    <td>33 ng/mL<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 1989-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.88 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>118 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Forced vital capacity [Volume] Respiratory system by Spirometry</td>
+    <td>3.6 L (low)<div class="muted">Reference Lower limit of normal 3.7 L for a man of his age, worked out with his arm span of 174 cm</div></td>
+    <td>http://loinc.org · 19868-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>FVC measured/predicted</td>
+    <td>76% (low)<div class="muted">Reference 78 percent is the lower limit of normal at his age</div></td>
+    <td>http://loinc.org · 19872-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>FEV1</td>
+    <td>3 L (low)<div class="muted">Reference Lower limit of normal 3.07 L for a man of his age, worked out with his arm span of 174 cm</div></td>
+    <td>http://loinc.org · 20150-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-09</td><td>Body height</td><td>164 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Body weight</td><td>57 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Body mass index (BMI) [Ratio]</td><td>21.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body height</td><td>164 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body weight</td><td>57.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body mass index (BMI) [Ratio]</td><td>21.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-24</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body height</td><td>164 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body weight</td><td>56.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Heart rate</td><td>98 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Respiratory rate</td><td>20 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body temperature</td><td>38.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body height</td><td>164 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body weight</td><td>57.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body mass index (BMI) [Ratio]</td><td>21.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body height</td><td>164 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body weight</td><td>58 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>21.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body height</td><td>164 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body weight</td><td>58.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body mass index (BMI) [Ratio]</td><td>21.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Runs a large estate and has a public office with long meetings and many ceremonies. Lives with his family. Speaks English</li><li><span class="badge grade-S" title="Synthetic">S</span> The curve: found at school when he was 13. X-rays every year until he was 17; the last one measured 58 degrees, by letter from the old clinic. He was offered an operation then and did not want it. No brace. No check-up since: 14 years</li><li><span class="badge grade-S" title="Synthetic">S</span> The ache: beside the right shoulder blade, 5 of 10 by evening, gone after a night&#39;s rest. Worse after long meetings, better when he rides or walks. No pain at night, no fever, no injury. No numb or weak legs, bladder and bowels normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Breath: for a year he has been winded after two flights of stairs at a run and in the last minutes of a sword-fencing bout. Walking and riding are easy. No cough, wheeze or chest pain; sleeps flat</li><li><span class="badge grade-S" title="Synthetic">S</span> Exercise: rides three times a week and trains with the long sword on two evenings, since his boyhood. He does not want to give up either</li><li><span class="badge grade-S" title="Synthetic">S</span> Never smoked. Wine at dinner on two or three evenings a week, one glass. No other drugs</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. Long sitting is the hardest part of his day. Buys shirts and jackets that do not fit across the right shoulder</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Quick, exact, a little guarded when he takes off his shirt; mood steady. PHQ-9 score 6: tired, poor sleep on aching days; no thoughts of death or of harming himself. Lean. Right shoulder 2 cm higher than the left, head centered over the pelvis. When he bends forward the right ribs stand higher, 17 degrees by scoliometer. Curve partly gives way when he bends to the right. Tender muscle beside the right shoulder blade, no pain on tapping the spine. Hips level, legs the same length, walks without a limp. Strength, feeling and reflexes normal and equal, skin reflexes of the belly equal on both sides, toes point down. Skin without brown patches, joints not loose, palate normal. Heart regular, no murmur; lungs clear, right chest wall moves less</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Naproxen 500 mg twice a day with food, for two weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Naproxen 500 mg on bad days only, no more than two days a week</li><li><span class="badge grade-S" title="Synthetic">S</span> Vitamin D3 25 micrograms (1000 units), one tablet a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Oseltamivir 75 mg twice a day for five days</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, two tablets when needed for fever or aches</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test (spirometry) in the office: FVC 3.5 L, 86 percent of predicted by standing height, reported as normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Standing X-ray of the whole spine, front and side: curve to the right of 72 degrees between the fifth and eleventh chest vertebrae; head centered over the pelvis; growth finished</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test in the lung laboratory, worked out with the arm span</li><li><span class="badge grade-S" title="Synthetic">S</span> Lung volumes: total capacity 5.3 L, 77 percent of predicted by arm span, below the laboratory&#39;s lower limit; small lungs with open airways</li><li><span class="badge grade-S" title="Synthetic">S</span> Nose swab: influenza A found; COVID-19 not found</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan of the left hip: within the expected range for his age</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV test, drawn at the preventive visit: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C test, drawn at the preventive visit: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Breathing test in the lung laboratory, worked out with the arm span</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-16: Tdap vaccine</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-16: Hepatitis B vaccine (Heplisav-B), first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-15: Hepatitis B vaccine (Heplisav-B), second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-15: Influenza vaccine for the new season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Probably from his teens: Severe sideways curve of the chest spine to the right <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> Probably from his teens: Beginning of the curve in the last years of growth, cause unknown <span class="muted">(CLM-0004)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Killed in battle; no illness recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> mother: Health not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Sit through a three-hour meeting with pain of 3 or less</td><td>2026-09-15</td><td>completed</td><td>Reached: 2 of 10, with a break every 30 minutes</td></tr>
+  <tr><td>Fence a full bout without having to stop for breath</td><td>2026-09-15</td><td>completed</td><td>Reached since early summer</td></tr>
+  <tr><td>Pain tablets on no more than two days a week</td><td>2026-04-14</td><td>completed</td><td>About one day a week</td></tr>
+  <tr><td>One jacket that fits</td><td>2026-06-16</td><td>completed</td><td>Reached; he has ordered three more</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Orthopedic spine consultation in two weeks, with a standing X-ray of the whole spine the same morning</td><td>completed</td><td>GL-JAAOS-2015, GL-ADULT-SCOLIOSIS-2025</td></tr>
+  <tr><td>Full breathing test with lung volumes in the lung laboratory</td><td>completed</td><td>GL-ATS-SPIROMETRY-2019, GL-IOWA-2003</td></tr>
+  <tr><td>Naproxen 500 mg twice a day with food for two weeks, then look again</td><td>completed</td><td>GL-ACP-BACK-2017, GL-LABEL-NAPROXEN</td></tr>
+  <tr><td>Go on riding and fencing. Stand up every 30 minutes in long meetings</td><td>in-progress</td><td>GL-ACP-BACK-2017</td></tr>
+  <tr><td>Arm span instead of height for every breathing test; the figure of 174 cm stands at the top of his chart</td><td>in-progress</td><td>GL-ATS-SPIROMETRY-2019</td></tr>
+  <tr><td>Physical therapist with training in scoliosis, once a week for ten weeks: back strength, posture and breathing exercises; 20 minutes at home on five days a week</td><td>completed</td><td>GL-ACP-BACK-2017, GL-ADULT-SCOLIOSIS-2025</td></tr>
+  <tr><td>Vitamin D 1000 units a day</td><td>in-progress</td><td>GL-MERCK-VITAMIN-D</td></tr>
+  <tr><td>Bone density scan of the hip</td><td>completed</td><td>GL-BMD-SCOLIOSIS-2023, GL-ISCD-2023</td></tr>
+  <tr><td>No operation now. New X-ray in one year, breathing test in seven months and then every year; think again if the curve grows by more than 5 degrees, the breathing test falls or the pain wins</td><td>scheduled</td><td>GL-JAAOS-2015, GL-PROGRESSION-2025, GL-LUNG-1991</td></tr>
+  <tr><td>Fever and cough: test within the first two days. Influenza vaccine every autumn</td><td>in-progress</td><td>GL-CDC-FLU-ANTIVIRALS, GL-CDC-FLU-RISK, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Two fittings with a tailor who cuts for uneven shoulders</td><td>completed</td><td>GL-ADULT-SCOLIOSIS-2025</td></tr>
+  <tr><td>Dentist for bleeding gums; brushing and cleaning between the teeth every day</td><td>completed</td><td>GL-MERCK-PERIODONTITIS</td></tr>
+  <tr><td>Gum cleaning at the dentist every three months in the first year</td><td>in-progress</td><td>GL-MERCK-PERIODONTITIS</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-09</strong> — New-patient visit for back ache and breathlessness with a curved spine <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-24</strong> — Two-week review of tests, with the orthopedic consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-10</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-04-14</strong> — Nine-week review: pain, exercises and bone density scan <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-06-16</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-09-15</strong> — Seven-month review of pain, breathing and mood <span class="muted">(ENC-004)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Orthopedics (spine) referral</a></li><li><a href="notes/consult-01.md">Orthopedics (spine) consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Orthopedics (spine) referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Orthopedics (spine) consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://doi.org/10.1017/S0003598X00049103" target="_blank" rel="noreferrer">Buckley R, et al. &#39;The king in the car park&#39;: new light on the death and burial of Richard III in the Grey Friars church, Leicester, in 1485. Antiquity 2013;87:519-538</a></td>
+    <td>Cambridge University Press</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4268703/" target="_blank" rel="noreferrer">King TE, et al. Identification of the remains of King Richard III. Nature Communications 2014;5:5631</a></td>
+    <td>Nature Communications</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.eurekalert.org/news-releases/851593" target="_blank" rel="noreferrer">3-D representation of Richard III&#39;s spine: news release on the study in the Lancet of May 2014</a></td>
+    <td>University of Leicester, at EurekAlert</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.cam.ac.uk/research/news/scientists-use-3d-scans-to-uncover-the-truth-about-richard-iiis-spinal-condition" target="_blank" rel="noreferrer">Scientists use 3D scans to uncover the truth about Richard III&#39;s spinal condition</a></td>
+    <td>University of Cambridge</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.nbcnews.com/news/amp/wbna55289566" target="_blank" rel="noreferrer">How Twisted Was King Richard III&#39;s Spine? New Models Reveal His Condition</a></td>
+    <td>Live Science, at NBC News</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/25238931/" target="_blank" rel="noreferrer">Appleby J, et al. Perimortem trauma in King Richard III: a skeletal analysis. Lancet 2015 (abstract)</a></td>
+    <td>The Lancet</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.nbcnews.com/sciencemain/bowels-richard-iiis-remains-riddled-roundworms-8c11067779" target="_blank" rel="noreferrer">Into the bowels: Richard III&#39;s remains riddled with roundworms</a></td>
+    <td>NBC News</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13539363/" target="_blank" rel="noreferrer">The Oral Microbiome of King Richard III of England. American Journal of Biological Anthropology 2026</a></td>
+    <td>Wiley</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://scholarsbank.uoregon.edu/xmlui/bitstream/1794/801/1/kingrichard.pdf" target="_blank" rel="noreferrer">More T. The History of King Richard the Third (text of 1557, Renascence Editions)</a></td>
+    <td>University of Oregon</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/timeline/" target="_blank" rel="noreferrer">Timeline of the life of Richard III</a></td>
+    <td>Richard III Society</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-life-and-death/physicality/" target="_blank" rel="noreferrer">Physicality</a></td>
+    <td>Richard III Society</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-family/edward-of-middleham/the-death-of-edward-of-middleham-prince-of-wales/" target="_blank" rel="noreferrer">The Death of Edward of Middleham, Prince of Wales</a></td>
+    <td>Richard III Society</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0013</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/31900841/" target="_blank" rel="noreferrer">King Richard III revisited. Forensic Science, Medicine and Pathology 2020 (abstract)</a></td>
+    <td>Springer</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0014</td>
+    <td><a href="https://richardiii.net/richard-iii-his-world/his-family/cecily-neville-duchess-of-york-mother/" target="_blank" rel="noreferrer">Cecily Neville, Duchess of York (mother)</a></td>
+    <td>Richard III Society</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the choice against an operation at 72 degrees, no MRI, the follow-up intervals, and influenza treated at home with a mildly reduced lung volume.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The Lancet papers of 2013 and 2014 were not read; the curve rests on two university releases, a news article, the Antiquity paper and the abstract of 2015.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Disability is described without pity; hostile descriptions are attributed to their writers. Injuries are counted and not described. The succession of 1483 is left out.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE036&amp;title=%5BHR-RE036%5D%20Richard%20III%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-RE036", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
