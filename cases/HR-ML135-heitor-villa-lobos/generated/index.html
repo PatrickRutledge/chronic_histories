@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heitor Villa-Lobos — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Heitor Villa-Lobos</h1>
+    <div>Case HR-ML135 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>5 March 1887 – 17 November 1959</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1966-03-05</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-09 at age 60</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML135-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Blood in the urine without pain needs a search for cancer, even when it stops. An antibiotic without a culture can hide it, because bleeding from a growth stops by itself. Scan the kidneys, look into the bladder, and get muscle in the sample. A high-grade cancer that has not reached the muscle can be treated in the bladder after a second resection; removal of the bladder is offered from the start. BCG is a live germ: it must not be given when the catheter has drawn blood. Fever of 39.4 degrees three days later is an emergency for the hospital. When BCG has to stop, say plainly how strong the evidence for the next choice is. Check the bladder every three months, the kidneys, and the tobacco, and plan it around a working life on tour.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML135&amp;title=%5BHR-ML135%5D%20Heitor%20Villa-Lobos%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>5 March 1887</td><td>Born in Rio de Janeiro.</td><td>CLM-0001</td></tr>
+  <tr><td>18 July 1899</td><td>His father died.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>February 1922</td><td>Appeared in a slipper because of a painful foot.</td><td>CLM-0004, CLM-0005</td></tr>
+  <tr><td>December 1930</td><td>Photographed at work with a cigar.</td><td>CLM-0006</td></tr>
+  <tr><td>November 1944</td><td>First journey to the United States.</td><td>CLM-0007</td></tr>
+  <tr><td>7 July 1948</td><td>Operated on at Memorial Hospital, New York, for cancer of the bladder, which had been found in 1947 or 1948.</td><td>CLM-0008, CLM-0009, CLM-0010, CLM-0011, CLM-0012, CLM-0015</td></tr>
+  <tr><td>17 December 1951</td><td>Photographed in New York with a cigar; at work for eleven years after the operation.</td><td>CLM-0013, CLM-0014</td></tr>
+  <tr><td>17 November 1959</td><td>Died in Rio de Janeiro.</td><td>CLM-0016</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born on 5 March 1887 in Rio de Janeiro, the son of Raul Villa-Lobos, who worked at the National Library, and Noêmia Villa-Lobos. He became a composer and conductor.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a> <span class="relationship">supports</span><br><a href="https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/villa-lobos-heitor-1887-1959" target="_blank" rel="noreferrer">Villa-Lobos, Heitor (1887-1959)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father died in July 1899, when he was twelve.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a> <span class="relationship">supports</span><br><a href="https://ebsco.com/research-starters/history/death-villa-lobos" target="_blank" rel="noreferrer">Death of Villa-Lobos</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/5359_VITORIA+DO+TALENTO" target="_blank" rel="noreferrer">Vitória do talento [Victory of talent]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cause of his father&#39;s death is given in two ways: smallpox in most accounts, malaria in the profile of the Museu Villa-Lobos.</strong><div class="muted">No record of the time was seen.</div></td>
+    <td>disputed</td>
+    <td><a href="https://ebsco.com/research-starters/history/death-villa-lobos" target="_blank" rel="noreferrer">Death of Villa-Lobos</a> <span class="relationship">supports</span><br><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/5359_VITORIA+DO+TALENTO" target="_blank" rel="noreferrer">Vitória do talento [Victory of talent]</a> <span class="relationship">supports</span><br><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1922, at the Modern Art Week in São Paulo, a painful foot kept him from wearing a shoe, and he appeared in a slipper.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/5359_VITORIA+DO+TALENTO" target="_blank" rel="noreferrer">Vitória do talento [Victory of talent]</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Heitor_Villa-Lobos" target="_blank" rel="noreferrer">Heitor Villa-Lobos</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cause of the painful foot is not settled. One account says uric acid, another an infection.</strong><div class="muted">Gout is possible and not shown. It is not carried into the modern record.</div></td>
+    <td>disputed</td>
+    <td><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/5359_VITORIA+DO+TALENTO" target="_blank" rel="noreferrer">Vitória do talento [Victory of talent]</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Heitor_Villa-Lobos" target="_blank" rel="noreferrer">Heitor Villa-Lobos</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He smoked cigars. A photograph of December 1930 shows him composing at his work table with a cigar in his mouth.</strong><div class="muted">How many he smoked is not recorded in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://artsandculture.google.com/asset/heitor-villa-lobos/GQGZcEqKSoq-Ug" target="_blank" rel="noreferrer">Heitor Villa-Lobos (photograph, December 1930)</a> <span class="relationship">supports</span><br><a href="https://musicabrasilis.org.br/en/compositores/9443/" target="_blank" rel="noreferrer">Heitor Villa-Lobos</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From November 1944 he traveled to the United States again and again to conduct.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a> <span class="relationship">supports</span><br><a href="https://ebsco.com/research-starters/history/death-villa-lobos" target="_blank" rel="noreferrer">Death of Villa-Lobos</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was found to have cancer of the bladder in 1947 or 1948.</strong><div class="muted">The illness is well documented. The year is not.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a> <span class="relationship">supports</span><br><a href="https://artsandculture.google.com/asset/heitor-villa-lobos/HQEEgBQfY0IHTw" target="_blank" rel="noreferrer">Heitor Villa-Lobos (photograph, 11 July 1948)</a> <span class="relationship">supports</span><br><a href="https://ebsco.com/research-starters/history/death-villa-lobos" target="_blank" rel="noreferrer">Death of Villa-Lobos</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The sources disagree on when it was found: in 1947; in early 1948, in Paris, from a memory told in 2006; or in September 1948.</strong><div class="muted">September 1948 cannot be right if he was operated on in July.</div></td>
+    <td>disputed</td>
+    <td><a href="https://artsandculture.google.com/asset/heitor-villa-lobos/HQEEgBQfY0IHTw" target="_blank" rel="noreferrer">Heitor Villa-Lobos (photograph, 11 July 1948)</a> <span class="relationship">supports</span><br><a href="https://repositorio.ufmg.br/server/api/core/bitstreams/cd7a4b8c-b617-46e1-95b3-de7ca989ae70/content" target="_blank" rel="noreferrer">Viana R. Um compositor brasileiro na Broadway: a contribuição de Heitor Villa-Lobos ao teatro musical americano [A Brazilian composer on Broadway]</a> <span class="relationship">disputes</span><br><a href="https://en.wikipedia.org/wiki/Fantasia_for_saxophone,_three_horns,_and_strings" target="_blank" rel="noreferrer">Fantasia for saxophone, three horns, and strings</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was operated on at Memorial Hospital in New York on 7 July 1948.</strong><div class="muted">One website puts the first operation in 1947.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://repositorio.ufmg.br/server/api/core/bitstreams/cd7a4b8c-b617-46e1-95b3-de7ca989ae70/content" target="_blank" rel="noreferrer">Viana R. Um compositor brasileiro na Broadway: a contribuição de Heitor Villa-Lobos ao teatro musical americano [A Brazilian composer on Broadway]</a> <span class="relationship">supports</span><br><a href="https://artsandculture.google.com/asset/heitor-villa-lobos/HQEEgBQfY0IHTw" target="_blank" rel="noreferrer">Heitor Villa-Lobos (photograph, 11 July 1948)</a> <span class="relationship">supports</span><br><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His bladder was removed.</strong><div class="muted">The museum speaks of a first operation and does not describe it. How his urine was drained afterward was not found.</div></td>
+    <td>probable</td>
+    <td><a href="https://ebsco.com/research-starters/history/death-villa-lobos" target="_blank" rel="noreferrer">Death of Villa-Lobos</a> <span class="relationship">supports</span><br><a href="https://repositorio.ufmg.br/server/api/core/bitstreams/cd7a4b8c-b617-46e1-95b3-de7ca989ae70/content" target="_blank" rel="noreferrer">Viana R. Um compositor brasileiro na Broadway: a contribuição de Heitor Villa-Lobos ao teatro musical americano [A Brazilian composer on Broadway]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He wrote an Ave Maria for six voices in his hospital bed.</strong></td>
+    <td>probable</td>
+    <td><a href="https://repositorio.ufmg.br/server/api/core/bitstreams/cd7a4b8c-b617-46e1-95b3-de7ca989ae70/content" target="_blank" rel="noreferrer">Viana R. Um compositor brasileiro na Broadway: a contribuição de Heitor Villa-Lobos ao teatro musical americano [A Brazilian composer on Broadway]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He lived for eleven more years and went on composing and conducting, under close medical care.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://repositorio.ufmg.br/server/api/core/bitstreams/cd7a4b8c-b617-46e1-95b3-de7ca989ae70/content" target="_blank" rel="noreferrer">Viana R. Um compositor brasileiro na Broadway: a contribuição de Heitor Villa-Lobos ao teatro musical americano [A Brazilian composer on Broadway]</a> <span class="relationship">supports</span><br><a href="https://ebsco.com/research-starters/history/death-villa-lobos" target="_blank" rel="noreferrer">Death of Villa-Lobos</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He still smoked cigars after the operation: a photograph of December 1951 shows one being lit for him in a New York hotel.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://artsandculture.google.com/asset/heitor-and-arminda-villa-lobos/nAFfxCp8t3zKoA" target="_blank" rel="noreferrer">Heitor and Arminda Villa-Lobos (photograph, 17 December 1951)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>One biography says that his cigars probably caused the cancer.</strong><div class="muted">Tobacco is a known cause of bladder cancer. In one man it cannot be proved.</div></td>
+    <td>possible</td>
+    <td><a href="https://musicabrasilis.org.br/en/compositores/9443/" target="_blank" rel="noreferrer">Heitor Villa-Lobos</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in Rio de Janeiro on 17 November 1959, aged 72. The Museu Villa-Lobos gives cancer as the cause.</strong><div class="muted">Kidney failure at the end is sometimes stated. It was not found in any source that was opened.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a> <span class="relationship">supports</span><br><a href="https://musicabrasilis.org.br/en/compositores/9443/" target="_blank" rel="noreferrer">Heitor Villa-Lobos</a> <span class="relationship">supports</span><br><a href="https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/villa-lobos-heitor-1887-1959" target="_blank" rel="noreferrer">Villa-Lobos, Heitor (1887-1959)</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Blood in the urine that can be seen, without pain, twice in two months; cause not yet known</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Dependence on nicotine from cigars, four large cigars a day</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Growth on the left side wall of the bladder, 3.5 cm, seen with the camera; nature not yet known</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High-grade cancer of the bladder lining on the left side wall, stage T1 (under the lining, not in the muscle)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Fever with shaking chills after BCG treatment of the bladder; probable infection with BCG</td>
+    <td>active</td>
+    <td>provisional</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.3 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>246 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.04 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>82 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-16</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.1 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.02 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>84 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>10.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>138 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>134 mmol/L (low)<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.42 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>57 mL/min/1.73 m² (low)<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>142 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-19</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>14.6 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>238 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.06 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>80 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-28</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>34 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>31 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>206 mg/dL (high)<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>48 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>140 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>130 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.5 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>231 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.05 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>81 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>29 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-09</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body weight</td><td>80 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body mass index (BMI) [Ratio]</td><td>27.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body weight</td><td>79.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body mass index (BMI) [Ratio]</td><td>27.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body weight</td><td>79.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body mass index (BMI) [Ratio]</td><td>27.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Body weight</td><td>79.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Body mass index (BMI) [Ratio]</td><td>27.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Systolic blood pressure</td><td>102 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Diastolic blood pressure</td><td>60 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Heart rate</td><td>114 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Respiratory rate</td><td>22 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Body temperature</td><td>39.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-19</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>95 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body weight</td><td>78.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body mass index (BMI) [Ratio]</td><td>27.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body weight</td><td>78.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>27.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body height</td><td>170 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body weight</td><td>79.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body mass index (BMI) [Ratio]</td><td>27.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Speaks Portuguese first, French well and some English. Wants a Portuguese interpreter for every decision, and written plans in Portuguese</li><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: composer and conductor. Travels for concerts several months a year</li><li><span class="badge grade-S" title="Synthetic">S</span> Rents a small apartment near the rehearsal hall. His concert manager, a friend, comes to appointments when asked. Has health insurance through the orchestra</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: four large cigars a day for about 35 years, mostly while composing; inhales some of the smoke. Never cigarettes</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: one glass of wine with dinner two or three evenings a week (AUDIT-C score 3). No other drugs. No work with dyes, rubber or solvents</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. Conducts standing for two hours and climbs three floors without stopping</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, warm and quick; hums while he waits</li><li><span class="badge grade-S" title="Synthetic">S</span> Worried, not low in mood. Sleeps well. No thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 0.5 mg, starting week</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 1 mg</li><li><span class="badge grade-S" title="Synthetic">S</span> Isoniazid 300 mg</li><li><span class="badge grade-S" title="Synthetic">S</span> Rifampin 600 mg (two 300 mg capsules)</li><li><span class="badge grade-S" title="Synthetic">S</span> Ethambutol 1,200 mg (three 400 mg tablets)</li><li><span class="badge grade-S" title="Synthetic">S</span> Vitamin B6 (pyridoxine) 25 mg</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Urine under the microscope: more than 100 red cells per field, few white cells, no casts</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine culture, sent before any antibiotic</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the kidneys, ureters and bladder with contrast: growth of 3.5 cm on the left side wall of the bladder; kidneys and ureters clear and not blocked; no enlarged glands</li><li><span class="badge grade-S" title="Synthetic">S</span> Camera examination of the bladder: one solid frond-like growth of 3.5 cm on the left side wall, 2 cm from the opening of the left ureter</li><li><span class="badge grade-S" title="Synthetic">S</span> Cells in the urine: suspicious for high-grade cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Growth removed completely through the urethra, with its base sent separately. Report: high-grade urothelial cancer in the layer under the lining (T1); muscle present and free; no flat cancer (carcinoma in situ); none in small vessels</li><li><span class="badge grade-S" title="Synthetic">S</span> Second resection at the same place, five weeks after the first: scar, no cancer left; muscle present and free</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray before BCG: clear. Blood test for tuberculosis and HIV test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> BCG put into the bladder once a week, five of six planned treatments</li><li><span class="badge grade-S" title="Synthetic">S</span> Hospital stay of seven days for fever after BCG</li><li><span class="badge grade-S" title="Synthetic">S</span> Camera examination of the bladder: flat scar on the left side wall, no growth, no red patch</li><li><span class="badge grade-S" title="Synthetic">S</span> Cells in the urine: no high-grade cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Sight and color vision, each eye: normal and unchanged</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Gemcitabine 1 g, then docetaxel 37.5 mg, put into the bladder once a week, six treatments</li><li><span class="badge grade-S" title="Synthetic">S</span> Camera examination of the bladder: scar only, slight redness, no growth</li><li><span class="badge grade-S" title="Synthetic">S</span> Cells in the urine: no high-grade cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Sight and color vision, each eye: normal and unchanged</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-25: Pneumococcal conjugate vaccine, PCV20, one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-25: Shingles vaccine, first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-27: Shingles vaccine, second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-27: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> February 1922: A painful foot that kept him out of a shoe; the cause is disputed (uric acid or infection) <span class="muted">(CLM-0004)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died when he was twelve; the cause is disputed (smallpox or malaria)</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know the cause of the blood in the urine</td><td>2026-04-07</td><td>completed</td><td>Known within one month of the first visit</td></tr>
+  <tr><td>No cigars</td><td>2026-10-27</td><td>completed</td><td>Three cigars since the stop day, the last ten weeks before this visit</td></tr>
+  <tr><td>Go back to conducting</td><td>2026-08-25</td><td>completed</td><td>Five concerts on tour</td></tr>
+  <tr><td>Keep the kidneys working well</td><td>2026-10-27</td><td>completed</td><td>eGFR 81, as at the first visit</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Urology consultation within one week, with a camera examination of the bladder</td><td>completed</td><td>GL-EAU-NMIBC, GL-CMID-2026</td></tr>
+  <tr><td>CT of the kidneys, ureters and bladder with contrast before that visit; urine culture, and no antibiotic unless it grows something</td><td>completed</td><td>GL-EAU-NMIBC, GL-DELAY-2019</td></tr>
+  <tr><td>Stop cigars: varenicline for 12 weeks, and 12 more if it works, with a stop day two weeks after the start and a weekly call from the tobacco nurse in Portuguese</td><td>completed</td><td>GL-USPSTF-TOBACCO-2021, GL-FDA-VARENICLINE, GL-NCI-CIGARS</td></tr>
+  <tr><td>Everything explained through a Portuguese interpreter, and plans written in Portuguese</td><td>in-progress</td><td>GL-PREV-2026</td></tr>
+  <tr><td>Growth removed through the urethra under anesthesia, with muscle in the sample</td><td>completed</td><td>GL-EAU-NMIBC, GL-UROLOGYTIMES-2026</td></tr>
+  <tr><td>Second resection within six weeks, then BCG into the bladder once a week for six weeks; the bladder kept, after removal had been offered</td><td>completed</td><td>GL-EAU-NMIBC, GL-UROLOGYTIMES-2026, GL-BCG-PRACTICE-2026, GL-CMID-2026</td></tr>
+  <tr><td>To hospital by ambulance for probable BCG infection: cultures, antibiotics for common bacteria until these are clear, and three medicines against BCG at once. No more BCG, ever</td><td>completed</td><td>GL-FDA-TICEBCG, GL-EAU-NMIBC, GL-BCG-INFECTION-2026</td></tr>
+  <tr><td>Isoniazid, rifampin, ethambutol and vitamin B6 for six months, with liver tests and a check of sight and color vision every month; no wine until they end</td><td>in-progress</td><td>GL-EAU-NMIBC, GL-FDA-ISONIAZID, GL-FDA-RIFAMPIN, GL-FDA-ETHAMBUTOL, GL-CDC-TBTREAT</td></tr>
+  <tr><td>Stop rule before every bladder treatment: blood on the catheter or in the urine, fever or a difficult passage means no treatment that day; he may say stop himself</td><td>in-progress</td><td>GL-FDA-TICEBCG, GL-BCG-PRACTICE-2026, GL-EAU-NMIBC</td></tr>
+  <tr><td>Gemcitabine then docetaxel into the bladder once a week for six weeks, then once a month for up to two years if the bladder stays clear</td><td>in-progress</td><td>GL-GEMDOCE-2026, GL-EAU-NMIBC</td></tr>
+  <tr><td>Camera examination and urine cells every three months for two years, then every six months to five years, then yearly; scan of kidneys and ureters once a year</td><td>in-progress</td><td>GL-EAU-NMIBC, GL-CMID-2026</td></tr>
+  <tr><td>Tour folder: letter in Portuguese, French and English with diagnosis, medicines and warning signs, tablets in hand luggage, and the names of a urology unit in each city</td><td>in-progress</td><td>GL-CDC-TBTREAT</td></tr>
+  <tr><td>Shingles vaccine in two doses, two to six months apart; influenza vaccine every autumn</td><td>completed</td><td>GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Cholesterol treatment decided after rifampin ends</td><td>scheduled</td><td>GL-USPSTF-STATIN-2022, GL-FDA-RIFAMPIN</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-09</strong> — New-patient visit for blood in the urine without pain <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-16</strong> — One-week review on the day of the urology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-07</strong> — Review of results and plan <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-06-19</strong> — Same-day sick visit for fever <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-07-28</strong> — Review on the day of a bladder check <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-08-25</strong> — Preventive visit at 60 <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-27</strong> — Review on the day of the next bladder check <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Urology referral</a></li><li><a href="notes/consult-01.md">Urology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Urology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Urology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://museuvillalobos.museus.gov.br/2025/07/21/perfil-biografico/" target="_blank" rel="noreferrer">Perfil biográfico [Biographical profile]</a></td>
+    <td>Museu Villa-Lobos, Rio de Janeiro</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://artsandculture.google.com/asset/heitor-villa-lobos/HQEEgBQfY0IHTw" target="_blank" rel="noreferrer">Heitor Villa-Lobos (photograph, 11 July 1948)</a></td>
+    <td>Museu Villa-Lobos on Google Arts &amp; Culture</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://repositorio.ufmg.br/server/api/core/bitstreams/cd7a4b8c-b617-46e1-95b3-de7ca989ae70/content" target="_blank" rel="noreferrer">Viana R. Um compositor brasileiro na Broadway: a contribuição de Heitor Villa-Lobos ao teatro musical americano [A Brazilian composer on Broadway]</a></td>
+    <td>Master&#39;s dissertation, Universidade Federal de Minas Gerais, 2007</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://ebsco.com/research-starters/history/death-villa-lobos" target="_blank" rel="noreferrer">Death of Villa-Lobos</a></td>
+    <td>EBSCO Research Starters</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://musicabrasilis.org.br/en/compositores/9443/" target="_blank" rel="noreferrer">Heitor Villa-Lobos</a></td>
+    <td>Instituto Musica Brasilis</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/villa-lobos-heitor-1887-1959" target="_blank" rel="noreferrer">Villa-Lobos, Heitor (1887-1959)</a></td>
+    <td>Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://portal.sescsp.org.br/online/artigo/compartilhar/5359_VITORIA+DO+TALENTO" target="_blank" rel="noreferrer">Vitória do talento [Victory of talent]</a></td>
+    <td>Sesc São Paulo, 23 December 2007</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://en.wikipedia.org/wiki/Heitor_Villa-Lobos" target="_blank" rel="noreferrer">Heitor Villa-Lobos</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://artsandculture.google.com/asset/heitor-villa-lobos/GQGZcEqKSoq-Ug" target="_blank" rel="noreferrer">Heitor Villa-Lobos (photograph, December 1930)</a></td>
+    <td>Museu Villa-Lobos on Google Arts &amp; Culture</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://artsandculture.google.com/asset/heitor-and-arminda-villa-lobos/nAFfxCp8t3zKoA" target="_blank" rel="noreferrer">Heitor and Arminda Villa-Lobos (photograph, 17 December 1951)</a></td>
+    <td>Museu Villa-Lobos on Google Arts &amp; Culture</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://en.wikipedia.org/wiki/Fantasia_for_saxophone,_three_horns,_and_strings" target="_blank" rel="noreferrer">Fantasia for saxophone, three horns, and strings</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check gemcitabine with docetaxel rather than removal of the bladder after BCG had to stop, its start while the BCG infection was still being treated, six months of three medicines with negative cultures, and the codes for the BCG reaction.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The cancer and the operation of July 1948 are well documented. The year of diagnosis is disputed, and kidney failure at the end was not found in any source opened.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>He died in 1959. Cancer is described in plain words. PHQ-2 scores 1, 1, 2, 1, 0 and 0, and no mood disorder, so no safety assessment is required.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML135&amp;title=%5BHR-ML135%5D%20Heitor%20Villa-Lobos%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML135", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

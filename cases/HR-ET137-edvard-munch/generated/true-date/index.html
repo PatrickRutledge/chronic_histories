@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edvard Munch — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Edvard Munch</h1>
+    <div>Case HR-ET137-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>12 December 1863 – 23 January 1944</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1863-12-12</div>
+        <div class="card"><div class="label">Index visit</div>1930-05-11 at age 66</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET137-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Sudden painless loss of sight in the better eye is an emergency for the same day, even in a quiet white eye. Blood can hide a torn retina, so an ultrasound comes first and the eye is examined again and again until every part has been seen. Waiting and early operation are both reasonable; say what is known and let him choose. Check which eye is meant on every report. Blood pressure and sugar are measured, and high blood pressure is confirmed at home before treatment, with a monitor that a person with poor sight can use. Shadows that move with the eye are not hallucinations; a person who once heard voices needs to hear that plainly. Protect the other eye, and keep him working.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET137-TD&amp;title=%5BHR-ET137-TD%5D%20Edvard%20Munch%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>12 December 1863</td><td>Born in Løten, Norway.</td><td>CLM-0001</td></tr>
+  <tr><td>December 1868</td><td>His mother died of tuberculosis.</td><td>CLM-0002</td></tr>
+  <tr><td>1877</td><td>His sister Sophie died of tuberculosis; he himself was often ill.</td><td>CLM-0002, CLM-0003, CLM-0004</td></tr>
+  <tr><td>September 1902</td><td>Gunshot injury of the left hand.</td><td>CLM-0006</td></tr>
+  <tr><td>1904</td><td>A fight, later suggested as one cause of the weak left eye.</td><td>CLM-0011</td></tr>
+  <tr><td>October 1908 to 1909</td><td>Breakdown, and about eight months in a clinic in Copenhagen; recovered.</td><td>CLM-0005, CLM-0007, CLM-0008, CLM-0009</td></tr>
+  <tr><td>1919</td><td>Painted himself with the Spanish flu.</td><td>CLM-0010</td></tr>
+  <tr><td>10 May 1930</td><td>His eye specialist wrote that he had an acute eye disease and needed rest.</td><td>CLM-0012</td></tr>
+  <tr><td>Summer 1930</td><td>Drew what he saw with the bleeding right eye.</td><td>CLM-0013, CLM-0014, CLM-0016</td></tr>
+  <tr><td>1931</td><td>Sight of the right eye recovered; painting regularly again.</td><td>CLM-0015</td></tr>
+  <tr><td>About 1936 to March 1938</td><td>A similar bleed in the left eye.</td><td>CLM-0017</td></tr>
+  <tr><td>23 January 1944</td><td>Died at Ekely, Oslo.</td><td>CLM-0018</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born on 12 December 1863 in Løten, Norway, the son of Christian Munch, a military doctor, and Laura Bjølstad, and became a painter and printmaker.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://nbl.snl.no/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5382755/" target="_blank" rel="noreferrer">Chorba T, Jereb J. Keeping It in the Family: the Childhood Burden of Tuberculosis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His mother died of tuberculosis at the end of 1868, when he was five. His older sister Sophie died of it in 1877.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://nbl.snl.no/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a> <span class="relationship">supports</span><br><a href="https://munch.no/en/edvard-munch/edvard-munchs-sensitive-lungs/" target="_blank" rel="noreferrer">Edvard Munch&#39;s sensitive lungs</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5382755/" target="_blank" rel="noreferrer">Chorba T, Jereb J. Keeping It in the Family: the Childhood Burden of Tuberculosis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was often ill as a child and missed much school. His lung trouble began in childhood.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://nbl.snl.no/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a> <span class="relationship">supports</span><br><a href="https://munch.no/en/edvard-munch/edvard-munchs-sensitive-lungs/" target="_blank" rel="noreferrer">Edvard Munch&#39;s sensitive lungs</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Whether he had tuberculosis himself is disputed. Two physicians writing in 2017 say that he fell ill with it about a year before his sister died, and quote his memory of spitting blood. The Munch Museum says that he never had it.</strong><div class="muted">No test for the germ existed before 1882. Nothing is carried into the modern record.</div></td>
+    <td>disputed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5382755/" target="_blank" rel="noreferrer">Chorba T, Jereb J. Keeping It in the Family: the Childhood Burden of Tuberculosis</a> <span class="relationship">supports</span><br><a href="https://munch.no/en/edvard-munch/edvard-munchs-sensitive-lungs/" target="_blank" rel="noreferrer">Edvard Munch&#39;s sensitive lungs</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His younger sister Laura lived with a mental illness and was at times in hospital.</strong><div class="muted">He feared that he had inherited such an illness.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://lakartidningen.se/kultur/medicinhistoria/sjukdom-och-dod-vanliga-teman-i-edvard-munchs-verk/" target="_blank" rel="noreferrer">Sjukdom och död vanliga teman i Edvard Munchs verk [Illness and death, common themes in the work of Edvard Munch]</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In September 1902 a gunshot, most likely an accident with the weapon in his own hands, injured his left hand. Nine pieces of bone were removed from the middle finger with cocaine as the local anesthetic, because he did not want chloroform. He was in hospital for ten days.</strong><div class="muted">The authors call these his only known medical records.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/43209525/" target="_blank" rel="noreferrer">Hem E, Brøgger HM, Røkkum M, Kåresen R. Edvard Munch&#39;s gunshot wound and patient records from 1902 (PMID 43209525)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1908, after years of heavy drinking, he had a breakdown in which he heard voices and believed that he was being persecuted. He spent about eight months in Dr. Daniel Jacobson&#39;s private clinic in Copenhagen and recovered.</strong><div class="muted">Alcohol, lack of rest and distress are all described. No single modern diagnosis is accepted.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/38198672/" target="_blank" rel="noreferrer">Finger S, Sirgiovanni E. The electrified artist: Edvard Munch&#39;s demons, treatments, and sketch of an electrotherapy session (1908-1909) (PMID 38198672)</a> <span class="relationship">supports</span><br><a href="https://nbl.snl.no/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a> <span class="relationship">supports</span><br><a href="https://lakartidningen.se/kultur/medicinhistoria/sjukdom-och-dod-vanliga-teman-i-edvard-munchs-verk/" target="_blank" rel="noreferrer">Sjukdom och död vanliga teman i Edvard Munchs verk [Illness and death, common themes in the work of Edvard Munch]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The treatment in Copenhagen was rest, good food, massage, baths, mild electrical treatment, and no alcohol or tobacco. He kept working there.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/38198672/" target="_blank" rel="noreferrer">Finger S, Sirgiovanni E. The electrified artist: Edvard Munch&#39;s demons, treatments, and sketch of an electrotherapy session (1908-1909) (PMID 38198672)</a> <span class="relationship">supports</span><br><a href="https://nbl.snl.no/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later writers have proposed several psychiatric diagnoses for him, among them anxiety, bipolar disorder, schizophrenia and early psychosis.</strong><div class="muted">Made long after his death, partly from paintings. None enters the modern record.</div></td>
+    <td>disputed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12916415/" target="_blank" rel="noreferrer">Bettelheim EC, et al. Painting psychosis: an empirical investigation of the self-portraits of Edvard Munch (PMID 41727404)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>In 1919 he painted himself with the Spanish flu. One account says that he nearly died of it. Experts at the Munch Museum say that they do not know for sure whether he had it, another influenza, or bronchitis.</strong></td>
+    <td>possible</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5382755/" target="_blank" rel="noreferrer">Chorba T, Jereb J. Keeping It in the Family: the Childhood Burden of Tuberculosis</a> <span class="relationship">supports</span><br><a href="https://www.stirworld.com/see-features-exploring-artist-edvard-munch-s-iconic-works-developed-during-the-spanish-flu2" target="_blank" rel="noreferrer">See features exploring artist Edvard Munch&#39;s iconic works developed during the Spanish flu</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The sight of his left eye had been weaker for many years. Lazy eye and an injury in a fight in 1904 have been suggested as the cause.</strong><div class="muted">The weakness is documented. Its cause is not known.</div></td>
+    <td>probable</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a> <span class="relationship">supports</span><br><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 10 May 1930 the eye specialist Johan Raeder wrote that he &#39;suffers from an acute eye disease caused by long-standing over-exertion&#39; and needed &#39;complete bodily and mental rest for a long period of time&#39;. He was 66.</strong><div class="muted">The note kept visitors away. It does not name the disease.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The disease was a large bleed inside his right eye, the eye he had always used for his work. Raeder later wrote of &#39;a very serious haemorrhage&#39; and &#39;a very strong reduction in his eyesight&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1930 he drew and painted what he saw with the damaged eye: rings, dark spots and a bird with a long beak that moved as the eye moved. He covered one eye, noted the light, his distance and his glasses, and wrote &#39;I am clearing up on the left side&#39;.</strong><div class="muted">A careful record of the shadows of blood and floaters in his own eye.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a> <span class="relationship">supports</span><br><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a> <span class="relationship">supports</span><br><a href="https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/" target="_blank" rel="noreferrer">Painting with impaired vision: Edvard Munch</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The sight of the right eye recovered without treatment of the eye itself. By 1931 he was painting regularly again.</strong><div class="muted">No treatment of the eye other than rest is described in the sources read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a> <span class="relationship">supports</span><br><a href="https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/" target="_blank" rel="noreferrer">Painting with impaired vision: Edvard Munch</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cause of the bleed is not known. Gruener thinks that a detachment of the vitreous that tore a small vessel is most likely. Marmor thinks that a general disease is strongly suggested, because both eyes bled. A third paper names a blocked retinal vein.</strong><div class="muted">No blood pressure reading or blood sugar was found in the sources.</div></td>
+    <td>disputed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a> <span class="relationship">supports</span><br><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a> <span class="relationship">disputes</span><br><a href="https://hrcak.srce.hr/file/217353" target="_blank" rel="noreferrer">Ivanišević P, Ivanišević M. The Influence of Retinal Eye Diseases on Painting</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His left eye bled in the same way some years later. Raeder&#39;s letter says that the first bleed was six years earlier; Gruener dates the letter to March 1938, eight years after it.</strong><div class="muted">The year is uncertain: about 1936 to 1938.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died on 23 January 1944 at Ekely, his home in Oslo, aged 80, after a cold that turned into bronchitis and then pneumonia.</strong><div class="muted">Anchors the end of life.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://nbl.snl.no/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a> <span class="relationship">supports</span><br><a href="https://munch.no/en/edvard-munch/edvard-munchs-sensitive-lungs/" target="_blank" rel="noreferrer">Edvard Munch&#39;s sensitive lungs</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sudden painless loss of sight in the right eye, his better eye, for two days; cause not yet known</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Left eye weaker since childhood, recorded as a lazy eye, so that he depends on the right</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised blood pressure, no earlier diagnosis</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Bleeding into the vitreous of the right eye</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0013</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Detachment of the vitreous of the right eye, the likely source of the bleed</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0016</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure, confirmed by readings at home</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Paint thinner splashed into the left eye, with a small scrape of the cornea</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.1 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>238 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.96 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>87 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-11</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-12</td>
+    <td>Visual acuity best corrected Right eye by ETDRS eye chart</td>
+    <td>20 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79876-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-12</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>60 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-12</td>
+    <td>Right eye Intraocular pressure</td>
+    <td>16 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79892-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-05-12</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>15 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-09</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-09</td>
+    <td>Visual acuity best corrected Right eye by ETDRS eye chart</td>
+    <td>42 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79876-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-09</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>60 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-09</td>
+    <td>Right eye Intraocular pressure</td>
+    <td>17 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79892-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-09</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>15 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.94 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>89 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>11 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.9 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>194 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>56 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>105 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>117 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Visual acuity best corrected Right eye by ETDRS eye chart</td>
+    <td>70 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79876-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>60 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Right eye Intraocular pressure</td>
+    <td>16 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79892-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-06-30</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>15 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.5 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.02 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>81 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Visual acuity best corrected Right eye by ETDRS eye chart</td>
+    <td>76 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79876-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>52 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Right eye Intraocular pressure</td>
+    <td>16 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79892-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-07-21</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>14 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-08-25</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-08-25</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-29</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-29</td>
+    <td>Visual acuity best corrected Right eye by ETDRS eye chart</td>
+    <td>82<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79876-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-29</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>60 (low)<div class="muted">Reference 80 letters or more, about 20/25 or better</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-29</td>
+    <td>Right eye Intraocular pressure</td>
+    <td>15 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79892-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1930-09-29</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>15 mmHg<div class="muted">Reference 10-21 mmHg</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1930-05-11</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Body weight</td><td>78 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Body mass index (BMI) [Ratio]</td><td>24.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Systolic blood pressure</td><td>158 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Diastolic blood pressure</td><td>92 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-11</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Body weight</td><td>77.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Body mass index (BMI) [Ratio]</td><td>24.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Systolic blood pressure</td><td>152 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Diastolic blood pressure</td><td>88 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-05-12</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Body weight</td><td>77.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>24.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Systolic blood pressure</td><td>150 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Diastolic blood pressure</td><td>88 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Body weight</td><td>77.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Body mass index (BMI) [Ratio]</td><td>24.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Systolic blood pressure</td><td>148 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Diastolic blood pressure</td><td>88 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-06-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Body weight</td><td>77.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Body mass index (BMI) [Ratio]</td><td>24.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-07-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Body weight</td><td>77 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>24.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Body height</td><td>178 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Body weight</td><td>76.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Body mass index (BMI) [Ratio]</td><td>24.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1930-09-29</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Speaks Norwegian first, and German and English. Wants a Norwegian interpreter for decisions about his eyes, and written advice in large black print</li><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: painter and printmaker. Works every day, on canvases taller than he is, indoors and in an open-air studio in the garden</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives alone in a house with a large garden, by choice. A housekeeper comes on weekday mornings. Does not drive. Has Medicare with drug coverage</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: smoked until the age of 45 and has not smoked since</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: one glass of wine at most once a month (AUDIT-C score 1). Drank heavily until the age of 45. No other drugs</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Before this illness he read, painted and walked in town without help, all with the right eye. At the first visit he cannot read a headline or see the edge of a step, and he reaches past a cup</li><li><span class="badge grade-S" title="Synthetic">S</span> Dresses, washes and cooks by himself. No falls in the year before the first visit</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, quick and exact; holds out a drawing of what he sees before he is asked</li><li><span class="badge grade-S" title="Synthetic">S</span> Frightened for his sight and his work, not low in mood. No voices and no fear of being followed since his illness at 44. No thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg with olmesartan 20 mg, one tablet every morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Erythromycin 0.5% eye ointment, left eye, four times a day for three days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Slit-lamp examination: fresh red blood behind the lens of the right eye and a floating ring where the vitreous has come off the optic nerve; left eye healthy</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of both eyes, repeated by the dedicated eye ultrasonographer: vitreous detached in the right eye, blood in front of a flat retina, no tear or detachment seen; left eye normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Examination of the right retina with a wide pupil: upper edge seen and whole; center and lower part hidden by blood</li><li><span class="badge grade-S" title="Synthetic">S</span> Examination of the right retina with a wide pupil: upper part and both sides seen and whole; lower edge still hidden</li><li><span class="badge grade-S" title="Synthetic">S</span> Examination of the whole right retina with a wide pupil and gentle pressure on the lid: no tear, no blocked vein, no abnormal vessels</li><li><span class="badge grade-S" title="Synthetic">S</span> Scan of the macula of both eyes (optical coherence tomography): normal in both</li><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: normal rhythm, 74 beats a minute, no sign of a thickened heart</li><li><span class="badge grade-S" title="Synthetic">S</span> Left eye rinsed with 2 liters of saline over 30 minutes; pH of the surface 7.1 afterward and again 10 minutes later</li><li><span class="badge grade-S" title="Synthetic">S</span> Fluorescein dye, left eye: a scrape 1.5 mm across on the lower cornea, away from the center</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the heart: normal size, wall thickness and pumping</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the abdominal aorta: 2.0 cm, normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Examination of the whole right retina with a wide pupil: clear view, no tear</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1930-08-25: Pneumococcal conjugate vaccine, PCV20, one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1930-08-25: Shingles vaccine, first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 1930-09-29: Influenza vaccine, high dose, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Childhood: Often ill as a child, with lung trouble <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> September 1902: Gunshot injury of the left hand, with bone removed from the middle finger <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> October 1908 to 1909: A breakdown with voices and fear of persecution after years of heavy drinking; about eight months in a clinic, and recovery <span class="muted">(CLM-0007, CLM-0008)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died of tuberculosis when he was five</li><li><span class="badge grade-D" title="Documented">D</span> natural sister: Sophie: died of tuberculosis as a girl</li><li><span class="badge grade-D" title="Documented">D</span> natural sister: Laura: lived with a mental illness; the kind is not recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know the cause of the lost sight, and have the whole retina seen</td><td>1930-06-30</td><td>completed</td><td>Whole retina seen at seven weeks; no tear</td></tr>
+  <tr><td>Paint at the easel for two hours without help</td><td>1930-09-29</td><td>completed</td><td>Reached: works every morning</td></tr>
+  <tr><td>No fall and no burn while he depends on the weaker eye</td><td>1930-06-30</td><td>completed</td><td>None in seven weeks</td></tr>
+  <tr><td>Blood pressure measured properly at home and, if it is high there too, brought below 130/80 mm Hg</td><td>1930-09-29</td><td>completed</td><td>122/75 mm Hg over one week</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Ophthalmology consultation: on-call eye team with ultrasound the same afternoon, and Dr. Garrowby-Nair the next morning</td><td>completed</td><td>GL-JAMA-FLOATERS-2009, GL-VISIONLOSS-2026, GL-NEI-VITREOUS</td></tr>
+  <tr><td>Head of the bed raised on pillows at night, in case there is blood in the eye; no heavy lifting, straining or ladders for the first week</td><td>completed</td><td>GL-PATIENTINFO-VH</td></tr>
+  <tr><td>Safe at home on the left eye alone: neighbor to sleep in the house for the first nights, bright tape on the steps, stove used only with someone there</td><td>completed</td><td>GL-USPSTF-FALLS-2024</td></tr>
+  <tr><td>Everything explained through a Norwegian interpreter, and given in large black print</td><td>in-progress</td><td>GL-PREV-2026</td></tr>
+  <tr><td>Home blood pressure morning and evening for one week with an upper-arm monitor before any diagnosis is made</td><td>completed</td><td>GL-USPSTF-HTN-2021, GL-AHA-ACC-HTN-2025, GL-CMID-2026</td></tr>
+  <tr><td>Watch and wait, with the retina examined at one, two and four weeks and then until all of it has been seen; laser the same day for a tear that can be reached, an operation within days for a detachment or a tear behind blood, and an operation talked about again if the eye has not cleared after about three months</td><td>completed</td><td>GL-PVDVH-2026, GL-BREAKS-2026, GL-DENSEVH-2001, GL-USOUND-2017, GL-NDVH-2022, GL-EARLYVIT-2015, GL-VITRECTOMY-REVIEW-2023, GL-POSTURE-2020</td></tr>
+  <tr><td>Right or left: he names and points to the eye, and the staff check it against the picture, at every eye test and on every report</td><td>in-progress</td><td>GL-USOUND-2017</td></tr>
+  <tr><td>Daily drawing of what he sees, one eye covered, same lamp, same distance; a new curtain, shower of spots or flash means a call the same hour</td><td>completed</td><td>GL-NEI-VITREOUS, GL-JAMA-FLOATERS-2009</td></tr>
+  <tr><td>Talking blood pressure monitor lent by the pharmacy; the nurse checks his technique at home in the first two days</td><td>completed</td><td>GL-AHA-ACC-HTN-2025, GL-CMID-2026</td></tr>
+  <tr><td>Amlodipine 5 mg with olmesartan 20 mg in one tablet; potassium and kidney tests in three weeks</td><td>in-progress</td><td>GL-AHA-ACC-HTN-2025, GL-AMA-HTN-2025, GL-FDA-AMLODIPINE-OLMESARTAN, GL-CMID-2026</td></tr>
+  <tr><td>Splash in the left eye: rinsed for 30 minutes, seen by the eye clinic the same afternoon, antibiotic ointment for three days, checked again the next day and on the third day</td><td>completed</td><td>GL-MERCK-OCULARBURNS, GL-NIOSH-FIRSTAID, GL-FDA-ERYTHROMYCIN</td></tr>
+  <tr><td>Studio made safe for a man who depends on one eye: wraparound polycarbonate goggles for solvents, scraping and framing, thinner in a closed pump can, and an eye-rinse bottle on the wall</td><td>in-progress</td><td>GL-PREVENTBLINDNESS-2025, GL-NIOSH-FIRSTAID</td></tr>
+  <tr><td>Second shingles vaccine two to six months after the first; influenza vaccine every autumn</td><td>scheduled</td><td>GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Eyes examined once a year, and the same day for any sudden change in either eye; blood pressure visit every six months with potassium and kidney tests</td><td>in-progress</td><td>GL-NEI-VITREOUS, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1930-05-11</strong> — Urgent new-patient visit for sudden loss of sight in the better eye <span class="muted">(ENC-001)</span></li>
+  <li><strong>1930-05-12</strong> — Next-morning review on the day of the eye consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>1930-06-09</strong> — Four-week review of sight, safety and blood pressure <span class="muted">(ENC-003)</span></li>
+  <li><strong>1930-06-30</strong> — Seven-week review of sight and home blood pressure <span class="muted">(ENC-004)</span></li>
+  <li><strong>1930-07-21</strong> — Same-day sick visit for a splash in the left eye <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1930-08-25</strong> — Annual wellness visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>1930-09-29</strong> — Twenty-week review of sight, blood pressure and work <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Ophthalmology referral</a></li><li><a href="notes/consult-01.md">Ophthalmology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Ophthalmology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Ophthalmology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3876155" target="_blank" rel="noreferrer">Gruener A. Munch&#39;s visions from within the eye (PMID 24567563)</a></td>
+    <td>British Journal of General Practice 2014;64:36-37</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.tate.org.uk/tate-etc/issue-25-summer-2012/inside-eye-beholder" target="_blank" rel="noreferrer">Marmor MF. Inside the eye of the beholder (web address)</a></td>
+    <td>Tate Etc., issue 25, summer 2012 (Tate)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/" target="_blank" rel="noreferrer">Painting with impaired vision: Edvard Munch</a></td>
+    <td>The Eclectic Light Company</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://nbl.snl.no/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a></td>
+    <td>Norsk biografisk leksikon (Norwegian biographical dictionary)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://munch.no/en/edvard-munch/edvard-munchs-sensitive-lungs/" target="_blank" rel="noreferrer">Edvard Munch&#39;s sensitive lungs</a></td>
+    <td>Munch Museum, Oslo</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5382755/" target="_blank" rel="noreferrer">Chorba T, Jereb J. Keeping It in the Family: the Childhood Burden of Tuberculosis</a></td>
+    <td>Emerging Infectious Diseases 2017;23:561-562</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/38198672/" target="_blank" rel="noreferrer">Finger S, Sirgiovanni E. The electrified artist: Edvard Munch&#39;s demons, treatments, and sketch of an electrotherapy session (1908-1909) (PMID 38198672)</a></td>
+    <td>Journal of the History of the Neurosciences 2024;33:241-274</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/43209525/" target="_blank" rel="noreferrer">Hem E, Brøgger HM, Røkkum M, Kåresen R. Edvard Munch&#39;s gunshot wound and patient records from 1902 (PMID 43209525)</a></td>
+    <td>Tidsskrift for Den norske legeforening 2026;146</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.stirworld.com/see-features-exploring-artist-edvard-munch-s-iconic-works-developed-during-the-spanish-flu2" target="_blank" rel="noreferrer">See features exploring artist Edvard Munch&#39;s iconic works developed during the Spanish flu</a></td>
+    <td>STIRworld</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12916415/" target="_blank" rel="noreferrer">Bettelheim EC, et al. Painting psychosis: an empirical investigation of the self-portraits of Edvard Munch (PMID 41727404)</a></td>
+    <td>Frontiers in Psychiatry 2025;16:1643264</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://lakartidningen.se/kultur/medicinhistoria/sjukdom-och-dod-vanliga-teman-i-edvard-munchs-verk/" target="_blank" rel="noreferrer">Sjukdom och död vanliga teman i Edvard Munchs verk [Illness and death, common themes in the work of Edvard Munch]</a></td>
+    <td>Läkartidningen (Journal of the Swedish Medical Association)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://hrcak.srce.hr/file/217353" target="_blank" rel="noreferrer">Ivanišević P, Ivanišević M. The Influence of Retinal Eye Diseases on Painting</a></td>
+    <td>Collegium Antropologicum 2015;39:243-246</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0013</td>
+    <td><a href="https://en.wikipedia.org/wiki/Edvard_Munch" target="_blank" rel="noreferrer">Edvard Munch</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check watching rather than early vitrectomy in the better eye of a man, the spacing of the eye visits, the four-week visit with high blood pressure still unconfirmed, and care at home after the splash.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The bleed of 1930 is documented through his eye doctor&#39;s note and letter, read in translation. Its cause is disputed. No blood pressure reading of his was found.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>He died in 1944. His illness of 1908 is told in person-first words. No behavioral-health diagnosis is on the problem list; PHQ-2 scores 2, 1, 1, 0 and 0, so no safety assessment is required.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET137-TD&amp;title=%5BHR-ET137-TD%5D%20Edvard%20Munch%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET137-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beatrix Potter — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Beatrix Potter</h1>
+    <div>Case HR-ET135-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>28 July 1866 – 22 December 1943</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1866-07-28</div>
+        <div class="card"><div class="label">Index visit</div>1924-02-17 at age 57</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET135-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A person with a slowly leaking heart valve gives up one activity after another and then says that there are no symptoms. Ask what was given up, and test exercise. With a severe mitral leak, symptoms are a reason to operate even when the heart muscle still looks good. A rheumatic valve can seldom be repaired for good. The choice between a mechanical and a biological valve belongs to the patient, with honest figures: one means warfarin for life, the other probably a second operation. A short delay can be safe when its limits are written down. A sore from a lamb is usually orf and needs no antibiotic. Ask whether rehabilitation really began, and bring it home if the hospital is too far.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET135-TD&amp;title=%5BHR-ET135-TD%5D%20Beatrix%20Potter%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>28 July 1866</td><td>Born in London.</td><td>CLM-0001, CLM-0002</td></tr>
+  <tr><td>April to May 1887</td><td>Illness thought to be rheumatic fever.</td><td>CLM-0003</td></tr>
+  <tr><td>About 1889</td><td>A similar illness, said to have left a permanent heart defect.</td><td>CLM-0004, CLM-0005, CLM-0018</td></tr>
+  <tr><td>1 April 1897</td><td>Her paper on fungi was presented to the Linnean Society.</td><td>CLM-0006</td></tr>
+  <tr><td>1905</td><td>Bought Hill Top farm.</td><td>CLM-0007</td></tr>
+  <tr><td>1913</td><td>Pneumonia, as one account says; married in October.</td><td>CLM-0007, CLM-0008</td></tr>
+  <tr><td>May 1914 to June 1918</td><td>Deaths of her father and her brother; her eyesight was weakening.</td><td>CLM-0009, CLM-0019</td></tr>
+  <tr><td>1919</td><td>Helped to set up a nursing trust for three villages.</td><td>CLM-0010</td></tr>
+  <tr><td>1923</td><td>Bought Troutbeck Park, a fell farm with a large flock.</td><td>CLM-0011</td></tr>
+  <tr><td>Spring 1939</td><td>An operation in a hospital in Liverpool.</td><td>CLM-0012</td></tr>
+  <tr><td>May 1942</td><td>Bronchitis for the whole month.</td><td>CLM-0013</td></tr>
+  <tr><td>September to November 1943</td><td>Bronchitis again, and a lasting cough.</td><td>CLM-0014</td></tr>
+  <tr><td>22 December 1943</td><td>Died at Castle Cottage, Sawrey.</td><td>CLM-0015, CLM-0016, CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Beatrix Potter was born on 28 July 1866 in South Kensington, London, and became a writer and illustrator of children&#39;s books and later a sheep farmer.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">supports</span><br><a href="https://www.vam.ac.uk/articles/biography-of-beatrix-potter" target="_blank" rel="noreferrer">Introducing Beatrix Potter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was often ill as a child, with colds and headaches, and was taught at home.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">supports</span><br><a href="https://ebsco.com/research-starters/history/beatrix-potter" target="_blank" rel="noreferrer">Beatrix Potter</a> <span class="relationship">supports</span><br><a href="https://www.vam.ac.uk/articles/biography-of-beatrix-potter" target="_blank" rel="noreferrer">Introducing Beatrix Potter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1887, at 20, she had an illness that was thought to be rheumatic fever. She lost much of her hair.</strong><div class="muted">A diagnosis of the time, made without blood tests or heart ultrasound.</div></td>
+    <td>probable</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">supports</span><br><a href="https://becomingbeatrix.wordpress.com/timeline/" target="_blank" rel="noreferrer">Becoming Beatrix: timeline</a> <span class="relationship">supports</span><br><a href="https://www.gloucestercivictrust.org/wp-content/uploads/Beatrix-Potter-notes-J.-Kingscote-1.pdf" target="_blank" rel="noreferrer">Kingscote J. Beatrix Potter: notes</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>About two years later she had a similar illness, which is said to have left her with a permanent heart defect. Two other accounts place the harm to her heart in the first illness, in 1887.</strong><div class="muted">No source that was read names the heart valve or describes a murmur. Rheumatic disease of the mitral valve would fit, but this is an inference.</div></td>
+    <td>probable</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">supports</span><br><a href="https://becomingbeatrix.wordpress.com/timeline/" target="_blank" rel="noreferrer">Becoming Beatrix: timeline</a> <span class="relationship">disputes</span><br><a href="https://www.gloucestercivictrust.org/wp-content/uploads/Beatrix-Potter-notes-J.-Kingscote-1.pdf" target="_blank" rel="noreferrer">Kingscote J. Beatrix Potter: notes</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>In her thirties she was often ill, with faintness, rheumatic pains, tiredness and low spirits, as one later writer tells it.</strong><div class="muted">Second-hand, without dates or a letter as proof. Not carried into the modern record as a diagnosis.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.literaryladiesguide.com/author-biography/potter-beatrix/" target="_blank" rel="noreferrer">Potter, Beatrix (author biography)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She studied fungi with care. Her paper on how their spores germinate was presented to the Linnean Society on 1 April 1897 and withdrawn a week later.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.linnean.org/the-society/history-of-science/beatrix-potter-the-tale-of-the-linnean-society" target="_blank" rel="noreferrer">Beatrix Potter (1866-1943)</a> <span class="relationship">supports</span><br><a href="https://www.vam.ac.uk/articles/biography-of-beatrix-potter" target="_blank" rel="noreferrer">Introducing Beatrix Potter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She bought Hill Top farm in the Lake District in 1905 and Castle Farm in 1909, and made the farmhouse at Castle Cottage her home when she married William Heelis in October 1913.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beatrixpottersociety.org.uk/beatrix-potter/timeline/" target="_blank" rel="noreferrer">Beatrix Potter: timeline</a> <span class="relationship">supports</span><br><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>One account says that she was dangerously ill with pneumonia in 1913, before her marriage.</strong><div class="muted">Found in one encyclopedia article only.</div></td>
+    <td>possible</td>
+    <td><a href="https://ebsco.com/research-starters/history/beatrix-potter" target="_blank" rel="noreferrer">Beatrix Potter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her eyesight weakened in middle age, and her later books were partly made from older drawings.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.vam.ac.uk/articles/biography-of-beatrix-potter" target="_blank" rel="noreferrer">Introducing Beatrix Potter</a> <span class="relationship">supports</span><br><a href="https://becomingbeatrix.wordpress.com/timeline/" target="_blank" rel="noreferrer">Becoming Beatrix: timeline</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1919 she helped to set up a nursing trust for three villages, with a house and a car for the nurse.</strong><div class="muted">The modern record includes a district nurse for this reason.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://beatrixpottersociety.org.uk/beatrix-potter/timeline/" target="_blank" rel="noreferrer">Beatrix Potter: timeline</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1923 she bought Troutbeck Park, a large fell farm with a big flock, and bred Herdwick sheep there with hired shepherds.</strong><div class="muted">The modern record is set in the year after this purchase.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">supports</span><br><a href="https://www.vam.ac.uk/articles/biography-of-beatrix-potter" target="_blank" rel="noreferrer">Introducing Beatrix Potter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1939 she had an operation in a hospital in Liverpool. The sources read do not say what was done.</strong><div class="muted">The kind of operation is left open here.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://beatrixpottersociety.org.uk/wp-content/uploads/2023/01/The-importance-of-letters-in-telling-a-life-Libby-Joy.pdf" target="_blank" rel="noreferrer">Joy L. The importance of letters in telling a life</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In June 1942 she wrote that bronchitis had lasted &#39;all through the month of May (which is too good a month to waste when one is nearly 76)&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beatrixpottersociety.org.uk/wp-content/uploads/2023/01/Beatrix-Potter-American-Letters-WWII-Meredith.pdf" target="_blank" rel="noreferrer">McClung M. Beatrix Potter&#39;s letters to Americans during World War II</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the autumn of 1943 she had &#39;a bad time with bronchitis in September&#39; and wrote in November that &#39;the wind makes me cough&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beatrixpottersociety.org.uk/wp-content/uploads/2023/01/Beatrix-Potter-American-Letters-WWII-Meredith.pdf" target="_blank" rel="noreferrer">McClung M. Beatrix Potter&#39;s letters to Americans during World War II</a> <span class="relationship">supports</span><br><a href="https://beatrixpottersociety.org.uk/?p=231" target="_blank" rel="noreferrer">Letters to George Walker</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1943 she wrote to her shepherd Joe Moscrop: &#39;I write a line to shake you by the hand, our friendship has been entirely pleasant. I am very ill with bronchitis.&#39;</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://beatrixpottersociety.org.uk/wp-content/uploads/2023/01/The-importance-of-letters-in-telling-a-life-Libby-Joy.pdf" target="_blank" rel="noreferrer">Joy L. The importance of letters in telling a life</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died at Castle Cottage, Sawrey, on 22 December 1943, aged 77. The Beatrix Potter Society gives bronchitis and heart trouble as the cause; other accounts give pneumonia and heart disease.</strong><div class="muted">All accounts name both the chest and the heart. No death certificate was seen.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://beatrixpottersociety.org.uk/beatrix-potter/timeline/" target="_blank" rel="noreferrer">Beatrix Potter: timeline</a> <span class="relationship">supports</span><br><a href="https://findingaids.library.upenn.edu/records/FLP_FLP.RBD.POTTER" target="_blank" rel="noreferrer">Beatrix Potter collection (finding aid)</a> <span class="relationship">supports</span><br><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She left 14 farms and more than 4,000 acres to the National Trust.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.vam.ac.uk/articles/biography-of-beatrix-potter" target="_blank" rel="noreferrer">Introducing Beatrix Potter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Which heart valve was affected, how badly, and whether it ever limited her is not known.</strong><div class="muted">She worked her farms into her seventies. The severe mitral leak of the modern record is synthetic.</div></td>
+    <td>possible</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a> <span class="relationship">context</span><br><a href="https://beatrixpottersociety.org.uk/beatrix-potter/timeline/" target="_blank" rel="noreferrer">Beatrix Potter: timeline</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died in May 1914, aged 82. Her younger brother Bertram died in June 1918, in his forties, of a cerebral hemorrhage, as one website gives it.</strong><div class="muted">One source without references.</div></td>
+    <td>probable</td>
+    <td><a href="https://becomingbeatrix.wordpress.com/timeline/" target="_blank" rel="noreferrer">Becoming Beatrix: timeline</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Less uphill walking than two years before, with stops for breath that she calls looking at the sheep</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Heart murmur, loudest at the apex, not examined before</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>History of two illnesses thought to be rheumatic fever, at 20 and about 22</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0003, CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Severe leak of the mitral valve from old rheumatic disease</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0004, CLM-0018</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Broken root of a lower left molar left in the jaw, with a small abscess at its tip</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Orf, a virus sore caught from lambs, on the right index finger</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Biological mitral valve</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Warfarin for the first months after the valve operation</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Anemia from blood loss at the operation</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.4 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>262 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.78 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>89 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood by Westergren method</td>
+    <td>14 mm/h<div class="muted">Reference 0-20 mm/h</div></td>
+    <td>http://loinc.org · 4537-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.3 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-02-17</td>
+    <td>Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma</td>
+    <td>412 pg/mL (high)<div class="muted">Reference 300 or less: heart failure unlikely</div></td>
+    <td>http://loinc.org · 33762-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-03-03</td>
+    <td>Left ventricular Ejection fraction by US</td>
+    <td>63%<div class="muted">Reference With a severe mitral leak, 60 percent or less is a sign that the heart muscle is failing</div></td>
+    <td>http://loinc.org · 18043-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-03-31</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-03-31</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>199 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-03-31</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>62 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-03-31</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>95 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-03-31</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>118 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-05-05</td>
+    <td>Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma</td>
+    <td>398 pg/mL (high)<div class="muted">Reference 300 or less: heart failure unlikely</div></td>
+    <td>http://loinc.org · 33762-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-05-05</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.2 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-05-05</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-05-05</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>255 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>2.6<div class="muted">Reference Target on warfarin 2.0 to 3.0</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.2 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>310 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>58 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-07-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>86 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-08-25</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-08-25</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-08-25</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>2.4<div class="muted">Reference Target on warfarin 2.0 to 3.0</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-08-25</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.8 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-10-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-10-20</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>2.3<div class="muted">Reference Target on warfarin 2.0 to 3.0</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-10-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.5 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1924-10-20</td>
+    <td>Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma</td>
+    <td>168 pg/mL<div class="muted">Reference 300 or less: heart failure unlikely</div></td>
+    <td>http://loinc.org · 33762-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1924-02-17</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Body weight</td><td>71 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Body mass index (BMI) [Ratio]</td><td>27.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-02-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Body weight</td><td>71.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Body mass index (BMI) [Ratio]</td><td>27.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Body weight</td><td>70.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Body mass index (BMI) [Ratio]</td><td>27.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-03-31</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Body weight</td><td>70.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Body mass index (BMI) [Ratio]</td><td>27.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-05-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Body weight</td><td>66.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>26.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Body weight</td><td>67.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>26.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Body weight</td><td>69 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>27 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1924-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: sheep farmer on a large hill farm; earlier a writer and illustrator of children&#39;s books. A shepherd and a farm helper work with her</li><li><span class="badge grade-S" title="Synthetic">S</span> Married, no children. The farmhouse is 40 miles from the heart hospital, on a road that closes in snow. Telephone signal only in the yard, good internet in the house</li><li><span class="badge grade-S" title="Synthetic">S</span> A district nurse covers the three nearest villages and visits by car</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never smoked. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: a glass of wine or cider two or three times a month (AUDIT-C score 1)</li><li><span class="badge grade-S" title="Synthetic">S</span> Wants plain figures, in writing, and time to think them over. Has health insurance through the farm business</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Runs the farm and does her own housework. Says that she has no symptoms. Asked what she used to do, she answers that two years before she walked to the top pasture without stopping; at the first visit she stops at the third gate, a little over half way, and sends the dog on</li><li><span class="badge grade-S" title="Synthetic">S</span> Carries one bucket where she used to carry two. Sleeps flat on one pillow. No fainting</li><li><span class="badge grade-S" title="Synthetic">S</span> Short-sighted, with glasses for distance and another pair for print</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, dry and exact; answers a question about herself with an answer about the sheep</li><li><span class="badge grade-S" title="Synthetic">S</span> Not low and not anxious, but wary of hospitals. No thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Warfarin, 5 mg tablets, one each evening, adjusted to the INR</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, one tablet when the breastbone aches</li><li><span class="badge grade-S" title="Synthetic">S</span> Amoxicillin 2 g, one dose before dental work that touches the gum or root</li><li><span class="badge grade-S" title="Synthetic">S</span> Aspirin 81 mg, one tablet a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: regular sinus rhythm, 80 beats a minute, broad P waves</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the heart: severe leak of a thickened mitral valve, no narrowing; left atrium enlarged; ejection fraction 63 percent; left ventricle 38 mm across at the end of the beat</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart monitor worn for 14 days: sinus rhythm throughout, no atrial fibrillation</li><li><span class="badge grade-S" title="Synthetic">S</span> Exercise ultrasound of the heart on a treadmill: stopped by breathlessness at 4 minutes 50 seconds; lung artery pressure rose from 38 to 66 mm Hg</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the heart from the gullet: both leaflets thick and shortened, cords short and matted; no clot; lasting repair unlikely</li><li><span class="badge grade-S" title="Synthetic">S</span> CT scan of the heart arteries: no narrowing</li><li><span class="badge grade-S" title="Synthetic">S</span> Dental check with X-rays: broken root of a lower left molar with a small abscess at its tip</li><li><span class="badge grade-S" title="Synthetic">S</span> Root of the lower left molar removed under local anesthetic</li><li><span class="badge grade-S" title="Synthetic">S</span> Replacement of the mitral valve with a biological valve through the breastbone</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the heart, the starting point for the new valve: opens well, mean gradient 4 mm Hg, no leak; ejection fraction 57 percent</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1924-03-31: Pneumococcal conjugate vaccine, PCV20, one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1924-08-25: RSV vaccine, one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1924-10-20: Influenza vaccine, this season</li><li><span class="badge grade-S" title="Synthetic">S</span> 1924-10-20: Shingles vaccine, first of two doses</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Childhood: Often ill as a child, with colds and headaches <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> April to May 1887: Illness thought to be rheumatic fever, with loss of much of her hair <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> About 1889: A similar illness, said to have left a permanent heart defect <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> 1913: Pneumonia, as one account says <span class="muted">(CLM-0008)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died at 82; cause not recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> brother: Died in his forties of a cerebral hemorrhage, as one website gives it</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know what the murmur means, and whether it explains the shorter walks</td><td>1924-03-31</td><td>completed</td><td>Explained by six weeks</td></tr>
+  <tr><td>Walk to the top pasture without stopping</td><td>1924-10-20</td><td>completed</td><td>Reached: 41 minutes, no stop</td></tr>
+  <tr><td>See the lambing through without harm to herself</td><td>1924-05-05</td><td>completed</td><td>No fainting, no breathlessness at rest, no night shift alone</td></tr>
+  <tr><td>Keep the decisions about her heart and her farm in her own hands</td><td>1924-10-20</td><td>completed</td><td>She chose the time and the kind of treatment</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Cardiology consultation with ultrasound of the heart, within two weeks</td><td>completed</td><td>GL-VHD-2020, GL-MERCK-MR</td></tr>
+  <tr><td>Hill diary: the same path twice a week, with the gate where she stops and the minutes it took</td><td>completed</td><td>GL-VHD-2020</td></tr>
+  <tr><td>Until the heart has been examined: no hill walk alone and a charged phone in the pocket; fainting, breathlessness at rest or lying flat, or swollen legs mean a call the same day</td><td>completed</td><td>GL-VHD-2020</td></tr>
+  <tr><td>No monthly penicillin at her age; a sore throat with fever is tested for streptococci within a day</td><td>in-progress</td><td>GL-AFP-RF-2010, GL-VHD-2020</td></tr>
+  <tr><td>Exercise ultrasound of the heart, ultrasound from the gullet, CT of the heart arteries and a 14-day heart monitor before any decision</td><td>completed</td><td>GL-VHD-2020, GL-BMJMED-MITRAL-2026, GL-EXERCISE-MR-2026</td></tr>
+  <tr><td>Dental check with X-rays, and any source of infection removed before a valve operation</td><td>completed</td><td>GL-VHD-2020</td></tr>
+  <tr><td>Mitral valve replaced with a biological valve after lambing, about ten weeks after the decision; sooner if any warning sign appears</td><td>completed</td><td>GL-VHD-2020, GL-GOLDSTONE-2017, GL-CHIKWE-2015, GL-BMJMED-MITRAL-2026, GL-RHD-2026</td></tr>
+  <tr><td>Lambing by written limits: no night shift alone, no lifting of ewes or feed sacks, seated work with the weak lambs, and a call from the district nurse every week</td><td>completed</td><td>GL-VHD-2020</td></tr>
+  <tr><td>Orf: sore kept clean, dry and covered, gloves for bottle-feeding, no antibiotic; surgical team told</td><td>completed</td><td>GL-CDC-ORF, GL-DERMNET-ORF, GL-ORF-REVIEW-2021</td></tr>
+  <tr><td>Warfarin for three to six months after the operation, INR 2.0 to 3.0, tested every week until steady and then every two to four weeks</td><td>completed</td><td>GL-VHD-2020, GL-HEART-VKA-2026, GL-FDA-WARFARIN, GL-CMID-2026</td></tr>
+  <tr><td>Valve card in the wallet: amoxicillin before dental work on gum or root; fever without a clear cause means blood cultures before any antibiotic</td><td>in-progress</td><td>GL-VHD-2020, GL-AHA-IE-2021, GL-AFP-IE-2008</td></tr>
+  <tr><td>Breastbone healing: nothing over 20 pounds and no driving for eight weeks, and no handling of rams for twelve</td><td>completed</td><td>GL-CLEVELAND-RECOVERY, GL-SAFEARMS-2022</td></tr>
+  <tr><td>Heart rehabilitation at home by video, twice a week for eight weeks, with a heart rate strap and the hill path as the gymnasium</td><td>completed</td><td>GL-AHA-REMOTECR-2027, GL-VALVEREHAB-2026</td></tr>
+  <tr><td>Second shingles vaccine two to six months after the first; influenza vaccine every autumn</td><td>scheduled</td><td>GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Warfarin stopped; aspirin 81 mg a day in its place</td><td>in-progress</td><td>GL-VHD-2020, GL-HEART-VKA-2026</td></tr>
+  <tr><td>Heart visit every year for life; ultrasound of the valve at five years, at ten years and then yearly, and at once for new breathlessness, a new murmur or fever</td><td>in-progress</td><td>GL-VHD-2020</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1924-02-17</strong> — New-patient visit: a heart murmur, and shorter walks on the hill than two years before <span class="muted">(ENC-001)</span></li>
+  <li><strong>1924-03-03</strong> — Two-week review on the day of the heart consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>1924-03-31</strong> — Six-week review of the heart tests and the lambing season <span class="muted">(ENC-003)</span></li>
+  <li><strong>1924-05-05</strong> — Same-day sick visit for a sore on the finger <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>1924-07-14</strong> — Summer review of the heart and of farm work <span class="muted">(ENC-005)</span></li>
+  <li><strong>1924-08-25</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>1924-10-20</strong> — Autumn review of the heart, medicines and farm work <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Cardiology referral</a></li><li><a href="notes/consult-01.md">Cardiology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Cardiology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Cardiology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/potter-beatrix-1866-1943" target="_blank" rel="noreferrer">Potter, Beatrix (1866-1943)</a></td>
+    <td>Women in World History, on Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://beatrixpottersociety.org.uk/beatrix-potter/timeline/" target="_blank" rel="noreferrer">Beatrix Potter: timeline</a></td>
+    <td>The Beatrix Potter Society</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://beatrixpottersociety.org.uk/wp-content/uploads/2023/01/The-importance-of-letters-in-telling-a-life-Libby-Joy.pdf" target="_blank" rel="noreferrer">Joy L. The importance of letters in telling a life</a></td>
+    <td>The Beatrix Potter Society</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://beatrixpottersociety.org.uk/wp-content/uploads/2023/01/Beatrix-Potter-American-Letters-WWII-Meredith.pdf" target="_blank" rel="noreferrer">McClung M. Beatrix Potter&#39;s letters to Americans during World War II</a></td>
+    <td>The Beatrix Potter Society</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://beatrixpottersociety.org.uk/?p=231" target="_blank" rel="noreferrer">Letters to George Walker</a></td>
+    <td>The Beatrix Potter Society</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.vam.ac.uk/articles/biography-of-beatrix-potter" target="_blank" rel="noreferrer">Introducing Beatrix Potter</a></td>
+    <td>Victoria and Albert Museum</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.linnean.org/the-society/history-of-science/beatrix-potter-the-tale-of-the-linnean-society" target="_blank" rel="noreferrer">Beatrix Potter (1866-1943)</a></td>
+    <td>The Linnean Society of London</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://becomingbeatrix.wordpress.com/timeline/" target="_blank" rel="noreferrer">Becoming Beatrix: timeline</a></td>
+    <td>becomingbeatrix.wordpress.com</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.gloucestercivictrust.org/wp-content/uploads/Beatrix-Potter-notes-J.-Kingscote-1.pdf" target="_blank" rel="noreferrer">Kingscote J. Beatrix Potter: notes</a></td>
+    <td>Gloucester Civic Trust</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://www.literaryladiesguide.com/author-biography/potter-beatrix/" target="_blank" rel="noreferrer">Potter, Beatrix (author biography)</a></td>
+    <td>Literary Ladies Guide</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://ebsco.com/research-starters/history/beatrix-potter" target="_blank" rel="noreferrer">Beatrix Potter</a></td>
+    <td>EBSCO Research Starters</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://findingaids.library.upenn.edu/records/FLP_FLP.RBD.POTTER" target="_blank" rel="noreferrer">Beatrix Potter collection (finding aid)</a></td>
+    <td>Free Library of Philadelphia, on the University of Pennsylvania finding aids site</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the ten-week wait for the operation through lambing, a biological mitral valve at 57 when the guideline leans toward a mechanical one below 65, no penicillin prevention, and about four months of warfarin.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Rheumatic fever and a heart defect are told by biographers, not by a doctor&#39;s note. Which valve was affected is not known; the mitral leak is synthetic. The cause of death is given in two ways.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>She died in 1943. One second-hand line on low spirits is graded R and marked sensitive. No behavioral-health diagnosis is on the problem list; PHQ-2 scores 1, 1, 2, 0 and 0, so no safety assessment is required.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET135-TD&amp;title=%5BHR-ET135-TD%5D%20Beatrix%20Potter%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET135-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
