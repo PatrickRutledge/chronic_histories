@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jean Harlow — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Jean Harlow</h1>
+    <div>Case HR-ET110 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>3 March 1911 – 7 June 1937</div>
+        <div class="card"><div class="label">Synthetic DOB</div>2001-03-03</div>
+        <div class="card"><div class="label">Index visit</div>2026-04-14 at age 25</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET110-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Recognize kidney inflammation in a young adult: dark urine one day after a sore throat, red cell casts, protein, and a blood pressure that does not belong to her age. Tell IgA nephropathy from nephritis after streptococci by timing and C3, and know that only a biopsy proves it. Count protein, treat blood pressure, and place reliable contraception before a medicine that harms a pregnancy. Take ibuprofen away and say what replaces it, because ordinary sunburn advice will hand it back. Write a sick-day rule that also says when to restart. And check under which name a patient&#39;s blood test was filed. The modern episode is synthetic. That she died of kidney failure at 26 is documented; the kind of kidney disease was never established.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET110&amp;title=%5BHR-ET110%5D%20Jean%20Harlow%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>3 March 1911</td><td>Born Harlean Carpenter in Kansas City, Missouri.</td><td>CLM-0001</td></tr>
+  <tr><td>About 1926</td><td>Scarlet fever at a summer camp in Michigan; meningitis in her teens.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>1930</td><td>Fame with Hell&#39;s Angels.</td><td>CLM-0004</td></tr>
+  <tr><td>1932</td><td>Contract with Metro-Goldwyn-Mayer; widowed in September.</td><td>CLM-0004, CLM-0005</td></tr>
+  <tr><td>1933</td><td>Appendicitis.</td><td>CLM-0006</td></tr>
+  <tr><td>1934 to 1935</td><td>Colds, aches and pains in the belly; collapses on a film set in 1935.</td><td>CLM-0007</td></tr>
+  <tr><td>1936</td><td>Illness delays two films; severe sunburn, throat infection and influenza in the last year of her life.</td><td>CLM-0008, CLM-0009</td></tr>
+  <tr><td>30 January 1937</td><td>Guest at the White House.</td><td>CLM-0010</td></tr>
+  <tr><td>March 1937</td><td>Infection of the blood after removal of wisdom teeth.</td><td>CLM-0011</td></tr>
+  <tr><td>29 May 1937</td><td>Leaves the set of Saratoga, swollen and in pain; gallbladder disease suspected.</td><td>CLM-0012</td></tr>
+  <tr><td>7 June 1937</td><td>Dies of kidney failure in Los Angeles.</td><td>CLM-0013, CLM-0014, CLM-0015, CLM-0016, CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born Harlean Carpenter on 3 March 1911 in Kansas City, Missouri, the only child of a dentist.</strong></td>
+    <td>confirmed</td>
+    <td><a href="http://www.autopsyfiles.org/reports/deathcert/harlow,%20jean_dc.pdf" target="_blank" rel="noreferrer">Standard Certificate of Death, Harlean Carpenter also known as Jean Harlow, 7 June 1937, registered no. 8965</a> <span class="relationship">supports</span><br><a href="https://plainshumanities.unl.edu/encyclopedia/doc/egp.fil.028.html" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), by her biographer David Stenn</a> <span class="relationship">supports</span><br><a href="https://missouriencyclopedia.org/people/harlow-jean" target="_blank" rel="noreferrer">Harlow, Jean</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At about 15 she caught scarlet fever at a summer camp in Michigan.</strong><div class="muted">Scarlet fever is a throat infection with streptococci, and streptococci can inflame the kidneys. No source opened reports an examination of her urine at the time.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span><br><a href="https://www.history.com/this-day-in-history/june-7/jean-harlow-dies" target="_blank" rel="noreferrer">Actress Jean Harlow, 26, dies suddenly: June 7, 1937</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She also had meningitis as a teenager.</strong><div class="muted">One source; no details were found.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.history.com/this-day-in-history/june-7/jean-harlow-dies" target="_blank" rel="noreferrer">Actress Jean Harlow, 26, dies suddenly: June 7, 1937</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At sixteen she left school to marry and moved to California. She took her mother&#39;s maiden name, Jean Harlow, as her stage name, worked as a film extra, and became famous with Hell&#39;s Angels in 1930. From 1932 she worked for Metro-Goldwyn-Mayer.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://plainshumanities.unl.edu/encyclopedia/doc/egp.fil.028.html" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), by her biographer David Stenn</a> <span class="relationship">supports</span><br><a href="https://www.history.com/this-day-in-history/june-7/jean-harlow-dies" target="_blank" rel="noreferrer">Actress Jean Harlow, 26, dies suddenly: June 7, 1937</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was married three times. Her second husband died in September 1932, two months after the wedding. She returned to work and finished the film.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a> <span class="relationship">supports</span><br><a href="https://plainshumanities.unl.edu/encyclopedia/doc/egp.fil.028.html" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), by her biographer David Stenn</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1933 she had appendicitis.</strong><div class="muted">One source opened. Newspaper reports of an operation were seen only in search results.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1934 and 1935 she complained of colds, aches and vague pains in the belly. In 1935 she collapsed during the filming of Wife vs. Secretary.</strong><div class="muted">This is the documented starting point of the modern episode. No diagnosis from that time was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Illness delayed the filming of Suzy and Libeled Lady in 1936.</strong></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the last year of her life she had a severe sunburn, a throat infection and influenza.</strong><div class="muted">The sunburn is echoed, with synthetic details, in the sick visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.history.com/this-day-in-history/june-7/jean-harlow-dies" target="_blank" rel="noreferrer">Actress Jean Harlow, 26, dies suddenly: June 7, 1937</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 30 January 1937 she was a guest at the White House, where performers were thanked for their part in the President&#39;s Birthday Balls.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www2.gwu.edu/~erpapers/myday/displaydocedits.cfm?_y=1937&amp;_f=md054555" target="_blank" rel="noreferrer">Roosevelt E. My Day, 1 February 1937</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In March 1937 an infection of the blood after the removal of wisdom teeth put her in hospital and delayed the filming of Saratoga until 22 April.</strong></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1937, during Saratoga, she was tired, sick to her stomach, swollen and gray, with pain in the belly. On 29 May she had to leave the set. A physician first thought of an inflamed gallbladder.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A second physician, Leland Chapman, recognized kidney failure. She was taken to Good Samaritan Hospital in Los Angeles and died there on 7 June 1937, aged 26.</strong></td>
+    <td>confirmed</td>
+    <td><a href="http://www.autopsyfiles.org/reports/deathcert/harlow,%20jean_dc.pdf" target="_blank" rel="noreferrer">Standard Certificate of Death, Harlean Carpenter also known as Jean Harlow, 7 June 1937, registered no. 8965</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her death certificate names an acute respiratory infection, acute nephritis with a first date at the end of May 1937, and uremia from early June. It says that urine examinations and repeated blood chemistry confirmed the diagnosis, and that there was no autopsy.</strong><div class="muted">Uremia is the poisoning of the body when the kidneys fail.</div></td>
+    <td>confirmed</td>
+    <td><a href="http://www.autopsyfiles.org/reports/deathcert/harlow,%20jean_dc.pdf" target="_blank" rel="noreferrer">Standard Certificate of Death, Harlean Carpenter also known as Jean Harlow, 7 June 1937, registered no. 8965</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Her kidneys had been diseased for a long time, probably years, before the last illness.</strong><div class="muted">The certificate dates the nephritis to nine days before her death. Without a biopsy or an autopsy nobody can settle this.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a> <span class="relationship">supports</span><br><a href="https://www.tcm.com/articles/79841/harlow-the-blonde-bombshell" target="_blank" rel="noreferrer">Harlow: The Blonde Bombshell</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span><br><a href="http://www.autopsyfiles.org/reports/deathcert/harlow,%20jean_dc.pdf" target="_blank" rel="noreferrer">Standard Certificate of Death, Harlean Carpenter also known as Jean Harlow, 7 June 1937, registered no. 8965</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Her kidney disease was a late result of a streptococcal infection, perhaps the scarlet fever.</strong><div class="muted">A theory of her biographer. The type of her kidney disease was never established. The diagnosis in the modern episode, IgA nephropathy, is synthetic and is not proposed for her.</div></td>
+    <td>possible</td>
+    <td><a href="https://plainshumanities.unl.edu/encyclopedia/doc/egp.fil.028.html" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), by her biographer David Stenn</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The story that her mother refused medical help for religious reasons is rejected by her biographer: physicians attended her, and at that time no treatment could have saved her.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://plainshumanities.unl.edu/encyclopedia/doc/egp.fil.028.html" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), by her biographer David Stenn</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a> <span class="relationship">supports</span><br><a href="https://www.tcm.com/articles/79841/harlow-the-blonde-bombshell" target="_blank" rel="noreferrer">Harlow: The Blonde Bombshell</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Visible blood in the urine that began one day after a sore throat; cause not known at the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Protein in the urine, 1,900 mg/g at the first visit (normal below 200)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised blood pressure, 146/92 mm Hg at the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Headaches on most working days, treated with ibuprofen for months before the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Contraception by an implant under the skin while she takes medicines that can harm a pregnancy</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>IgA nephropathy, proven by biopsy; Oxford score M1 E0 S1 T0 C0</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure caused by the kidney disease</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Treatment with budesonide in a slow-release form, a steroid with some effect on the whole body</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sunburn of the shoulders and upper back with a few small blisters</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Chronic kidney disease, stage G2 A3, from IgA nephropathy</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.4 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>8.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>274 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.02 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>78 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>18 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Complement C3 [Mass/volume] in Serum or Plasma</td>
+    <td>124 mg/dL<div class="muted">Reference 100-233 mg/dL</div></td>
+    <td>http://loinc.org · 4485-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Complement C4 [Mass/volume] in Serum or Plasma</td>
+    <td>27 mg/dL<div class="muted">Reference 14-48 mg/dL</div></td>
+    <td>http://loinc.org · 4498-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-14</td>
+    <td>Protein/Creatinine [Mass Ratio] in Urine</td>
+    <td>1900 mg/g (high)<div class="muted">Reference &lt;=200 mg/g</div></td>
+    <td>http://loinc.org · 2890-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.6 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.94 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>86 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>15 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-28</td>
+    <td>Protein/Creatinine [Mass Ratio] in Urine</td>
+    <td>1350 mg/g (high)<div class="muted">Reference &lt;=200 mg/g</div></td>
+    <td>http://loinc.org · 2890-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.3 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.94 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>86 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>14 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.1%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Protein/Creatinine [Mass Ratio] in Urine</td>
+    <td>1290 mg/g (high)<div class="muted">Reference &lt;=200 mg/g</div></td>
+    <td>http://loinc.org · 2890-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>143 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.8 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.1 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>72 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-21</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>22 mg/dL (high)<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.8 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.5 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.95 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>85 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>15 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.3%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Protein/Creatinine [Mass Ratio] in Urine</td>
+    <td>720 mg/g (high)<div class="muted">Reference &lt;=200 mg/g</div></td>
+    <td>http://loinc.org · 2890-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>510 mg/g (high)<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-22</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-22</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>186 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-22</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>61 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-22</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>98 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-22</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>105 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.93 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>87 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>14 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4.2 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.2%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Protein/Creatinine [Mass Ratio] in Urine</td>
+    <td>410 mg/g (high)<div class="muted">Reference &lt;=200 mg/g</div></td>
+    <td>http://loinc.org · 2890-2</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-04-14</td><td>Body height</td><td>158 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body weight</td><td>51.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body mass index (BMI) [Ratio]</td><td>20.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Systolic blood pressure</td><td>146 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Diastolic blood pressure</td><td>92 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Body temperature</td><td>37.3 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body height</td><td>158 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body weight</td><td>50.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body mass index (BMI) [Ratio]</td><td>20.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body height</td><td>158 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body weight</td><td>50.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body mass index (BMI) [Ratio]</td><td>20.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body height</td><td>158 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body weight</td><td>50.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body mass index (BMI) [Ratio]</td><td>20.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Heart rate</td><td>96 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Body temperature</td><td>37.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body height</td><td>158 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body weight</td><td>52.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body height</td><td>158 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body weight</td><td>52.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-22</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body height</td><td>158 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body weight</td><td>52.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The complaint at the first visit: a sore throat and a cold began three days before that visit. The next morning her urine was the color of cola, and it stayed so. No burning, no clots, no pain in the flank. Her ankles were a little swollen in the evening. For about six months before the visit she had been tired by the middle of a working day. She recalled one earlier day of dark urine, during a cold the winter before, and had told nobody</li><li><span class="badge grade-S" title="Synthetic">S</span> Before the first visit she took ibuprofen 400 mg for headaches on four or five days a week, for about eight months. It was handed out on the set. No other medicine and no supplements</li><li><span class="badge grade-S" title="Synthetic">S</span> Work: a film actor, on the set twelve hours a day while filming, often under hot lights or out of doors. She drinks little on those days because of the costumes. She has gone to work ill because a day without her stops a hundred people</li><li><span class="badge grade-S" title="Synthetic">S</span> Two names: Jean Harlow at work, Harlean Carpenter on her identity papers. The chart carries both</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: salty meals from the catering table, and half a grapefruit every morning at the time of the first visit</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco and vaping: never. Alcohol: two or three drinks a week. No drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Contraception before the first visit: condoms, used each time. Last period two weeks before that visit. She has not been pregnant. No plan for a child in the coming years; perhaps later</li><li><span class="badge grade-S" title="Synthetic">S</span> How she wants to be treated: no whispering in the corridor, no news to the studio, and results told to her first, by a person. She wishes to be called Miss Harlow</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit independent in all daily tasks; worked full days and slept on free days</li><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit slim, tired, not acutely ill. Throat mildly red, no pus, no rash, small soft lymph nodes in the neck. Heart and lungs normal. Belly soft, flanks not tender. Slight pitting swelling at both ankles, none in the face. No purple spots on the legs, no swollen joints. Back of the eyes normal</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, warm, quick to make others laugh; frank when asked directly</li><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit PHQ-9 score 6, for tiredness, sleep and worry; no thoughts of death or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Etonogestrel 68 mg implant under the skin of the inner upper arm, for up to five years</li><li><span class="badge grade-S" title="Synthetic">S</span> Losartan 50 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Losartan 100 mg tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Budesonide 4 mg delayed-release capsule, four capsules (16 mg) each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, two tablets when needed for pain</li><li><span class="badge grade-S" title="Synthetic">S</span> Losartan 100 mg tablet, one daily, restarted after a pause during the sunburn</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Urine under the microscope: many red cells, most of them misshapen, and casts made of red cells; no bacteria</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine pregnancy test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Contraceptive implant placed under the skin of the left inner upper arm; it can be felt</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of both kidneys: normal size, right 10.8 cm and left 11.0 cm, no stone, no blockage</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B screening: surface antigen, core antibody and surface antibody all negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody screening: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV antigen and antibody screening: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine pregnancy test two weeks after the implant: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Needle biopsy of the left kidney through the skin, guided by ultrasound; six hours of observation, home the same day; pink urine for one day</li><li><span class="badge grade-S" title="Synthetic">S</span> Tuberculosis blood test (interferon-gamma release assay): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Cervical cancer test, cells only: normal</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-04-28: Hepatitis B vaccine (HepB-CpG), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-02: Hepatitis B vaccine (HepB-CpG), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-02: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-22: Influenza vaccine, this season, inactivated</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> About 1926: Scarlet fever at a summer camp; no urine test from that time is known <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> Teenage years: Meningitis in her teens; no details found <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1933: Appendicitis <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1934 to 1935: Colds, aches and pains in the belly over two years; a collapse at work <span class="muted">(CLM-0007)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Dentist; no illness recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> mother: No illness recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>The cause of the blood and protein in the urine has a name</td><td>2026-06-02</td><td>completed</td><td>Reached after seven weeks, by biopsy</td></tr>
+  <tr><td>Blood pressure no higher than 120/70 mm Hg</td><td>2026-10-27</td><td>completed</td><td>Reached at the clinic: 114/68. Average at home 116/70</td></tr>
+  <tr><td>Protein in the urine below 500 mg/g, and in time below 300</td><td>2026-10-27</td><td>completed</td><td>First part reached: 410 mg/g, from 1,900. Below 300 not yet</td></tr>
+  <tr><td>A full working week without ibuprofen</td><td>2026-09-01</td><td>completed</td><td>Reached, apart from one lapse in the summer</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Nephrology consultation in two weeks, with an ultrasound of the kidneys and blood tests for the cause before it</td><td>completed</td><td>GL-KDIGO-IGAN-2025, GL-CMID-2026</td></tr>
+  <tr><td>Creatinine again one week after the first visit, and the same day if she passes much less urine, swells or vomits</td><td>completed</td><td>GL-KDIGO-IGAN-2025</td></tr>
+  <tr><td>No ibuprofen, naproxen or aspirin for pain. Acetaminophen instead. The first-aid person on the set gets a note that says so and gives no reason</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-FDA-LOSARTAN, GL-CMID-2026</td></tr>
+  <tr><td>Contraceptive implant first, then losartan 50 mg a day. Condoms as well for the first seven days</td><td>completed</td><td>GL-FDA-IMPLANT, GL-FDA-LOSARTAN, GL-USMEC-2024</td></tr>
+  <tr><td>Less salt: under 2 g of sodium a day. Blood pressure at home, two readings morning and evening in the week before each visit</td><td>in-progress</td><td>GL-KDIGO-IGAN-2025, GL-CMID-2026</td></tr>
+  <tr><td>Kidney biopsy within two weeks after the kidney specialist&#39;s advice, with blood pressure below 140/90 and no ibuprofen for at least a week</td><td>completed</td><td>GL-KDIGO-IGAN-2025, GL-BIOPSY-REVIEW-2026, GL-BIOPSY-RISK-2025</td></tr>
+  <tr><td>Losartan at the full dose of 100 mg a day, with potassium and creatinine two to four weeks later</td><td>in-progress</td><td>GL-KDIGO-IGAN-2025, GL-FDA-LOSARTAN, GL-CMID-2026</td></tr>
+  <tr><td>Budesonide in a slow-release form, 16 mg each morning, for nine months in all, the last two weeks at 8 mg. No grapefruit. She carries a card that says steroid</td><td>in-progress</td><td>GL-KDIGO-IGAN-2025, GL-FDA-BUDESONIDE</td></tr>
+  <tr><td>Sick-day rule in writing: if she cannot drink enough or loses much fluid, losartan pauses until she eats and drinks normally, and she calls the same day. The budesonide never stops without a call</td><td>in-progress</td><td>GL-KDIGO-CKD-2024, GL-FDA-BUDESONIDE, GL-CMID-2026</td></tr>
+  <tr><td>One person, two names: every laboratory order carries Harlean Carpenter, Jean Harlow, her date of birth and her chart number. A result that has not come five days after its due date is looked for</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Plan for the end of the budesonide after nine months: smaller dose for two weeks, protein and creatinine at the end and three months later, and the next medicine chosen if protein is 500 mg/g or more</td><td>scheduled</td><td>GL-KDIGO-IGAN-2025, GL-FDA-BUDESONIDE, GL-FDA-SPARSENTAN</td></tr>
+  <tr><td>Before any wish for a child: a visit first. Losartan and budesonide must be stopped or changed in time, and blood pressure and kidney looked at</td><td>scheduled</td><td>GL-KDIGO-IGAN-2025, GL-FDA-LOSARTAN</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-04-14</strong> — Dark urine during a cold, and tired for months <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-04-28</strong> — Two-week review on the day of the nephrology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-06-02</strong> — Seven-week review: results and treatment plan <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-07-21</strong> — Same-day visit for a sunburn <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-09-01</strong> — Review at four and a half months <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-09-22</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-27</strong> — Care-plan review at six months <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Nephrology referral</a></li><li><a href="notes/consult-01.md">Nephrology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Nephrology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Nephrology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="http://www.autopsyfiles.org/reports/deathcert/harlow,%20jean_dc.pdf" target="_blank" rel="noreferrer">Standard Certificate of Death, Harlean Carpenter also known as Jean Harlow, 7 June 1937, registered no. 8965</a></td>
+    <td>State of California, Department of Public Health; certified copy of the County of Los Angeles, reproduced at autopsyfiles.org</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://plainshumanities.unl.edu/encyclopedia/doc/egp.fil.028.html" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), by her biographer David Stenn</a></td>
+    <td>Encyclopedia of the Great Plains, University of Nebraska-Lincoln</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.history.com/this-day-in-history/june-7/jean-harlow-dies" target="_blank" rel="noreferrer">Actress Jean Harlow, 26, dies suddenly: June 7, 1937</a></td>
+    <td>HISTORY.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/harlow-jean-1911-1937" target="_blank" rel="noreferrer">Harlow, Jean (1911-1937), Women in World History</a></td>
+    <td>Gale, on Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://en.wikipedia.org/wiki/Jean_Harlow" target="_blank" rel="noreferrer">Jean Harlow</a></td>
+    <td>Wikipedia, citing the biographies of Stenn (1993) and Golden (1991)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://missouriencyclopedia.org/people/harlow-jean" target="_blank" rel="noreferrer">Harlow, Jean</a></td>
+    <td>Missouri Encyclopedia, State Historical Society of Missouri</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.tcm.com/articles/79841/harlow-the-blonde-bombshell" target="_blank" rel="noreferrer">Harlow: The Blonde Bombshell</a></td>
+    <td>Turner Classic Movies</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www2.gwu.edu/~erpapers/myday/displaydocedits.cfm?_y=1937&amp;_f=md054555" target="_blank" rel="noreferrer">Roosevelt E. My Day, 1 February 1937</a></td>
+    <td>The Eleanor Roosevelt Papers Project</td>
+    <td>primary</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check losartan on the first day, slow-release budesonide as the first disease-directed medicine, the choice against sparsentan and an SGLT2 inhibitor for now, the pause of losartan during the sunburn, and home care for that sunburn.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Death from kidney failure is documented (D) by the death certificate. That the disease was old, and that it followed a streptococcal infection, are R. The type of kidney disease is unknown; IgA nephropathy is synthetic. The two main biographies were not opened.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-9 scores 6, 5, 4 and 3 with no thoughts of self-harm. Her second husband&#39;s death is one plain line. Rumors about her private life and one unexplained remark on alcohol are left out.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET110&amp;title=%5BHR-ET110%5D%20Jean%20Harlow%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET110", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
