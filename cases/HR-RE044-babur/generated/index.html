@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Babur — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Babur</h1>
+    <div>Case HR-RE044 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>23 February 1483 (proleptic Gregorian; 14 February 1483, Julian; 6 Muharram 888 AH) – 5 January 1531 (proleptic Gregorian; 26 December 1530, Julian; 5 Jumada I 937 AH)</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1980-02-23</div>
+        <div class="card"><div class="label">Index visit</div>2026-04-21 at age 46</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-RE044-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Sciatica so severe that someone must turn the patient in bed. Most sciatica needs no early scan, but a weak calf, recent boils and past fevers do: look for infection of the spine first. Name the nerve root from the heel, the calf and the reflex. Compare operation, injection and time honestly, and let the patient choose. Keep him moving, and check that advice in another language says what you meant: a mistranslated sheet cost him two weeks. Ask about wine, sweets and borrowed tablets without blame. When sitting hurts again, look at the skin before blaming the nerve. The modern disc and its course are synthetic. His sciatic pain, fevers, boils and craving for wine are in his own memoir.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE044&amp;title=%5BHR-RE044%5D%20Babur%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>14 February 1483 (Julian)</td><td>Born; his home was Andijan, now in Uzbekistan.</td><td>CLM-0001, CLM-0003</td></tr>
+  <tr><td>8 June 1494 (Julian)</td><td>His father dies in a fall; he becomes ruler of Fergana at eleven.</td><td>CLM-0024, CLM-0002</td></tr>
+  <tr><td>Winter of 1498</td><td>Dangerously ill in Samarkand; four days without speech.</td><td>CLM-0004</td></tr>
+  <tr><td>1502 or 1503</td><td>Arrow through the right leg and a sword wound of the head.</td><td>CLM-0005</td></tr>
+  <tr><td>June 1505 (Julian)</td><td>His mother dies of a fever; soon afterwards he has a fever with heavy sleepiness.</td><td>CLM-0024, CLM-0006</td></tr>
+  <tr><td>7 February 1506 (Julian; 13 Ramadan 911 AH)</td><td>Sciatic pain for 40 days; a boil on the left cheek is lanced.</td><td>CLM-0007, CLM-0008, CLM-0009</td></tr>
+  <tr><td>30 April 1519 (Julian)</td><td>Fever with two or three days between the attacks.</td><td>CLM-0010, CLM-0020</td></tr>
+  <tr><td>8 September 1519 (Julian)</td><td>Dislocates his hand and cannot write for a month.</td><td>CLM-0011</td></tr>
+  <tr><td>December 1525 (Julian)</td><td>Fever and cough with blood on the march.</td><td>CLM-0012</td></tr>
+  <tr><td>21 December 1526 (Julian)</td><td>Ill after a poisoned meal; recovers.</td><td>CLM-0013</td></tr>
+  <tr><td>25 February 1527 (Julian)</td><td>Gives up wine.</td><td>CLM-0014, CLM-0015</td></tr>
+  <tr><td>3 August 1527 (Julian)</td><td>Two illnesses, of 17 and nine days.</td><td>CLM-0017</td></tr>
+  <tr><td>12 October 1527 (Julian)</td><td>Fever and ague for 25 or 26 days; writes a quatrain about it.</td><td>CLM-0018, CLM-0020</td></tr>
+  <tr><td>26 September 1528 (Julian)</td><td>Takes opium for earache and is sick the next day.</td><td>CLM-0016, CLM-0021</td></tr>
+  <tr><td>6 November 1528 (Julian)</td><td>Fever with trembling for about six days; turns a tract into verse.</td><td>CLM-0019, CLM-0020</td></tr>
+  <tr><td>23 March 1529 (Julian)</td><td>Boils, treated with the steam of boiled pepper.</td><td>CLM-0022, CLM-0023</td></tr>
+  <tr><td>Autumn of 1530</td><td>Last illness, for two or three months by his daughter&#39;s account.</td><td>CLM-0025</td></tr>
+  <tr><td>26 December 1530 (Julian; 5 January 1531, proleptic Gregorian)</td><td>Dies in Agra.</td><td>CLM-0026, CLM-0027</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Babur was born on 14 February 1483 (Julian calendar) and came from Andijan in the Fergana valley, now in Uzbekistan.</strong><div class="muted">Anchors identity. The same day is 23 February 1483 in the proleptic Gregorian calendar; the synthetic date of birth keeps that day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2026/03/10/babur-the-first-mughal-emperor/" target="_blank" rel="noreferrer">Babur, the first Mughal emperor, by George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He ruled first in Fergana, then from 1504 in Kabul and from 1526 in northern India, and founded the Mughal dynasty. He spent much of his life on campaign.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2026/03/10/babur-the-first-mughal-emperor/" target="_blank" rel="noreferrer">Babur, the first Mughal emperor, by George Dunea</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He wrote poems and a frank memoir of his own life in Turki, the language of his home.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2026/03/10/babur-the-first-mughal-emperor/" target="_blank" rel="noreferrer">Babur, the first Mughal emperor, by George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the winter of 1498 in Samarkand he fell ill again while still recovering. For four days he could not speak and water was dropped into his mouth with cotton. Those around him despaired of his life.</strong><div class="muted">He names no disease.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In a fight of 1502 or 1503 an arrow went through his right leg and a sword blow wounded his head. A Mughul surgeon bandaged the leg.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1505 a fever with a heavy sleepiness lasted four or five days.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 7 February 1506, when he was 22, pain in the line of the sciatic nerve struck him so hard that for 40 days someone had to turn him over from one side to the other. He was carried home along the river in a kind of litter.</strong><div class="muted">The word sciatic is the translator&#39;s. Which leg hurt is not said, and no later attack was found in the memoir.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Before that trouble was over, a boil on his left cheek had to be lanced.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>What caused the sciatic pain of 1506 is not known. A slipped disc is one possible reading.</strong><div class="muted">Our own reading. No source consulted offers a cause. He had just come back from a winter campaign on horseback.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1519 he had fever with two or sometimes three days between the attacks. Each attack ended in sweat after sweat. He was bled, was given narcissus in wine without benefit, and went about in a litter.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://dergipark.org.tr/tr/pub/atdd/issue/81046/1417910" target="_blank" rel="noreferrer">Epidemics Diseases in the Mediaeval India &#39;Some Examples in Baburnama&#39;, by Hilal Sahin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In September 1519 he struck a groom in anger and dislocated his own hand below the ring finger. For about a month he could not write.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1525, on the march, he had fever and a streaming cold, then a cough in which he spat blood each time. It passed in two or three days and came twice within a short time. He read it as a reproof for mocking verses.</strong><div class="muted">The meaning that he gave it was his own, and it is recorded with respect.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://dergipark.org.tr/tr/pub/atdd/issue/81046/1417910" target="_blank" rel="noreferrer">Epidemics Diseases in the Mediaeval India &#39;Some Examples in Baburnama&#39;, by Hilal Sahin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1526 he fell ill after a meal that had been poisoned on purpose. He recovered within days.</strong><div class="muted">No method is given here. He wrote that the memory still upset him.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He drank wine and spirits from his late twenties, often in long parties, and gave up wine in public on 25 February 1527.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He wrote in February 1529 that for two years his craving for a wine party had been endless and had sometimes brought him to the verge of tears. That year, he said, the trouble had passed.</strong><div class="muted">His own words about craving. No diagnosis is drawn from them.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After he gave up wine he still ate ma&#39;jun, an intoxicating sweet, at gatherings. In September 1528 he took opium for an earache and vomited a good deal the next day.</strong><div class="muted">The memoir does not say what his ma&#39;jun contained. The translator writes of opium confections; other writers describe cannabis, opium or both.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the late summer of 1527 he was ill for 17 days and, a few days later, for nine more.</strong><div class="muted">He names no disease.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 12 October 1527 fever and ague returned again and again for 25 or 26 days, with thirst and want of sleep. He made a quatrain of it: his fever grew by day, and sleep left his eyes at night.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In November 1528 a fever with trembling lasted about six days. While it lasted he turned a religious tract into verse, in the hope of a cure. In the year before, he wrote, each such illness had lasted at least a month or 40 days.</strong><div class="muted">His faith and his poem are recorded as he told them.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://dergipark.org.tr/tr/pub/atdd/issue/81046/1417910" target="_blank" rel="noreferrer">Epidemics Diseases in the Mediaeval India &#39;Some Examples in Baburnama&#39;, by Hilal Sahin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>His returning fevers are usually read as malaria. No test existed, and the disease cannot be proved.</strong><div class="muted">Days free of fever between attacks that end in sweating fit malaria. Other infections can also return.</div></td>
+    <td>possible</td>
+    <td><a href="https://dergipark.org.tr/tr/pub/atdd/issue/81046/1417910" target="_blank" rel="noreferrer">Epidemics Diseases in the Mediaeval India &#39;Some Examples in Baburnama&#39;, by Hilal Sahin</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In March 1528, after bathing in a river, his right ear was blocked and hurt for some days. In the autumn of 1528 earache kept him awake.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In March 1529 painful boils broke out on his body. An Ottoman had him hold the sores over steam from boiled pepper and then wash them with the hot water.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://dergipark.org.tr/tr/pub/atdd/issue/81046/1417910" target="_blank" rel="noreferrer">Epidemics Diseases in the Mediaeval India &#39;Some Examples in Baburnama&#39;, by Hilal Sahin</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the same spring, at 46, he wrote that he swam across the Ganges in 33 strokes and then swam back.</strong><div class="muted">The translator thinks that the passage may belong to another year.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father died in June 1494 when a building with his pigeons fell into a ravine. His mother died in June 1505 after six days of fever.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His daughter Gulbadan wrote that he fell ill on the day when he had offered his own life in prayer for his sick son. He kept his bed for two or three months, with a growing disorder of the bowels and wasting.</strong><div class="muted">Told by his daughter long afterwards. The prayer is recorded as she told it, neither confirmed nor explained away.</div></td>
+    <td>probable</td>
+    <td><a href="https://franpritchett.com/00litlinks/gulbadan/part05.html" target="_blank" rel="noreferrer">Humayun-nama, by Gulbadan Begum: Humayun&#39;s illness, Babur&#39;s death</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://asia-archive.si.edu/essays/memoir-10/" target="_blank" rel="noreferrer">X. The End of the Baburnama</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in Agra on 26 December 1530 (Julian calendar), aged 47.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a> <span class="relationship">supports</span><br><a href="https://franpritchett.com/00litlinks/gulbadan/part05.html" target="_blank" rel="noreferrer">Humayun-nama, by Gulbadan Begum: Humayun&#39;s illness, Babur&#39;s death</a> <span class="relationship">supports</span><br><a href="https://asia-archive.si.edu/essays/memoir-10/" target="_blank" rel="noreferrer">X. The End of the Baburnama</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cause of his death is not known. His doctors spoke of the old poison, and a modern article of malaria; neither can be proved.</strong><div class="muted">Four years lay between the poison and his death.</div></td>
+    <td>disputed</td>
+    <td><a href="https://franpritchett.com/00litlinks/gulbadan/part05.html" target="_blank" rel="noreferrer">Humayun-nama, by Gulbadan Begum: Humayun&#39;s illness, Babur&#39;s death</a> <span class="relationship">supports</span><br><a href="https://dergipark.org.tr/tr/pub/atdd/issue/81046/1417910" target="_blank" rel="noreferrer">Epidemics Diseases in the Mediaeval India &#39;Some Examples in Baburnama&#39;, by Hilal Sahin</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Severe pain from the left buttock to the heel for twelve days, with a weak calf</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Slipped disc between the last lumbar vertebra and the sacrum, pressing on the left first sacral nerve root</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Past bouts of fever with shaking and sweats, cause never found; none in the five months before the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0010, CLM-0018, CLM-0019</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Crop of boils three weeks before the first visit, healed</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0022</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised blood pressure readings while in pain and taking naproxen</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Abscess of the left buttock</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>9</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood by Westergren method</td>
+    <td>8 mm/h<div class="muted">Reference 0-15 mm/h</div></td>
+    <td>http://loinc.org · 4537-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.4 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.1 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>262 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.96 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>99 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.3%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>8</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.02 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>92 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-02</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>190 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>46 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>130 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>118 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Glucose-6-Phosphate dehydrogenase [Enzymatic activity/mass] in Red Blood Cells</td>
+    <td>9.6 U/g{Hb}<div class="muted">Reference 5-15 U/g{Hb}</div></td>
+    <td>http://loinc.org · 32546-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>10.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>271 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.98 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-25</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>96 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-04-21</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body weight</td><td>72.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body mass index (BMI) [Ratio]</td><td>24.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Systolic blood pressure</td><td>144 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Diastolic blood pressure</td><td>88 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Heart rate</td><td>92 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body temperature</td><td>36.8 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body weight</td><td>71.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body mass index (BMI) [Ratio]</td><td>24.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Systolic blood pressure</td><td>148 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Diastolic blood pressure</td><td>90 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body weight</td><td>71.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body mass index (BMI) [Ratio]</td><td>24.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Systolic blood pressure</td><td>130 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-02</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body weight</td><td>72.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>24.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body weight</td><td>72.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body mass index (BMI) [Ratio]</td><td>24.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Body temperature</td><td>37.2 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-25</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body weight</td><td>73 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>24.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The pain: it came twelve days before the first visit, when he lifted a saddle onto a tall horse. It shoots from the left buttock down the back of the thigh and calf to the heel and the little toe. Coughing and sitting make it worse. The heel feels numb. In bed he cannot turn from one side to the other, and a friend turns him at night</li><li><span class="badge grade-S" title="Synthetic">S</span> Fevers: bouts of shaking, heat and sweats over several years, the longest about a month, the last one five months before the first visit. He has lived in Central Asia, Afghanistan and northern India. No blood was ever tested for malaria. No cough, night sweats or weight loss since the last bout. No unpasteurized milk, and no known contact with tuberculosis</li><li><span class="badge grade-S" title="Synthetic">S</span> Boils: five or six on the trunk and thighs, three weeks before the first visit. He steamed them over boiling water with pepper, and they dried up without antibiotics</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: none for two years before the first visit, after many years of heavy drinking in company. He stopped by his own decision, for his faith. The wish for wine was strong for most of that time and faded in the months before this pain. Tobacco: never</li><li><span class="badge grade-S" title="Synthetic">S</span> Other substances: about once a week a homemade sweet, majoun, from an acquaintance. He thinks it holds cannabis and does not know what else. Never injected a drug</li><li><span class="badge grade-S" title="Synthetic">S</span> Work and days: writes every morning, lays out gardens, rides most days. He swims across rivers and counts the strokes</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Uzbek is his first language, and he speaks Persian. His English is enough for greetings. He asks for a professional interpreter and for written advice in Uzbek</li><li><span class="badge grade-S" title="Synthetic">S</span> Faith: Muslim. He prays five times a day. Since the pain he cannot bow or kneel and prays lying down</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: ground floor, with a friend who has moved in for the time of the pain. Feels safe there</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Before this pain independent in everything. At the first visit he lies most of the day, walks ten steps on a friend&#39;s arm, and cannot sit for longer than two minutes</li><li><span class="badge grade-S" title="Synthetic">S</span> Examination of the back and legs at the first visit: lifting the straight left leg brings on the pain at 30 degrees, and lifting the right leg brings it on in the left. Left calf strength 4 of 5; he cannot rise on the toes of the left foot. Left ankle reflex absent, right normal. Less feeling at the outer left heel. No tenderness when the spine is tapped. Feeling between the legs normal, anal squeeze strong, 20 mL left in the bladder on ultrasound. Old round scars on both sides of the right lower leg</li><li><span class="badge grade-S" title="Synthetic">S</span> Skin at the first visit: flat brown marks where the boils were, none open. Temperature 36.8 °C. Heart sounds normal, no murmur. Lungs clear. Spleen not felt. Pulses at both feet strong. Calves equal and soft</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, exact and ironic, lying on his right side. Gives dates and hours from a diary. Thought and memory clear</li><li><span class="badge grade-S" title="Synthetic">S</span> PHQ-2 score 2 at the first visit, from broken nights. No thoughts of death or self-harm. &#39;By day the pain grows, and by night the sleep goes,&#39; he says through the interpreter</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Naproxen 500 mg, one tablet twice a day with food</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, two tablets when needed for pain</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 5 mg, one tablet given to him by a friend, taken once</li><li><span class="badge grade-S" title="Synthetic">S</span> Sulfamethoxazole 800 mg with trimethoprim 160 mg, two tablets twice a day for seven days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the lumbar spine, with and without contrast</li><li><span class="badge grade-S" title="Synthetic">S</span> Injection of dexamethasone 10 mg with lidocaine beside the left first sacral nerve root, under X-ray guidance</li><li><span class="badge grade-S" title="Synthetic">S</span> Physical therapy, eight sessions, the first three at home</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Abscess of the left buttock opened and drained under local anesthetic</li><li><span class="badge grade-S" title="Synthetic">S</span> Pus sent for culture</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-14: Tetanus, diphtheria and pertussis vaccine (Tdap)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-20: Influenza vaccine, this season</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-20: Hepatitis B vaccine (Heplisav-B), first of two doses</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Winter of 1498: Dangerous illness in Samarkand, four days without speech; disease not named <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1502 or 1503: Arrow wound through the right leg and sword wound of the head <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> Summer of 1505: Fever with heavy sleepiness, four or five days <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 7 February 1506 (Julian): Sciatic pain for 40 days; he could not turn over by himself <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> Early 1506: Boil on the left cheek, lanced <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 30 April 1519 (Julian): Returning fever with sweats, two or three days between attacks <span class="muted">(CLM-0010)</span></li><li><span class="badge grade-D" title="Documented">D</span> 8 September 1519 (Julian): Dislocation of the hand below the ring finger <span class="muted">(CLM-0011)</span></li><li><span class="badge grade-D" title="Documented">D</span> December 1525 (Julian): Fever and cough with blood, two or three days, twice <span class="muted">(CLM-0012)</span></li><li><span class="badge grade-D" title="Documented">D</span> 21 December 1526 (Julian): Illness after a poisoned meal, recovered <span class="muted">(CLM-0013)</span></li><li><span class="badge grade-D" title="Documented">D</span> 12 October 1527 (Julian): Fever and ague for 25 or 26 days, with thirst and sleeplessness <span class="muted">(CLM-0018)</span></li><li><span class="badge grade-D" title="Documented">D</span> 21 March 1528 (Julian): Blocked and painful right ear after bathing in a river; earache again in the autumn <span class="muted">(CLM-0021)</span></li><li><span class="badge grade-D" title="Documented">D</span> 6 November 1528 (Julian): Fever with trembling for about six days <span class="muted">(CLM-0019)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> 1519 to 1528: The returning fevers: possibly malaria, never proved <span class="muted">(CLM-0020)</span></li><li><span class="badge grade-D" title="Documented">D</span> 23 March 1529 (Julian): Painful boils on the body <span class="muted">(CLM-0022)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died in 1494 in a fall, when a building gave way</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died in 1505 after six days of fever; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Turn over in bed without help</td><td>2026-06-02</td><td>completed</td><td>Alone since the fourth night after the injection</td></tr>
+  <tr><td>Rise on the toes of the left foot as often as on the right</td><td>2026-10-20</td><td>completed</td><td>20 times on each side</td></tr>
+  <tr><td>Sit at the desk for an hour and stand, bow and kneel in prayer</td><td>2026-07-14</td><td>completed</td><td>Both reached before the preventive visit</td></tr>
+  <tr><td>Ride again for two hours</td><td>2026-10-20</td><td>completed</td><td>Two hours at a walk and a trot without leg pain</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Rehabilitation medicine consultation in two weeks</td><td>completed</td><td>GL-AAFP-DISK-2008, GL-KNGF-2024</td></tr>
+  <tr><td>MRI of the lower spine with and without contrast within three days. The usual wait of six weeks does not fit a weak calf, disabling pain, recent boils and past fevers</td><td>completed</td><td>GL-ACR-LBP-2021, GL-AAFP-DISK-2008, GL-SEA-REVIEW-2020</td></tr>
+  <tr><td>Markers of inflammation the same day, to look for infection of the spine. A fever or a raised value means the emergency department and a scan the same day</td><td>completed</td><td>GL-SEA-REVIEW-2020</td></tr>
+  <tr><td>Naproxen twice a day with food for two weeks, and acetaminophen when needed; blood pressure and kidney test at the review</td><td>completed</td><td>GL-ACP-LBP-2017, GL-FDA-NAPROXEN, GL-FDA-ACETAMINOPHEN</td></tr>
+  <tr><td>Get up for a few minutes every hour while awake, walk in the room, lie in whatever position hurts least between</td><td>completed</td><td>GL-KNGF-2024, GL-AAFP-DISK-2008</td></tr>
+  <tr><td>Emergency card: numbness between the legs, trouble passing urine, loss of bowel control, a foot that gets weaker, or a fever means hospital at once</td><td>completed</td><td>GL-AAFP-DISK-2008, GL-SEA-REVIEW-2020</td></tr>
+  <tr><td>No opioid and no pregabalin; no majoun while the pain keeps him from walking safely. A named friend to call if the wish for wine returns in a bad night</td><td>completed</td><td>GL-OPAL-2023, GL-PRECISE-2017</td></tr>
+  <tr><td>One steroid injection beside the nerve root, under X-ray guidance</td><td>completed</td><td>GL-COCHRANE-EPIDURAL-2020, GL-BENELUX-EPIDURAL-2019</td></tr>
+  <tr><td>Physical therapy with an interpreter, the first sessions at his home</td><td>completed</td><td>GL-KNGF-2024</td></tr>
+  <tr><td>Appointment with a spine surgeon held in reserve for week nine</td><td>completed</td><td>GL-PEUL-2007, GL-AAFP-DISK-2008</td></tr>
+  <tr><td>Written advice in Uzbek only from a professional translator, and read back by him before he leaves</td><td>completed</td><td>GL-KNGF-2024</td></tr>
+  <tr><td>Back to riding by steps: saddle on a stand, then walking pace, then longer rides. Two people lift the saddle</td><td>completed</td><td>GL-KNGF-2024</td></tr>
+  <tr><td>Stool test for bowel cancer every year; blood tests for hepatitis B and C, HIV and old tuberculosis once</td><td>completed</td><td>GL-USPSTF-CRC-2021, GL-USPSTF-AB, GL-USPSTF-HBV-2020, GL-USPSTF-LTBI-2023</td></tr>
+  <tr><td>Abscess opened, pus cultured, antibiotic for seven days; clean towel and clothes every day, no shared towels</td><td>completed</td><td>GL-IDSA-SSTI-2014, GL-TALAN-2016</td></tr>
+  <tr><td>If boils come back: culture, then five days of nasal ointment and antiseptic washing if the same germ grows</td><td>scheduled</td><td>GL-IDSA-SSTI-2014</td></tr>
+  <tr><td>Any fever of 100.4 °F (38.0 °C) or more: a blood film for malaria the same day, repeated if the first is clear</td><td>scheduled</td><td>GL-CDC-MALDX</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-04-21</strong> — New-patient visit for twelve days of severe pain from the left buttock down the leg <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-05-05</strong> — Two-week review on the day of the rehabilitation medicine consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-06-02</strong> — Six-week review of pain, strength and walking <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-07-14</strong> — Preventive visit <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-08-25</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-10-20</strong> — Six-month review <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Preventive Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Physical medicine and rehabilitation referral</a></li><li><a href="notes/consult-01.md">Physical medicine and rehabilitation consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Preventive Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Physical medicine and rehabilitation referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Physical medicine and rehabilitation consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.gutenberg.org/ebooks/44608" target="_blank" rel="noreferrer">The Babur-nama in English (Memoirs of Babur), translated from the original Turki text by Annette Susannah Beveridge (1922)</a></td>
+    <td>Project Gutenberg</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://franpritchett.com/00litlinks/gulbadan/part05.html" target="_blank" rel="noreferrer">Humayun-nama, by Gulbadan Begum: Humayun&#39;s illness, Babur&#39;s death</a></td>
+    <td>franpritchett.com (web edition by Frances W. Pritchett)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://hekint.org/2026/03/10/babur-the-first-mughal-emperor/" target="_blank" rel="noreferrer">Babur, the first Mughal emperor, by George Dunea</a></td>
+    <td>Hektoen International</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://dergipark.org.tr/tr/pub/atdd/issue/81046/1417910" target="_blank" rel="noreferrer">Epidemics Diseases in the Mediaeval India &#39;Some Examples in Baburnama&#39;, by Hilal Sahin</a></td>
+    <td>Akademik Tarih ve Dusunce Dergisi, volume 10, issue 6</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://asia-archive.si.edu/essays/memoir-10/" target="_blank" rel="noreferrer">X. The End of the Baburnama</a></td>
+    <td>Smithsonian Institution, Freer and Sackler Galleries</td>
+    <td>government</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the scan within days and not the same day in an afebrile man with recent boils and normal inflammation markers, the steroid injection at four weeks, and the antibiotic dose after drainage.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Nearly all of the health history is his own account, in Beveridge&#39;s translation. The sciatic pain of 1506 is documented; the disc is synthetic. Malaria is graded R.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>He died in 1530. Past drinking, ma&#39;jun and opium are told in his own words and without a diagnosis. The poisoning is one line without a method. PHQ-2 scores 2, 1, 0 and 0, so no safety assessment is required. Faith is described with respect.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-RE044&amp;title=%5BHR-RE044%5D%20Babur%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-RE044", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

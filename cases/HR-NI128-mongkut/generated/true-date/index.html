@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mongkut — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Mongkut</h1>
+    <div>Case HR-NI128-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>18 October 1804 – 1 October 1868</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1804-10-18</div>
+        <div class="card"><div class="label">Index visit</div>1867-01-26 at age 62</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI128-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Fever after a journey to a malaria area is malaria until a test says otherwise, also in someone who took the tablets. Ask how they were taken: atovaquone needs food with fat, and seven more days after the return. Drowsiness, yellow eyes, failing kidneys or parasites in 5 percent of red cells mean severe malaria: call the ambulance before the paperwork, and give artesunate by vein at once, then a full course of tablets of another kind than those used for prevention. An old droop of the face can look like a new stroke, so ask for an old photograph. The illness is not over when the parasites are gone: red cells can break down one to three weeks after artesunate, so the blood is counted every week for four weeks, and every result needs one named reader. Thinking and kidneys recover over months and are checked until they have.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI128-TD&amp;title=%5BHR-NI128-TD%5D%20Mongkut%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>18 October 1804</td><td>Born in Siam.</td><td>CLM-0001</td></tr>
+  <tr><td>1824</td><td>Became a monk; his father died two weeks later.</td><td>CLM-0002</td></tr>
+  <tr><td>About the 1830s</td><td>Paralysis that left its mark on the right side of his lower lip.</td><td>CLM-0005, CLM-0006, CLM-0007</td></tr>
+  <tr><td>1836</td><td>Head of a monastery in Bangkok; studied Pali, Latin, English and astronomy.</td><td>CLM-0003, CLM-0004</td></tr>
+  <tr><td>1851</td><td>Left the order and became king.</td><td>CLM-0003</td></tr>
+  <tr><td>27 November 1858</td><td>Wrote that he was in good health.</td><td>CLM-0009</td></tr>
+  <tr><td>1866</td><td>Worked out the eclipse of 1868.</td><td>CLM-0008</td></tr>
+  <tr><td>Spring 1868</td><td>Described by an American visitor.</td><td>CLM-0011</td></tr>
+  <tr><td>18 August 1868</td><td>Saw the total eclipse at Wa Ko.</td><td>CLM-0010</td></tr>
+  <tr><td>About 26 August 1868</td><td>Fell ill with fever in Bangkok.</td><td>CLM-0012, CLM-0013, CLM-0014, CLM-0015, CLM-0016</td></tr>
+  <tr><td>1 October 1868</td><td>Died in Bangkok.</td><td>CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Mongkut was born on 18 October 1804, a son of the later King Rama II of Siam.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.lib.kmutt.ac.th/?p=70004" target="_blank" rel="noreferrer">King Mongkut Studies Project: his life, works and death</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/history/southeast-asia-history-biographies/mongkut" target="_blank" rel="noreferrer">Mongkut: entries from the Encyclopedia of Religion and the Encyclopedia of World Biography</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He entered a Buddhist monastery in 1824, at the customary age. His father died a fortnight later, after eight days of illness.</strong><div class="muted">The sources read do not name the father&#39;s illness.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf" target="_blank" rel="noreferrer">Siam&#39;s Foreign Relations in the Reign of King Mongkut, 1851-1868, by Neon Snidvongs (thesis of 1960)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/history/southeast-asia-history-biographies/mongkut" target="_blank" rel="noreferrer">Mongkut: entries from the Encyclopedia of Religion and the Encyclopedia of World Biography</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He stayed a monk for 27 years, became a leading scholar of Pali, and headed a monastery in Bangkok from 1836. In 1851 he left the order to become king.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf" target="_blank" rel="noreferrer">Siam&#39;s Foreign Relations in the Reign of King Mongkut, 1851-1868, by Neon Snidvongs (thesis of 1960)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/history/southeast-asia-history-biographies/mongkut" target="_blank" rel="noreferrer">Mongkut: entries from the Encyclopedia of Religion and the Encyclopedia of World Biography</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He learned Latin and English, and as king he wrote his own letters in English to foreign rulers and friends.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://blogs.loc.gov/international-collections/2019/01/the-king-of-siam-speaks-rehabilitating-a-kings-image/" target="_blank" rel="noreferrer">The King of Siam speaks: rehabilitating a king&#39;s image</a> <span class="relationship">supports</span><br><a href="https://so06.tci-thaijo.org/index.php/pub_jss/article/view/157677" target="_blank" rel="noreferrer">Newly Discovered Correspondence (1853-1868) from King Mongkut, Rama IV, and from Phra Pinklao, to Sir John Bowring and his son Edgar Bowring, by Paul Michael Taylor</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>While he was a monk he had what Anna Leonowens called a stroke of paralysis. He recovered, but the right side of his lower lip hung down from then on.</strong><div class="muted">The mark on the face is described by several writers. The cause is a separate question.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.gutenberg.org/ebooks/8678" target="_blank" rel="noreferrer">The English Governess at the Siamese Court, by Anna Harriette Leonowens (1870)</a> <span class="relationship">supports</span><br><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Whether the paralysis came from a stroke or from the nerve of the face is not known.</strong><div class="muted">No source read describes weakness of an arm or leg. A palsy of the facial nerve is our own alternative; no source read proposes it.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span><br><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He lost most of his teeth early in life and wore a set made of red sapan wood.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.gutenberg.org/ebooks/8678" target="_blank" rel="noreferrer">The English Governess at the Siamese Court, by Anna Harriette Leonowens (1870)</a> <span class="relationship">supports</span><br><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Astronomy was his lifelong study. On journeys through his kingdom he measured the sun and the stars himself, and in 1866 he had worked out that a total eclipse would cross Siam two years later.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">supports</span><br><a href="https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf" target="_blank" rel="noreferrer">Siam&#39;s Foreign Relations in the Reign of King Mongkut, 1851-1868, by Neon Snidvongs (thesis of 1960)</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/8678" target="_blank" rel="noreferrer">The English Governess at the Siamese Court, by Anna Harriette Leonowens (1870)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In a letter of November 1858 he wrote that he and his family were &#39;in enjoyment of good health&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://so06.tci-thaijo.org/index.php/pub_jss/article/view/157677" target="_blank" rel="noreferrer">Newly Discovered Correspondence (1853-1868) from King Mongkut, Rama IV, and from Phra Pinklao, to Sir John Bowring and his son Edgar Bowring, by Paul Michael Taylor</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1868 he travelled by sea to Wa Ko on the Gulf of Thailand, with a large party and foreign guests, and saw the total eclipse on 18 August at the time that he had calculated.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf" target="_blank" rel="noreferrer">Siam&#39;s Foreign Relations in the Reign of King Mongkut, 1851-1868, by Neon Snidvongs (thesis of 1960)</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span><br><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>An American visitor in the spring of 1868 described him with nearly closed eyes and a drawling voice, always chewing betel.</strong><div class="muted">An unfriendly description. It is used only for the betel and the speech.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Soon after his return to Bangkok he fell ill. One account gives 26 August 1868 as the first day, with sweating and discomfort at every change of temperature; another tells of weariness and prostration, then fever.</strong></td>
+    <td>probable</td>
+    <td><a href="https://hekint.org/2023/06/09/the-death-of-king-mongkut/" target="_blank" rel="noreferrer">The death of King Mongkut, by Parnreutai Chaiyasat</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/8678" target="_blank" rel="noreferrer">The English Governess at the Siamese Court, by Anna Harriette Leonowens (1870)</a> <span class="relationship">supports</span><br><a href="https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf" target="_blank" rel="noreferrer">Siam&#39;s Foreign Relations in the Reign of King Mongkut, 1851-1868, by Neon Snidvongs (thesis of 1960)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>One account, which cites the palace archive, says that he also bled from the bowel and kept it to himself.</strong><div class="muted">One modern article only. The archive was not seen.</div></td>
+    <td>possible</td>
+    <td><a href="https://hekint.org/2023/06/09/the-death-of-king-mongkut/" target="_blank" rel="noreferrer">The death of King Mongkut, by Parnreutai Chaiyasat</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The fever is read as malaria caught at Wa Ko.</strong><div class="muted">His son and several guests fell ill after the same journey. No blood test existed. Falciparum malaria would fit a fatal course, but no source proves the species.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2023/06/09/the-death-of-king-mongkut/" target="_blank" rel="noreferrer">The death of King Mongkut, by Parnreutai Chaiyasat</a> <span class="relationship">supports</span><br><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Foreign physicians were asked for advice, but no European treatment was used.</strong><div class="muted">Why is not stated. One source calls it his own refusal.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.gutenberg.org/ebooks/8678" target="_blank" rel="noreferrer">The English Governess at the Siamese Court, by Anna Harriette Leonowens (1870)</a> <span class="relationship">supports</span><br><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His son Chulalongkorn fell ill with fever after the same journey and survived.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a> <span class="relationship">supports</span><br><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in Bangkok on 1 October 1868, aged 63, in prayer, with a clear mind.</strong><div class="muted">The thesis says a fortnight before his 65th birthday; from 1804 it was his 64th.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf" target="_blank" rel="noreferrer">Siam&#39;s Foreign Relations in the Reign of King Mongkut, 1851-1868, by Neon Snidvongs (thesis of 1960)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2023/06/09/the-death-of-king-mongkut/" target="_blank" rel="noreferrer">The death of King Mongkut, by Parnreutai Chaiyasat</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/8678" target="_blank" rel="noreferrer">The English Governess at the Siamese Court, by Anna Harriette Leonowens (1870)</a> <span class="relationship">supports</span><br><a href="https://www.lib.kmutt.ac.th/?p=70004" target="_blank" rel="noreferrer">King Mongkut Studies Project: his life, works and death</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Severe falciparum malaria with drowsiness and confusion</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Acute kidney injury: creatinine three times the value of the year before</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Old weakness of the right lower face, from a paralysis at about the age of thirty; cause never settled</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005, CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>No teeth of his own; full upper and lower dentures</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Journeys to places with malaria: tablets taken without food in Ghana and stopped on the day of landing</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Delayed breakdown of red blood cells after artesunate</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Slower concentration after severe malaria</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sore under the lower denture, right side</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.1 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>34 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>131 mmol/L (low)<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.6 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Bicarbonate [Moles/volume] in Serum or Plasma</td>
+    <td>16 mmol/L (low)<div class="muted">Reference 23-28 mmol/L</div></td>
+    <td>http://loinc.org · 1963-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>61 mg/dL (high)<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>2.9 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>24 mL/min/1.73 m² (low)<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Glucose [Mass/volume] in Serum or Plasma</td>
+    <td>66 mg/dL (low)<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 2345-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Lactate [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L (high)<div class="muted">Reference 0.7-2.1 mmol/L</div></td>
+    <td>http://loinc.org · 2524-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>74 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-01-26</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 mg/dL (high)<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>9.7 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>312 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Reticulocytes/Erythrocytes in Blood by Automated count</td>
+    <td>2.4% (high)<div class="muted">Reference 0.5-1.5%</div></td>
+    <td>http://loinc.org · 17849-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>262 U/L (high)<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Haptoglobin [Mass/volume] in Serum or Plasma</td>
+    <td>92 mg/dL<div class="muted">Reference 83-267 mg/dL</div></td>
+    <td>http://loinc.org · 4542-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Bicarbonate [Moles/volume] in Serum or Plasma</td>
+    <td>24 mmol/L<div class="muted">Reference 23-28 mmol/L</div></td>
+    <td>http://loinc.org · 1963-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>27 mg/dL (high)<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.92 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>39 mL/min/1.73 m² (low)<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-06</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>38 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>8.6 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>336 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Reticulocytes/Erythrocytes in Blood by Automated count</td>
+    <td>8.1% (high)<div class="muted">Reference 0.5-1.5%</div></td>
+    <td>http://loinc.org · 17849-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>520 U/L (high)<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Haptoglobin [Mass/volume] in Serum or Plasma</td>
+    <td>24 mg/dL (low)<div class="muted">Reference 83-267 mg/dL</div></td>
+    <td>http://loinc.org · 4542-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1.9 mg/dL (high)<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>24 mg/dL (high)<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.66 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-02-16</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>46 mL/min/1.73 m² (low)<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.4 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>228 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Reticulocytes/Erythrocytes in Blood by Automated count</td>
+    <td>1.3%<div class="muted">Reference 0.5-1.5%</div></td>
+    <td>http://loinc.org · 17849-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>176 U/L<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Haptoglobin [Mass/volume] in Serum or Plasma</td>
+    <td>124 mg/dL<div class="muted">Reference 83-267 mg/dL</div></td>
+    <td>http://loinc.org · 4542-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>19 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.28 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>63 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-04-28</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>46 mg/g (high)<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>241 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>141 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>26 mg/dL (high)<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.38 mg/dL (high)<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-06-30</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>58 mL/min/1.73 m² (low)<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-08-18</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-08-18</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-08-18</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>186 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-08-18</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>54 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-08-18</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>102 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-08-18</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>112 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.3 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.7 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>236 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>17 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.12 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>74 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1867-10-20</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>18 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1867-01-26</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Body weight</td><td>60 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Body mass index (BMI) [Ratio]</td><td>22 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Systolic blood pressure</td><td>94 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Diastolic blood pressure</td><td>56 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Heart rate</td><td>122 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Respiratory rate</td><td>28 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Body temperature</td><td>39.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-01-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>95 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Body weight</td><td>57.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Heart rate</td><td>86 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-06</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Body weight</td><td>57 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Heart rate</td><td>92 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-02-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Body weight</td><td>58.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Body mass index (BMI) [Ratio]</td><td>21.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-04-28</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Body weight</td><td>57.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-06-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Body weight</td><td>58.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Body mass index (BMI) [Ratio]</td><td>21.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-08-18</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Body height</td><td>165 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Body weight</td><td>59.7 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>21.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1867-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> King. Before that a Buddhist monk for 27 years. Works long hours with his papers and keeps the nights for astronomy</li><li><span class="badge grade-S" title="Synthetic">S</span> Journey: three weeks in northern Ghana with university students, to time a star as a minor planet passed in front of it. He slept in a house without window screens and spent most nights outdoors at the telescope. Landed at home twelve days before the first visit</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: from his years in the monastery he has kept the habit of eating no solid food after midday. Evening drinks are water or weak tea</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: Thai first; fluent English, and reads Latin. When he is ill or has to decide something he wants a professional Thai interpreter</li><li><span class="badge grade-S" title="Synthetic">S</span> Household: a large house with staff. A friend from the observatory travels with him and has the key to his rooms</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: none. Betel: chewed daily for many years, without tobacco; stopped two years before the first visit</li><li><span class="badge grade-S" title="Synthetic">S</span> Faith: Buddhist. His friend says that a clear mind matters to him more than comfort; to be asked again when he can answer himself</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Before this illness fully independent; climbed to the observatory every clear night. On the day of the first visit he could not stand without two people</li><li><span class="badge grade-S" title="Synthetic">S</span> In the two days before the first visit he drank little and passed little, dark urine</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit drowsy: opens his eyes when spoken to, gives the wrong day and place, and loses the thread in Thai as well as in English</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood could not be asked about at the first visit. His friend knew of no low mood before the fever</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Atovaquone 250 mg with proguanil 100 mg, to prevent malaria</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, two tablets for fever at home</li><li><span class="badge grade-S" title="Synthetic">S</span> Artesunate by vein, 2.4 mg/kg (144 mg at 60 kg) for each dose, in hospital</li><li><span class="badge grade-S" title="Synthetic">S</span> Artemether 20 mg with lumefantrine 120 mg, four tablets for each dose, ten doses over five days</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg, one or two tablets before a meal when the mouth hurts</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Rapid malaria test in the clinic, read after 15 minutes: positive for Plasmodium falciparum. Blood film of the same sample, read at the hospital within the hour: falciparum in 11 percent of red cells</li><li><span class="badge grade-S" title="Synthetic">S</span> Ambulance to hospital, called before the test result was read</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the head in hospital: no bleeding, no swelling, no new or old stroke seen</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood films in hospital: 2.6 percent five hours after the third dose of artesunate, 0.7 percent six hours after the fourth, none on the sixth and seventh days of treatment</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood film one week after the last tablet: no parasites</li><li><span class="badge grade-S" title="Synthetic">S</span> Second hospital stay, two nights, for a falling blood count; films again without parasites</li><li><span class="badge grade-S" title="Synthetic">S</span> Transfusion of one unit of red cells at a hemoglobin of 6.8 g/dL</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1867-08-18: Shingles vaccine, first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 1867-08-18: Pneumococcal conjugate vaccine, PCV20, one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1867-10-20: Shingles vaccine, second dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1867-10-20: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> About the 1830s: A paralysis while he was a monk; recovered, with a lasting droop of the lower lip on the right <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-R" title="Retrospective">R</span> About the 1830s: Stroke or palsy of the facial nerve: not known which <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> Before 1851: Loss of most of his teeth early in life; a set of false teeth <span class="muted">(CLM-0007)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died in 1824 after eight days of illness; cause not recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Survive severe malaria and be free of parasites</td><td>1867-02-09</td><td>completed</td><td>No parasites from the sixth day of treatment</td></tr>
+  <tr><td>Bring the blood count and the kidneys back to normal</td><td>1867-10-20</td><td>completed</td><td>Both normal at nine months</td></tr>
+  <tr><td>Calculate as quickly and as surely as before</td><td>1867-10-20</td><td>completed</td><td>He finished the star timings himself</td></tr>
+  <tr><td>Make the next journey safely</td><td>1867-10-20</td><td>completed</td><td>Plan written; he explains it back without help</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Infectious disease consultation: by telephone from the clinic at the first visit, in hospital, and in the office after the stay</td><td>completed</td><td>GL-CDC-MALSEVERE-2026</td></tr>
+  <tr><td>Ambulance to the nearest hospital that has artesunate in stock; the hospital is called first, so that the medicine is ready when he arrives</td><td>completed</td><td>GL-CDC-MALSEVERE-2026, GL-CDC-MALTAB-2026, GL-MALARIA-OLDER-2016</td></tr>
+  <tr><td>Handed to the crew in writing: weight 60 kg, journey, test result, name of the prevention tablets, and the two photographs that show the droop of the lip is old</td><td>completed</td><td>GL-CDC-MALSEVERE-2026, GL-CDC-MALTAB-2026</td></tr>
+  <tr><td>Blood drawn before treatment: film with a count of parasites, blood count, kidney, liver, glucose, lactate, two blood cultures, G6PD and blood group</td><td>completed</td><td>GL-CDC-MALSEVERE-2026, GL-CDC-MALDX</td></tr>
+  <tr><td>No atovaquone with proguanil as treatment, because he took it for prevention</td><td>completed</td><td>GL-CDC-MALSEVERE-2026, GL-CDC-MALTX-2026</td></tr>
+  <tr><td>Blood count once a week until four weeks after the first dose of artesunate, with LDH, haptoglobin, bilirubin and young red cells when it falls</td><td>completed</td><td>GL-CDC-MALSEVERE-2026, GL-FDA-ARTESUNATE, GL-PADH-REVIEW-2023, GL-CMID-2026</td></tr>
+  <tr><td>Kidney care: no ibuprofen, naproxen or similar painkillers; enough to drink; blood and urine tests at three months</td><td>completed</td><td>GL-KDIGO-AKI-2012, GL-AKI-TIPS-2026</td></tr>
+  <tr><td>Warning signs for two months: new confusion, a seizure, shaking, unsteady walking or odd behavior means hospital the same day</td><td>completed</td><td>GL-PMNS-2021</td></tr>
+  <tr><td>No blood donation for three years after treatment</td><td>in-progress</td><td>GL-CDC-MALDONOR</td></tr>
+  <tr><td>Every blood count ordered in this clinic&#39;s name only; the nurse&#39;s list is checked at four each afternoon, and a missing result is called for the same day</td><td>completed</td><td>GL-CDC-MALSEVERE-2026</td></tr>
+  <tr><td>Delayed breakdown of red cells reported to the drug safety program of the FDA</td><td>completed</td><td>GL-CDC-MALSEVERE-2026</td></tr>
+  <tr><td>Work in blocks of 40 minutes with a pause, and every calculation checked by a second person until he no longer needs it</td><td>completed</td><td>GL-PMNS-2021</td></tr>
+  <tr><td>Lower denture out for two days, adjusted by the dentist the next morning; a sore still there after three weeks goes to an oral surgeon for a biopsy</td><td>completed</td><td>GL-DENTURE-ULCER-2025, GL-NICE-ULCER</td></tr>
+  <tr><td>Bowel test by mail; second shingles vaccine in two to six months; no return to betel</td><td>completed</td><td>GL-USPSTF-CRC-2021, GL-CDC-IMZ-NOTES, GL-NCI-ORAL</td></tr>
+  <tr><td>Before any journey to a malaria area: the tablet at the midday meal with food that contains fat, from one or two days before until seven days after; net, repellent and long sleeves at the telescope</td><td>scheduled</td><td>GL-FDA-ATOVAQUONE-PROGUANIL, GL-CDC-GHANA</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1867-01-26</strong> — New-patient visit, brought in urgently: four days of fever and a night of confusion, twelve days after a journey to northern Ghana <span class="muted">(ENC-001)</span></li>
+  <li><strong>1867-02-06</strong> — Review after the hospital stay, on the day of the infectious disease consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>1867-02-16</strong> — Three-week review with blood count <span class="muted">(ENC-003)</span></li>
+  <li><strong>1867-04-28</strong> — Three-month review with kidney tests <span class="muted">(ENC-004)</span></li>
+  <li><strong>1867-06-30</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1867-08-18</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>1867-10-20</strong> — Autumn review and travel advice <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Infectious disease referral</a></li><li><a href="notes/consult-01.md">Infectious disease consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Infectious disease referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Infectious disease consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.gutenberg.org/ebooks/8678" target="_blank" rel="noreferrer">The English Governess at the Siamese Court, by Anna Harriette Leonowens (1870)</a></td>
+    <td>Project Gutenberg</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://image.mfa.go.th/mfa/0/4OJCTby7gE/Siam_s_Foreign_Relations_in_the_Reign_of_King_Mongkut__1851-1868.pdf" target="_blank" rel="noreferrer">Siam&#39;s Foreign Relations in the Reign of King Mongkut, 1851-1868, by Neon Snidvongs (thesis of 1960)</a></td>
+    <td>International Studies Center, Ministry of Foreign Affairs of Thailand</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.imj-prg.fr/~david.aubin/publis/accepte-b.pdf" target="_blank" rel="noreferrer">Eclipse politics in France and Thailand, 1868, by David Aubin (author&#39;s manuscript of chapter 4 of The Heavens on Earth)</a></td>
+    <td>Institut de mathématiques de Jussieu - Paris Rive Gauche</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://hekint.org/2023/06/09/the-death-of-king-mongkut/" target="_blank" rel="noreferrer">The death of King Mongkut, by Parnreutai Chaiyasat</a></td>
+    <td>Hektoen International</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/" target="_blank" rel="noreferrer">The eclipse that killed a king (and may have saved a kingdom)</a></td>
+    <td>Science History Institute, Distillations magazine</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.lib.kmutt.ac.th/?p=70004" target="_blank" rel="noreferrer">King Mongkut Studies Project: his life, works and death</a></td>
+    <td>King Mongkut&#39;s University of Technology Thonburi, KMUTT Library</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.encyclopedia.com/people/history/southeast-asia-history-biographies/mongkut" target="_blank" rel="noreferrer">Mongkut: entries from the Encyclopedia of Religion and the Encyclopedia of World Biography</a></td>
+    <td>Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://blogs.loc.gov/international-collections/2019/01/the-king-of-siam-speaks-rehabilitating-a-kings-image/" target="_blank" rel="noreferrer">The King of Siam speaks: rehabilitating a king&#39;s image</a></td>
+    <td>Library of Congress, International Collections blog</td>
+    <td>government</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://so06.tci-thaijo.org/index.php/pub_jss/article/view/157677" target="_blank" rel="noreferrer">Newly Discovered Correspondence (1853-1868) from King Mongkut, Rama IV, and from Phra Pinklao, to Sir John Bowring and his son Edgar Bowring, by Paul Michael Taylor</a></td>
+    <td>Journal of the Siam Society, volume 106</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the hospital course told from its letter (four doses of artesunate, no dialysis at a creatinine of 4.3), the unread result before the second stay, and the transfusion at 6.8 g/dL.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The fever after the eclipse of 1868 is documented. Malaria is graded R, because no blood test existed. The droop of the lower lip is documented; its cause is not. The modern malaria is synthetic and set before the documented illness.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>He died in 1868. No behavioral-health diagnosis is on the problem list; PHQ-2 scores 1, 1 and 0, so no safety assessment is required. Faith and kingship are described factually and with respect.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI128-TD&amp;title=%5BHR-NI128-TD%5D%20Mongkut%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI128-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
