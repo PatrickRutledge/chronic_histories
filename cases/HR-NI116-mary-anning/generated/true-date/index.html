@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mary Anning — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Mary Anning</h1>
+    <div>Case HR-NI116-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>21 May 1799 – 9 March 1847</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1799-05-21</div>
+        <div class="card"><div class="label">Index visit</div>1846-05-26 at age 47</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI116-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Pain in advanced breast cancer, in a 47-year-old fossil collector who works under cliffs. Ask how the tablets are really taken: she saved them for the evening, which gave poor relief by day and drowsiness that a customer took for drinking. Count the acetaminophen in every product. Start a laxative with the opioid. Look for nerve pain in the arm and image the nerves. Change to a background dose only after the daily need is known, add duloxetine with an honest account of its thin evidence, and use radiation. When radiation works, the same opioid dose becomes too much: lower it in small steps. A red, swollen arm with fever in a person with few neutrophils belongs in the hospital. An old opioid restarted at discharge is found and recorded as a deviation. Plan her work on the cliffs with her and do not simply forbid it.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI116-TD&amp;title=%5BHR-NI116-TD%5D%20Mary%20Anning%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>21 May 1799</td><td>Born at Lyme Regis, Dorset.</td><td>CLM-0001, CLM-0004</td></tr>
+  <tr><td>19 August 1800</td><td>Only survivor of a lightning strike that killed three people.</td><td>CLM-0002</td></tr>
+  <tr><td>November 1810</td><td>Her father died of consumption and the effects of a cliff fall.</td><td>CLM-0003</td></tr>
+  <tr><td>October 1833</td><td>Narrowly missed by a cliff fall that killed her dog.</td><td>CLM-0006</td></tr>
+  <tr><td>1837</td><td>Described walking and climbing on the cliff slopes every morning.</td><td>CLM-0005, CLM-0007</td></tr>
+  <tr><td>About 1838</td><td>Granted an annuity of £25 a year.</td><td>CLM-0008</td></tr>
+  <tr><td>October 1842</td><td>Her mother died; she ran the shop alone.</td><td>CLM-0010</td></tr>
+  <tr><td>About 1845</td><td>Cancer appeared in her breast.</td><td>CLM-0009</td></tr>
+  <tr><td>2 July 1846</td><td>Elected the first honorary member of the Dorset County Museum.</td><td>CLM-0011</td></tr>
+  <tr><td>Autumn 1846</td><td>Geologists raised a further subscription for her.</td><td>CLM-0012</td></tr>
+  <tr><td>1846 to 1847</td><td>Said by later writers to have taken laudanum for pain, which some mistook for drinking.</td><td>CLM-0014</td></tr>
+  <tr><td>9 March 1847</td><td>Died of breast cancer at Lyme Regis, aged 47.</td><td>CLM-0013, CLM-0015</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Mary Anning was born on 21 May 1799 at Lyme Regis, Dorset, England, the daughter of Richard Anning, a cabinetmaker and carpenter, and Mary (Molly) Moore.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 19 August 1800, aged 14 or 15 months, she was the only survivor of four people struck by lightning under an elm tree. She was revived in warm water, and the Geological Society&#39;s tribute said that she was found &#39;not to have sustained bodily injury&#39;.</strong><div class="muted">History only; no lasting effect is carried into the modern record. Lyme people later said that it had made her livelier, which is a story and not a medical finding.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died in 1810, aged 44, of consumption and the effects of a fall over a cliff between Lyme and Charmouth.</strong><div class="muted">Family history of tuberculosis and of a cliff accident.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her parents had perhaps as many as ten children, and only she and her brother Joseph grew up. An older sister, also called Mary, died in a house fire in December 1798.</strong><div class="muted">Family history. The causes of the other deaths are not recorded in the cited source.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She made her living by finding, digging out and selling fossils from the cliffs and shore at Lyme. Ludwig Leichhardt, who visited in 1837, wrote that every morning, and after every stormy sea, she went &#39;walking and clambering about on the slopes of the Lias&#39;.</strong><div class="muted">Anchors the modern occupation, and the hazards that matter when a medicine causes drowsiness.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1833 a cliff fall killed her dog beside her. She wrote to Charlotte Murchison that it fell &#39;close to my feet&#39; and that &#39;it was but a moment between me and the same fate&#39;.</strong><div class="muted">The cliffs were a real danger to her; the modern record plans her work on them.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Mary_Anning" target="_blank" rel="noreferrer">Mary Anning</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her neighbour George Roberts wrote that her &#39;health was not at all times good&#39;.</strong><div class="muted">No illness is named before the cancer.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From about 1838 she had an annuity of £25 a year, bought with money raised by scientists and by the prime minister.</strong><div class="muted">Money was short for most of her life; the modern record asks about the cost of care.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Cancer appeared in her breast in about 1845.</strong><div class="muted">The teaching center. The side, the type and the extent are not recorded.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother, with whom she had run the shop, died in 1842.</strong><div class="muted">Cause not recorded in the cited sources.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span><br><a href="https://www.geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/later-years-and-friendships/final-years/" target="_blank" rel="noreferrer">Mary Anning and the Geological Society: final years and memorials</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In July 1846 the new Dorset County Museum elected her its first honorary member.</strong><div class="muted">Social history.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1846, after her cancer was known, members of the Geological Society raised a further subscription for her.</strong><div class="muted">Illness had cut into her earnings. De la Beche said that she sold fossils &#39;when her health permitted her to obtain them&#39;.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span><br><a href="https://www.geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/later-years-and-friendships/final-years/" target="_blank" rel="noreferrer">Mary Anning and the Geological Society: final years and memorials</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died &#39;after intense suffering&#39;. De la Beche said that she &#39;bore with fortitude the progress of a cancer on her breast&#39;.</strong><div class="muted">Severe pain is documented; its site, its character and its treatment are not.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Modern accounts say that she took rising doses of laudanum for the pain, and that some people in Lyme mistook its effects for drinking.</strong><div class="muted">Opium in alcohol was the usual strong pain medicine of the time, so this is plausible. No letter or record of her lifetime that says it was found.</div></td>
+    <td>possible</td>
+    <td><a href="https://en.wikipedia.org/wiki/Mary_Anning" target="_blank" rel="noreferrer">Mary Anning</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">context</span><br><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died at Lyme Regis on 9 March 1847, aged 47, of breast cancer.</strong><div class="muted">Anchors the end of life.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a> <span class="relationship">supports</span><br><a href="https://www.lymeregismuseum.co.uk/collection/mary-anning/" target="_blank" rel="noreferrer">Mary Anning</a> <span class="relationship">supports</span><br><a href="https://victorianweb.org/victorian/science/geology/anning.chambers.html" target="_blank" rel="noreferrer">Mary Anning, from Chambers&#39;s Journal (1857)</a> <span class="relationship">disputes</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Advanced cancer of the left breast, 5.8 cm, fixed to the chest wall, with a small open area of skin; estrogen and progesterone receptor positive, HER2 negative; on hormone treatment and palbociclib, started ten weeks before the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cancer in the lymph nodes of the left armpit, proven by needle biopsy</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Two small cancer deposits in the left lung, without symptoms</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cancer pain in the left chest wall and armpit, not controlled at intake</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Burning pain and tingling down the inner side of the left arm to the little finger for five weeks before the first visit; cause not known at intake</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Constipation from hydrocodone taken without a laxative</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Swelling of the left arm from blocked lymph drainage</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cancer pressing on the lower nerves of the left arm (brachial plexus), seen on MRI, with nerve pain, numbness of the little finger and a weaker grip</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Drowsiness in the daytime after radiation eased the pain, with the opioid dose unchanged</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Skin infection (cellulitis) of the swollen left arm after a scrape on rock, treated in the hospital</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.6 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>3.6 10*3/uL (low)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>1.6 10*3/uL (low)<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>204 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>107 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.3 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>88 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>31 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>28 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>7</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-05-26</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.7 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>2.3 10*3/uL<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>246 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.71 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>105 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>27 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>25 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-06-09</td>
+    <td>Total score [Edmonton Symptom Assessment System]</td>
+    <td>36</td>
+    <td>http://loinc.org · 112493-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.5 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>3.8 10*3/uL (low)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>1.9 10*3/uL (low)<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>210 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>137 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.72 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>104 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-07-14</td>
+    <td>Total score [Edmonton Symptom Assessment System]</td>
+    <td>22</td>
+    <td>http://loinc.org · 112493-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.2 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>2.6 10*3/uL (low)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>1.1 10*3/uL (low)<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>168 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>136 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>3.8 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>86 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-08-18</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.4 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>3.5 10*3/uL (low)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>1.7 10*3/uL (low)<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>215 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>107 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>23 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>204 mg/dL (high)<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Total score [Edmonton Symptom Assessment System]</td>
+    <td>14</td>
+    <td>http://loinc.org · 112493-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-09-15</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-10-13</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-10-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1846-10-13</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1846-05-26</td><td>Body height</td><td>161 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Body weight</td><td>57.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Body mass index (BMI) [Ratio]</td><td>22.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-05-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Body height</td><td>161 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Body weight</td><td>57 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>22 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Body height</td><td>161 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Body weight</td><td>56.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>21.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Respiratory rate</td><td>12 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Body height</td><td>161 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Body weight</td><td>56.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Body mass index (BMI) [Ratio]</td><td>21.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Systolic blood pressure</td><td>104 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Diastolic blood pressure</td><td>62 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Heart rate</td><td>112 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Respiratory rate</td><td>20 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Body temperature</td><td>38.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-08-18</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Body height</td><td>161 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Body weight</td><td>57.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Body mass index (BMI) [Ratio]</td><td>22.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-09-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Body height</td><td>161 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Body weight</td><td>57.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>22.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1846-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Finds, cleans and sells fossils from a small shop, and is known to museums for her skill. Walks the beach under the cliffs at low tide with hammer and chisel, most often alone until the first visit. She holds the hammer in her right hand and the chisel in her left</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives alone above the shop. A friend who helps in the shop can stay with her, drives her to visits, and is the person she wants called</li><li><span class="badge grade-S" title="Synthetic">S</span> Money: her income falls in any month when she cannot collect. She waited nearly a year with a breast lump before she saw a doctor because she feared the cost. Has insurance with a high deductible</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: a glass of cider at a festival, two or three times a year; AUDIT-C score 1. Has never smoked. No other drugs. In the month before the first visit a customer told others that she had been drinking, after seeing her sleepy and unsteady one evening. She had taken three hydrocodone tablets together</li><li><span class="badge grade-S" title="Synthetic">S</span> Non-prescription medicines before the first visit: acetaminophen 500 mg, up to three tablets a day on top of the prescribed tablets, without knowing that both hold acetaminophen</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in washing and dressing, slowly, because lifting the left arm hurts. Cannot hold the chisel for more than a few minutes. Walks two miles on the flat. No falls. Sleeps four hours at a stretch, propped up on her right side</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert and dry-humored in the morning; speech clear; memory and attention normal. Mood &quot;cross, and tired of being looked at&quot;; affect full; thought clear. PHQ-9 7, mostly from poor sleep and tiredness, with item 9 scored 0; no thoughts of suicide or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Hydrocodone 5 mg with acetaminophen 325 mg oral tablet, from an urgent care clinic</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 5 mg oral tablet, one every four hours only if needed for pain, no more than six a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two tablets three times a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Sennosides 8.6 mg oral tablet, two at bedtime while taking an opioid</li><li><span class="badge grade-S" title="Synthetic">S</span> Polyethylene glycol 3350 powder, 17 g daily until the bowels are regular</li><li><span class="badge grade-S" title="Synthetic">S</span> Naloxone 4 mg nasal spray, one spray in one nostril for an opioid overdose, then call 911</li><li><span class="badge grade-S" title="Synthetic">S</span> Goserelin 3.6 mg implant under the skin of the abdomen every 28 days</li><li><span class="badge grade-S" title="Synthetic">S</span> Letrozole 2.5 mg oral tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Palbociclib 125 mg oral tablet, one daily for 21 days, then 7 days off</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 10 mg extended-release oral tablet, one every twelve hours, swallowed whole</li><li><span class="badge grade-S" title="Synthetic">S</span> Duloxetine 30 mg delayed-release oral capsule, one daily for seven days, then two daily (60 mg)</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 5 mg oral tablet, one three times a day by the clock, and no more than two extra a day if needed</li><li><span class="badge grade-S" title="Synthetic">S</span> Cephalexin 500 mg oral capsule, one every six hours to complete ten days of antibiotic</li><li><span class="badge grade-S" title="Synthetic">S</span> Hydrocodone 5 mg with acetaminophen 325 mg oral tablet, restarted in error from an old list when she left the hospital</li><li><span class="badge grade-S" title="Synthetic">S</span> Palbociclib 100 mg oral tablet, one daily for 21 days, then 7 days off</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone oral solution 5 mg per 5 mL: 4 mg (4 mL) three times a day, and one extra dose a day if needed</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two tablets only if needed, no more than six a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone oral solution 5 mg per 5 mL: 3 mg (3 mL) three times a day, and one extra dose a day if needed</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound-guided needle biopsy of the left breast and an armpit node: invasive ductal cancer, grade 2; estrogen receptor 90 percent, progesterone receptor 70 percent, HER2 negative; cancer in the node</li><li><span class="badge grade-S" title="Synthetic">S</span> Whole-body PET-CT: 5.8 cm mass in the left breast reaching the chest wall, a cluster of nodes in the left armpit, and two deposits in the left lung of 7 and 9 mm; liver and bones clear</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the nerves of the left armpit and arm, with contrast: a 3.1 cm mass of nodes lies against the lower part of the brachial plexus; neck spine and spinal cord clear</li><li><span class="badge grade-S" title="Synthetic">S</span> Radiation to the left breast, chest wall and armpit: 30 Gy in 10 treatments</li><li><span class="badge grade-S" title="Synthetic">S</span> Hospital stay of three nights for cellulitis of the left arm</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the chest, abdomen and pelvis with contrast: breast mass 3.9 cm, from 5.8 cm; armpit nodes 1.4 cm, from 3.1 cm; one lung deposit of 4 mm remains; nothing new</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation; health care agent named</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1842-09-14: Tdap vaccine, from the record she brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 1846-06-09: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1846-10-13: Influenza vaccine, this season&#39;s dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1846-10-13: Zoster vaccine (recombinant), first of two doses</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 19 August 1800: Struck by lightning as an infant; revived, without bodily injury <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> October 1833: Near miss in a cliff fall that killed her dog beside her <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> Before 1845: Health &quot;not at all times good&quot;, by a neighbour&#39;s account; no illness named <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> About 1845: Cancer in the breast <span class="muted">(CLM-0009)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Consumption (tuberculosis), and a fall over a cliff; died aged 44</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died in 1842; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> natural sister: Died in childhood in a house fire</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Worst pain 3 out of 10 or less, and six hours of sleep at a stretch</td><td>1846-07-14</td><td>completed</td><td>Worst pain 2 out of 10; sleeps seven hours</td></tr>
+  <tr><td>Bowels open at least every second day without straining</td><td>1846-07-14</td><td>completed</td><td>Opens daily with two sennosides at night</td></tr>
+  <tr><td>Awake enough to read, write labels and serve in the shop all day</td><td>1846-09-15</td><td>completed</td><td>No daytime sleep for three weeks</td></tr>
+  <tr><td>Collect on the beach again, safely</td><td>1846-09-15</td><td>completed</td><td>Six trips with a companion since midsummer; one scraped arm, no falls</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Palliative medicine consultation within two weeks, beside cancer treatment, with an MRI of the nerves of the left armpit and arm before it</td><td>completed</td><td>GL-ASCO-PALL-2024</td></tr>
+  <tr><td>Oxycodone 5 mg in place of hydrocodone with acetaminophen, taken when needed through the day and not saved for the evening; regular acetaminophen counted separately; nurse call the next morning and after three days</td><td>completed</td><td>GL-ASCO-OPIOID-2023, GL-OXYIR-LABEL, GL-HYDRO-LABEL</td></tr>
+  <tr><td>A laxative every night for as long as she takes an opioid, with polyethylene glycol until the bowels are regular</td><td>in-progress</td><td>GL-CDC-OPIOID-2022</td></tr>
+  <tr><td>Opioid safety at home: one prescriber, a check of the state prescription record at each visit, a locked box, naloxone that her friend can use, and no alcohol</td><td>in-progress</td><td>GL-OXYIR-LABEL, GL-CDC-OPIOID-2022</td></tr>
+  <tr><td>Cliff rule: no beach, ladder, power tool or driving for seven days after an opioid or nerve medicine is started or raised. After that only with a companion, on a falling tide, away from the foot of the cliff, never after heavy rain, and not on any day when she feels sleepy</td><td>in-progress</td><td>GL-CDC-OPIOID-2022, GL-OXYIR-LABEL</td></tr>
+  <tr><td>Care of the swollen arm: lymphedema therapist, a fitted sleeve, skin cream daily, a glove and long sleeve on the beach, and any scrape washed at once</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Social worker for the cost of care, so that no visit, scan or medicine is skipped for money</td><td>in-progress</td><td></td></tr>
+  <tr><td>Radiation to the left breast, chest wall and armpit, 30 Gy in 10 treatments, with palbociclib paused until one week after it ends</td><td>completed</td><td>GL-BREAST-RT-2024, GL-PLEXUS-RT-2026, GL-PALBO-RT-2023</td></tr>
+  <tr><td>Background relief: oxycodone extended-release 10 mg every twelve hours, with the 5 mg tablets kept for breakthrough pain</td><td>completed</td><td>GL-OXYER-LABEL, GL-ASCO-OPIOID-2023</td></tr>
+  <tr><td>Duloxetine for the nerve pain, 30 mg for a week and then 60 mg, started four days after the new opioid, and stopped slowly if it does not help</td><td>in-progress</td><td>GL-ADJUVANT-2026, GL-DULOX-LABEL</td></tr>
+  <tr><td>Opioid lowered in small steps as the pain falls, no more than a quarter of the daily dose at a time and no sooner than every two weeks, and back up a step if pain returns</td><td>in-progress</td><td>GL-OXYIR-LABEL, GL-OXYER-LABEL</td></tr>
+  <tr><td>Arm infection plan: temperature and a call the same day for redness, heat or fever of 38 °C (100.4 °F); hospital for fever with a fast pulse, confusion or a low white count</td><td>in-progress</td><td>GL-IDSA-SSTI-2014, GL-PALBO-LABEL</td></tr>
+  <tr><td>After any hospital stay: the clinic pharmacist compares the discharge list with the clinic list and calls her within two working days; old opioid prescriptions are cancelled at the pharmacy</td><td>in-progress</td><td>GL-CDC-OPIOID-2022</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1846-05-26</strong> — New patient visit: pain from advanced breast cancer that the present tablets do not control, with constipation and evening drowsiness <span class="muted">(ENC-001)</span></li>
+  <li><strong>1846-06-09</strong> — Two-week pain review with the MRI result, and the palliative medicine consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>1846-07-14</strong> — Seven-week review of pain, alertness and bowels <span class="muted">(ENC-003)</span></li>
+  <li><strong>1846-08-18</strong> — Same-day sick visit for fever and a red arm <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1846-09-15</strong> — Four-month review of pain and medicines, with the repeat scan <span class="muted">(ENC-004)</span></li>
+  <li><strong>1846-10-13</strong> — Periodic preventive visit <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Care-plan review)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/referral-01.md">Palliative medicine referral</a></li><li><a href="notes/consult-01.md">Palliative medicine consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Palliative medicine referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Palliative medicine consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://doi.org/10.1144/jgs2022-053" target="_blank" rel="noreferrer">Taylor MA, Benton MJ. The life of Mary Anning, fossil collector of Lyme Regis: a contemporary biographical memoir by George Roberts</a></td>
+    <td>Journal of the Geological Society, 2023, doi 10.1144/jgs2022-053 (copy hosted by the Lyme Regis Society)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://doi.org/10.1017/S0007087400033161" target="_blank" rel="noreferrer">Torrens H. Presidential Address: Mary Anning (1799-1847) of Lyme; &#39;the greatest fossilist the world ever knew&#39;</a></td>
+    <td>British Journal for the History of Science 1995;28:257-284</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/later-years-and-friendships/final-years/" target="_blank" rel="noreferrer">Mary Anning and the Geological Society: final years and memorials</a></td>
+    <td>Geological Society of London</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://en.wikipedia.org/wiki/Mary_Anning" target="_blank" rel="noreferrer">Mary Anning</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://victorianweb.org/victorian/science/geology/anning.chambers.html" target="_blank" rel="noreferrer">Mary Anning, from Chambers&#39;s Journal (1857)</a></td>
+    <td>The Victorian Web</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.lymeregismuseum.co.uk/collection/mary-anning/" target="_blank" rel="noreferrer">Mary Anning</a></td>
+    <td>Lyme Regis Museum</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the opioid doses and steps, duloxetine for nerve pain from cancer, 30 Gy in 10 treatments near the brachial plexus, palbociclib paused around radiation and restarted at 100 mg, the hospital antibiotics, and the rule for work on the cliffs.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>She died in 1847. The cancer and severe suffering are documented by people who knew her. Laudanum and the gossip about drinking rest on modern accounts only and are graded R, possible.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Opioids and alcohol are described in person-first, factual terms. No behavioral-health diagnosis; no safety assessment is required.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI116-TD&amp;title=%5BHR-NI116-TD%5D%20Mary%20Anning%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI116-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
