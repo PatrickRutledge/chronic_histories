@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rudyard Kipling — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Rudyard Kipling</h1>
+    <div>Case HR-ET116 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>30 December 1865 – 18 January 1936</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1958-12-30</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-09 at age 67</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET116-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Look again when a pain has had many names. Burning pain at night that food relieves, in a man over 60 who lacks iron, needs an endoscopy. A negative breath test means little in a person who takes bismuth or an acid blocker. Treat Helicobacter pylori for 14 days and prove the cure, under the right conditions. Ask about tablets from the shop: naproxen helped to cause the ulcer, bismuth hid its cause once and nearly did so again, and a cold remedy brought aspirin back. The modern course is synthetic. His pain, the list of diagnoses, the bismuth and the ulcer are documented; the infection is not.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET116&amp;title=%5BHR-ET116%5D%20Rudyard%20Kipling%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>30 December 1865</td><td>Born in Bombay, now Mumbai.</td><td>CLM-0001</td></tr>
+  <tr><td>1883 to 1888</td><td>Works as a journalist in Lahore; fevers and dysentery.</td><td>CLM-0004</td></tr>
+  <tr><td>Early 1896</td><td>Sent to a specialist for his &#39;black moods&#39;.</td><td>CLM-0020</td></tr>
+  <tr><td>February 1899</td><td>Severe pneumonia in New York; his eldest child dies.</td><td>CLM-0005</td></tr>
+  <tr><td>1903</td><td>Smokes 40 cigarettes a day.</td><td>CLM-0006</td></tr>
+  <tr><td>December 1907</td><td>Receives the Nobel Prize for Literature.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>7 May 1909</td><td>First recorded abdominal pain.</td><td>CLM-0007</td></tr>
+  <tr><td>November 1910 to January 1911</td><td>Both his parents die within three months.</td><td>CLM-0025</td></tr>
+  <tr><td>27 February 1911</td><td>Sciatica; he cannot walk for days.</td><td>CLM-0008</td></tr>
+  <tr><td>September 1915</td><td>His son is missing in the war. &#39;Gastritis&#39; is diagnosed.</td><td>CLM-0009</td></tr>
+  <tr><td>18 May 1918</td><td>An X-ray shows only an irritable stomach; other names follow.</td><td>CLM-0010</td></tr>
+  <tr><td>9 February 1921</td><td>All his teeth are taken out.</td><td>CLM-0011</td></tr>
+  <tr><td>14 August 1922</td><td>An old ulcer and inflammation are found in the colon; he is anemic.</td><td>CLM-0012</td></tr>
+  <tr><td>15 November 1922</td><td>Abdominal operation of unknown kind.</td><td>CLM-0013</td></tr>
+  <tr><td>19 February 1923</td><td>Bleeds from the bowel.</td><td>CLM-0014</td></tr>
+  <tr><td>30 November 1925</td><td>Second pneumonia.</td><td>CLM-0015</td></tr>
+  <tr><td>7 May 1927</td><td>Is given bismuth.</td><td>CLM-0016</td></tr>
+  <tr><td>22 October 1931</td><td>X-rays show nothing malignant; no operation.</td><td>CLM-0017</td></tr>
+  <tr><td>9 November 1932</td><td>Pain at night; a &#39;colicky tendency&#39; is suspected.</td><td>CLM-0018</td></tr>
+  <tr><td>February 1933</td><td>Pain on several days.</td><td>CLM-0019</td></tr>
+  <tr><td>5 May 1933</td><td>A duodenal ulcer is found in Paris.</td><td>CLM-0021, CLM-0022, CLM-0024</td></tr>
+  <tr><td>18 January 1936</td><td>Dies after an emergency operation.</td><td>CLM-0023</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Rudyard Kipling was born in Bombay (now Mumbai, India) on 30 December 1865.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2020/07/21/rudyard-kipling-and-the-medical-profession/" target="_blank" rel="noreferrer">Rudyard Kipling and the medical profession</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was a writer of stories and poems and received the Nobel Prize for Literature in 1907.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2020/07/21/rudyard-kipling-and-the-medical-profession/" target="_blank" rel="noreferrer">Rudyard Kipling and the medical profession</a> <span class="relationship">supports</span><br><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Some of his works express views on race and empire that are generally considered unacceptable today.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As a journalist in Lahore in the 1880s he had &#39;fever too, regular and persistent&#39;, and for a while &#39;chronic dysentery&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://gutenberg.net.au/ebooks04/0400691.txt" target="_blank" rel="noreferrer">Kipling R. Something of Myself</a> <span class="relationship">supports</span><br><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1899 he nearly died of pneumonia in New York. His eldest child, Josephine, died there on 6 March 1899, aged six.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2020/07/21/rudyard-kipling-and-the-medical-profession/" target="_blank" rel="noreferrer">Rudyard Kipling and the medical profession</a> <span class="relationship">supports</span><br><a href="https://yalebooks.yale.edu/?p=11130" target="_blank" rel="noreferrer">Article on Rudyard Kipling to mark a biography by John Batchelor</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He smoked heavily: 40 cigarettes a day in 1903 and 30 a day in 1907. Several doctors told him to stop, and he found it impossible to work without tobacco.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His first recorded attack of abdominal pain was in May 1909.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1911 sciatica left him lame and unable to walk for several days.</strong><div class="muted">Anchors the modern back and leg pain.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His son John was reported wounded and missing in September 1915. In the same days Kipling fell ill, &#39;gastritis&#39; was diagnosed, and he was put on a strict diet.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span><br><a href="https://yalebooks.yale.edu/?p=11130" target="_blank" rel="noreferrer">Article on Rudyard Kipling to mark a biography by John Batchelor</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>For years his pain was given one name after another: an &#39;internal chill&#39; in 1917, &#39;great irritability of the stomach&#39; after an X-ray in 1918, and an adhesion of liver and colon in 1919.</strong><div class="muted">Anchors the modern list of earlier labels.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 9 February 1921 all his teeth were taken out, because much of the trouble was thought to come from them.</strong><div class="muted">The author links this to a theory of the time that bacteria of the mouth cause ulcers. That link is her inference.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1922 an examination under anesthetic found an old ulcer and a large area of inflammation in the colon and lower bowel, bleeding that had made him anemic, and no cancer.</strong><div class="muted">Anchors the modern anemia and the examination of the colon.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In November 1922 he had an abdominal operation. What was done is not known. The pain came back within weeks.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 19 February 1923 he vomited, fainted, and bled from the bowel.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In November 1925 he had pneumonia again and was in bed into January. In April 1926 the old stomach pain returned.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1927 a doctor gave him bismuth, &#39;which is to cure it&#39;.</strong><div class="muted">Anchors the modern use of bismuth tablets.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In October 1931 X-rays on many days showed nothing malignant. His doctors agreed that an operation would not cure the pain, and he called the trouble &#39;a disorderly stomach&#39;. A small lump beside the navel was called an umbilical hernia.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1932 the pain came mostly at night. A new doctor thought that years of laxatives had given him a &#39;colicky tendency&#39;.</strong><div class="muted">Anchors the modern night pain.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In February 1933 he had pain on several days at some time each day.</strong><div class="muted">Anchors the modern first visit.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He had spells of low mood through his life. In 1896 his doctor sent him to a specialist in Boston for his &#39;black moods&#39;, and his letters and the family diary note depression beside the pain.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In April and May 1933 doctors in Paris found traces of blood, and after an X-ray told him that he had &#39;an ulcer at the mouth of the duodenum&#39;. The X-ray had to wait several days, because bismuth was still in his body.</strong><div class="muted">Anchors the center of the modern episode.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span><br><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipdoctors1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s Doctors</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was treated with strict diets, bismuth and belladonna. He had weeks without pain, but it came back in most months until his last illness.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was taken to hospital on 12 January 1936 and operated on the same day. The illness had been complicated by bleeding and perforation. He died on 18 January 1936, aged 70.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2020/07/21/rudyard-kipling-and-the-medical-profession/" target="_blank" rel="noreferrer">Rudyard Kipling and the medical profession</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2025/09/05/rudyard-kipling-medical/" target="_blank" rel="noreferrer">Rudyard Kipling (medical article)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The duodenal ulcer may explain most of his years of pain, but not with certainty. The ulcer found in 1922 was in the colon, and he had bowel trouble as well. Nobody in his time could look for Helicobacter pylori.</strong><div class="muted">A retrospective reading. The infection in the modern episode is synthetic.</div></td>
+    <td>possible</td>
+    <td><a href="https://hekint.org/2020/07/21/rudyard-kipling-and-the-medical-profession/" target="_blank" rel="noreferrer">Rudyard Kipling and the medical profession</a> <span class="relationship">supports</span><br><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His mother died in November 1910, three days after a heart attack. His father died in January 1911; the cited source gives no cause. A maternal uncle died of cancer of the throat in 1891, and a maternal aunt of cancer in 1906.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Burning pain in the upper abdomen, mostly at night, on and off for years</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0018, CLM-0019</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Iron deficiency anemia, hemoglobin 11.8 g/dL and ferritin 12 ng/mL at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cigarette smoking, 30 a day for more than 45 years at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Back pain with sciatica on the right, off and on</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Naproxen twice a day for a year, bought without a prescription</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Duodenal ulcer, 11 mm, not bleeding at endoscopy, in a smoker who took naproxen</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0018, CLM-0019</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Helicobacter pylori infection of the stomach</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Common cold</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Past duodenal ulcer: no aspirin, ibuprofen, naproxen or similar painkillers</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.8 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>77 fL (low)<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>352 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>12 ng/mL (low)<div class="muted">Reference 24-336 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Iron saturation [Mass Fraction] in Serum or Plasma</td>
+    <td>10% (low)<div class="muted">Reference 20-50%</div></td>
+    <td>http://loinc.org · 2502-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.4 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>15 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>94 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>18 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>4</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-23</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.7 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.3 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>84 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>27 ng/mL<div class="muted">Reference 24-336 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.1 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-17</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-17</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-17</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>192 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-17</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>50 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-17</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>110 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-17</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>120 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.2 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Urea nitrogen [Mass/volume] in Serum or Plasma</td>
+    <td>16 mg/dL<div class="muted">Reference 8-20 mg/dL</div></td>
+    <td>http://loinc.org · 3094-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>94 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>89 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>61 ng/mL<div class="muted">Reference 24-336 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-09</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body weight</td><td>57.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body mass index (BMI) [Ratio]</td><td>20.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body weight</td><td>57.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body mass index (BMI) [Ratio]</td><td>20.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body weight</td><td>59 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body weight</td><td>59.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Body weight</td><td>60.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Body mass index (BMI) [Ratio]</td><td>21.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body weight</td><td>60.7 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body mass index (BMI) [Ratio]</td><td>21.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Body temperature</td><td>37.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body weight</td><td>61.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body mass index (BMI) [Ratio]</td><td>21.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The pain: burning, in one spot he can cover with a fingertip, under the breastbone. It wakes him around two in the morning. Bread and milk ease it within half an hour, and by day it comes two or three hours after a meal. It stays for weeks and then leaves for weeks. At the first visit it had been back for five weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> What he was told before: gastritis, a chill, an irritable stomach, an adhesion, bad teeth, wind, and too many laxatives. Each name came with a diet. He keeps a list of them in the back of a notebook</li><li><span class="badge grade-S" title="Synthetic">S</span> Breath test for Helicobacter pylori at another clinic two years before the first visit: reported as negative. The report does not say what medicines he was taking. By his own account he was chewing bismuth tablets every night at that time</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: 30 cigarettes a day and a pipe; began at school. He has been told to stop by five doctors and says that he cannot write a line without tobacco</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: a glass of wine with dinner on most days. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: small plain meals, little meat. He eats less when the pain is bad, and his clothes have been loose since the winter</li><li><span class="badge grade-S" title="Synthetic">S</span> Home and work: a writer who works at home in an old house in the country, at a large desk, ten hours on a good day. A paid housekeeper comes each morning. He travels for several weeks every spring</li><li><span class="badge grade-S" title="Synthetic">S</span> Losses: two of his three children died, one as a small child and one as a young man. He mentions it once and does not want to say more</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths: he notices details, keeps a daily record, and likes to know how things work</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. Walks two miles on a good day. The back and right leg ache after long hours at the desk</li><li><span class="badge grade-S" title="Synthetic">S</span> Thin, pale at the inner eyelids. Abdomen soft, with mild tenderness under the breastbone, no lump and no guarding. Old scar beside the navel, sound, no hernia. Rectal examination: brown stool, no blood seen</li><li><span class="badge grade-S" title="Synthetic">S</span> Full dentures that fit well. Heart regular, no murmur. Chest clear, a few coarse sounds that clear on coughing</li><li><span class="badge grade-S" title="Synthetic">S</span> Straight-leg raising brings pain to the right calf at 60 degrees. Strength, feeling and ankle reflexes equal on both sides; no numbness in the saddle area; bladder normal</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous and quick, with a dry humor that gives way when he speaks of the nights. Thought and memory clear</li><li><span class="badge grade-S" title="Synthetic">S</span> PHQ-9 score 7: points for sleep, tiredness, appetite and some low days. No thoughts of death or self-harm. He has had dark spells before in his life and says that they come with the pain. &#39;They tell me that it is nothing but pain, and that is enough,&#39; he says</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Naproxen sodium 220 mg tablet, one twice a day, bought without a prescription</li><li><span class="badge grade-S" title="Synthetic">S</span> Bismuth subsalicylate 262 mg chewable tablet, two at bedtime, bought without a prescription</li><li><span class="badge grade-S" title="Synthetic">S</span> Calcium carbonate 500 mg chewable tablet, two when the pain comes, no more than eight a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, two when needed for pain, no more than six a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Omeprazole 20 mg delayed-release capsule, one after breakfast and one after supper, for 14 days</li><li><span class="badge grade-S" title="Synthetic">S</span> Bismuth subcitrate 140 mg, metronidazole 125 mg and tetracycline 125 mg in one capsule; three capsules after each meal and at bedtime, for 14 days</li><li><span class="badge grade-S" title="Synthetic">S</span> Omeprazole 20 mg delayed-release capsule, one each morning before breakfast, for six more weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Ferrous sulfate 325 mg (65 mg iron) tablet, one every other day</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 0.5 mg tablet, one a day for three days, then one twice a day for four days</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 1 mg tablet, one twice a day after food</li><li><span class="badge grade-S" title="Synthetic">S</span> Effervescent cold tablet with aspirin 325 mg, chlorpheniramine 2 mg and phenylephrine 7.8 mg, two at a time, bought without a prescription; ten tablets in three days</li><li><span class="badge grade-S" title="Synthetic">S</span> Omeprazole 20 mg delayed-release capsule, one each morning before breakfast, for two weeks after the aspirin</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: regular sinus rhythm, no sign of an old heart attack</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood test for celiac disease (tissue transglutaminase IgA, with total IgA): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Endoscopy of the esophagus, stomach and duodenum with samples: ulcer of 11 mm in the first part of the duodenum, clean base, no bleeding; stomach lining red near its outlet, no ulcer there</li><li><span class="badge grade-S" title="Synthetic">S</span> Rapid urease test on stomach samples for Helicobacter pylori: positive</li><li><span class="badge grade-S" title="Synthetic">S</span> Colonoscopy to the end of the large bowel, good view: no polyp, cancer, ulcer or inflammation</li><li><span class="badge grade-S" title="Synthetic">S</span> Urea breath test for Helicobacter pylori: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the abdominal aorta: no aneurysm</li><li><span class="badge grade-S" title="Synthetic">S</span> Low-dose CT of the chest: no suspicious nodule</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood: negative</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-17: Pneumococcal conjugate vaccine (PCV20)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-08-17: Shingles vaccine (recombinant), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-26: Shingles vaccine (recombinant), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-26: Influenza vaccine, high dose, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1883 to 1888: Fevers and dysentery as a young man in Lahore <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> February 1899: Severe pneumonia <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> From 7 May 1909: Abdominal pain under many names: gastritis, internal chill, irritable stomach, adhesion, disorderly stomach <span class="muted">(CLM-0007, CLM-0009, CLM-0010, CLM-0017)</span></li><li><span class="badge grade-D" title="Documented">D</span> 27 February 1911: Sciatica <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 9 February 1921: All teeth removed; full dentures <span class="muted">(CLM-0011)</span></li><li><span class="badge grade-D" title="Documented">D</span> 14 August 1922: Old ulcer and inflammation of the colon with bleeding and anemia; no cancer <span class="muted">(CLM-0012)</span></li><li><span class="badge grade-D" title="Documented">D</span> 15 November 1922: Abdominal operation; what was done is not known <span class="muted">(CLM-0013)</span></li><li><span class="badge grade-D" title="Documented">D</span> 19 February 1923: Second bleeding from the bowel, with a faint <span class="muted">(CLM-0014)</span></li><li><span class="badge grade-D" title="Documented">D</span> 30 November 1925: Second pneumonia <span class="muted">(CLM-0015)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died three days after a heart attack</li><li><span class="badge grade-D" title="Documented">D</span> father: Died two months after the patient&#39;s mother; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> maternal uncle: Died of cancer of the throat</li><li><span class="badge grade-D" title="Documented">D</span> maternal aunt: Died of cancer; kind not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know what causes the pain</td><td>2026-03-23</td><td>completed</td><td>Answered at the consultation</td></tr>
+  <tr><td>Sleep through the night</td><td>2026-06-08</td><td>completed</td><td>Reached: one bad week in two months</td></tr>
+  <tr><td>Hemoglobin back to normal</td><td>2026-07-13</td><td>completed</td><td>Reached: 14.1 g/dL</td></tr>
+  <tr><td>Work in the mornings without tobacco</td><td>2026-10-26</td><td>completed</td><td>Reached: 14 weeks without smoking, apart from three cigarettes in one day</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Gastroenterology consultation in two weeks, with an endoscopy of the stomach and a colonoscopy the same morning, because he is over 60 and lacks iron</td><td>completed</td><td>GL-ACG-DYSPEPSIA-2017, GL-AAFP-PUD-2023, GL-AGA-IDA-2020, GL-CMID-2026</td></tr>
+  <tr><td>Naproxen stopped. Acetaminophen and heat for the back instead</td><td>in-progress</td><td>GL-NAPROXEN-LABEL, GL-AAFP-PUD-2023, GL-APAP-LABEL, GL-ACP-LBP-2017</td></tr>
+  <tr><td>Bismuth tablets stopped, and no acid blocker before the endoscopy, so that the tests for Helicobacter pylori are as reliable as they can be. Calcium carbonate for the pain until then</td><td>completed</td><td>GL-AAFP-PUD-2015, GL-UBT-2021, GL-BISMUTH-LABEL</td></tr>
+  <tr><td>911 for sudden severe pain in the belly, vomiting blood or something like coffee grounds, black sticky stools, or a faint</td><td>in-progress</td><td>GL-NHS-ULCER, GL-AAFP-PUD-2015</td></tr>
+  <tr><td>A pain diary: hour, meal before it, what eased it, and every tablet taken, also those from the shop</td><td>in-progress</td><td>GL-AAFP-PUD-2023</td></tr>
+  <tr><td>Treatment of Helicobacter pylori for 14 days with bismuth, metronidazole, tetracycline and omeprazole; no alcohol until three days after the last capsule</td><td>completed</td><td>GL-ACG-HP-2024, GL-BQT-LABEL, GL-AAFP-PUD-2023</td></tr>
+  <tr><td>Omeprazole once a day for six more weeks, so that the ulcer has eight weeks in all to heal</td><td>completed</td><td>GL-AAFP-PUD-2023, GL-OMEPRAZOLE-LABEL</td></tr>
+  <tr><td>Breath test to prove the cure: at least four weeks after the last capsule or any bismuth, and two weeks after the last omeprazole</td><td>completed</td><td>GL-AAFP-PUD-2023, GL-UBT-2021, GL-ACG-HP-2024</td></tr>
+  <tr><td>Iron every other day from the day after the last capsule, with a blood count after one month and then every three months for a year</td><td>in-progress</td><td>GL-AGA-IDA-CPU-2024, GL-CMID-2026, GL-IRON-LABEL</td></tr>
+  <tr><td>No aspirin, ibuprofen, naproxen or similar painkillers, for life, unless we decide it together. The warning is on his chart and on a card in his wallet</td><td>in-progress</td><td>GL-AAFP-PUD-2023, GL-NAPROXEN-LABEL</td></tr>
+  <tr><td>Before any breath test: one page that names the tablets to leave out and the dates, and a nurse&#39;s call in the week before</td><td>in-progress</td><td>GL-UBT-2021</td></tr>
+  <tr><td>Exercises for the back with a physical therapist, and a break from the desk every hour</td><td>in-progress</td><td>GL-ACP-LBP-2017</td></tr>
+  <tr><td>Stop smoking: varenicline, a quit day one week after the first tablet, and calls from a counselor</td><td>in-progress</td><td>GL-USPSTF-TOB-2021, GL-VARENICLINE-LABEL</td></tr>
+  <tr><td>Low-dose CT of the chest every year, and one ultrasound of the aorta</td><td>in-progress</td><td>GL-USPSTF-LUNG-2021, GL-USPSTF-AAA-2019</td></tr>
+  <tr><td>Pneumococcal vaccine, shingles vaccine twice, influenza vaccine each autumn</td><td>in-progress</td><td>GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>A cold kit at home: acetaminophen, saline for the nose, and a list of cold remedies that hide aspirin, ibuprofen or naproxen</td><td>in-progress</td><td>GL-AAFP-COLD-2019, GL-ASPIRIN-COLD-LABEL, GL-APAP-LABEL</td></tr>
+  <tr><td>A statin: recommended for his age, smoking and risk. He wants to finish varenicline first; we decide at the winter review</td><td>scheduled</td><td>GL-USPSTF-STATIN-2022</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-09</strong> — New-patient visit for years of stomach pain <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-23</strong> — Two-week review on the day of the gastroenterology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-06-08</strong> — Review of pain, blood count and treatment <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-07-13</strong> — Five-week review with a breath test <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-08-17</strong> — Annual wellness visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-09-21</strong> — Same-day sick visit <span class="muted">(ENC-006, unscheduled)</span></li>
+  <li><strong>2026-10-26</strong> — Autumn care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-06.md">Progress note 06 — Sick Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Gastroenterology referral</a></li><li><a href="notes/consult-01.md">Gastroenterology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Sick Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Gastroenterology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Gastroenterology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipsickness1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s complaints over the years</a></td>
+    <td>The Kipling Society, Readers&#39; Guide</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.kiplingsociety.co.uk/readers-guide/rg_kipdoctors1.htm" target="_blank" rel="noreferrer">Sheehan G. Kipling&#39;s Doctors</a></td>
+    <td>The Kipling Society, Readers&#39; Guide</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://gutenberg.net.au/ebooks04/0400691.txt" target="_blank" rel="noreferrer">Kipling R. Something of Myself</a></td>
+    <td>Project Gutenberg Australia</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://hekint.org/2020/07/21/rudyard-kipling-and-the-medical-profession/" target="_blank" rel="noreferrer">Rudyard Kipling and the medical profession</a></td>
+    <td>Hektoen International, July 2020</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://hekint.org/2025/09/05/rudyard-kipling-medical/" target="_blank" rel="noreferrer">Rudyard Kipling (medical article)</a></td>
+    <td>Hektoen International, September 2025</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://yalebooks.yale.edu/?p=11130" target="_blank" rel="noreferrer">Article on Rudyard Kipling to mark a biography by John Batchelor</a></td>
+    <td>Yale University Press, Yale Books</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the two weeks without an acid blocker before the endoscopy, the timing of the breath test, the care at home after aspirin in a cold remedy, and varenicline in a man with past low moods.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Most of the health history rests on one careful article that quotes his letters and the family diary. The perforation and the explanation of earlier pain rest on short articles read as extracts.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. PHQ-9 scores 7 and 3, PHQ-2 scores 1 and 1, with no thoughts of self-harm. His documented words of despair in youth are left out of the claims; sources.md says so.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET116&amp;title=%5BHR-ET116%5D%20Rudyard%20Kipling%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET116", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

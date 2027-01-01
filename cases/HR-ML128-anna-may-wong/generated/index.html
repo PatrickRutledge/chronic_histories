@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anna May Wong — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Anna May Wong</h1>
+    <div>Case HR-ML128 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>3 January 1905 – 3 February 1961</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1978-01-03</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-09 at age 48</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML128-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Prevent the first bleed in cirrhosis. A tablet that lowers the pressure in the liver veins is the usual first choice; when it drops blood pressure and pulse too far, try a smaller dose, stop if that fails, look into the esophagus, and band varices that are large or have red marks. Say plainly what is lost without the tablet. Teach the signs of bleeding, and the medicines to avoid. Check for liver cancer every six months, feed the muscles, vaccinate, and help her to stay off alcohol and to stop smoking, with respect and without blame. Count the sessions: a booking that nobody checks can be lost. The modern course is synthetic. Her cirrhosis is documented; the stage, the varices and the treatment are not.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML128&amp;title=%5BHR-ML128%5D%20Anna%20May%20Wong%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>3 January 1905</td><td>Born in Los Angeles.</td><td>CLM-0001</td></tr>
+  <tr><td>About 1920</td><td>Illness called St. Vitus&#39;s dance while at school.</td><td>CLM-0002</td></tr>
+  <tr><td>November 1930</td><td>Her mother is killed by a car.</td><td>CLM-0005</td></tr>
+  <tr><td>1935</td><td>Passed over for the lead in The Good Earth.</td><td>CLM-0003, CLM-0004</td></tr>
+  <tr><td>Middle of the 1930s</td><td>Spells of depression; heavy smoking and drinking.</td><td>CLM-0006, CLM-0012</td></tr>
+  <tr><td>1940</td><td>Death of her sister Mary.</td><td>CLM-0007</td></tr>
+  <tr><td>1949</td><td>Her father dies. She manages four apartments in Santa Monica.</td><td>CLM-0008, CLM-0009</td></tr>
+  <tr><td>27 August 1951</td><td>Her television series begins.</td><td>CLM-0010</td></tr>
+  <tr><td>1952</td><td>The series ends, and her health begins to fail.</td><td>CLM-0011</td></tr>
+  <tr><td>Late 1953</td><td>Internal hemorrhage, site not stated.</td><td>CLM-0013, CLM-0014</td></tr>
+  <tr><td>1960</td><td>Returns to film; gives up a second part because of liver disease.</td><td>CLM-0015, CLM-0016</td></tr>
+  <tr><td>3 February 1961</td><td>Dies at home in Santa Monica.</td><td>CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Anna May Wong was born on 3 January 1905 in Los Angeles, California. Her birth name was Wong Liu Tsong. Her parents, both Chinese Americans, ran a laundry.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.womenshistory.org/stories/biographies/anna-may-wong" target="_blank" rel="noreferrer">Alexander KL. Anna May Wong</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/actors/anna-may-wong" target="_blank" rel="noreferrer">Anna May Wong</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/wong-anna-may-1907-1961" target="_blank" rel="noreferrer">York L. Wong, Anna May (1907-1961). In: Women in World History: A Biographical Encyclopedia</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>While still at school she had an illness called St. Vitus&#39;s dance and missed months of classes. Her father took her to a practitioner of Chinese medicine, and she recovered.</strong><div class="muted">St. Vitus&#39;s dance is an old name for Sydenham chorea, which can follow a streptococcal infection and can go with damage to the heart valves. No heart finding is reported for her. Anchors the modern heart ultrasound.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She became an international film actor, but American studios kept her to supporting and stereotyped parts while white actors played the Asian leads. In 1935 the leading part in The Good Earth went to a white actress.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.archives.gov/news/articles/anna-may-wong-chinese-american-perpetual-foreigner" target="_blank" rel="noreferrer">Blue V. Chinese American Actress&#39;s Story Illustrates &#39;Othering&#39; of Immigrants</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span><br><a href="https://www.pbs.org/newshour/amp/show/the-struggles-and-breakthroughs-of-chinese-american-movie-star-anna-may-wong" target="_blank" rel="noreferrer">The struggles and breakthroughs of Chinese American movie star Anna May Wong</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The United States government treated her as a foreigner because of her race, although her family had lived in the country for generations.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.archives.gov/news/articles/anna-may-wong-chinese-american-perpetual-foreigner" target="_blank" rel="noreferrer">Blue V. Chinese American Actress&#39;s Story Illustrates &#39;Othering&#39; of Immigrants</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother died in November 1930 after a car struck her in front of the family home.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.womenshistory.org/stories/biographies/anna-may-wong" target="_blank" rel="noreferrer">Alexander KL. Anna May Wong</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By the middle of the 1930s the strain of fame showed in spells of depression and sudden anger, and in heavy smoking and drinking.</strong><div class="muted">No diagnosis of a mood disorder is drawn from it. Anchors the modern history of alcohol and tobacco and the questions about mood.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her sister Mary died by suicide in 1940.</strong><div class="muted">A family history that matters for the modern safety assessment.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://time.com/archive/6907687/that-old-feeling-anna-may-win/" target="_blank" rel="noreferrer">Corliss R. That Old Feeling: Anna May Win</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died in Los Angeles in 1949, aged 91.</strong><div class="muted">The cause is not given.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From the late 1940s she managed four apartments in her converted house in Santa Monica, California, and lived there.</strong><div class="muted">The source has her there until 1956. Anchors the home and the day job in the modern episode.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From 27 August to 21 November 1951 she starred in a television detective series written for her, The Gallery of Madame Liu-Tsong. The network ended it in 1952.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span><br><a href="https://www.womenshistory.org/stories/biographies/anna-may-wong" target="_blank" rel="noreferrer">Alexander KL. Anna May Wong</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/actors/anna-may-wong" target="_blank" rel="noreferrer">Anna May Wong</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After the series her health began to fail.</strong><div class="muted">Anchors the date of the modern episode.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was raised with Presbyterian and Confucian teaching and was for some time a Christian Scientist, without joining the church. Later she turned to the Unity movement.</strong><div class="muted">The turn to Unity is placed in the middle of the 1950s, after the last modern visit. Anchors the modern question about faith and medicine.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.marybakereddylibrary.org/research/was-the-actor-anna-may-wong-a-christian-scientist/" target="_blank" rel="noreferrer">Busch H. Was the actor Anna May Wong a Christian Scientist?</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Late in 1953 she had an internal hemorrhage. Her brother put it down to the onset of menopause, continued heavy drinking and money worries.</strong><div class="muted">The site of the bleeding is not given. This event falls after the last modern visit.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Bleeding from enlarged veins of the esophagus is one possible explanation of the hemorrhage of 1953.</strong><div class="muted">Our reading. No source that we read says so, and the brother&#39;s words point another way. Anchors the modern theme of preventing a first bleed.</div></td>
+    <td>possible</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span><br><a href="https://www.thenationalbookreview.com/features/2023/8/20/review-the-remarkable-life-and-career-of-actress-anna-may-wong" target="_blank" rel="noreferrer">Fabian A. Review: The Remarkable Life and Career of Actress Anna May Wong (on Yunte Huang, Daughter of the Dragon)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She had cirrhosis of the liver, called Laennec&#39;s cirrhosis, which the sources link to heavy drinking. When it was found is not stated.</strong><div class="muted">Laennec&#39;s cirrhosis is an old name for cirrhosis from alcohol. Anchors the modern diagnosis.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.thenationalbookreview.com/features/2023/8/20/review-the-remarkable-life-and-career-of-actress-anna-may-wong" target="_blank" rel="noreferrer">Fabian A. Review: The Remarkable Life and Career of Actress Anna May Wong (on Yunte Huang, Daughter of the Dragon)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/wong-anna-may-1907-1961" target="_blank" rel="noreferrer">York L. Wong, Anna May (1907-1961). In: Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/actors/anna-may-wong" target="_blank" rel="noreferrer">Anna May Wong</a> <span class="relationship">supports</span><br><a href="https://time.com/archive/6907687/that-old-feeling-anna-may-win/" target="_blank" rel="noreferrer">Corliss R. That Old Feeling: Anna May Win</a> <span class="relationship">supports</span><br><a href="https://www.pbs.org/newshour/amp/show/the-struggles-and-breakthroughs-of-chinese-american-movie-star-anna-may-wong" target="_blank" rel="noreferrer">The struggles and breakthroughs of Chinese American movie star Anna May Wong</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1960 she returned to film in Portrait in Black. Late that year she had to give up a part in Flower Drum Song because of her liver disease.</strong><div class="muted">One source says that she was in bed for several months before her death; another that a television play with her was shown two days before it.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/wong-anna-may-1907-1961" target="_blank" rel="noreferrer">York L. Wong, Anna May (1907-1961). In: Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died in her sleep at home in Santa Monica on 3 February 1961, aged 56. The cause was given as a heart attack.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a> <span class="relationship">supports</span><br><a href="https://www.womenshistory.org/stories/biographies/anna-may-wong" target="_blank" rel="noreferrer">Alexander KL. Anna May Wong</a> <span class="relationship">supports</span><br><a href="https://www.archives.gov/news/articles/anna-may-wong-chinese-american-perpetual-foreigner" target="_blank" rel="noreferrer">Blue V. Chinese American Actress&#39;s Story Illustrates &#39;Othering&#39; of Immigrants</a> <span class="relationship">supports</span><br><a href="https://time.com/archive/6907687/that-old-feeling-anna-may-win/" target="_blank" rel="noreferrer">Corliss R. That Old Feeling: Anna May Win</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cirrhosis of the liver from alcohol, without fluid, bleeding or confusion (Child-Pugh class A, 5 points, at the first visit)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High pressure in the liver veins (portal hypertension): liver stiffness 31 kPa and low platelets</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol use disorder, severe; no alcohol for five weeks at the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Dizziness and low blood pressure on carvedilol</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cigarette smoking, about 15 a day at the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Enlarged veins in the esophagus (varices), 6 mm with red marks, never bled</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0014</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Nosebleed from the left side</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol use disorder, severe, in early remission</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Nicotine dependence, cigarettes, in early remission on varenicline</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>8</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>4.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.8 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>99 fL (high)<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>92 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>107 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>58 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>31 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>164 U/L (high)<div class="muted">Reference 8-40 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>108 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1.6 mg/dL (high)<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.2 (abnormal)<div class="muted">Reference Higher means slower clotting; no range is set here</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>3.4 ng/mL<div class="muted">Reference &lt;=10 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>118 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-09</td>
+    <td>Phosphatidylethanol [Mass/volume] in Blood</td>
+    <td>41 ng/mL (abnormal)<div class="muted">Reference Followed as a trend; no range is set here</div></td>
+    <td>http://loinc.org · 74661-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.7 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-23</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>107 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.7 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>96 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>41 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>82 U/L (high)<div class="muted">Reference 8-40 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1.3 mg/dL (high)<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.8 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-13</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.1 (abnormal)<div class="muted">Reference Higher means slower clotting; no range is set here</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.4 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>89 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-11</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.2 (abnormal)<div class="muted">Reference Higher means slower clotting; no range is set here</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-15</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-15</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.8 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-15</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>101 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-15</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-15</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-15</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-15</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>107 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>3.2 ng/mL<div class="muted">Reference &lt;=10 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>196 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>52 mg/dL<div class="muted">Reference &gt;=50 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>110 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>122 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-20</td>
+    <td>25-Hydroxyvitamin D3+25-Hydroxyvitamin D2 [Mass/volume] in Serum or Plasma</td>
+    <td>33 ng/mL<div class="muted">Reference 30-60 ng/mL</div></td>
+    <td>http://loinc.org · 62292-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.1 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>94 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>108 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>107 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>32 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>46 U/L (high)<div class="muted">Reference 8-40 U/L</div></td>
+    <td>http://loinc.org · 2324-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>88 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1.1 mg/dL (high)<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-14</td>
+    <td>INR in Platelet poor plasma by Coagulation assay</td>
+    <td>1.1 (abnormal)<div class="muted">Reference Higher means slower clotting; no range is set here</div></td>
+    <td>http://loinc.org · 6301-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-09</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Body weight</td><td>57.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Body mass index (BMI) [Ratio]</td><td>20.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Systolic blood pressure</td><td>92 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Diastolic blood pressure</td><td>58 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Heart rate</td><td>54 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Body weight</td><td>57 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Body mass index (BMI) [Ratio]</td><td>20.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Systolic blood pressure</td><td>88 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Diastolic blood pressure</td><td>54 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Heart rate</td><td>52 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Body temperature</td><td>36.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Body weight</td><td>58 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Body mass index (BMI) [Ratio]</td><td>20.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body weight</td><td>58.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body mass index (BMI) [Ratio]</td><td>20.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Diastolic blood pressure</td><td>64 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-11</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Body weight</td><td>58.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body weight</td><td>59.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body mass index (BMI) [Ratio]</td><td>21.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body weight</td><td>60.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body mass index (BMI) [Ratio]</td><td>21.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> How it was found: a medical check for a television contract, five weeks before the first visit, showed low platelets. The hospital found a stiff, scarred liver and kept her four nights while she stopped drinking under care. Tests for hepatitis B and C, iron overload and autoimmune liver disease were negative. She went home on carvedilol 6.25 mg a day to lower the pressure in the liver veins. Nobody had looked into the esophagus before the first visit</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: six to eight drinks a day for most of fifteen years, whiskey and wine, alone in the evening and with others at work. Seven of the eleven signs of alcohol use disorder in the year before the first visit. Last drink on the day before the hospital stay. No seizure or confusion when she stopped. No counseling and no medicine for it before the first visit</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: about 15 cigarettes a day since the age of 20, 21 pack-years. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Work: an actor in film and television. Her own series ended fifteen months before the first visit. She reads for parts about once a month</li><li><span class="badge grade-S" title="Synthetic">S</span> Race and work: she was born in Los Angeles, and is still asked for an accent that she does not have. Leading parts written for a Chinese woman have gone to others. She names this as a strain of many years, without being asked twice</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: she lives alone in one of four apartments in a house that she owns, and manages the other three. A neighbor in the house has a key and drives her when needed</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: English. She also speaks some Cantonese. No interpreter needed</li><li><span class="badge grade-S" title="Synthetic">S</span> Faith: she has read much on healing through prayer, and prays. She wants medicine as well, and wants to be told when the two seem to pull apart</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: coffee until noon, one real meal in the evening. Ibuprofen from the drugstore for headaches, twice a week, until the hospital told her to stop</li><li><span class="badge grade-S" title="Synthetic">S</span> Firearms: none at home. Medicines: kept in one drawer, no old sleeping pills</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths: discipline, a dry wit, a good memory for lines and instructions, and the habit of turning up on time</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Looks after herself, the house and three tenants. Walks by the sea for half an hour on most days; on carvedilol she had to sit down halfway</li><li><span class="badge grade-S" title="Synthetic">S</span> On carvedilol, at the first visit: dizzy on standing up, most mornings. No fall and no faint. Blood pressure at the first visit 92/58 mm Hg sitting and 84/52 mm Hg after two minutes of standing, pulse 54</li><li><span class="badge grade-S" title="Synthetic">S</span> No yellow eyes. A few small spider-like vessels on the upper chest, red palms. Liver edge firm, two fingers below the ribs; the tip of the spleen can be felt. No fluid in the belly, no ankle swelling</li><li><span class="badge grade-S" title="Synthetic">S</span> Awake, exact, no flapping of the hands. Heart regular, no murmur. Lungs clear. Thighs and temples a little thin</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Composed and courteous, carefully dressed. Answers exactly and watches how the answer is received. &#39;I have died in so many pictures,&#39; she says. &#39;I should like to be late for this one.&#39;</li><li><span class="badge grade-S" title="Synthetic">S</span> PHQ-9 score 8: poor sleep and tiredness on most days, low spirits on several. Zero on the question about being better off dead. Asked directly: no thoughts of death or self-harm, no attempt at any time</li></ul></section>
+    <section><h2>Structured safety assessment</h2><div class="grid"><div class="card"><div class="label">Current ideation</div>absent</div><div class="card"><div class="label">Intent</div>absent</div><div class="card"><div class="label">Plan</div>absent</div><div class="card"><div class="label">Disposition</div>Care at home with follow-up in two weeks. Asked directly, she has no thoughts of death or self-harm, no intent and no plan, and reports no attempt in the past. The first months without alcohol, a new serious diagnosis, little work and the death of a sister by suicide can raise the risk, and the label of acamprosate asks for attention to mood. She knows the 988 Suicide &amp; Crisis Lifeline (call or text 988) and the clinic number. A PHQ-9 score of 10 or more, or any thought of suicide, means a visit or a call the same day. Mood and safety are reviewed at every visit</div></div><p class="muted">This assessment is synthetic and does not convert historical behavior into a present-day fact.</p></section>
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Carvedilol 6.25 mg tablet, one a day with food</li><li><span class="badge grade-S" title="Synthetic">S</span> Carvedilol 3.125 mg tablet, one a day with supper</li><li><span class="badge grade-S" title="Synthetic">S</span> Acamprosate 333 mg delayed-release tablet, two tablets three times a day with meals</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 0.5 mg tablet, first week: one a day for three days, then one twice a day for four days</li><li><span class="badge grade-S" title="Synthetic">S</span> Varenicline 1 mg tablet, one twice a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the liver at the hospital: coarse liver with an uneven edge, large spleen (14.5 cm), no fluid, no lump, portal vein open; the whole liver seen well</li><li><span class="badge grade-S" title="Synthetic">S</span> Liver stiffness by elastography at the hospital: 31 kPa</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody at the hospital: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B tests at the hospital: surface antigen, core antibody and surface antibody all negative (never infected, not protected)</li><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram, 12 leads: regular rhythm, 54 a minute, normal conduction</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart ultrasound: pumping function 62 percent; all four valves normal; normal pressure in the lung arteries</li><li><span class="badge grade-S" title="Synthetic">S</span> Upper endoscopy with throat spray only: three varices in the lower esophagus, the largest 6 mm, two red marks; none in the stomach; no blood, no ulcer</li><li><span class="badge grade-S" title="Synthetic">S</span> First banding of the varices under sedation: five bands; home the same day</li><li><span class="badge grade-S" title="Synthetic">S</span> Second banding: three bands; the varices are smaller and the first ulcers have healed</li><li><span class="badge grade-S" title="Synthetic">S</span> Third banding: one band on a small remaining varix; no red marks</li><li><span class="badge grade-S" title="Synthetic">S</span> Control endoscopy: no varix left; two flat scars</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the liver: no lump, no fluid, portal vein open; the whole liver seen well</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Mammogram of both breasts: no sign of cancer</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood (FIT): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone density scan: lowest T-score -1.2 at the spine, slightly below normal; no osteoporosis</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-04-13: Hepatitis B vaccine (HepB-CpG), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-04-13: Hepatitis A vaccine, dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-15: Hepatitis B vaccine (HepB-CpG), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-20: Pneumococcal conjugate vaccine (PCV20)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-14: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> About 1920: Illness called St. Vitus&#39;s dance, with months away from school <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> Middle of the 1930s: Spells of depression; heavy smoking and drinking <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1952: Failing health after the television series <span class="muted">(CLM-0011)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died at 91; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died after being struck by a car</li><li><span class="badge grade-D" title="Documented">D</span> natural sister: Died by suicide</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>No bleeding from the esophagus</td><td>2026-09-14</td><td>completed</td><td>Reached: no bleed, and no varix left</td></tr>
+  <tr><td>Three months without signs of alcohol use disorder</td><td>2026-04-13</td><td>completed</td><td>Reached after 14 weeks without alcohol</td></tr>
+  <tr><td>No cigarettes for three months</td><td>2026-09-14</td><td>completed</td><td>Reached: none for 17 weeks</td></tr>
+  <tr><td>Weight of 60 kg, with breakfast and a late snack on most days</td><td>2026-09-14</td><td>completed</td><td>Reached: 60.4 kg</td></tr>
+  <tr><td>PHQ-9 below 5</td><td>2026-09-14</td><td>completed</td><td>Reached: score 3</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Hepatology consultation in two weeks, with an upper endoscopy the same morning: are there varices, and how do we prevent a bleed if she cannot take carvedilol</td><td>completed</td><td>GL-BAVENO-VII-2022, GL-GESA-PH-2026</td></tr>
+  <tr><td>Carvedilol 3.125 mg once a day with supper in place of 6.25 mg, for two weeks; blood pressure at home every morning; no tablet and a call if the upper number is below 90</td><td>completed</td><td>GL-FDA-CARVEDILOL, GL-BAVENO-VII-2022</td></tr>
+  <tr><td>Acamprosate 666 mg three times a day with meals, beside counseling every week</td><td>in-progress</td><td>GL-ACG-ALD-2024, GL-BACL-ACAM-2026, GL-FDA-ACAMPROSATE</td></tr>
+  <tr><td>No alcohol at all. A weekly group of her own choosing, and one person to telephone before a first drink</td><td>in-progress</td><td>GL-ACG-ALD-2024, GL-NIAAA-AUD</td></tr>
+  <tr><td>911 at once for vomited blood, black or bloody stool, fainting, chest pain or sudden confusion. Bleeding is never to be put down to nerves, to food or to the change of life before somebody has looked</td><td>in-progress</td><td>GL-BAVENO-VII-2022</td></tr>
+  <tr><td>No ibuprofen, naproxen or aspirin for pain. Acetaminophen 500 mg every 6 hours if needed, 2 grams a day at most</td><td>in-progress</td><td>GL-AASLD-SYMPTOM-2022</td></tr>
+  <tr><td>Food: breakfast, three meals and a late snack; about 2,000 kcal and 70 to 85 g of protein a day</td><td>in-progress</td><td>GL-EASL-NUT-2019, GL-ACG-PREVCIRR-2026</td></tr>
+  <tr><td>Heart ultrasound, because of the chorea in her youth</td><td>completed</td><td>GL-CDC-ARF</td></tr>
+  <tr><td>Mood and safety at every visit, with the PHQ-9 at every chronic-care visit. The 988 Suicide &amp; Crisis Lifeline (call or text 988) at any hour</td><td>in-progress</td><td>GL-CMID-2026, GL-FDA-ACAMPROSATE, GL-USPSTF-AB</td></tr>
+  <tr><td>Carvedilol stopped. Banding of the varices every four weeks until none is left</td><td>completed</td><td>GL-BAVENO-VII-2022, GL-GESA-PH-2026, GL-CMA-EVB-2023, GL-ACG-PREVCIRR-2026</td></tr>
+  <tr><td>After each banding: soft food for two days, no acid blocker, somebody in the house for the first night, and the bleeding rules for three weeks</td><td>completed</td><td>GL-EVL-ULCER-2026, GL-GESA-PH-2026</td></tr>
+  <tr><td>Liver ultrasound and AFP every six months for life</td><td>in-progress</td><td>GL-AASLD-HCC-2023, GL-ACG-PREVCIRR-2026</td></tr>
+  <tr><td>Varenicline for 12 weeks, and 12 weeks more if she has stopped; quit date five weeks after the first tablet at the latest</td><td>in-progress</td><td>GL-FDA-VARENICLINE, GL-ACG-PREVCIRR-2026</td></tr>
+  <tr><td>Vaccines against hepatitis A and B, pneumococcus, influenza and COVID-19</td><td>in-progress</td><td>GL-CDC-IMZ-NOTES, GL-ACG-PREVCIRR-2026, GL-CDC-COVID-2026</td></tr>
+  <tr><td>Nosebleed rule: sit, lean forward, press the soft part of the nose for 15 minutes by the clock. Emergency department if it still bleeds after two rounds, or if blood runs down the throat</td><td>in-progress</td><td>GL-AFP-EPISTAXIS-2018</td></tr>
+  <tr><td>Every endoscopy gets two dates, a first and a spare. This clinic looks at each visit whether the last one took place</td><td>in-progress</td><td>GL-GESA-PH-2026</td></tr>
+  <tr><td>Work plan for filming weeks: pill box for the midday dose, packed lunch, a glass of her own on the table, her counselor&#39;s number, and the nearest emergency department written in the script</td><td>in-progress</td><td>GL-ACG-ALD-2024, GL-NIAAA-AUD</td></tr>
+  <tr><td>Mammogram every two years; stool test for hidden blood every year; cervical screening every five years</td><td>in-progress</td><td>GL-USPSTF-BREAST-2024, GL-USPSTF-CRC-2021, GL-USPSTF-CERV-2018</td></tr>
+  <tr><td>Next endoscopy six months after the varices were gone, and then once a year</td><td>scheduled</td><td>GL-GESA-PH-2026</td></tr>
+  <tr><td>Liver review every six months: blood tests, PEth, ultrasound, weight, mood, alcohol and tobacco</td><td>scheduled</td><td>GL-AASLD-HCC-2023, GL-ACG-ALD-2024, GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-09</strong> — New-patient visit five weeks after cirrhosis was found <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-23</strong> — Two-week review on the day of the hepatology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-04-13</strong> — Nine-week review of liver, alcohol, food and smoking <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-05-11</strong> — Same-day sick visit <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-06-15</strong> — Four-month review <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-07-20</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-09-14</strong> — Seven-month care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Hepatology referral</a></li><li><a href="notes/consult-01.md">Hepatology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Hepatology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Hepatology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://en.wikipedia.org/wiki/Anna_May_Wong" target="_blank" rel="noreferrer">Anna May Wong (encyclopedia article; its notes on health cite Hodges, Anna May Wong: From Laundryman&#39;s Daughter to Hollywood Legend, 2004, and Chan, Perpetually Cool, 2003)</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/wong-anna-may-1907-1961" target="_blank" rel="noreferrer">York L. Wong, Anna May (1907-1961). In: Women in World History: A Biographical Encyclopedia</a></td>
+    <td>Gale, on Encyclopedia.com</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.womenshistory.org/stories/biographies/anna-may-wong" target="_blank" rel="noreferrer">Alexander KL. Anna May Wong</a></td>
+    <td>National Women&#39;s History Museum</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.archives.gov/news/articles/anna-may-wong-chinese-american-perpetual-foreigner" target="_blank" rel="noreferrer">Blue V. Chinese American Actress&#39;s Story Illustrates &#39;Othering&#39; of Immigrants</a></td>
+    <td>National Archives News, U.S. National Archives</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://time.com/archive/6907687/that-old-feeling-anna-may-win/" target="_blank" rel="noreferrer">Corliss R. That Old Feeling: Anna May Win</a></td>
+    <td>Time</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.thenationalbookreview.com/features/2023/8/20/review-the-remarkable-life-and-career-of-actress-anna-may-wong" target="_blank" rel="noreferrer">Fabian A. Review: The Remarkable Life and Career of Actress Anna May Wong (on Yunte Huang, Daughter of the Dragon)</a></td>
+    <td>The National Book Review</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.pbs.org/newshour/amp/show/the-struggles-and-breakthroughs-of-chinese-american-movie-star-anna-may-wong" target="_blank" rel="noreferrer">The struggles and breakthroughs of Chinese American movie star Anna May Wong</a></td>
+    <td>PBS News Hour</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://www.biography.com/actors/anna-may-wong" target="_blank" rel="noreferrer">Anna May Wong</a></td>
+    <td>Biography.com</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.marybakereddylibrary.org/research/was-the-actor-anna-may-wong-a-christian-scientist/" target="_blank" rel="noreferrer">Busch H. Was the actor Anna May Wong a Christian Scientist?</a></td>
+    <td>Mary Baker Eddy Library</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the choice of banding after carvedilol failed, the decision against an acid blocker, acamprosate in cirrhosis, and the nosebleed treated at home.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The two main biographies were not opened; most health facts rest on works that cite them. The site of the hemorrhage of 1953 is not known.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Alcohol use disorder is on the problem list, so a safety assessment is included. One line on a sister&#39;s death by suicide, without detail. Help lines are named.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML128&amp;title=%5BHR-ML128%5D%20Anna%20May%20Wong%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML128", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
