@@ -4,7 +4,7 @@
 
 The Human Record, published as **Chronos Archive**, is a public dataset of synthetic modern clinical records for deceased historical figures. Each record imagines the person as a present-day patient: a short care episode with visits, results, notes, C-CDA and FHIR files, and an International Patient Summary. Historical evidence, retrospective interpretation, and invented clinical content are kept apart, and every clinical statement is graded and linked to its sources. Original archetypes are planned.
 
-**[Browse all records](https://patrickrutledge.github.io/chronic_histories/)**: 446 draft records. None has completed review yet.
+**[Browse all records](https://patrickrutledge.github.io/chronic_histories/)**: 466 draft records. None has completed review yet.
 
 > SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD
 >
