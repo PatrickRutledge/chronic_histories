@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>José Raúl Capablanca — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>José Raúl Capablanca</h1>
+    <div>Case HR-ET136 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>19 November 1888 – 8 March 1942</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1973-11-19</div>
+        <div class="card"><div class="label">Index visit</div>2026-01-13 at age 52</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ET136-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Blood pressure that stays high on three medicines is called resistant only after the cuff, the clinic and the missed tablets have been ruled out with a 24-hour recording and a frank talk about what is really taken. Ask why a tablet is left out: here it was the walk to the bathroom during play and the anti-doping rules. Then look for hidden causes, aldosterone first, and for damage to heart, brain, eyes and kidneys. Spironolactone is the usual fourth medicine, and its danger is potassium: test within a week, treat a high result as real until a second sample shows otherwise, and make sure that someone tells the patient to start again. Without acute damage, pressure comes down over weeks, not hours.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET136&amp;title=%5BHR-ET136%5D%20Jos%C3%A9%20Ra%C3%BAl%20Capablanca%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>19 November 1888</td><td>Born in Havana, Cuba.</td><td>CLM-0001</td></tr>
+  <tr><td>1921</td><td>Became world chess champion; high blood pressure first found, by one account.</td><td>CLM-0002, CLM-0003, CLM-0004</td></tr>
+  <tr><td>1936</td><td>Won in Moscow and shared first prize at Nottingham, but felt weak.</td><td>CLM-0005</td></tr>
+  <tr><td>November 1938</td><td>Severe headache and poor thinking at the AVRO tournament.</td><td>CLM-0006, CLM-0007, CLM-0008</td></tr>
+  <tr><td>1939</td><td>Spoke openly about his blood pressure and his diet.</td><td>CLM-0009, CLM-0010, CLM-0012</td></tr>
+  <tr><td>About 19 November 1940</td><td>Blood pressure 210 over 180; 180 over 130 by the end of December.</td><td>CLM-0011</td></tr>
+  <tr><td>End of 1941 to early 1942</td><td>Blood pressure rose again; told to rest.</td><td>CLM-0013</td></tr>
+  <tr><td>8 March 1942</td><td>Died at Mount Sinai Hospital, New York.</td><td>CLM-0014, CLM-0015, CLM-0016</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born in Havana on 19 November 1888, the son of a Spanish army officer and of Matilde María Graupera y Marín.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://snl.no/Jos%C3%A9_Ra%C3%BAl_Capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a> <span class="relationship">supports</span><br><a href="https://www.chesshistory.com/winter/extra/capablancaolga.html" target="_blank" rel="noreferrer">The Genius and the Princess, by Edward Winter (memoirs of Olga Capablanca Clark)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was world chess champion from 1921 to 1927. From 1913 he also held a post in the Cuban foreign office and traveled for it.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://museum.fide.com/champions/jose-raul-capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>High blood pressure ran in his family. A Cuban medical article says that other men of the family had it.</strong><div class="muted">No named relative and no reading are given.</div></td>
+    <td>probable</td>
+    <td><a href="https://revactamedicacentro.sld.cu/index.php/amc/article/download/754/871" target="_blank" rel="noreferrer">Álvarez Álvarez G. Personalidades mundiales y la hipertensión arterial [World figures and high blood pressure]</a> <span class="relationship">supports</span><br><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Capablanca&#39;s Death, by Edward Winter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>When his own high blood pressure began is told in two ways. The Cuban medical article says that it was found in 1921, the year he won the title. He himself said in 1939 that he first noticed its effects in 1936.</strong><div class="muted">Both can be true: high blood pressure often causes no symptoms for years.</div></td>
+    <td>disputed</td>
+    <td><a href="https://revactamedicacentro.sld.cu/index.php/amc/article/download/754/871" target="_blank" rel="noreferrer">Álvarez Álvarez G. Personalidades mundiales y la hipertensión arterial [World figures and high blood pressure]</a> <span class="relationship">supports</span><br><a href="https://www.chesshistory.com/winter/extra/capablanca11.html" target="_blank" rel="noreferrer">Capablanca Interviewed in 1939, presented by Edward Winter (from El Gráfico, Buenos Aires, 1939)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1936 he won the Moscow tournament and shared first prize at Nottingham, and yet &#39;felt weak&#39;. In his last game at Nottingham he forgot an analysis that he had made moments before, &#39;as if a sponge had soaked up my ideas&#39;.</strong><div class="muted">He later blamed his blood pressure. A single lapse in a tired player has many possible causes.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca11.html" target="_blank" rel="noreferrer">Capablanca Interviewed in 1939, presented by Edward Winter (from El Gráfico, Buenos Aires, 1939)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At the AVRO tournament in Holland in November 1938 he felt after three hours of play that his &#39;head was splitting&#39;, could not think, and put his head into icy water. He finished seventh of eight.</strong><div class="muted">He said that &#39;very high blood pressure and related circulatory disorders&#39; were the cause.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca11.html" target="_blank" rel="noreferrer">Capablanca Interviewed in 1939, presented by Edward Winter (from El Gráfico, Buenos Aires, 1939)</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His wife remembered that during one game there he left the board with &#39;blackness before his eyes&#39; and came back gray in the face. His doctor Domingo Gómez told her later that he should not have played at all.</strong><div class="muted">A memory written down decades later.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablancaolga.html" target="_blank" rel="noreferrer">The Genius and the Princess, by Edward Winter (memoirs of Olga Capablanca Clark)</a> <span class="relationship">supports</span><br><a href="https://en.chessbase.com/post/miguel-snchez-capablanca-a-chess-biography" target="_blank" rel="noreferrer">Morgado JS. Miguel Sánchez: Capablanca: A Chess Biography (book review)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>One chess reference book says that he had a slight stroke during that tournament. He himself blamed high blood pressure and said that his brain was &#39;still working well&#39;.</strong><div class="muted">No examination from that time was found. Nothing is carried into the modern record.</div></td>
+    <td>possible</td>
+    <td><a href="https://en.wikipedia.org/wiki/AVRO_1938_chess_tournament" target="_blank" rel="noreferrer">AVRO 1938 chess tournament</a> <span class="relationship">supports</span><br><a href="https://www.chesshistory.com/winter/extra/capablanca11.html" target="_blank" rel="noreferrer">Capablanca Interviewed in 1939, presented by Edward Winter (from El Gráfico, Buenos Aires, 1939)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He said in 1939 that the first doctors he asked about these lapses &#39;were not correct&#39;, and that others then found the cause: blood pressure.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca11.html" target="_blank" rel="noreferrer">Capablanca Interviewed in 1939, presented by Edward Winter (from El Gráfico, Buenos Aires, 1939)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His treatment in 1939 was a diet of milk, fruit and vegetables. It lowered his blood pressure &#39;moderately&#39;, because, he said, &#39;such blood pressure cannot be reduced suddenly, or the remedy would be worse than the disease&#39;.</strong><div class="muted">Medicines that lower blood pressure well did not yet exist. His caution about sudden lowering still holds.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca11.html" target="_blank" rel="noreferrer">Capablanca Interviewed in 1939, presented by Edward Winter (from El Gráfico, Buenos Aires, 1939)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On about 19 November 1940 Dr. A. Schwartzer of New York measured 210 over 180. By the end of December 1940 it was 180 over 130, after a diet and &#39;the so-called Grenz Rays&#39;.</strong><div class="muted">Grenz rays are very soft X-rays. They have no place in the treatment of blood pressure today.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Letter of Dr. A. Schwartzer, New York, to Olga Capablanca, 6 November 1942 (picture)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He kept a good figure, played tennis and billiards, rowed and drove fast, and cooked well. His doctor advised against alcohol; he &#39;liked only a little wine&#39;.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablancaolga.html" target="_blank" rel="noreferrer">The Genius and the Princess, by Edward Winter (memoirs of Olga Capablanca Clark)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At the end of 1941 and early in 1942 his blood pressure &#39;suddenly jumped&#39; to between 200 and 240 over 160 and more. Dr. Schwartzer told him to stop all exertion, go to the country and rest. He answered that troubles in his family made this impossible.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Letter of Dr. A. Schwartzer, New York, to Olga Capablanca, 6 November 1942 (picture)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On the evening of 7 March 1942 he was watching a game at the Manhattan Chess Club in New York when he asked for help with his coat and collapsed. He was taken to Mount Sinai Hospital and died there early on 8 March, aged 53. The hour is given as 5, 5:30 and 6 a.m.</strong><div class="muted">Anchors the end of life.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Capablanca&#39;s Death, by Edward Winter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The cause of death was a brain hemorrhage due to high blood pressure. The hospital examined the body the same morning. A later Cuban article gives a last blood pressure of 280 over 140.</strong><div class="muted">The reading of 280 over 140 comes from a book of 2006 cited by the article.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Capablanca&#39;s Death, by Edward Winter</a> <span class="relationship">supports</span><br><a href="https://revactamedicacentro.sld.cu/index.php/amc/article/download/754/871" target="_blank" rel="noreferrer">Álvarez Álvarez G. Personalidades mundiales y la hipertensión arterial [World figures and high blood pressure]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Dr. Schwartzer believed that &#39;troubles and aggravation&#39; caused his death, and his wife thought the same. A reader of Winter&#39;s page points out that stress has not been shown to cause lasting high blood pressure.</strong><div class="muted">Stress can raise blood pressure for a time. His had been very high for years.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Letter of Dr. A. Schwartzer, New York, to Olga Capablanca, 6 November 1942 (picture)</a> <span class="relationship">supports</span><br><a href="https://www.chesshistory.com/winter/extra/capablancaolga.html" target="_blank" rel="noreferrer">The Genius and the Princess, by Edward Winter (memoirs of Olga Capablanca Clark)</a> <span class="relationship">supports</span><br><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Capablanca&#39;s Death, by Edward Winter</a> <span class="relationship">disputes</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure with a thickened heart muscle, no heart failure; above goal on three medicines at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006, CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Headache and slow thinking after about three hours of a long game</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Resistant high blood pressure, proved by a 24-hour recording and checked medicines</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Early changes in the blood vessels of both retinas from high blood pressure; sight normal</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High LDL cholesterol</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gout flare of the right big toe, the first</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.2 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>231 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.05 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>85 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.8 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>214 mg/dL (high)<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>44 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>145 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>141 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>48 mg/g (high)<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-13</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>7.3 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>3.9 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.09 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>82 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Aldosterone [Mass/volume] in Serum or Plasma</td>
+    <td>9 ng/dL<div class="muted">Reference &lt;=10 ng/dL</div></td>
+    <td>http://loinc.org · 1763-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Renin [Enzymatic activity/volume] in Plasma</td>
+    <td>2.4 ng/mL/h<div class="muted">Reference 0.2-3.6 ng/mL/h</div></td>
+    <td>http://loinc.org · 2915-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.08 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>83 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>137 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.12 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>79 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-21</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>27 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-26</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>9.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-26</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>137 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-26</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.6 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-26</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.14 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-26</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>77 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-26</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>8.3 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.5 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>81 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>15 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>147 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>46 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>115 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>78 mg/dL<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-01-13</td><td>Body height</td><td>175 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body weight</td><td>76.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body mass index (BMI) [Ratio]</td><td>25 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Systolic blood pressure</td><td>178 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Diastolic blood pressure</td><td>108 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body height</td><td>175 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body weight</td><td>76 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body mass index (BMI) [Ratio]</td><td>24.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Systolic blood pressure</td><td>164 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Diastolic blood pressure</td><td>100 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body height</td><td>175 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body weight</td><td>75.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>24.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Systolic blood pressure</td><td>160 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Diastolic blood pressure</td><td>98 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body height</td><td>175 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body weight</td><td>75.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body mass index (BMI) [Ratio]</td><td>24.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Systolic blood pressure</td><td>142 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Diastolic blood pressure</td><td>88 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-21</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body height</td><td>175 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body weight</td><td>75 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body mass index (BMI) [Ratio]</td><td>24.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Systolic blood pressure</td><td>146 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Diastolic blood pressure</td><td>86 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Heart rate</td><td>84 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Body temperature</td><td>37 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body height</td><td>175 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body weight</td><td>74.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>24.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body height</td><td>175 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body weight</td><td>74.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body mass index (BMI) [Ratio]</td><td>24.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Speaks Spanish first, and fluent English. Is asked at each visit which he wants; likes to discuss medicines in English and to have the written plan in Spanish</li><li><span class="badge grade-S" title="Synthetic">S</span> Occupation: professional chess player who travels to tournaments; a game can last five hours or more. Also writes and gives lectures</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives in a city apartment. Commercial health insurance with drug coverage</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never smoked</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: one glass of wine, once or twice a month (AUDIT-C score 1). No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Eats in restaurants and hotels when traveling; cooks well at home. Tennis once a week</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. Climbs four flights of stairs without stopping</li><li><span class="badge grade-S" title="Synthetic">S</span> Plays well for about three hours; after that his head aches and his thinking slows</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous, exact; remembers every move of a game and not the names of his tablets</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood even. Impatient with illness, and worried about losing his clear head</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Lisinopril 40 mg tablet, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 10 mg tablet, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Hydrochlorothiazide 25 mg tablet, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Chlorthalidone 25 mg tablet, one each morning with food</li><li><span class="badge grade-S" title="Synthetic">S</span> Spironolactone 25 mg tablet, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Spironolactone 25 mg tablet, one each morning, started again</li><li><span class="badge grade-S" title="Synthetic">S</span> Spironolactone 50 mg tablet, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Colchicine 0.6 mg tablets: two at once and one an hour later, one time only</li><li><span class="badge grade-S" title="Synthetic">S</span> Rosuvastatin 10 mg tablet, one a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: normal rhythm, 74 beats a minute; tall waves that fit a thickened left side of the heart; no sign of poor blood flow</li><li><span class="badge grade-S" title="Synthetic">S</span> Sleep test at home, one night: 3 breathing pauses an hour, read as normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the kidney arteries: no narrowing; both kidneys of normal size</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain: a few small white spots of the kind seen with high blood pressure; no old stroke and no bleeding</li><li><span class="badge grade-S" title="Synthetic">S</span> Eye examination with wide pupils: mildly narrowed arteries in both retinas; no bleeding, no swelling of the optic nerve; sight normal</li><li><span class="badge grade-S" title="Synthetic">S</span> 24-hour blood pressure recording after supervised medicines: average 154/94 mm Hg, day 157/96, night 147/89</li><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram on the day of a high potassium result: unchanged</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-14: Pneumococcal conjugate vaccine, PCV20, one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-14: Shingles vaccine, first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-29: Shingles vaccine, second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-29: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1936: Weakness and a sudden lapse of memory during a tournament, later blamed on blood pressure <span class="muted">(CLM-0005, CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> November 1938: Severe headache, poor thinking and a moment of dark sight during a tournament <span class="muted">(CLM-0006, CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> November to December 1940: Very high blood pressure, 210 over 180, lowered to 180 over 130 with a diet <span class="muted">(CLM-0010, CLM-0011)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> family member: High blood pressure in other men of the family; which of them is not recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know whether the blood pressure is high all day, and why</td><td>2026-02-10</td><td>completed</td><td>High day and night; no hidden cause found</td></tr>
+  <tr><td>Blood pressure at home below 130/80 mm Hg, reached over weeks to months</td><td>2026-09-29</td><td>completed</td><td>122/76 mm Hg over one week</td></tr>
+  <tr><td>Play a game of five hours without headache</td><td>2026-09-29</td><td>completed</td><td>Reached in two tournaments</td></tr>
+  <tr><td>No tablet left out on days of play</td><td>2026-09-29</td><td>completed</td><td>None left out since the first visit</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Cardiology consultation in four weeks, with a 24-hour blood pressure recording fitted the day before</td><td>completed</td><td>GL-ACC-RESISTANT-2026, GL-AHA-RESISTANT-2018</td></tr>
+  <tr><td>Chlorthalidone 25 mg every morning in place of hydrochlorothiazide, days of play included; salts and kidney tests in four weeks</td><td>in-progress</td><td>GL-ACC-RESISTANT-2026, GL-AHA-RESISTANT-2018, GL-FDA-CHLORTHALIDONE, GL-CMID-2026</td></tr>
+  <tr><td>Upper-arm monitor at home: two readings morning and evening for one week before each visit, written down as they come</td><td>in-progress</td><td>GL-AHA-ACC-HTN-2025, GL-AMA-HTN-2025, GL-CMID-2026</td></tr>
+  <tr><td>Search for hidden causes: aldosterone and renin, thyroid, kidney and urine tests, kidney-artery ultrasound, and a sleep test at home</td><td>completed</td><td>GL-ACC-RESISTANT-2026, GL-AHA-RESISTANT-2018, GL-ENDO-PA-2025, GL-SHA-RESISTANT-2026, GL-CMID-2026</td></tr>
+  <tr><td>Damage looked for in the brain, eyes, heart and kidneys: brain MRI, eye examination with wide pupils, electrocardiogram, urine albumin</td><td>completed</td><td>GL-AHA-RESISTANT-2018, GL-CMID-2026</td></tr>
+  <tr><td>Anti-doping exemption form for his water tablets filled in by this office, so that no tablet is left out for a tournament</td><td>completed</td><td>GL-WADA-LIST-2026, GL-FIDE-MED</td></tr>
+  <tr><td>Spironolactone as the fourth medicine, 25 mg each morning; potassium within one week of every start or change of dose; no salt substitute</td><td>in-progress</td><td>GL-ACC-RESISTANT-2026, GL-PATHWAY2-2015, GL-FDA-SPIRONOLACTONE, GL-AANP-HTN-2026</td></tr>
+  <tr><td>Plan for long games: reading before play, a walk every hour, water, a light meal without salt, and no start at 180/120 mm Hg or above or with headache, dark sight or weakness</td><td>in-progress</td><td>GL-AAFP-SEVERE-2026, GL-CMID-2026</td></tr>
+  <tr><td>One person owns each stopped medicine: whoever says stop also calls with the result and says start again, and writes it in the patient portal</td><td>completed</td><td>GL-FDA-SPIRONOLACTONE</td></tr>
+  <tr><td>Spironolactone raised to 50 mg each morning</td><td>in-progress</td><td>GL-PATHWAY2-2015, GL-FDA-SPIRONOLACTONE</td></tr>
+  <tr><td>Gout: one course of low-dose colchicine and ice; no ibuprofen or similar painkillers; losartan in place of lisinopril, and a daily urate medicine, to be talked about if a second flare comes</td><td>completed</td><td>GL-AAFP-GOUT-2020, GL-AAFP-ACRGOUT-2021, GL-CHOI-2012, GL-FDA-COLCHICINE</td></tr>
+  <tr><td>Rosuvastatin 10 mg a day; cholesterol again in four to twelve weeks</td><td>in-progress</td><td>GL-USPSTF-STATIN-2022, GL-PREVENT-2024, GL-CMID-2026, GL-FDA-ROSUVASTATIN</td></tr>
+  <tr><td>Visit every six months with potassium and kidney tests; eyes, urine albumin and cholesterol once a year</td><td>in-progress</td><td>GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-01-13</strong> — New-patient visit for high blood pressure and headaches during long games <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-10</strong> — Four-week blood pressure review on the day of the cardiology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-10</strong> — Eight-week review of blood pressure and medicines <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-04-21</strong> — Fourteen-week review of blood pressure and medicines <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-05-26</strong> — Same-day sick visit for a painful right foot <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-07-14</strong> — Preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-09-29</strong> — Long-term review of blood pressure and tournament play <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Cardiology referral</a></li><li><a href="notes/consult-01.md">Cardiology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Cardiology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Cardiology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca11.html" target="_blank" rel="noreferrer">Capablanca Interviewed in 1939, presented by Edward Winter (from El Gráfico, Buenos Aires, 1939)</a></td>
+    <td>Chess Notes (chesshistory.com)</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Letter of Dr. A. Schwartzer, New York, to Olga Capablanca, 6 November 1942 (picture)</a></td>
+    <td>Chess Notes 7537 (chesshistory.com), from David DeLucia, In Memoriam, volume 2, 2012</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablanca13.html" target="_blank" rel="noreferrer">Capablanca&#39;s Death, by Edward Winter</a></td>
+    <td>Chess Notes (chesshistory.com)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.chesshistory.com/winter/extra/capablancaolga.html" target="_blank" rel="noreferrer">The Genius and the Princess, by Edward Winter (memoirs of Olga Capablanca Clark)</a></td>
+    <td>Chess Notes (chesshistory.com)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://revactamedicacentro.sld.cu/index.php/amc/article/download/754/871" target="_blank" rel="noreferrer">Álvarez Álvarez G. Personalidades mundiales y la hipertensión arterial [World figures and high blood pressure]</a></td>
+    <td>Acta Médica del Centro 2012;7(3)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://museum.fide.com/champions/jose-raul-capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a></td>
+    <td>FIDE Museum</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://en.wikipedia.org/wiki/AVRO_1938_chess_tournament" target="_blank" rel="noreferrer">AVRO 1938 chess tournament</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://snl.no/Jos%C3%A9_Ra%C3%BAl_Capablanca" target="_blank" rel="noreferrer">José Raúl Capablanca</a></td>
+    <td>Store norske leksikon (Norwegian encyclopedia)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://en.chessbase.com/post/miguel-snchez-capablanca-a-chess-biography" target="_blank" rel="noreferrer">Morgado JS. Miguel Sánchez: Capablanca: A Chess Biography (book review)</a></td>
+    <td>ChessBase</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check four weeks of outpatient treatment at 178/108 mm Hg, spironolactone beside lisinopril, the handling of the high potassium result, chlorthalidone continued after gout, and the rules for long games.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Readings of 1940 to 1942 come from his doctor&#39;s letter of November 1942. When the illness began is disputed. The biography by Sánchez, with its medical appendix, was not seen.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>He died in 1942. No behavioral-health diagnosis; PHQ-2 scores 1, 1, 1, 0, 0 and 0, so no safety assessment is required. Family troubles are mentioned once, without detail.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ET136&amp;title=%5BHR-ET136%5D%20Jos%C3%A9%20Ra%C3%BAl%20Capablanca%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ET136", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
