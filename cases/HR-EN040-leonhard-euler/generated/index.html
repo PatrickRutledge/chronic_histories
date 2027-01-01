@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leonhard Euler — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Leonhard Euler</h1>
+    <div>Case HR-EN040 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>15 April 1707 – 18 September 1783 (7 September, Julian)</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1962-04-15</div>
+        <div class="card"><div class="label">Index visit</div>2026-06-23 at age 64</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-EN040-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A cataract in the only seeing eye, in a 64-year-old mathematician who has lost his home to a fire. Give him the true odds and let him decide. Tell the surgeon about tamsulosin before the operation. Put every instruction in a form that a person with low vision can use: labels he could not read led to missed antibiotic drops. Pain and falling sight in the first weeks after the operation mean infection inside the eye until proved otherwise: no telephone advice, no drops to try first, the eye unit within the hour. Sight on arrival guides the choice between injections and an operation. Work on falls in the new home at the same time.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN040&amp;title=%5BHR-EN040%5D%20Leonhard%20Euler%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>15 April 1707</td><td>Born in Basel.</td><td>CLM-0001</td></tr>
+  <tr><td>1735</td><td>Nearly died of a fever at 28.</td><td>CLM-0003</td></tr>
+  <tr><td>1738</td><td>Lost the sight of the right eye at 31.</td><td>CLM-0004, CLM-0006</td></tr>
+  <tr><td>1740</td><td>Wrote that he feared for the other eye.</td><td>CLM-0005</td></tr>
+  <tr><td>1753</td><td>Painted by Handmann with a drooping right lid.</td><td>CLM-0007</td></tr>
+  <tr><td>1766</td><td>Returned to St. Petersburg; gravely ill; cataract in the left eye.</td><td>CLM-0008, CLM-0009, CLM-0002</td></tr>
+  <tr><td>1767 to 1771</td><td>Worked by chalk, slate and dictation.</td><td>CLM-0010</td></tr>
+  <tr><td>1771</td><td>His house burned down; he was carried out.</td><td>CLM-0011</td></tr>
+  <tr><td>Autumn 1771</td><td>Cataract operation on the left eye; sight returned and was lost again.</td><td>CLM-0012, CLM-0013</td></tr>
+  <tr><td>Summer 1778</td><td>Described at work with a blackboard and helpers.</td><td>CLM-0014</td></tr>
+  <tr><td>18 September 1783</td><td>Died suddenly in St. Petersburg, aged 76.</td><td>CLM-0015</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Leonhard Euler was born in Basel, Switzerland, on 15 April 1707, the son of Paul Euler, a Protestant minister, and Margaretha Brucker.</strong><div class="muted">Anchors identity; the synthetic date of birth keeps the day and month.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://bernoulli-euler-gesellschaft.ch/fr/leonhard_euler" target="_blank" rel="noreferrer">Leonhard Euler: chronology</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Extras/Rudio_Euler/" target="_blank" rel="noreferrer">Rudio F. Leonhard Euler (lecture of 1883), in English translation</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He worked at the academies of sciences in St. Petersburg (1727 to 1741, and again from 1766) and Berlin (1741 to 1766), and wrote more than 800 books and papers on mathematics, mechanics, optics and astronomy.</strong><div class="muted">Anchors the modern occupation.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euler/" target="_blank" rel="noreferrer">Leonhard Euler: biography</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a> <span class="relationship">supports</span><br><a href="https://arxiv.org/pdf/1406.7397" target="_blank" rel="noreferrer">Musielak D. Euler: Genius Blind Astronomer Mathematician</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1735, aged 28, he had a fever that nearly killed him. Nicolas Fuss, later his assistant, wrote that it followed three days of calculation for which others had asked for months.</strong><div class="muted">A severe illness with fever; its cause is not known.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euler/" target="_blank" rel="noreferrer">Leonhard Euler: biography</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1738 he lost most or all of the sight of his right eye, in an illness that people of his time called an abscess.</strong><div class="muted">The teaching problem: one seeing eye from the age of 31. Fuss and Condorcet, writing soon after his death, join the loss to the fever of 1735; later studies date it to 1738.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a> <span class="relationship">supports</span><br><a href="https://www.cs.purdue.edu/homes/wxg/Euler/Eulerright.pdf" target="_blank" rel="noreferrer">Gautschi W. Leonhard Euler: His Life, the Man, and His Works (lecture slides)</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1740 he wrote that he had lost an eye and that the other &#39;currently may be in the same danger&#39;. He blamed his work on maps.</strong><div class="muted">He feared for the remaining eye from the age of 33.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euler/" target="_blank" rel="noreferrer">Leonhard Euler: biography</a> <span class="relationship">supports</span><br><a href="https://arxiv.org/pdf/1406.7397" target="_blank" rel="noreferrer">Musielak D. Euler: Genius Blind Astronomer Mathematician</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cause of the blindness of his right eye is disputed. He and his first biographers blamed overwork. Bullock, Warwar and Hawley propose an infection of the eye socket that spread to the veins behind it, from long-lasting brucellosis.</strong><div class="muted">Retrospective interpretation only. No diagnosis is carried into the modern record; an old infection behind the eye is used there as a synthetic counterpart.</div></td>
+    <td>disputed</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a> <span class="relationship">supports</span><br><a href="https://www.aafs.org/sites/default/files/media/documents/AAFS-2020-LW5.pdf" target="_blank" rel="noreferrer">Bullock JD, Hawley HB, Warwar RE. Leonhard Euler&#39;s Mysterious Blindness and Fever (abstract LW5)</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euler/" target="_blank" rel="noreferrer">Leonhard Euler: biography</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>A portrait by Jakob Emanuel Handmann of 1753 shows a drooping right upper lid, and Bullock and colleagues also read a smaller right pupil and a right eye set higher than the left.</strong><div class="muted">A reading of a painting, not an examination.</div></td>
+    <td>possible</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a> <span class="relationship">supports</span><br><a href="https://www.aafs.org/sites/default/files/media/documents/AAFS-2020-LW5.pdf" target="_blank" rel="noreferrer">Bullock JD, Hawley HB, Warwar RE. Leonhard Euler&#39;s Mysterious Blindness and Fever (abstract LW5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Soon after he returned to St. Petersburg in 1766 he was gravely ill. A cataract had formed in his left eye, and he could then no longer read. He could see only the outlines of large objects.</strong><div class="muted">The teaching center: a cataract in the only seeing eye.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>One modern study says that in 1766 a cataract was also removed from the right eye, which was already blind, and that the lens broke up and much of the jelly of the eye was lost.</strong><div class="muted">Found in one source only, which takes it from an article of 1983 that was not read.</div></td>
+    <td>possible</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>With his sight gone he wrote large figures in chalk on a slate and dictated. He dictated his Elements of Algebra to a young tailor who knew no mathematics.</strong><div class="muted">Anchors the modern supports: a blackboard, large writing and a helper who takes dictation.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1771 a great fire destroyed his house in St. Petersburg. Peter Grimm, a craftsman from Basel, carried him out. Fuss wrote that he lost rooms &#39;where the habit of his movements had supplanted the necessity of sight&#39;.</strong><div class="muted">Anchors the modern falls in an unfamiliar home.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_elogium/" target="_blank" rel="noreferrer">Condorcet. Eulogy to Mr. Euler, translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://bernoulli-euler-gesellschaft.ch/fr/leonhard_euler" target="_blank" rel="noreferrer">Leonhard Euler: chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Later in 1771 the oculist Baron de Wenzel operated on the cataract of his left eye, and his sight came back for a short time.</strong><div class="muted">The modern operation is a synthetic counterpart.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Within days, or within a month by another account, the left eye failed again with severe pain, and he was almost totally blind for the rest of his life.</strong><div class="muted">Why it failed is not known. Fuss blamed him for hurrying his recovery. Bullock and colleagues point to a large wound and too little rest of the eye; the German Wikipedia, after Calinger, says possibly an infection, in October.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a> <span class="relationship">supports</span><br><a href="https://de.wikipedia.org/wiki/Leonhard_Euler" target="_blank" rel="noreferrer">Leonhard Euler</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1778 Johann III Bernoulli wrote that he could not recognize faces or read black on white, yet wrote his calculations with chalk on a blackboard &#39;very clearly&#39;; helpers copied them into a large book and wrote them up under his direction.</strong><div class="muted">He remained highly productive with help.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://arxiv.org/pdf/1406.7397" target="_blank" rel="noreferrer">Musielak D. Euler: Genius Blind Astronomer Mathematician</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euler/" target="_blank" rel="noreferrer">Leonhard Euler: biography</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in St. Petersburg on 18 September 1783 (7 September in the Russian calendar), aged 76. After some days of dizziness he lost consciousness suddenly; the writers of the time called it apoplexy.</strong><div class="muted">Anchors the end of life; usually read as a brain hemorrhage.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euler/" target="_blank" rel="noreferrer">Leonhard Euler: biography</a> <span class="relationship">supports</span><br><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_elogium/" target="_blank" rel="noreferrer">Condorcet. Eulogy to Mr. Euler, translated by J. S. D. Glaus</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Dense yellow-brown cataract of the left eye, his only seeing eye, found by his optometrist: sight 20/200 with glasses</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Right eye blind since an infection behind the eye at 31, with a pale optic nerve; no light perception</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Blind in the right eye, with low vision in the left eye</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0008</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Two falls in two weeks since he moved to an unfamiliar apartment after a house fire</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Enlarged prostate with a weak stream and night-time urination, on tamsulosin for two years</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Floppy iris during the cataract operation, from tamsulosin; expected, and managed without damage</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Infection inside the left eye six days after the cataract operation (Staphylococcus epidermidis)</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Blind in the right eye, with good sight in the left eye after treatment</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-23</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.5%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-23</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.98 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-23</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>86 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-23</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-23</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>2</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-23</td>
+    <td>International Prostate Symptom Score [IPSS]</td>
+    <td>9</td>
+    <td>http://loinc.org · 80976-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>35 (low)<div class="muted">Reference About 73 letters is 20/40, 68 is 20/50 and 35 is 20/200; 20/40 or better is the aim after cataract surgery</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>15 mmHg<div class="muted">Reference More than 21 mm Hg is raised</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Left eye Axial length</td>
+    <td>23.6 mm<div class="muted">Reference Between 22 and 26 mm the standard lens formulas apply</div></td>
+    <td>http://loinc.org · 66067-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-03</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>7</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>70<div class="muted">Reference About 73 letters is 20/40, 68 is 20/50 and 35 is 20/200; 20/40 or better is the aim after cataract surgery</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>16 mmHg<div class="muted">Reference More than 21 mm Hg is raised</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-01</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>188 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>52 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>110 mg/dL<div class="muted">Reference &lt;=149 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>114 mg/dL<div class="muted">Reference &lt;=129 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>2</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-29</td>
+    <td>International Prostate Symptom Score [IPSS]</td>
+    <td>8</td>
+    <td>http://loinc.org · 80976-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Visual acuity best corrected Left eye by ETDRS eye chart</td>
+    <td>76<div class="muted">Reference About 73 letters is 20/40, 68 is 20/50 and 35 is 20/200; 20/40 or better is the aim after cataract surgery</div></td>
+    <td>http://loinc.org · 79877-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>14 mmHg<div class="muted">Reference More than 21 mm Hg is raised</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-06-23</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Body weight</td><td>78.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Body mass index (BMI) [Ratio]</td><td>26.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body weight</td><td>78.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body mass index (BMI) [Ratio]</td><td>26.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body weight</td><td>77.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body mass index (BMI) [Ratio]</td><td>26.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Systolic blood pressure</td><td>142 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Diastolic blood pressure</td><td>84 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Heart rate</td><td>92 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Body temperature</td><td>37.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body weight</td><td>77.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body mass index (BMI) [Ratio]</td><td>26.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-01</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body weight</td><td>77.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body mass index (BMI) [Ratio]</td><td>26.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Systolic blood pressure</td><td>122 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-29</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body height</td><td>172 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body weight</td><td>78 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body mass index (BMI) [Ratio]</td><td>26.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Mathematician at a research academy. Works at a large blackboard in chalk, in figures as tall as his hand, and dictates the rest to an assistant who writes it down</li><li><span class="badge grade-S" title="Synthetic">S</span> Lost his house and most of his books in a fire three weeks before the first visit, and was not hurt. He had lived there for years and moved about it from memory. He rents a third-floor apartment near the academy, with an elevator</li><li><span class="badge grade-S" title="Synthetic">S</span> His assistant works with him on weekdays and a neighbor looks in each evening. He is alone at night</li><li><span class="badge grade-S" title="Synthetic">S</span> Speaks German at home and good English. Wants a German interpreter for consent and for anything that frightens him</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: a glass of wine with dinner twice a week; AUDIT-C score 2. Smoked a pipe on Sundays until the fire and has not since. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Has not driven for ten years</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> With glasses he sees faces as shapes, reads headlines held close to a lamp, and cannot read print, medicine labels or a telephone screen. Washes, dresses and eats without help. Pours hot water by sound. Two falls at the apartment before the first visit: over a raised sill, and on the last step of the entrance stairs; bruises only</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, courteous and quick; does long sums in his head while he waits. Mood &quot;a little homeless&quot;; affect full; thought clear. PHQ-9 6, mostly from poor sleep since the fire, with item 9 scored 0; no thoughts of suicide or self-harm</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Tamsulosin 0.4 mg oral capsule, one a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Moxifloxacin 0.5% eye drops, left eye, three times a day for seven days after the operation</li><li><span class="badge grade-S" title="Synthetic">S</span> Prednisolone acetate 1% eye drops, left eye, four times a day after the operation</li><li><span class="badge grade-S" title="Synthetic">S</span> Moxifloxacin 0.5% eye drops, left eye, a new bottle with a tactile band and a talking label</li><li><span class="badge grade-S" title="Synthetic">S</span> Prednisolone acetate 1% eye drops, left eye, less each week to the end</li><li><span class="badge grade-S" title="Synthetic">S</span> Atropine 1% eye drops, left eye, twice a day for two weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two if needed for eye ache</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Slit-lamp and dilated examination of both eyes: right pupil does not react to light, pale optic nerve; left eye with a dense yellow-brown cataract, pupil opening only to 5 mm, and a hazy view of a healthy-looking nerve</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of both eyes: retina flat in both, no mass, clear vitreous on the left</li><li><span class="badge grade-S" title="Synthetic">S</span> Home visit by an occupational therapist: lights, edges and a fixed place for everything in the new apartment</li><li><span class="badge grade-S" title="Synthetic">S</span> Cataract of the left eye removed by ultrasound through a small cut, with a single-focus lens implant, under local anesthetic drops. The iris was floppy and the pupil narrowed; it was held open with phenylephrine and a ring. Lens capsule whole. Cefuroxime 1 mg in 0.1 mL placed in the eye at the end</li><li><span class="badge grade-S" title="Synthetic">S</span> Hospital stay of three nights in the eye unit</li><li><span class="badge grade-S" title="Synthetic">S</span> Sample of vitreous fluid taken from the left eye with a needle; Staphylococcus epidermidis grew after two days, sensitive to vancomycin</li><li><span class="badge grade-S" title="Synthetic">S</span> Antibiotics injected into the left eye: vancomycin 1 mg in 0.1 mL and ceftazidime 2.25 mg in 0.1 mL, once</li><li><span class="badge grade-S" title="Synthetic">S</span> Scan of the left retina four weeks after the infection: center of normal shape, no fluid</li><li><span class="badge grade-S" title="Synthetic">S</span> Low-vision clinic: reading glasses for the blackboard and for print, safety lenses for all-day wear, a lamp, a document camera and a phone that reads labels aloud</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation; health care agent named</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2021-03-09: Tdap vaccine, from the record he brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-29: Influenza vaccine, this season&#39;s dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-29: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-27: Zoster vaccine (recombinant), first of two doses</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1735: A fever at 28 that nearly killed him; cause not known <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1738: Loss of the sight of the right eye at 31, with what was called an abscess <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1766: Grave illness after his return to St. Petersburg at 59, and a cataract in the left eye; he could no longer read <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1771: Carried out of his burning house <span class="muted">(CLM-0011)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: A minister; no illness and no eye disease recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> mother: No illness and no eye disease recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Read his own writing on the blackboard, and recognize a face across a table</td><td>2026-09-01</td><td>completed</td><td>Does both with glasses</td></tr>
+  <tr><td>No fall for three months</td><td>2026-10-27</td><td>completed</td><td>None since before the first visit</td></tr>
+  <tr><td>Know every medicine bottle without help</td><td>2026-10-27</td><td>completed</td><td>Names each bottle by touch and by its talking label, eight times out of eight</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Ophthalmology consultation within two weeks for the cataract in his only seeing eye, with a German interpreter</td><td>completed</td><td>GL-NICE-CAT-2017, GL-CMID-2026</td></tr>
+  <tr><td>The eye surgeon told in writing that he takes tamsulosin; the capsule continues, because stopping it does not reliably prevent a floppy iris</td><td>completed</td><td>GL-TAMS-LABEL, GL-IFIS-2024</td></tr>
+  <tr><td>All information in a form he can use: read aloud, recorded, or in large bold print; large-print or talking labels from the pharmacy</td><td>in-progress</td><td>GL-NICE-CAT-2017, GL-ACCESS-LABEL</td></tr>
+  <tr><td>Home visit by an occupational therapist: raised sill marked or removed, bright edges on steps, lamps with switches by the bed and door, and one fixed place for everything</td><td>completed</td><td>GL-FALLS-CAT-2022</td></tr>
+  <tr><td>Protection of the only seeing eye: shatter-resistant safety lenses whenever he is up, and the same day to an eye clinic for pain, redness or loss of sight</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Cataract operation on the left eye by an experienced surgeon, if he chooses it, with drops as anesthetic, a plan for a floppy iris, antibiotic placed in the eye, and a single-focus lens set for the blackboard</td><td>completed</td><td>GL-NICE-CAT-2017, GL-ONLYEYE-2023, GL-ESCRS-2007, GL-IRIS-ENDO-2022</td></tr>
+  <tr><td>A person with him for the first two nights after the operation, and three telephone numbers he can dial by touch</td><td>completed</td><td>GL-NICE-CAT-2017</td></tr>
+  <tr><td>Emergency treatment of an infection inside the eye: to the eye unit at once, a fluid sample, and antibiotics injected into the eye the same day</td><td>completed</td><td>GL-EVS-1995, GL-IRIS-TAP-2024, GL-ENDO-COHORT-2025</td></tr>
+  <tr><td>Rule for every eye bottle: a rubber band for the antibiotic, two for the steroid, a talking label on each, and he shows a nurse that he can tell them apart before he takes them home</td><td>in-progress</td><td>GL-ACCESS-LABEL, GL-NICE-CAT-2017</td></tr>
+  <tr><td>Dilated eye examination of the left eye every year, and sooner for haze, glare, new floaters or flashes</td><td>scheduled</td><td>GL-CMID-2026</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-06-23</strong> — New patient visit: failing sight in his only seeing eye, and two falls in a new home <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-07-07</strong> — Two-week review, with the ophthalmology consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-08-03</strong> — Same-day sick visit for a painful left eye <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>2026-09-01</strong> — Ten-week review of sight, medicines and safety at home <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-09-29</strong> — Periodic preventive visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-27</strong> — Four-month care-plan review <span class="muted">(ENC-004)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Ophthalmology referral</a></li><li><a href="notes/consult-01.md">Ophthalmology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Ophthalmology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Ophthalmology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_Fuss_Eulogy/" target="_blank" rel="noreferrer">Fuss N. Eulogy of Leonhard Euler (read 23 October 1783), translated by J. S. D. Glaus</a></td>
+    <td>MacTutor, University of St Andrews</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Euler_elogium/" target="_blank" rel="noreferrer">Condorcet. Eulogy to Mr. Euler, translated by J. S. D. Glaus</a></td>
+    <td>MacTutor, University of St Andrews</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Euler/" target="_blank" rel="noreferrer">Leonhard Euler: biography</a></td>
+    <td>MacTutor, University of St Andrews</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/DSB/Euler.pdf" target="_blank" rel="noreferrer">Youschkevitch AP. Euler, Leonhard</a></td>
+    <td>Dictionary of Scientific Biography (copy at MacTutor, University of St Andrews)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8158051/" target="_blank" rel="noreferrer">Bullock JD, Warwar RE, Hawley HB. Recurrent Fevers and Neuro-ophthalmic Disorders in a Mathematical Genius (PMID 34108785)</a></td>
+    <td>Neuro-Ophthalmology 2021;45:131-138</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.aafs.org/sites/default/files/media/documents/AAFS-2020-LW5.pdf" target="_blank" rel="noreferrer">Bullock JD, Hawley HB, Warwar RE. Leonhard Euler&#39;s Mysterious Blindness and Fever (abstract LW5)</a></td>
+    <td>American Academy of Forensic Sciences, 2020</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://arxiv.org/pdf/1406.7397" target="_blank" rel="noreferrer">Musielak D. Euler: Genius Blind Astronomer Mathematician</a></td>
+    <td>arXiv 1406.7397</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://bernoulli-euler-gesellschaft.ch/fr/leonhard_euler" target="_blank" rel="noreferrer">Leonhard Euler: chronology</a></td>
+    <td>Bernoulli-Euler Society, Basel</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://www.cs.purdue.edu/homes/wxg/Euler/Eulerright.pdf" target="_blank" rel="noreferrer">Gautschi W. Leonhard Euler: His Life, the Man, and His Works (lecture slides)</a></td>
+    <td>Purdue University</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://mathshistory.st-andrews.ac.uk/Extras/Rudio_Euler/" target="_blank" rel="noreferrer">Rudio F. Leonhard Euler (lecture of 1883), in English translation</a></td>
+    <td>MacTutor, University of St Andrews</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://digital.eyeworld.org/i/1148281/74" target="_blank" rel="noreferrer">Hillman L. Speculation of mathematician Leonhard Euler&#39;s oculopathy</a></td>
+    <td>EyeWorld, August 2019, p. 74</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://de.wikipedia.org/wiki/Leonhard_Euler" target="_blank" rel="noreferrer">Leonhard Euler</a></td>
+    <td>German Wikipedia</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the risks quoted for surgery on an only eye, cefuroxime in the eye with moxifloxacin drops after it, injections first and not an early vitrectomy (European advice differs), the three nights in hospital, and the steroid course after the infection.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1783. The loss of both eyes and the operation of 1771 are documented. The cause of the right eye&#39;s blindness and the reason the operation failed are not known; proposals are graded R.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Blindness is described in person-first, factual terms, without pity or praise for coping. No behavioral-health diagnosis; no safety assessment is required.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-EN040&amp;title=%5BHR-EN040%5D%20Leonhard%20Euler%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-EN040", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

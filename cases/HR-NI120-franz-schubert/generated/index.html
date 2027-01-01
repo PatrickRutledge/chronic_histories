@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Franz Schubert — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Franz Schubert</h1>
+    <div>Case HR-NI120 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>31 January 1797 – 19 November 1828</div>
+        <div class="card"><div class="label">Synthetic DOB</div>2000-01-31</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-03 at age 26</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI120-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Recognition, treatment and follow-up of secondary syphilis in a 26-year-old composer: a rash on the palms and soles with patchy hair loss and mouth patches, first taken for an allergy; a nonreactive RPR that was false because of very high antibody (a prozone), and how to ask the laboratory for dilutions; one dose of benzathine penicillin G and a check that the right product is used; a Jarisch-Herxheimer reaction told apart from a penicillin allergy; confidential reporting and partner services without names; RPR titers that can be compared only when the test method is the same; a repeat HIV test and a PrEP offer; catch-up human papillomavirus vaccination at 26; and attention to shame and low mood. A six-month titer done by another method is recorded as a protocol deviation.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI120&amp;title=%5BHR-NI120%5D%20Franz%20Schubert%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>31 January 1797</td><td>Born in Vienna.</td><td>CLM-0001</td></tr>
+  <tr><td>about 1812</td><td>His mother died.</td><td>CLM-0002</td></tr>
+  <tr><td>about 1814</td><td>Assistant teacher in his father&#39;s school.</td><td>CLM-0003</td></tr>
+  <tr><td>about 1820</td><td>Known to his friends by his spectacles.</td><td>CLM-0004</td></tr>
+  <tr><td>28 February 1823</td><td>First letter that mentions his illness.</td><td>CLM-0005</td></tr>
+  <tr><td>winter of 1822 to 1823</td><td>Probable start of the illness, later read as syphilis.</td><td>CLM-0006</td></tr>
+  <tr><td>8 May 1823</td><td>Wrote the poem Mein Gebet.</td><td>CLM-0007</td></tr>
+  <tr><td>14 August 1823</td><td>Letter from Steyr about his health.</td><td>CLM-0008</td></tr>
+  <tr><td>1823, probably autumn</td><td>Hospital treatment; the month is disputed.</td><td>CLM-0009</td></tr>
+  <tr><td>24 December 1823</td><td>Better; his own hair growing back after a rash.</td><td>CLM-0010</td></tr>
+  <tr><td>31 March 1824</td><td>Letter of despair to Leopold Kupelwieser.</td><td>CLM-0011</td></tr>
+  <tr><td>October 1827</td><td>Wrote of his usual headaches.</td><td>CLM-0012</td></tr>
+  <tr><td>19 November 1828</td><td>Died in Vienna.</td><td>CLM-0013</td></tr>
+  <tr><td>November 1828</td><td>Final illness; cause disputed.</td><td>CLM-0014</td></tr>
+  <tr><td>1828</td><td>Hair from his last months, studied in 2025.</td><td>CLM-0015</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Franz Peter Schubert was born on 31 January 1797 in the Himmelpfortgrund suburb of Vienna, the son of a schoolmaster.</strong><div class="muted">Gregorian date. The synthetic date of birth keeps 31 January.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub01kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 1, translated by A. D. Coleridge. Longmans, Green, 1869</a> <span class="relationship">supports</span><br><a href="https://europepmc.org/article/PMC/PMC12241130" target="_blank" rel="noreferrer">Fischer L, Hann S, Amory C, Parson W, Pintér F, Reiter C. One night with Venus, a lifetime with mercury: Analyses of heavy metals in Franz Schubert&#39;s hair are consistent with syphilis treatment. Wien Klin Wochenschr 2025;137:438-445</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His parents had fourteen children, of whom five lived to grow up. His mother died while he was a schoolboy. Her death was certified as Nervenfieber (nervous fever), which some authors read as typhoid fever.</strong><div class="muted">Family history. The certified words are documented; typhoid fever is a later reading that Sams disputes.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub01kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 1, translated by A. D. Coleridge. Longmans, Green, 1869</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span><br><a href="https://assets.cambridge.org/97811071/11295/excerpt/9781107111295_excerpt.pdf" target="_blank" rel="noreferrer">Byrne Bodley L. Introduction: Schubert&#39;s late style and current musical scholarship. In: Byrne Bodley L, Horton J, eds. Schubert&#39;s Late Music. Cambridge University Press, 2016 (publisher&#39;s excerpt, pages 1 to 5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He taught as an assistant in his father&#39;s school as a young man and then lived by composing and teaching music, without a lasting post.</strong><div class="muted">Anchors the modern occupation and the worry about money.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub01kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 1, translated by A. D. Coleridge. Longmans, Green, 1869</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/lifeoffranzschub02kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 2, translated by A. D. Coleridge. Longmans, Green, 1869</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He wore spectacles, and a friend said that he kept them on even while asleep.</strong><div class="muted">Modern eye examinations test his vision with glasses. The kind of sight defect is not given in the passage read.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub02kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 2, translated by A. D. Coleridge. Longmans, Green, 1869</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 28 February 1823 he wrote that the state of his health still did not allow him to leave the house. This is the first mention of his illness. He did not name it.</strong><div class="muted">The anchor for the index visit. One writer notes that the letter alone could describe a minor illness.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://assets.cambridge.org/97811071/11295/excerpt/9781107111295_excerpt.pdf" target="_blank" rel="noreferrer">Byrne Bodley L. Introduction: Schubert&#39;s late style and current musical scholarship. In: Byrne Bodley L, Horton J, eds. Schubert&#39;s Late Music. Cambridge University Press, 2016 (publisher&#39;s excerpt, pages 1 to 5)</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span><br><a href="https://www.hyperion-records.co.uk/dc.asp?dc=D_CDJ33035" target="_blank" rel="noreferrer">Johnson G. Booklet essay for The Hyperion Schubert Edition, vol. 35 (1822 to 1825). Hyperion Records, 2000</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Most writers read this illness as syphilis, caught in late 1822 or at the start of 1823. No medical record of an examination or a named diagnosis is cited in the sources read, and at least one commentator says there is no evidence for syphilis at all.</strong><div class="muted">A retrospective diagnosis from letters, memoirs and the later course. The modern diagnosis is synthetic.</div></td>
+    <td>disputed</td>
+    <td><a href="https://assets.cambridge.org/97811071/11295/excerpt/9781107111295_excerpt.pdf" target="_blank" rel="noreferrer">Byrne Bodley L. Introduction: Schubert&#39;s late style and current musical scholarship. In: Byrne Bodley L, Horton J, eds. Schubert&#39;s Late Music. Cambridge University Press, 2016 (publisher&#39;s excerpt, pages 1 to 5)</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/10863352/" target="_blank" rel="noreferrer">Andersen SN. [Franz Schubert: his life, music and diseases]. Tidsskr Nor Laegeforen 2000;120(10):1191-1194 (in Norwegian; English abstract). PMID 10863352</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2017/01/30/schubert-schumann-and-the-spirochete/" target="_blank" rel="noreferrer">Dunea G. Schubert, Schumann, and the spirochete. Hektoen International, 2014, with a reader&#39;s comment by E. Cybulska, 2025</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 8 May 1823 he wrote a despairing poem, Mein Gebet (My Prayer).</strong><div class="muted">Shows distress in the months after he fell ill. It is a poem, not a clinical statement.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He spent the summer of 1823, from mid-July to the end of September, in Steyr and Linz. On 14 August he wrote that he was fairly well but almost despaired of ever being entirely well again.</strong><div class="muted">The modern episode echoes the summer away from home.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.hyperion-records.co.uk/dc.asp?dc=D_CDJ33035" target="_blank" rel="noreferrer">Johnson G. Booklet essay for The Hyperion Schubert Edition, vol. 35 (1822 to 1825). Hyperion Records, 2000</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>He was treated in hospital in 1823, probably the Vienna General Hospital. The month is disputed: May, June and the autumn have all been proposed. Two friends recalled that he wrote part of Die schöne Müllerin there.</strong><div class="muted">The stay rests on later recollections; Johnson and Byrne Bodley favor the autumn, Reed June, and older writers May.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.hyperion-records.co.uk/dc.asp?dc=D_CDJ33035" target="_blank" rel="noreferrer">Johnson G. Booklet essay for The Hyperion Schubert Edition, vol. 35 (1822 to 1825). Hyperion Records, 2000</a> <span class="relationship">supports</span><br><a href="https://assets.cambridge.org/97811071/11295/excerpt/9781107111295_excerpt.pdf" target="_blank" rel="noreferrer">Byrne Bodley L. Introduction: Schubert&#39;s late style and current musical scholarship. In: Byrne Bodley L, Horton J, eds. Schubert&#39;s Late Music. Cambridge University Press, 2016 (publisher&#39;s excerpt, pages 1 to 5)</a> <span class="relationship">supports</span><br><a href="https://europepmc.org/article/PMC/PMC12241130" target="_blank" rel="noreferrer">Fischer L, Hann S, Amory C, Parson W, Pintér F, Reiter C. One night with Venus, a lifetime with mercury: Analyses of heavy metals in Franz Schubert&#39;s hair are consistent with syphilis treatment. Wien Klin Wochenschr 2025;137:438-445</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By 24 December 1823 a friend reported that he was better and would soon go about with his own hair again. It had been cut off because of a rash.</strong><div class="muted">Rash and hair loss or shaving are the best documented signs. Shaving and hair loss from illness cannot be told apart from this letter.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span><br><a href="https://europepmc.org/article/PMC/PMC12241130" target="_blank" rel="noreferrer">Fischer L, Hann S, Amory C, Parson W, Pintér F, Reiter C. One night with Venus, a lifetime with mercury: Analyses of heavy metals in Franz Schubert&#39;s hair are consistent with syphilis treatment. Wien Klin Wochenschr 2025;137:438-445</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 31 March 1824 he wrote to his friend Leopold Kupelwieser that he felt himself the most unhappy man on earth, a man whose health could never be restored. In April he had pain in his bones and left arm and could neither sing nor play the piano.</strong><div class="muted">The best evidence of what the illness cost him. It supports asking about mood after such a diagnosis.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub02kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 2, translated by A. D. Coleridge. Longmans, Green, 1869</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He had a period without symptoms from about July 1824 until the first half of 1826. Headaches troubled him in his last years, and in October 1827 he wrote of his usual headaches.</strong><div class="muted">Long quiet periods fit several readings and prove none.</div></td>
+    <td>probable</td>
+    <td><a href="https://assets.cambridge.org/97811071/11295/excerpt/9781107111295_excerpt.pdf" target="_blank" rel="noreferrer">Byrne Bodley L. Introduction: Schubert&#39;s late style and current musical scholarship. In: Byrne Bodley L, Horton J, eds. Schubert&#39;s Late Music. Cambridge University Press, 2016 (publisher&#39;s excerpt, pages 1 to 5)</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In late 1828 he could hardly eat, grew weak and then delirious, and died in Vienna on 19 November 1828, aged 31. The recorded cause was Nervenfieber (nervous fever).</strong><div class="muted">The certified words are documented; their modern meaning is disputed (next claim).</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub02kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 2, translated by A. D. Coleridge. Longmans, Green, 1869</a> <span class="relationship">supports</span><br><a href="https://europepmc.org/article/PMC/PMC12241130" target="_blank" rel="noreferrer">Fischer L, Hann S, Amory C, Parson W, Pintér F, Reiter C. One night with Venus, a lifetime with mercury: Analyses of heavy metals in Franz Schubert&#39;s hair are consistent with syphilis treatment. Wien Klin Wochenschr 2025;137:438-445</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The cause of his death is disputed. Typhoid fever is the most frequent reading, late syphilis of the brain or its arteries has been argued, and poisoning by mercury has been proposed.</strong><div class="muted">No autopsy is cited in the sources read.</div></td>
+    <td>disputed</td>
+    <td><a href="https://assets.cambridge.org/97811071/11295/excerpt/9781107111295_excerpt.pdf" target="_blank" rel="noreferrer">Byrne Bodley L. Introduction: Schubert&#39;s late style and current musical scholarship. In: Byrne Bodley L, Horton J, eds. Schubert&#39;s Late Music. Cambridge University Press, 2016 (publisher&#39;s excerpt, pages 1 to 5)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/10863352/" target="_blank" rel="noreferrer">Andersen SN. [Franz Schubert: his life, music and diseases]. Tidsskr Nor Laegeforen 2000;120(10):1191-1194 (in Norwegian; English abstract). PMID 10863352</a> <span class="relationship">supports</span><br><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a> <span class="relationship">disputes</span><br><a href="https://europepmc.org/article/PMC/PMC12241130" target="_blank" rel="noreferrer">Fischer L, Hann S, Amory C, Parson W, Pintér F, Reiter C. One night with Venus, a lifetime with mercury: Analyses of heavy metals in Franz Schubert&#39;s hair are consistent with syphilis treatment. Wien Klin Wochenschr 2025;137:438-445</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>A 2025 study of hair kept as his found mercury signals up to 50 times and lead signals up to 2,000 times those of healthy controls, falling toward the time of death. The authors think earlier treatment of syphilis with mercury is the most likely explanation.</strong><div class="muted">The study measured relative signals, not amounts, and shows exposure to metals, not the infection itself. There was no DNA from a relative to compare.</div></td>
+    <td>probable</td>
+    <td><a href="https://europepmc.org/article/PMC/PMC12241130" target="_blank" rel="noreferrer">Fischer L, Hann S, Amory C, Parson W, Pintér F, Reiter C. One night with Venus, a lifetime with mercury: Analyses of heavy metals in Franz Schubert&#39;s hair are consistent with syphilis treatment. Wien Klin Wochenschr 2025;137:438-445</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Secondary syphilis: rash on the trunk, palms and soles, sore patches in the mouth and a reactive treponemal test, after a painless genital sore</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005, CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Patchy hair loss of early syphilis</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Worry and low mood since falling ill; PHQ-9 9 at intake, no depressive disorder</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Jarisch-Herxheimer reaction (fever, chills and a brighter rash) within a day of penicillin; not an allergy</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.1 g/dL<div class="muted">Reference 13-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.9 10*3/uL<div class="muted">Reference 4.5-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>312 10*3/uL<div class="muted">Reference 150-400 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.84 mg/dL<div class="muted">Reference 0.6-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>38 U/L (high)<div class="muted">Reference 8-33 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>52 U/L (high)<div class="muted">Reference 4-36 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>158 U/L (high)<div class="muted">Reference 20-130 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>9</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-03</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-05</td>
+    <td>Reagin Ab [Titer] in Serum by RPR</td>
+    <td>256 (abnormal)<div class="muted">Reference Nonreactive; the value is the reciprocal of the highest reactive dilution</div></td>
+    <td>http://loinc.org · 31147-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Reagin Ab [Titer] in Serum by RPR</td>
+    <td>64 (abnormal)<div class="muted">Reference Nonreactive; the value is the reciprocal of the highest reactive dilution</div></td>
+    <td>http://loinc.org · 31147-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 8-33 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>27 U/L<div class="muted">Reference 4-36 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>92 U/L<div class="muted">Reference 20-130 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>6</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>3</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-06</td>
+    <td>Reagin Ab [Titer] in Serum by RPR</td>
+    <td>16 (abnormal)<div class="muted">Reference Nonreactive; the value is the reciprocal of the highest reactive dilution</div></td>
+    <td>http://loinc.org · 31147-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-06</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-03</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Body weight</td><td>63 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Body mass index (BMI) [Ratio]</td><td>24 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Body temperature</td><td>37.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-03</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Body weight</td><td>63 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Body mass index (BMI) [Ratio]</td><td>24 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Body temperature</td><td>36.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Body weight</td><td>62.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Body mass index (BMI) [Ratio]</td><td>23.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Heart rate</td><td>98 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Body temperature</td><td>38.1 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-06</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body weight</td><td>64.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>24.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body weight</td><td>64.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body mass index (BMI) [Ratio]</td><td>24.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Heart rate</td><td>68 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body height</td><td>162 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body weight</td><td>65 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body mass index (BMI) [Ratio]</td><td>24.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-06</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Composer and piano teacher without a steady post; income from lessons and songs is irregular, and he worries about the cost of tests and medicine</li><li><span class="badge grade-S" title="Synthetic">S</span> Language: German first, some English. A professional German interpreter is present at each visit, and key points are written down in German</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: shares lodgings with a friend; two close friends know that he has been ill</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths and supports: music every day, two loyal friends, long walks, a dry sense of humor, and a wish to be told the truth</li><li><span class="badge grade-S" title="Synthetic">S</span> Sexual history taken in private: two partners in the seven months before the first visit; no contact since the rash began. Partners are not named or described in this record</li><li><span class="badge grade-S" title="Synthetic">S</span> Alcohol: wine or beer two or three evenings a week, AUDIT-C 3. Tobacco: a pipe about once a week. No drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Privacy: nobody is told about his illness or visits without his written permission, except the confidential report that the law requires</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in all daily activities; walks, plays and writes as usual. Singing and hot drinks hurt because of the sore mouth</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert and oriented; shy at first, then frank and dryly funny. Ashamed of his hair, which he hides under a cap, and afraid of a lasting illness. Thought clear; attention and memory normal in conversation. No thoughts of being better off dead or of self-harm (PHQ-9 item 9 scored 0). Insight and judgment good</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy (no penicillin allergy)</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Hydrocortisone 1 percent cream, thin layer on the rash twice a day, from a walk-in clinic</li><li><span class="badge grade-S" title="Synthetic">S</span> Benzathine penicillin G (Bicillin L-A) 2.4 million units, one deep injection into the buttock muscle, once</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg oral tablet, two tablets every 6 to 8 hours as needed for fever or aches, no more than 3,000 mg a day, for up to three days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Neurological examination with eye and ear checks: vision 20/20 in each eye with glasses, pupils equal and quick, whispered voice heard in both ears, cranial nerves, strength, reflexes, coordination and gait normal, no neck stiffness</li><li><span class="badge grade-S" title="Synthetic">S</span> Treponemal antibody test: reactive, same-day result</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV-1/2 antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis B tests: surface antibody positive, surface antigen and core antibody negative (immune from vaccination)</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Chlamydia nucleic acid test, all sites tested: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Gonorrhea nucleic acid test, all sites tested: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Repeat HIV-1/2 antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation; a close friend named as health care agent</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2018-05-14: Tdap vaccine, from the record he brought</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-09: Human papillomavirus vaccine (9-valent), first dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-07: Human papillomavirus vaccine (9-valent), second dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-06: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> February 1823: An illness that kept him at home; he did not name it <span class="muted">(CLM-0005)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died when he was a schoolboy; certified as nervous fever, read by some as typhoid fever</li><li><span class="badge grade-D" title="Documented">D</span> natural sibling: Of fourteen children of his parents, nine did not live to grow up; causes not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Rash and mouth patches healed by three months</td><td>2026-06-09</td><td>completed</td><td>Both healed within about three weeks</td></tr>
+  <tr><td>Syphilis titer down at least fourfold by the fall review</td><td>2026-10-06</td><td>completed</td><td>RPR 1:16, a sixteenfold fall</td></tr>
+  <tr><td>Work and sleep without fear of the illness by the fall review</td><td>2026-10-06</td><td>completed</td><td>PHQ-9 3; composing daily and sleeping well</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Infectious disease consultation in two days, with the diluted blood test result, to confirm the stage and treat</td><td>completed</td><td>GL-CDC-STI-2021, GL-CDC-LAB-2024</td></tr>
+  <tr><td>New RPR with a request that the laboratory dilute the sample; tests for HIV, hepatitis B and C, chlamydia and gonorrhea at the first visit</td><td>completed</td><td>GL-CDC-STI-2021, GL-CDC-LAB-2024, GL-USPSTF-HIV-2019, GL-USPSTF-HCV-2020</td></tr>
+  <tr><td>Benzathine penicillin ordered at the first visit, to be given two days later; hydrocortisone cream stopped; no sex until treated and healed</td><td>completed</td><td>GL-CDC-STI-2021, GL-BPG-LABEL-2026</td></tr>
+  <tr><td>Confidential report to the health department on the day of the first visit, and partner services with his agreement and without his name</td><td>completed</td><td>GL-CDC-PARTNER-2021</td></tr>
+  <tr><td>Care in German with a professional interpreter, key points in writing, and nothing shared without his written permission</td><td>completed</td><td>GL-CDC-PARTNER-2021</td></tr>
+  <tr><td>Time to talk about worry and shame, with the PHQ-9 at review visits</td><td>completed</td><td>GL-USPSTF-DEP-2023, GL-CMID-2026</td></tr>
+  <tr><td>Benzathine penicillin G 2.4 million units into the muscle, one dose, with written advice about the first-day reaction</td><td>completed</td><td>GL-CDC-STI-2021, GL-BPG-LABEL-2026, GL-JHR-2026</td></tr>
+  <tr><td>RPR at 3, 6 and 12 months by the same method in the same laboratory, with an eye, ear and nervous system check</td><td>in-progress</td><td>GL-CDC-STI-2021, GL-CDC-LAB-2024</td></tr>
+  <tr><td>At least two doses of benzathine penicillin kept in the clinic, with a weekly stock check by a nurse</td><td>completed</td><td>GL-CDC-STI-2021</td></tr>
+  <tr><td>Chart note and patient card: the fever after penicillin was a Jarisch-Herxheimer reaction, not an allergy</td><td>completed</td><td>GL-CDC-STI-2021, GL-JHR-2026</td></tr>
+  <tr><td>Human papillomavirus vaccine, three doses over six months</td><td>in-progress</td><td>GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Blood test orders for travelers name the RPR; he carries a card with his dates and results</td><td>completed</td><td>GL-CDC-STI-2021, GL-CDC-LAB-2024</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-03</strong> — New patient visit for three weeks of rash, patchy hair loss and a sore mouth: skin, eye, ear and neurological examination, blood tests, and urgent infectious disease referral <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-03-05</strong> — Infectious disease consultation, blood test results and treatment <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-06</strong> — Same-day sick visit for fever, chills and a brighter rash the morning after an injection <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>2026-06-09</strong> — Three-month review: syphilis titer, repeat HIV test, hair, mood and vaccination <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-07-07</strong> — Periodic adult preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-10-06</strong> — Care-plan review after the summer: syphilis titer, hair, mood and the long-term plan <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Infectious disease referral</a></li><li><a href="notes/consult-01.md">Infectious disease consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Infectious disease referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Infectious disease consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://europepmc.org/article/PMC/PMC12241130" target="_blank" rel="noreferrer">Fischer L, Hann S, Amory C, Parson W, Pintér F, Reiter C. One night with Venus, a lifetime with mercury: Analyses of heavy metals in Franz Schubert&#39;s hair are consistent with syphilis treatment. Wien Klin Wochenschr 2025;137:438-445</a></td>
+    <td>Springer (Wiener Klinische Wochenschrift)</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://assets.cambridge.org/97811071/11295/excerpt/9781107111295_excerpt.pdf" target="_blank" rel="noreferrer">Byrne Bodley L. Introduction: Schubert&#39;s late style and current musical scholarship. In: Byrne Bodley L, Horton J, eds. Schubert&#39;s Late Music. Cambridge University Press, 2016 (publisher&#39;s excerpt, pages 1 to 5)</a></td>
+    <td>Cambridge University Press</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://ericsams.org/index.php/on-music/essays/on-schubert/132-schubert-s-illness-re-examined" target="_blank" rel="noreferrer">Sams E. Schubert&#39;s Illness Re-examined. Musical Times 1980;121:15-22, on the author&#39;s website</a></td>
+    <td>Eric Sams website</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub01kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 1, translated by A. D. Coleridge. Longmans, Green, 1869</a></td>
+    <td>Internet Archive (University of Toronto copy)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://archive.org/details/lifeoffranzschub02kreiuoft" target="_blank" rel="noreferrer">Kreissle von Hellborn H. The Life of Franz Schubert, vol. 2, translated by A. D. Coleridge. Longmans, Green, 1869</a></td>
+    <td>Internet Archive (University of Toronto copy)</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://www.hyperion-records.co.uk/dc.asp?dc=D_CDJ33035" target="_blank" rel="noreferrer">Johnson G. Booklet essay for The Hyperion Schubert Edition, vol. 35 (1822 to 1825). Hyperion Records, 2000</a></td>
+    <td>Hyperion Records</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://hekint.org/2017/01/30/schubert-schumann-and-the-spirochete/" target="_blank" rel="noreferrer">Dunea G. Schubert, Schumann, and the spirochete. Hektoen International, 2014, with a reader&#39;s comment by E. Cybulska, 2025</a></td>
+    <td>Hektoen International</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/10863352/" target="_blank" rel="noreferrer">Andersen SN. [Franz Schubert: his life, music and diseases]. Tidsskr Nor Laegeforen 2000;120(10):1191-1194 (in Norwegian; English abstract). PMID 10863352</a></td>
+    <td>Norwegian Medical Association</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review. Please check the prozone explanation and the diluted titer; the two days before treatment; single-dose benzathine penicillin; the Jarisch-Herxheimer reaction managed at home with the limits given; the partner window; the titers and the VDRL that could not be compared; the HIV retest and PrEP offer; and the human papillomavirus vaccine dates.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>He died in 1828; the recent-death rule does not apply. Syphilis is a retrospective diagnosis and is marked disputed. Claims rest on one full open-access study, a publisher&#39;s excerpt, one musicological article, a public-domain biography, one booklet essay, one short essay and one abstract. Schubert&#39;s letters were read only as quoted there.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Syphilis, the poem of May 1823 and the letter of March 1824 are marked sensitive and quoted briefly. No partner is named or described, and nothing is said about his sexuality. No relative or friend is given a decision, statement or health fact in the modern episode beyond family history.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI120&amp;title=%5BHR-NI120%5D%20Franz%20Schubert%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI120", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

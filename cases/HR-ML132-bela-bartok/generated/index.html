@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Béla Bartók — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Béla Bartók</h1>
+    <div>Case HR-ML132 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>25 March 1881 – 26 September 1945</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1965-03-25</div>
+        <div class="card"><div class="label">Index visit</div>2026-05-05 at age 61</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML132-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Recognize polycythemia vera behind headaches, itching after a bath and burning fingertips. Prove it with the JAK2 test, and rule out chronic myeloid leukemia when the basophils are high. Keep the hematocrit below 45 percent by removing blood, in small amounts for a small person. Check von Willebrand factor before aspirin when platelets exceed one million, and do not treat a false potassium. Treat a high fever in the first weeks of hydroxyurea in hospital, and think of the drug. Do not let blood counts depend on a prescription that has ended. Tell the patient the name of the disease: the real Bartók had to ask for it, and was not told what his doctors suspected.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML132&amp;title=%5BHR-ML132%5D%20B%C3%A9la%20Bart%C3%B3k%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>25 March 1881</td><td>Born in Nagyszentmiklós.</td><td>CLM-0001</td></tr>
+  <tr><td>June 1881</td><td>Smallpox vaccination, followed by a rash of five years.</td><td>CLM-0003</td></tr>
+  <tr><td>4 August 1888</td><td>His father dies.</td><td>CLM-0002</td></tr>
+  <tr><td>October 1899</td><td>Illness in his first weeks at the Music Academy.</td><td>CLM-0004</td></tr>
+  <tr><td>August 1900</td><td>Pneumonia, pleurisy and bleeding from the lungs.</td><td>CLM-0005, CLM-0007</td></tr>
+  <tr><td>Winter 1900 to 1901</td><td>A winter in Meran; he gains 8 kg.</td><td>CLM-0006</td></tr>
+  <tr><td>16 August 1935</td><td>Rash and fever two weeks after a tetanus vaccination.</td><td>CLM-0008</td></tr>
+  <tr><td>August 1940</td><td>Severe pain in the right shoulder.</td><td>CLM-0009</td></tr>
+  <tr><td>30 October 1940</td><td>Arrives in New York.</td><td>CLM-0010</td></tr>
+  <tr><td>August 1941</td><td>Left shoulder stiff for ten days; aspirin helps.</td><td>CLM-0011</td></tr>
+  <tr><td>April 1942</td><td>Fevers of about 37.8 degrees begin.</td><td>CLM-0012</td></tr>
+  <tr><td>8 May 1942</td><td>First unusual blood counts.</td><td>CLM-0013</td></tr>
+  <tr><td>Winter 1942 to 1943</td><td>A professor of blood diseases is asked twice; different names for the illness.</td><td>CLM-0014, CLM-0015</td></tr>
+  <tr><td>Spring 1943</td><td>Hospital in New York: tuberculosis and polycythemia are named.</td><td>CLM-0016</td></tr>
+  <tr><td>1 September 1943</td><td>The fever falls; Concerto for Orchestra.</td><td>CLM-0017</td></tr>
+  <tr><td>April 1944</td><td>Painful spleen and 28,000 white cells.</td><td>CLM-0018, CLM-0022, CLM-0023</td></tr>
+  <tr><td>December 1944</td><td>He asks for the name of his illness.</td><td>CLM-0019</td></tr>
+  <tr><td>March 1945</td><td>Lung infection treated with penicillin; he stops smoking.</td><td>CLM-0020</td></tr>
+  <tr><td>26 September 1945</td><td>Died in New York, aged 64.</td><td>CLM-0021</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Béla Bartók was born on 25 March 1881 in Nagyszentmiklós in Hungary, today Sânnicolau Mare in Romania.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father died on 4 August 1888, aged 33. His son&#39;s chronicle names Addison&#39;s disease as the illness.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After a smallpox vaccination in June 1881 he had a rash that lasted five years. His son thought that it was one reason for his withdrawn manner.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In October 1899, in his first weeks at the Music Academy in Budapest, he fell ill. A professor of medicine examined him and advised him to give up music as a career. He went on with his studies.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span><br><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1900 he fell ill on holiday in Austria with pneumonia, high fever and pleurisy. A hospital physician in Pozsony, today Bratislava, certified fluid around the lung, disease at the top of the right lung, and bleeding from the lungs.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span><br><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span><br><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He spent the winter of 1900 to 1901 in Meran in the southern Alps for his health. His weight rose from 53.4 kg in November to 61.45 kg in March, the most he ever weighed.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The lung illnesses of his youth were most likely tuberculosis.</strong><div class="muted">Two physicians who wrote about him read them so. One notes that no medical paper of those years names the disease, and no test ever proved it.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1935, two weeks after a tetanus vaccination for a small wound, he had a rash and a fever. His son&#39;s chronicle calls this a reaction to the vaccination.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1940 his right shoulder hurt so much that he could hardly play the piano, and he was treated daily at the Gellért baths. He wrote that an inflammation around the joint had begun fifteen years before and had reached both shoulders.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He arrived in New York on 30 October 1940 and lived in the United States from then on.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the second half of August 1941 he could not move his left shoulder at all for ten days. He wrote that a course of aspirin helped.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In April 1942 he felt more and more ill and had fevers of about 37.8 degrees.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span><br><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1942 a hospital in New York found a white cell count of 13,450, about twenty times the normal number of basophils, and 1,160,000 platelets. Hemoglobin and red cells were normal. The doctors suspected active tuberculosis, wrote of an unusual but not characteristic blood picture, and gave no firm diagnosis.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the following months a professor of blood diseases was asked twice. A second marrow test found very active platelet-forming cells. The report called this &#39;not unusual in a state of essential thrombocythemia associated with a polycythemia&#39;.</strong><div class="muted">One count, in the winter of 1942, shows 6.75 million red cells; the others in the table are between 5.28 and 5.74 million.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His son&#39;s chronicle says that his own doctor diagnosed &#39;atypical&#39; myeloid leukemia as early as April 1942. Other authors doubt that the disease was recognized before 1943 or 1944.</strong></td>
+    <td>disputed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">disputes</span><br><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1943 he weighed about 40 kg and had high fevers. A hospital gave the diagnoses of tuberculosis that had flared up and of polycythemia, and treated the polycythemia with four sessions of X-rays to the legs.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 1 September 1943 the fever fell. He wrote most of the Concerto for Orchestra in those weeks at Saranac Lake.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span><br><a href="https://localwiki.org/hsl/B%C3%A9la_Bart%C3%B3k" target="_blank" rel="noreferrer">Béla Bartók</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In April 1944 his spleen became large and painful and the white cell count was 28,000. The spleen was treated with X-rays, and he was given arsenic.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span><br><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His doctors thought of leukemia, but told him and his family that it was polycythemia. In December 1944 he wrote that he had asked his doctor for the name of his illness, and that after a moment&#39;s hesitation the answer was &#39;Polycythemia&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span><br><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In March 1945 an infection of the lungs was treated with penicillin, given every three hours. In the same weeks he stopped smoking and noticed that his cough was gone.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In September 1945 his white cell count was 250,000. He died in hospital in New York on 26 September 1945, aged 64.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span><br><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span><br><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Looking back, chronic myeloid leukemia that turned into acute leukemia fits his blood counts and his course best.</strong><div class="muted">The test that proves this disease did not exist in his lifetime.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">supports</span><br><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>That he had polycythemia vera, as he was told, is unlikely: his hemoglobin was normal, and the disease ended with a very high white cell count.</strong><div class="muted">The modern episode takes the diagnosis he was given, tests it with today&#39;s methods, and finds it true in the modern person. That is synthetic.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a> <span class="relationship">derived_from</span><br><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Too many red cells: hematocrit 54 percent; cause to be found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Platelets above one million; cause to be found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High white cell count with too many basophils; cause to be found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Itching after every warm bath</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Burning, red fingertips, worst at the piano</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Enlarged spleen, 2 cm below the ribs at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pain in the right shoulder that comes and goes, for years</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009, CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Lung illness in youth, most likely tuberculosis</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005, CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Smoking, six cigarettes a day</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Polycythemia vera with a JAK2 V617F mutation; high risk of clots because he is over 60</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low iron stores, used up by the red cells and the blood removals</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High fever in the fifth week of hydroxyurea; cause to be found</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hydroxyurea caused a high fever: never to be given again</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Long-term treatment with an interferon</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>13.9 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>18.1 g/dL (high)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Hematocrit [Volume Fraction] of Blood by Automated count</td>
+    <td>54.2% (high)<div class="muted">Reference 42-50%</div></td>
+    <td>http://loinc.org · 4544-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>1060 10*3/uL (high)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Basophils [#/volume] in Blood by Automated count</td>
+    <td>0.21 10*3/uL (high)<div class="muted">Reference 0-0.11 10*3/uL</div></td>
+    <td>http://loinc.org · 704-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.88 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>98 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>7.6 mg/dL (high)<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>241 U/L (high)<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>4</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-05</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>13.4 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>17.9 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Hematocrit [Volume Fraction] of Blood by Automated count</td>
+    <td>53.6% (high)<div class="muted">Reference 42-50%</div></td>
+    <td>http://loinc.org · 4544-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>1090 10*3/uL (high)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-19</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>2</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>5 10*3/uL<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.7 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Hematocrit [Volume Fraction] of Blood by Automated count</td>
+    <td>44.6%<div class="muted">Reference 42-50%</div></td>
+    <td>http://loinc.org · 4544-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>640 10*3/uL (high)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.95 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>91 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>58 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-16</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>4.8 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>10.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Hematocrit [Volume Fraction] of Blood by Automated count</td>
+    <td>44.8%<div class="muted">Reference 42-50%</div></td>
+    <td>http://loinc.org · 4544-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>815 10*3/uL (high)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>99 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>31 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-30</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>12.8 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>15.3 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Hematocrit [Volume Fraction] of Blood by Automated count</td>
+    <td>47.8%<div class="muted">Reference 42-50%</div></td>
+    <td>http://loinc.org · 4544-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>1040 10*3/uL (high)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.87 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>98 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.9 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>104 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-04</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-08</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-08</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.9 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.2 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Hematocrit [Volume Fraction] of Blood by Automated count</td>
+    <td>43.4%<div class="muted">Reference 42-50%</div></td>
+    <td>http://loinc.org · 4544-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>446 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Basophils [#/volume] in Blood by Automated count</td>
+    <td>0.06 10*3/uL<div class="muted">Reference 0-0.11 10*3/uL</div></td>
+    <td>http://loinc.org · 704-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.89 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>97 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>47 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.2 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>121 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma by Lactate to pyruvate reaction</td>
+    <td>205 U/L<div class="muted">Reference 80-225 U/L</div></td>
+    <td>http://loinc.org · 14804-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>6.1 mg/dL<div class="muted">Reference 3-7 mg/dL</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-27</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-05-05</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body weight</td><td>50.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body mass index (BMI) [Ratio]</td><td>19 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Diastolic blood pressure</td><td>84 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Body temperature</td><td>36.8 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-05</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body weight</td><td>50.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body mass index (BMI) [Ratio]</td><td>18.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Systolic blood pressure</td><td>136 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-19</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body weight</td><td>48.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body mass index (BMI) [Ratio]</td><td>18.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Heart rate</td><td>104 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Body temperature</td><td>39.3 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-16</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body weight</td><td>49.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body mass index (BMI) [Ratio]</td><td>18.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-30</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body weight</td><td>50.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body mass index (BMI) [Ratio]</td><td>18.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Systolic blood pressure</td><td>130 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-04</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body weight</td><td>50.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body mass index (BMI) [Ratio]</td><td>19 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Body temperature</td><td>36.8 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body height</td><td>163 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body weight</td><td>51 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body mass index (BMI) [Ratio]</td><td>19.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Systolic blood pressure</td><td>124 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-27</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Composer, pianist and collector of folk songs. Used to practice two hours a day; writes at a desk until late</li><li><span class="badge grade-S" title="Synthetic">S</span> Born in Hungary. Has lived in New York for a year and a half</li><li><span class="badge grade-S" title="Synthetic">S</span> Speaks English well and exactly. First language Hungarian. Wants a Hungarian interpreter by video for serious news and for consent, and every plan in writing</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives with his wife in a small apartment with an elevator. A friend nearby can drive him</li><li><span class="badge grade-S" title="Synthetic">S</span> Smokes six cigarettes a day, for about 42 years (12 to 13 pack-years). A glass of wine about once a month. No other drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Health insurance through part-time university work; worries about the cost of medicines</li><li><span class="badge grade-S" title="Synthetic">S</span> Strengths and supports: exact observation, patience, long walks, love of nature, good friends among musicians</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. Climbs three flights of stairs. Stops practicing after twenty minutes because the fingertips burn</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Alert, reserved, very exact in his answers. Worried about his hands. PHQ-2 score 1. Asked directly: no thoughts of death or of harming himself; never had a depression</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy at the first visit</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Aspirin 325 mg tablet, two when needed for the shoulder, bought without a prescription</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, one or two when needed for the shoulder, at most six tablets (3,000 mg) a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Aspirin 81 mg enteric-coated tablet, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Hydroxyurea 500 mg capsule, one daily</li><li><span class="badge grade-S" title="Synthetic">S</span> Ropeginterferon alfa-2b, 100 mcg under the skin, rising by 50 mcg every two weeks by plan</li><li><span class="badge grade-S" title="Synthetic">S</span> Ropeginterferon alfa-2b, 300 mcg under the skin</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Potassium checked again within the hour. The first tube, left to clot, had read 5.8 mmol/L; a heparin tube read 4.3. Clotting platelets release potassium into the tube</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood sent for the JAK2 V617F and BCR::ABL1 gene tests, erythropoietin, ferritin and von Willebrand factor activity</li><li><span class="badge grade-S" title="Synthetic">S</span> Chest X-ray: old scars at the top of both lungs with small calcium spots; nothing that looks fresh</li><li><span class="badge grade-S" title="Synthetic">S</span> Bone marrow sample from the hip bone: too many cells for his age in all three lines, platelet-forming cells large and of many sizes, no scarring, young cells 1 percent</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the belly: spleen 14.5 cm long; liver, its veins and the kidneys normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood removal, 300 mL, once a week for four weeks: at the consultation visit and on the three following Tuesdays</li><li><span class="badge grade-S" title="Synthetic">S</span> Hospital stay of four nights for fever during hydroxyurea</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood cultures, two pairs: no growth</li><li><span class="badge grade-S" title="Synthetic">S</span> CT scan of the chest: the old scars, no new shadow, no inflamed lung, no clot</li><li><span class="badge grade-S" title="Synthetic">S</span> Three sputum samples for tuberculosis: microscope and gene test negative; cultures without growth at the end</li><li><span class="badge grade-S" title="Synthetic">S</span> Eye examination before the interferon: normal retina in both eyes</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood removal, 300 mL</li><li><span class="badge grade-S" title="Synthetic">S</span> First injection of ropeginterferon, 100 mcg, given by the nurse while he watched</li><li><span class="badge grade-S" title="Synthetic">S</span> Blood removal, 300 mL</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2021-09-14: Tdap vaccine, without any reaction</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-08: Influenza vaccine</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-08: Pneumococcal vaccine PCV21</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-29: Shingles vaccine (recombinant), first dose</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> From June 1881: Rash for five years after a smallpox vaccination <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> October 1899: Illness that stopped his studies for weeks; cause not recorded in the cited source <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> August 1900: Pneumonia with pleurisy, disease at the top of the right lung and bleeding from the lungs <span class="muted">(CLM-0005)</span></li><li><span class="badge grade-D" title="Documented">D</span> Winter 1900 to 1901: A winter of rest in Meran, with a gain of 8 kg <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 16 August 1935: Rash and fever two weeks after a tetanus vaccination <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> August 1940: Severe pain in the right shoulder; daily bath treatments <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> August 1941: Left shoulder stiff for ten days; better after aspirin <span class="muted">(CLM-0011)</span></li><li><span class="badge grade-D" title="Documented">D</span> April 1942: Fevers of about 37.8 degrees; cause not settled at the time <span class="muted">(CLM-0012)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Addison&#39;s disease; died at 33</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know the name of the illness, in plain words</td><td>2026-05-19</td><td>completed</td><td>Named, explained and written down at the consultation visit</td></tr>
+  <tr><td>Hematocrit below 45 percent</td><td>2026-10-27</td><td>completed</td><td>43.4 percent, ten weeks after the last blood removal</td></tr>
+  <tr><td>Practice for two hours without burning fingers</td><td>2026-10-27</td><td>completed</td><td>Two hours on most days; the shoulder sets the limit, not the fingers</td></tr>
+  <tr><td>No stroke, heart attack or blood clot</td><td>2026-10-27</td><td>completed</td><td>None</td></tr>
+  <tr><td>Itching down from 7 to 3 of 10 or less</td><td>2026-10-27</td><td>completed</td><td>3 of 10</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Hematology consultation within two weeks: find the cause of the high red cells, platelets and white cells</td><td>completed</td><td>GL-JAMA-PV-2025, GL-AFP-PV-2021</td></tr>
+  <tr><td>Blood tests for the cause: JAK2 V617F and BCR::ABL1 genes, erythropoietin, ferritin; chest X-ray</td><td>completed</td><td>GL-JAMA-PV-2025, GL-ICC-MPN-2023, GL-CSH-PV-2022</td></tr>
+  <tr><td>No aspirin for the shoulder until the von Willebrand factor test is back, because platelets above one million can cause bleeding; acetaminophen instead</td><td>completed</td><td>GL-JAMA-PV-2025, GL-MPN-AVWS-2025, GL-AFP-PV-2021</td></tr>
+  <tr><td>Potassium only from a heparin tube while the platelets are high</td><td>in-progress</td><td>GL-PSEUDOK-2022</td></tr>
+  <tr><td>Warning signs in writing: emergency number for sudden weakness, trouble speaking, loss of sight or chest pain; same-day call for a swollen painful leg, belly pain or unusual bleeding</td><td>in-progress</td><td>GL-JAMA-PV-2025, GL-BSH-PV-SPEC-2019</td></tr>
+  <tr><td>Offer help to stop smoking</td><td>completed</td><td>GL-AFP-PV-2021, GL-USPSTF-TOB-2021</td></tr>
+  <tr><td>Hematocrit below 45 percent: blood removal of 300 mL once a week until there, then whenever it is above</td><td>in-progress</td><td>GL-JAMA-PV-2025, GL-CYTOPV-2013, GL-CSH-PV-2022</td></tr>
+  <tr><td>Aspirin 81 mg once a day</td><td>in-progress</td><td>GL-JAMA-PV-2025, GL-ECLAP-2004</td></tr>
+  <tr><td>Hydroxyurea 500 mg once a day, with a blood count every week</td><td>completed</td><td>GL-JAMA-PV-2025, GL-FDA-HU</td></tr>
+  <tr><td>No iron tablets without asking the hematologist: iron feeds the red cells</td><td>in-progress</td><td>GL-CSH-PV-2022</td></tr>
+  <tr><td>Hospital the same day for the fever; hydroxyurea stopped</td><td>completed</td><td>GL-FDA-HU</td></tr>
+  <tr><td>Hydroxyurea warning on the medicine list at the clinic, the hospital and the pharmacy</td><td>completed</td><td>GL-FDA-HU, GL-HU-FEVER-2000</td></tr>
+  <tr><td>Ropeginterferon alfa-2b under the skin every two weeks, from 100 mcg upward by 50 mcg, until the three blood counts are steady</td><td>in-progress</td><td>GL-FDA-ROPEG, GL-ROPEG-PV-2026, GL-JAMA-PV-2025</td></tr>
+  <tr><td>Blood count every two weeks as an order of its own, not tied to any medicine; a named nurse looks at the list every Friday</td><td>in-progress</td><td>GL-FDA-ROPEG</td></tr>
+  <tr><td>Interferon checks: mood at every visit; liver, kidney, thyroid and triglyceride tests; eyes and teeth once a year</td><td>in-progress</td><td>GL-FDA-ROPEG</td></tr>
+  <tr><td>Prevention: pneumococcal, influenza, shingles and COVID-19 vaccines; stool test for bowel cancer</td><td>in-progress</td><td>GL-CDC-IMZ-NOTES, GL-CDC-COVID, GL-USPSTF-CRC-2021</td></tr>
+  <tr><td>Signs that the disease may be changing, looked for every three months: weight loss, night sweats, fever without a cause, a growing spleen, anemia, young cells in the blood</td><td>in-progress</td><td>GL-CSH-PV-2022, GL-PV-UPDATE-2024</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-05-05</strong> — New-patient visit: headaches, itching after every bath, and burning fingertips at the piano <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-05-19</strong> — Two-week review of the blood and marrow tests, with the hematology consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-06-16</strong> — Same-day sick visit <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>2026-06-30</strong> — Eight-week review: blood counts, symptoms and medicines <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-08-04</strong> — Three-month review: blood counts, symptoms and medicines <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-09-08</strong> — Preventive visit: vaccines, screening, mood and advance care planning <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-27</strong> — Care-plan review at twenty-five weeks <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Hematology referral</a></li><li><a href="notes/consult-01.md">Hematology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Hematology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Hematology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://mki.gov.hu/assets/books/mki_2021_bartok_en.pdf" target="_blank" rel="noreferrer">Chronicles of Béla Bartók&#39;s Life, by Béla Bartók Jr. (revised English edition)</a></td>
+    <td>Magyarságkutató Intézet [Institute of Hungarian Research], Budapest</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.academie-medecine.fr/wp-content/uploads/2016/12/PAGES-717-728.pdf" target="_blank" rel="noreferrer">La maladie de Béla Bartók : une leucémie cachée, une leucémie vaincue [Béla Bartók&#39;s disease: a hidden leukemia, a defeated leukemia], by Jean-Louis Michaux</a></td>
+    <td>Bulletin de l&#39;Académie nationale de médecine 199(4-5):717-728</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://hekint.org/2021/11/30/bela-bartok-1881-1945-the-years-in-america-triumph-over-tragedy/" target="_blank" rel="noreferrer">Béla Bartók (1881-1945): The years in America, triumph over tragedy, by James L. Franklin and George Dunea</a></td>
+    <td>Hektoen International</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://localwiki.org/hsl/B%C3%A9la_Bart%C3%B3k" target="_blank" rel="noreferrer">Béla Bartók</a></td>
+    <td>Historic Saranac Lake Local Wiki</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check aspirin with more than a million platelets, the small hydroxyurea dose, the diagnosis of drug fever without a second try, and the interferon steps.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The historical illness was most likely chronic myeloid leukemia; polycythemia is what he was told. The modern polycythemia vera, its tests and its treatment are synthetic.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Honest words about cancer, no battle words. His real relatives do not act in the modern notes.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML132&amp;title=%5BHR-ML132%5D%20B%C3%A9la%20Bart%C3%B3k%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML132", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
