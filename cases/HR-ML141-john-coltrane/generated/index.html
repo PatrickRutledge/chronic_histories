@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John Coltrane — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>John Coltrane</h1>
+    <div>Case HR-ML141 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>23 September 1926 – 17 July 1967</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1986-09-23</div>
+        <div class="card"><div class="label">Index visit</div>2026-01-12 at age 39</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-ML141-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> An old positive hepatitis C antibody test that nobody followed up is an unfinished task, not a verdict. Calculate FIB-4 from ordinary blood tests, and look for cirrhosis and for cancer at once. In a person with cirrhosis a typical MRI proves liver cancer without a biopsy. With raised portal pressure, a single small tumor is destroyed by heat rather than cut out. Treat the tumor first and the virus second, after scans show a complete response. Keep scanning after the virus is gone. Know what disturbs the antiviral tablets: medicines against stomach acid, and missed doses. Protect a long recovery from heroin and alcohol: ask the person, plan pain treatment ahead, and never let the past count against care. The modern episode is synthetic. His dependence, his recovery in 1957 and his death from liver cancer at 40 are documented; hepatitis as the cause is a hypothesis.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML141&amp;title=%5BHR-ML141%5D%20John%20Coltrane%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>23 September 1926</td><td>Born in Hamlet, North Carolina.</td><td>CLM-0001</td></tr>
+  <tr><td>Winter of 1938 to 1939</td><td>His father dies of stomach cancer; an aunt and his grandparents die in the same months.</td><td>CLM-0002, CLM-0003</td></tr>
+  <tr><td>August 1945</td><td>Joins the Navy for one year.</td><td>CLM-0004</td></tr>
+  <tr><td>About 1948 to 1953</td><td>Becomes dependent on heroin and alcohol.</td><td>CLM-0005, CLM-0009</td></tr>
+  <tr><td>Spring of 1957</td><td>Loses his place in the quintet; stops heroin, alcohol and tobacco at home in Philadelphia.</td><td>CLM-0006, CLM-0007, CLM-0008</td></tr>
+  <tr><td>1965</td><td>Moves to Dix Hills, Long Island; speaks of his belief in all religions.</td><td>CLM-0011, CLM-0012</td></tr>
+  <tr><td>July 1966</td><td>Tours Japan; mild headaches.</td><td>CLM-0013, CLM-0014, CLM-0015</td></tr>
+  <tr><td>Spring of 1967</td><td>Serious illness is noticed.</td><td>CLM-0016</td></tr>
+  <tr><td>May 1967</td><td>In hospital with pain in the stomach.</td><td>CLM-0017</td></tr>
+  <tr><td>17 July 1967</td><td>Dies in Huntington Hospital of liver cancer, at 40.</td><td>CLM-0018, CLM-0019, CLM-0020, CLM-0021</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born in Hamlet, North Carolina, on 23 September 1926 and grew up in High Point, in the house of his grandfather, a minister.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/coltrane-john-william" target="_blank" rel="noreferrer">Coltrane, John William</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/musicians/john-coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father, a tailor and amateur musician, died of stomach cancer when John was about twelve.</strong><div class="muted">Sources place the deaths in his family between December 1938 and 1939.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/coltrane-john-william" target="_blank" rel="noreferrer">Coltrane, John William</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/coltrane-john-1926-1967" target="_blank" rel="noreferrer">Coltrane, John 1926-1967</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father, an aunt and his grandparents died within a few months of one another, from December 1938.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/musicians/john-coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He served in the Navy from August 1945 to August 1946.</strong><div class="muted">Sources differ on whether he was drafted or enlisted.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span><br><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He became dependent on heroin and on alcohol around 1948 to 1953. His biographers give different years.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The dependence cost him his place in the quintet of Miles Davis.</strong><div class="muted">The year is given as 1956 or 1957.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/coltrane-john-1926-1967" target="_blank" rel="noreferrer">Coltrane, John 1926-1967</a> <span class="relationship">supports</span><br><a href="https://www.nybooks.com/daily/2021/10/07/coltranes-new-love-supreme/" target="_blank" rel="noreferrer">Coltrane&#39;s New &#39;Love Supreme&#39;, by Adam Shatz</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1957 he stopped heroin in his house in Philadelphia, staying in a back bedroom during the worst of it. He also gave up alcohol and tobacco.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">supports</span><br><a href="https://www.nybooks.com/daily/2021/10/07/coltranes-new-love-supreme/" target="_blank" rel="noreferrer">Coltrane&#39;s New &#39;Love Supreme&#39;, by Adam Shatz</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/coltrane-john-william" target="_blank" rel="noreferrer">Coltrane, John William</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He wrote that in 1957 he had, &#39;by the grace of God, a spiritual awakening which was to lead me to a richer, fuller, more productive life&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He injected heroin, by the account of a physician who wrote on the deaths of jazz musicians.</strong><div class="muted">Injecting is the usual way in which an adult of his time would have caught a blood-borne hepatitis.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span><br><a href="https://www.nybooks.com/daily/2021/10/07/coltranes-new-love-supreme/" target="_blank" rel="noreferrer">Coltrane&#39;s New &#39;Love Supreme&#39;, by Adam Shatz</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He rarely smiled for photographs because he was embarrassed about his bad teeth.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.nybooks.com/daily/2021/10/07/coltranes-new-love-supreme/" target="_blank" rel="noreferrer">Coltrane&#39;s New &#39;Love Supreme&#39;, by Adam Shatz</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1965 he said in an interview: &#39;I believe in all religions.&#39;</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://lewisporter.substack.com/p/coltrane-did-not-want-to-be-a-saint" target="_blank" rel="noreferrer">Coltrane did not want to be a saint, by Lewis Porter</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1965 he moved to a house in Dix Hills, Long Island.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">supports</span><br><a href="https://www.nybooks.com/daily/2021/10/07/coltranes-new-love-supreme/" target="_blank" rel="noreferrer">Coltrane&#39;s New &#39;Love Supreme&#39;, by Adam Shatz</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In July 1966 he toured Japan, with seventeen concerts in about two weeks.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://pointofdeparture.org/archives/PoD-57/PoD57Coltrane.html" target="_blank" rel="noreferrer">Tracing a Giant Step: John Coltrane in Japan</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Live_in_Japan_(John_Coltrane_album)" target="_blank" rel="noreferrer">Live in Japan (John Coltrane album)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In Japan he had mild headaches.</strong><div class="muted">One source calls them a first sign of his last illness. His biographer does not.</div></td>
+    <td>probable</td>
+    <td><a href="https://lewisporter.substack.com/p/coltrane-did-not-want-to-be-a-saint" target="_blank" rel="noreferrer">Coltrane did not want to be a saint, by Lewis Porter</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Live_in_Japan_(John_Coltrane_album)" target="_blank" rel="noreferrer">Live in Japan (John Coltrane album)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>The drummer Rashied Ali saw in photographs from Japan that he held a hand over his liver, and thought that he was in pain.</strong><div class="muted">His biographer explains the same photographs as a habit.</div></td>
+    <td>disputed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Live_in_Japan_(John_Coltrane_album)" target="_blank" rel="noreferrer">Live in Japan (John Coltrane album)</a> <span class="relationship">supports</span><br><a href="https://lewisporter.substack.com/p/coltrane-did-not-want-to-be-a-saint" target="_blank" rel="noreferrer">Coltrane did not want to be a saint, by Lewis Porter</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By his biographer&#39;s account nobody who knew him noticed serious illness before about March 1967.</strong><div class="muted">Sources give late 1966, early 1967 and spring 1967 for the diagnosis.</div></td>
+    <td>probable</td>
+    <td><a href="https://lewisporter.substack.com/p/coltrane-did-not-want-to-be-a-saint" target="_blank" rel="noreferrer">Coltrane did not want to be a saint, by Lewis Porter</a> <span class="relationship">supports</span><br><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">disputes</span><br><a href="https://www.nybooks.com/daily/2021/10/07/coltranes-new-love-supreme/" target="_blank" rel="noreferrer">Coltrane&#39;s New &#39;Love Supreme&#39;, by Adam Shatz</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1967 he was in hospital with pain in the stomach.</strong></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/coltrane-john-1926-1967" target="_blank" rel="noreferrer">Coltrane, John 1926-1967</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died in Huntington Hospital, Long Island, on 17 July 1967, at 40, of liver cancer.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/coltrane-john-1926-1967" target="_blank" rel="noreferrer">Coltrane, John 1926-1967</a> <span class="relationship">supports</span><br><a href="https://www.biography.com/musicians/john-coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span><br><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>No autopsy was made.</strong><div class="muted">One popular article. The cancer type is therefore known only from the cause of death as reported.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.grunge.com/854134/jazz-legend-john-coltranes-1967-death-explained/" target="_blank" rel="noreferrer">Jazz Legend John Coltrane&#39;s 1967 Death Explained</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>His liver cancer may have come from a viral hepatitis caught through injected drugs.</strong><div class="muted">No source read cites a blood test, a biopsy report or a hospital record. Which virus it was, if any, is not known.</div></td>
+    <td>possible</td>
+    <td><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2910108/" target="_blank" rel="noreferrer">Contagious rhythm: infectious diseases of 20th century musicians (PMID 20660936)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2721805/" target="_blank" rel="noreferrer">The lost years: the impact of cirrhosis on the history of jazz (PMID 19543568)</a> <span class="relationship">supports</span><br><a href="https://www.grunge.com/854134/jazz-legend-john-coltranes-1967-death-explained/" target="_blank" rel="noreferrer">Jazz Legend John Coltrane&#39;s 1967 Death Explained</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Those close to him suspected that he had known of his illness and kept it secret.</strong></td>
+    <td>possible</td>
+    <td><a href="https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/coltrane-john-william" target="_blank" rel="noreferrer">Coltrane, John William</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Positive hepatitis C antibody test ten years before the first visit, never followed up</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Low platelets (118 at the first visit)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised liver enzymes (AST 104, ALT 104 U/L at the first visit)</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Tiredness for most of a year</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Ache under the right ribs after long solos</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Opioid dependence (heroin), in remission for nearly nine years</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005, CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Alcohol dependence, in remission for nearly nine years</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005, CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Tooth decay, several teeth</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Chronic hepatitis C, genotype 1a, untreated when it was found</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cirrhosis of the liver, compensated (Child-Pugh A, 5 points)</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High pressure in the portal vein, without bleeding or fluid</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Liver cancer (hepatocellular carcinoma), single, 1.9 cm, found at a very early stage</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Abscess at an upper front tooth, with swelling of the face and fever</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>7</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.2 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.6 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>118 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>104 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>104 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>96 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.8 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-12</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-01-26</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>24 ng/mL (high)<div class="muted">Reference &lt;=10 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>121 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>92 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>96 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-09</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>7 ng/mL<div class="muted">Reference &lt;=10 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>158 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>46 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>105 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>91 mg/dL<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.5 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>119 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>95 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>99 U/L (high)<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-08</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>6 ng/mL<div class="muted">Reference &lt;=10 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>13.4 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.3 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>124 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>34 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>31 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-10</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>6.1 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>3</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>0</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.7 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>133 10*3/uL (low)<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.9 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>29 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1920-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Alpha-1-Fetoprotein [Mass/volume] in Serum or Plasma</td>
+    <td>4 ng/mL<div class="muted">Reference &lt;=10 ng/mL</div></td>
+    <td>http://loinc.org · 1834-1</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-01-12</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Body weight</td><td>93 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Body mass index (BMI) [Ratio]</td><td>28.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-12</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Body weight</td><td>92.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Body mass index (BMI) [Ratio]</td><td>28.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-01-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body weight</td><td>92 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body mass index (BMI) [Ratio]</td><td>28.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Systolic blood pressure</td><td>120 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Body weight</td><td>91.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Body mass index (BMI) [Ratio]</td><td>28.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Systolic blood pressure</td><td>116 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Heart rate</td><td>60 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body weight</td><td>90.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body mass index (BMI) [Ratio]</td><td>27.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Heart rate</td><td>58 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-08</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Body weight</td><td>90.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Body mass index (BMI) [Ratio]</td><td>27.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Systolic blood pressure</td><td>118 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Body temperature</td><td>38.2 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body height</td><td>180 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body weight</td><td>89.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body mass index (BMI) [Ratio]</td><td>27.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Heart rate</td><td>58 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Saxophonist, composer and leader of his own group. Practices for many hours a day, plays at night and travels often</li><li><span class="badge grade-S" title="Synthetic">S</span> Heroin and alcohol: none for nearly nine years before the first visit. He did it at home, alone in a back room, with water and prayer. No methadone, no buprenorphine, no meetings. He injected in those years and shared needles at times; no injecting since</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: none since the same spring</li><li><span class="badge grade-S" title="Synthetic">S</span> Medical care before the first visit: a walk-in clinic ten years earlier tested him for hepatitis C. The man who gave him the result said, &#39;What did you expect, with your habits?&#39; He did not go back, there or anywhere else</li><li><span class="badge grade-S" title="Synthetic">S</span> Faith: he prays and meditates every day and says that he believes in all religions. Asked what this means for his care, he said that he would like an early or a late hour, so that the morning stays his own</li><li><span class="badge grade-S" title="Synthetic">S</span> A rule of his own for any treatment: no opioid to take home, whatever the pain, and he is to be told before one is given in a hospital</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: a house on Long Island. Food at the first visit: one large meal late at night, much fruit, sweets while he composes</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. At the first visit he had to sit down after an hour of playing, where a year earlier he could go on for three</li><li><span class="badge grade-S" title="Synthetic">S</span> First visit: no yellow color of the eyes. Six small spider-shaped vessels on the upper chest, palms red. Liver edge firm, one finger below the ribs, not tender; tip of the spleen felt; no fluid in the belly, no swelling of the legs. Muscles between the lower right ribs tender where the instrument rests. Hands steady. Several decayed teeth, no swelling of the gums. Old pale scars at both elbows, no fresh marks. Heart and lungs normal</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Quiet, courteous, exact with words; thinks before he answers and asks what each word means</li><li><span class="badge grade-S" title="Synthetic">S</span> Mood even. PHQ-9 score 7, mostly from tiredness and short nights; no thoughts of death or self-harm. Clear in mind, oriented, no slowing</li></ul></section>
+    <section><h2>Structured safety assessment</h2><div class="grid"><div class="card"><div class="label">Current ideation</div>absent</div><div class="card"><div class="label">Intent</div>absent</div><div class="card"><div class="label">Plan</div>absent</div><div class="card"><div class="label">Disposition</div>Outpatient care with review at every visit. Asked directly with the questions of the Columbia screener, he has no thoughts of suicide, now or in the past, and has never tried to harm himself. Reviewed with him: old dependence on heroin and alcohol, a serious illness that may be found, and pain treatment as a possible danger. No firearms in the house, no opioids or sedatives. He says that craving comes as a dream once or twice a year. The plan that he wrote himself: pray, play, telephone one named friend, then telephone us. It also holds the 988 Suicide &amp; Crisis Lifeline (call or text 988). He knows that tolerance is gone after so many years and that a dose from the old days could kill</div></div><p class="muted">This assessment is synthetic and does not convert historical behavior into a present-day fact.</p></section>
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 200 mg tablet, two when a tooth or his side hurt (bought without a prescription)</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, one when he has pain, no more than four tablets (2 g) in a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Carvedilol 6.25 mg tablet, one daily with food</li><li><span class="badge grade-S" title="Synthetic">S</span> Carvedilol 12.5 mg tablet, one daily with food</li><li><span class="badge grade-S" title="Synthetic">S</span> Sofosbuvir 400 mg and velpatasvir 100 mg tablet, one daily, 84 tablets in all</li><li><span class="badge grade-S" title="Synthetic">S</span> Amoxicillin 500 mg capsule, one three times a day for seven days</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Blood test for hepatitis C virus (RNA), reported two days after the first visit: virus present, 1.8 million IU/mL, genotype 1a</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the abdomen: liver with an uneven edge, a spot of about 2 cm in the right lobe, spleen 14.1 cm, no fluid</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the liver with contrast: one tumor of 1.9 cm in segment VI, bright early and washed out late, with a capsule (LI-RADS 5); cirrhosis; widened veins around the stomach; portal vein open; no other tumor</li><li><span class="badge grade-S" title="Synthetic">S</span> Liver stiffness measured by ultrasound (elastography): 28 kPa</li><li><span class="badge grade-S" title="Synthetic">S</span> Tumor board: liver specialist, surgeon, radiologists, oncologist and transplant physician</li><li><span class="badge grade-S" title="Synthetic">S</span> Tumor in the liver destroyed by heat (microwave ablation) with a needle through the skin, under general anesthesia; one night in hospital</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the liver four weeks after the ablation: treated area larger than the tumor on all sides, no living tumor, nothing new</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for Helicobacter pylori: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the liver sixteen weeks after the ablation: no living tumor, nothing new</li><li><span class="badge grade-S" title="Synthetic">S</span> Abscess at the upper right front tooth opened and drained through the gum, with local anesthetic, at the hospital&#39;s dental clinic</li><li><span class="badge grade-S" title="Synthetic">S</span> Root canal treatment of the same tooth; the tooth was kept</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the liver twenty-nine weeks after the ablation: no living tumor, nothing new</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-01-26: Hepatitis B vaccine (Heplisav-B), first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-01-26: Hepatitis A vaccine, first of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-03-09: Hepatitis B vaccine (Heplisav-B), second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-04-20: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-26: Hepatitis A vaccine, second of two doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-26: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> About 1948 to 1953: Dependence on heroin and alcohol, beginning in his twenties <span class="muted">(CLM-0005, CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> Spring of 1957: Stopped heroin, alcohol and tobacco at home, without medical help recorded in the cited sources <span class="muted">(CLM-0007, CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> By the middle of the 1960s: Bad teeth, by one account <span class="muted">(CLM-0010)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Stomach cancer, of which he died when the patient was about twelve</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Know whether the virus is still there and what it has done</td><td>2026-01-26</td><td>completed</td><td>Reached: virus present, cirrhosis without loss of function, and one small tumor</td></tr>
+  <tr><td>No living tumor on the scans</td><td>2026-10-26</td><td>completed</td><td>Reached so far: three scans after the ablation, all clear; the fourth is due next month</td></tr>
+  <tr><td>No opioid taken home</td><td>2026-10-26</td><td>completed</td><td>Reached: none after the ablation, none after the tooth</td></tr>
+  <tr><td>Free of the hepatitis C virus</td><td>2026-10-26</td><td>active</td><td>Not yet known: all 84 tablets taken, liver enzymes normal, the deciding test is due after twelve full weeks</td></tr>
+  <tr><td>Play for three hours again</td><td>2026-10-26</td><td>completed</td><td>Reached: two sets of an hour and a half, with a pause</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Gastroenterology consultation within two weeks: is the virus still there, how much has the liver suffered, and what can be done</td><td>completed</td><td>GL-HCV-CIRR, GL-HCV-MON</td></tr>
+  <tr><td>Before the specialist visit: test for the virus itself, with its type; hepatitis A and B and HIV; clotting; ultrasound of the liver in the same week</td><td>completed</td><td>GL-HCV-CIRR, GL-HCV-MON</td></tr>
+  <tr><td>Pain: acetaminophen, one tablet at a time and no more than four (2 g) in a day. No ibuprofen, naproxen or aspirin for pain</td><td>in-progress</td><td>GL-PAIN-CIRRHOSIS</td></tr>
+  <tr><td>His rule on opioids stands on the first page of the chart: none to take home; he is told before one is given in a hospital</td><td>in-progress</td><td>GL-PAIN-CIRRHOSIS</td></tr>
+  <tr><td>Safety plan in his own words, with the 988 Suicide &amp; Crisis Lifeline; reviewed at every visit</td><td>in-progress</td><td>GL-USPSTF-DEP-2023</td></tr>
+  <tr><td>Dentist within one month: decayed teeth repaired before any larger treatment</td><td>in-progress</td><td>GL-ADA-DENTAL-2019</td></tr>
+  <tr><td>A harness in place of the neck strap, and a pause after each hour of playing</td><td>in-progress</td><td>GL-PAIN-CIRRHOSIS</td></tr>
+  <tr><td>One clinician and one nurse who know him, hours that leave his mornings free, and every result told to him by a person, in full, within two days</td><td>in-progress</td><td>GL-HCV-MON</td></tr>
+  <tr><td>Liver tumor destroyed by heat through a needle (microwave ablation)</td><td>completed</td><td>GL-AASLD-HCC-2023, GL-KLCA-2026</td></tr>
+  <tr><td>Carvedilol 6.25 mg daily, to 12.5 mg, to lower the pressure in the portal vein</td><td>in-progress</td><td>GL-BAVENO-VII, GL-CARV-DOSE, GL-ACG-CIRRHOSIS-2026</td></tr>
+  <tr><td>MRI of the liver with contrast and alpha-fetoprotein every three months in the first year, every six months later, for life. Ultrasound no longer replaces it</td><td>in-progress</td><td>GL-AGA-DAA-HCC-2019, GL-AASLD-HCC-2023</td></tr>
+  <tr><td>Antiviral tablets about four months after the ablation, once two scans show no tumor: sofosbuvir with velpatasvir, 84 tablets</td><td>completed</td><td>GL-AGA-DAA-HCC-2019, GL-HCV-CIRR, GL-EPCLUSA-LABEL</td></tr>
+  <tr><td>Vaccines: hepatitis A and B, pneumococcus, influenza each autumn</td><td>in-progress</td><td>GL-CDC-IMZ, GL-CDC-PNEUMO, GL-ACG-CIRRHOSIS-2026</td></tr>
+  <tr><td>Transplant center: he is known there, and his file stays open in case the cancer returns or the liver weakens</td><td>in-progress</td><td>GL-AASLD-HCC-2023</td></tr>
+  <tr><td>Stool test for Helicobacter pylori in the spring; a look into the stomach (gastroscopy) after the antiviral treatment, because his father died of stomach cancer</td><td>in-progress</td><td>GL-AGA-GASTRIC-2025</td></tr>
+  <tr><td>Abscess drained the same day, amoxicillin for seven days, root canal to keep the tooth</td><td>completed</td><td>GL-ADA-DENTAL-2019</td></tr>
+  <tr><td>Medicines for a journey: in the hand luggage, in two lots, with a photograph of the prescription on his telephone</td><td>in-progress</td><td>GL-HCV-MON</td></tr>
+  <tr><td>Letters between us and the dentist go through our nurse, who telephones after one week if there is no answer</td><td>in-progress</td><td>GL-ADA-DENTAL-2019</td></tr>
+  <tr><td>Blood test for the virus once twelve full weeks have passed since the last tablet, and not earlier</td><td>scheduled</td><td>GL-HCV-MON, GL-HCV-CIRR</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-01-12</strong> — First visit: tiredness, and an old hepatitis C test that was never followed up <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-01-26</strong> — Two-week review on the day of the gastroenterology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-03-09</strong> — Six-week review <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-04-20</strong> — Preventive visit <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-06-08</strong> — Early-summer review <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-08-10</strong> — Same-day visit for a swollen face <span class="muted">(ENC-006, unscheduled)</span></li>
+  <li><strong>2026-10-26</strong> — Care-plan review in the autumn <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Preventive Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Sick Visit</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Gastroenterology referral</a></li><li><a href="notes/consult-01.md">Gastroenterology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Preventive Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Follow-up)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Sick Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Gastroenterology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Gastroenterology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://npgallery.nps.gov/NRHP/GetAsset/NHLS/99000628_text" target="_blank" rel="noreferrer">John Coltrane House, National Historic Landmark Nomination, by Michael J. Lewis</a></td>
+    <td>National Park Service</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/coltrane-john-william" target="_blank" rel="noreferrer">Coltrane, John William</a></td>
+    <td>Encyclopedia.com</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.encyclopedia.com/education/news-wires-white-papers-and-books/coltrane-john-1926-1967" target="_blank" rel="noreferrer">Coltrane, John 1926-1967</a></td>
+    <td>Encyclopedia.com</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://en.wikipedia.org/wiki/John_Coltrane" target="_blank" rel="noreferrer">John Coltrane</a></td>
+    <td>Wikipedia (English)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.nybooks.com/daily/2021/10/07/coltranes-new-love-supreme/" target="_blank" rel="noreferrer">Coltrane&#39;s New &#39;Love Supreme&#39;, by Adam Shatz</a></td>
+    <td>The New York Review of Books</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://lewisporter.substack.com/p/coltrane-did-not-want-to-be-a-saint" target="_blank" rel="noreferrer">Coltrane did not want to be a saint, by Lewis Porter</a></td>
+    <td>Playback with Lewis Porter (Substack)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://pointofdeparture.org/archives/PoD-57/PoD57Coltrane.html" target="_blank" rel="noreferrer">Tracing a Giant Step: John Coltrane in Japan</a></td>
+    <td>Point of Departure, issue 57</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://en.wikipedia.org/wiki/Live_in_Japan_(John_Coltrane_album)" target="_blank" rel="noreferrer">Live in Japan (John Coltrane album)</a></td>
+    <td>Wikipedia (English)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2721805/" target="_blank" rel="noreferrer">The lost years: the impact of cirrhosis on the history of jazz (PMID 19543568)</a></td>
+    <td>Canadian Journal of Gastroenterology</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2910108/" target="_blank" rel="noreferrer">Contagious rhythm: infectious diseases of 20th century musicians (PMID 20660936)</a></td>
+    <td>Clinical Medicine and Research</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0011</td>
+    <td><a href="https://www.grunge.com/854134/jazz-legend-john-coltranes-1967-death-explained/" target="_blank" rel="noreferrer">Jazz Legend John Coltrane&#39;s 1967 Death Explained</a></td>
+    <td>Grunge</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0012</td>
+    <td><a href="https://www.biography.com/musicians/john-coltrane" target="_blank" rel="noreferrer">John Coltrane</a></td>
+    <td>Biography.com</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check ablation as the first treatment, the start of the antiviral four months after it, the decision to go on after four missed tablets, and the same-day dental referral with fever.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Heroin and alcohol dependence, recovery in 1957, his father&#39;s stomach cancer and death from liver cancer on 17 July 1967 are documented (D). Hepatitis as the cause, and early signs in Japan, are R.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Safety assessment present because of two remission codes: no thoughts of suicide; 988 in the plan. Drug use is told without methods, amounts or blame.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-ML141&amp;title=%5BHR-ML141%5D%20John%20Coltrane%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-ML141", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>

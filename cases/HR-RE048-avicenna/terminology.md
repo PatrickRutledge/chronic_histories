@@ -1,0 +1,89 @@
+# Terminology — Avicenna
+
+> **SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD**
+
+Codes are ICD-10-CM FY2026, LOINC, SNOMED CT, CVX and RxNorm. All were looked up for this record on January 1, 2027 (tx.fhir.org or RxNav).
+
+## Diagnoses (ICD-10-CM)
+
+| Code | Display | Use |
+|---|---|---|
+| K57.30 | Diverticulosis of large intestine without perforation or abscess without bleeding | Diverticula |
+| K57.32 | Diverticulitis of large intestine without perforation or abscess without bleeding | Diverticulitis of the sigmoid colon |
+| K59.00 | Constipation, unspecified | Constipation |
+| Z79.1 | Long term (current) use of non-steroidal anti-inflammatories (NSAID) | Ibuprofen on most evenings for headache and a stiff neck |
+| K57.20 | Diverticulitis of large intestine with perforation and abscess without bleeding | Diverticulitis with an abscess of 4.6 cm in the pelvis |
+| Z90.49 | Acquired absence of other specified parts of digestive tract | Sigmoid colon removed in a planned keyhole operation |
+
+## Medications (RxNorm)
+
+| Code | Display | Use |
+|---|---|---|
+| 310965 | ibuprofen 200 MG Oral Tablet | Ibuprofen 200 mg tablet |
+| 283100 | sodium phosphate, dibasic 59.3 MG/ML / sodium phosphate, monobasic 161 MG/ML Enema | Sodium phosphate enema 118 mL |
+| 198440 | acetaminophen 500 MG Oral Tablet | Acetaminophen 500 mg tablet |
+| 876193 | polyethylene glycol 3350 17000 MG Powder for Oral Solution | Polyethylene glycol 3350 |
+| 1659137 | piperacillin 3000 MG / tazobactam 375 MG Injection | Piperacillin with tazobactam 3.375 g into a vein every six hours |
+
+## Immunizations (CVX)
+
+| Code | Display | Use |
+|---|---|---|
+| 115 | Tdap | Tdap vaccine |
+| 327 | Pneumococcal conjugate PCV21, polysaccharide CRM197 conjugate, PF | Pneumococcal vaccine PCV21 |
+| 187 | zoster recombinant | Shingles vaccine |
+| 140 | Influenza, split virus, trivalent, PF | Influenza vaccine |
+| 309 | COVID-19, mRNA, LNP-S, PF, tris-sucrose, 30 mcg/0.3 mL | COVID-19 vaccine |
+
+## Procedures (SNOMED CT)
+
+| Code | Display | Use |
+|---|---|---|
+| 432370003 | Computed tomography of abdomen and pelvis with contrast | CT scan of the belly with contrast |
+| 73761001 | Colonoscopy | Colonoscopy |
+| 76164006 | Biopsy of colon | Biopsies from the narrow bend |
+| 418714002 | Virtual CT colonoscopy | CT colonography |
+| 32485007 | Hospital admission | Hospital stay of six nights for an abscess |
+| 1332560008 | CT guided percutaneous drainage of abscess | Abscess drained through the skin |
+| 68793005 | Serologic test | Blood tests |
+| 713603004 | Advance care planning | Advance care planning conversation |
+| 1303413007 | Laparoscopic sigmoid colectomy | Planned keyhole removal of the sigmoid colon |
+
+Visit types and other SNOMED CT concepts: 390906007 Follow-up encounter; 185345009 Encounter for symptom; 86013001 Periodic reevaluation and management of healthy individual; 716186003 No known allergy.
+
+## Observations (LOINC)
+
+| Code | Display | Use |
+|---|---|---|
+| 718-7 | Hemoglobin [Mass/volume] in Blood | Hemoglobin, g/dL |
+| 6690-2 | Leukocytes [#/volume] in Blood by Automated count | White cell count, 10*3/uL |
+| 2951-2 | Sodium [Moles/volume] in Serum or Plasma | Sodium, mmol/L |
+| 2823-3 | Potassium [Moles/volume] in Serum or Plasma | Potassium, mmol/L |
+| 2160-0 | Creatinine [Mass/volume] in Serum or Plasma | Creatinine, mg/dL |
+| 98979-8 | Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M | eGFR (CKD-EPI 2021), mL/min/{1.73_m2} |
+| 1742-6 | Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma | ALT, U/L |
+| 4548-4 | Hemoglobin A1c/Hemoglobin.total in Blood | Hemoglobin A1c, % |
+| 2093-3 | Cholesterol [Mass/volume] in Serum or Plasma | Total cholesterol, mg/dL |
+| 2085-9 | Cholesterol in HDL [Mass/volume] in Serum or Plasma | HDL cholesterol, mg/dL |
+| 13457-7 | Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation | LDL cholesterol (calculated), mg/dL |
+| 2571-8 | Triglyceride [Mass/volume] in Serum or Plasma | Triglycerides, mg/dL |
+| 1988-5 | C reactive protein [Mass/volume] in Serum or Plasma | C-reactive protein, mg/dL |
+| 72514-3 | Pain severity - 0-10 verbal numeric rating [Score] - Reported | Pain, 0 to 10, {score} |
+| 55758-7 | Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] | PHQ-2, {score} |
+| 2524-7 | Lactate [Moles/volume] in Serum or Plasma | Lactate, mmol/L |
+
+## Vital signs (LOINC)
+
+| Code | Display | Use |
+|---|---|---|
+| 8302-2 | Body height | cm |
+| 29463-7 | Body weight | kg |
+| 39156-5 | Body mass index (BMI) [Ratio] | kg/m2 |
+| 8480-6 | Systolic blood pressure | mm[Hg] |
+| 8462-4 | Diastolic blood pressure | mm[Hg] |
+| 8867-4 | Heart rate | /min |
+| 9279-1 | Respiratory rate | /min |
+| 8310-5 | Body temperature | Cel |
+| 59408-5 | Oxygen saturation in Arterial blood by Pulse oximetry | % |
+
+K57.20 covers diverticulitis of the large intestine with perforation and abscess; the classification has one code for both, and he had an abscess without free air. SNOMED CT 73761001 is used for the colonoscopy that could not be finished; the text says so. The serologic test code covers the hepatitis B, hepatitis C and HIV tests together. Antibiotics that he took from his own stock before the first visit are in the text only.

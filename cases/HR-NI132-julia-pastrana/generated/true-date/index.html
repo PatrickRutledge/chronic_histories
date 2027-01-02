@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julia Pastrana — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Julia Pastrana</h1>
+    <div>Case HR-NI132-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>14 February 1834, by one source – 25 March 1860</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1834-02-14</div>
+        <div class="card"><div class="label">Index visit</div>1858-03-10 at age 24</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI132-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Ask a person with a visible difference what they want before you examine, and do only that. Thick, pigmented hair since birth with overgrown gums is a genetic condition; hormones do not drive it, so a short blood test is enough and hormone treatment is useless. The gums cause the real trouble: they hide teeth, hurt, trap food and change the diet. Look for iron deficiency. Correct it before surgery. Operate in parts under local anesthesia, and plan for regrowth. Laser can thin hair in dark skin after a test patch; it burns or darkens some skin and must stay away from the eyes. Offer a gene test and leave the choice open. Lock clinical photographs, and say so and apologize when one is misused. The modern course is synthetic. The real Julia Pastrana was shown for money in life and after death; no source read records a treatment or a complaint of hers.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI132-TD&amp;title=%5BHR-NI132-TD%5D%20Julia%20Pastrana%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>1834</td><td>Born in Sinaloa, with thick hair over her face and body.</td><td>CLM-0001, CLM-0002, CLM-0003, CLM-0004, CLM-0013</td></tr>
+  <tr><td>1854</td><td>Leaves Culiacán and is shown on stage for profit, as a singer and dancer.</td><td>CLM-0007, CLM-0010</td></tr>
+  <tr><td>1855</td><td>Marries Theodore Lent.</td><td>CLM-0011</td></tr>
+  <tr><td>1857</td><td>Comes to London. Visitors describe her voice, her languages, her generosity and her appearance.</td><td>CLM-0006, CLM-0008, CLM-0009, CLM-0012</td></tr>
+  <tr><td>20 March 1860</td><td>A son is born in Moscow and lives for about 35 hours.</td><td>CLM-0014</td></tr>
+  <tr><td>25 March 1860</td><td>Dies in Moscow.</td><td>CLM-0015, CLM-0016</td></tr>
+  <tr><td>1993</td><td>Two historians of medicine name the condition.</td><td>CLM-0005, CLM-0018</td></tr>
+  <tr><td>12 February 2013</td><td>Buried in Sinaloa de Leyva.</td><td>CLM-0017</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born in Sinaloa, Mexico, in 1834, by most accounts in the village of Ocoroni.</strong><div class="muted">One article gives the day as 14 February. No birth or baptism record was found by the people who searched for one.</div></td>
+    <td>probable</td>
+    <td><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was an Indigenous Mexican woman of the Cahita people.</strong><div class="muted">The stories that showmen told about where she came from were advertising and are not used here.</div></td>
+    <td>probable</td>
+    <td><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://www.cambridge.org/core/books/crossings-in-nineteenthcentury-american-culture/mexicobritain-a-history-of-julia-pastranas-teeth-18602013/08D0077630E4C927575E75DD3F1E7F60" target="_blank" rel="noreferrer">López M. Mexico/Britain: A History of Julia Pastrana&#39;s Teeth, 1860-2013 (publisher&#39;s summary read)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From birth she had thick dark hair over her face and body.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/b21309474_0002" target="_blank" rel="noreferrer">Buckland FT. Curiosities of Natural History, a new series, volume 2, pages 44 to 46</a> <span class="relationship">supports</span><br><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her gums were greatly enlarged, which made her mouth look large and pushed her lips forward.</strong><div class="muted">An overgrowth of the gum hides the teeth. A cast then shows the gum and not the teeth.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.cambridge.org/core/books/crossings-in-nineteenthcentury-american-culture/mexicobritain-a-history-of-julia-pastranas-teeth-18602013/08D0077630E4C927575E75DD3F1E7F60" target="_blank" rel="noreferrer">López M. Mexico/Britain: A History of Julia Pastrana&#39;s Teeth, 1860-2013 (publisher&#39;s summary read)</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Modern authors name her condition congenital generalized hypertrichosis terminalis with gingival hyperplasia. They looked at her hair under the microscope and found thick, pigmented hair, not the fine hair of the newborn.</strong><div class="muted">A diagnosis made long after her death. The form of the hair was examined directly, which makes it stronger than most such diagnoses. Her genes were not tested in any source read.</div></td>
+    <td>probable</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/8213906/" target="_blank" rel="noreferrer">Bondeson J, Miles AEW. Article on Julia Pastrana as an example of congenital, generalized hypertrichosis terminalis with gingival hyperplasia (title shortened here; abstract read)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/25961852/" target="_blank" rel="noreferrer">Chen W, Ring J, Happle R. Congenital generalized hypertrichosis terminalis: a proposed classification (title shortened here; abstract read)</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was small. A writer who met her in London in 1857 gave her height as about four feet six inches. Other figures lie between 1.37 and 1.52 meters, and her weight between 50.8 and 56.9 kg.</strong><div class="muted">The figures come from visitors and advertising, not from one careful measurement.</div></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/b21309474_0002" target="_blank" rel="noreferrer">Buckland FT. Curiosities of Natural History, a new series, volume 2, pages 44 to 46</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She sang and danced on stage, played an instrument, cooked and sewed.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/b21309474_0002" target="_blank" rel="noreferrer">Buckland FT. Curiosities of Natural History, a new series, volume 2, pages 44 to 46</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She spoke several languages: Cahita, Spanish and English, and by some accounts French and others.</strong></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/b21309474_0002" target="_blank" rel="noreferrer">Buckland FT. Curiosities of Natural History, a new series, volume 2, pages 44 to 46</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The same London writer said that she was very charitable and gave largely to local institutions from her earnings.</strong></td>
+    <td>probable</td>
+    <td><a href="https://archive.org/details/b21309474_0002" target="_blank" rel="noreferrer">Buckland FT. Curiosities of Natural History, a new series, volume 2, pages 44 to 46</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As a young woman she lived in the house of a former governor in Culiacán. In 1854 she was handed over for money to a customs official and then shown on stage for profit, in Mexico and the United States and from 1857 in Europe.</strong><div class="muted">She was exhibited for her appearance under names that this record does not repeat.</div></td>
+    <td>probable</td>
+    <td><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1855 she married Theodore Lent, who managed her shows.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Physicians visited and examined her while she was on tour, and she was described several times in the medical press.</strong><div class="muted">No treatment of her hair, her gums or any pain is recorded in the sources read.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/8213906/" target="_blank" rel="noreferrer">Bondeson J, Miles AEW. Article on Julia Pastrana as an example of congenital, generalized hypertrichosis terminalis with gingival hyperplasia (title shortened here; abstract read)</a> <span class="relationship">context</span><br><a href="https://archive.org/details/b21309474_0002" target="_blank" rel="noreferrer">Buckland FT. Curiosities of Natural History, a new series, volume 2, pages 44 to 46</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Her mother died while she was a small child, by the account passed on in Sinaloa.</strong><div class="muted">No cause is given. Nothing certain is known of her relatives, or of whether anyone else in the family had such hair.</div></td>
+    <td>possible</td>
+    <td><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In Moscow, on 20 March 1860, she gave birth to a son, with forceps. He had hair and features like hers and lived for about 35 hours.</strong><div class="muted">A child with the same condition fits a change in one gene copy that can be passed on.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died in Moscow on 25 March 1860, aged 26, of an infection of the womb and the lining of the belly after the birth.</strong><div class="muted">The sources do not say whether the date is by the Russian calendar of the time, which ran twelve days behind.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/8213906/" target="_blank" rel="noreferrer">Bondeson J, Miles AEW. Article on Julia Pastrana as an example of congenital, generalized hypertrichosis terminalis with gingival hyperplasia (title shortened here; abstract read)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After her death her body and her son&#39;s were embalmed and shown for money for more than a century.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/34364062/" target="_blank" rel="noreferrer">Article on the anatomist Ivan Sokolov and his studies of Julia Pastrana and her son after their deaths (title described, not quoted; abstract read)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After a campaign led by the artist Laura Anderson Barbata her body was returned to Mexico and buried in Sinaloa de Leyva on 12 February 2013.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a> <span class="relationship">supports</span><br><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a> <span class="relationship">supports</span><br><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Small missing pieces of chromosome 17 have been found in other families with this kind of hair growth, with and without large gums.</strong><div class="muted">This may be the cause in her case too. It was not tested.</div></td>
+    <td>possible</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/19463983/" target="_blank" rel="noreferrer">Sun M, et al. Copy-number mutations on chromosome 17q24.2-q24.3 in congenital generalized hypertrichosis terminalis with or without gingival hyperplasia (abstract read)</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Congenital generalized hypertrichosis: thick dark hair over face and body since birth</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0003, CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gum overgrowth in both jaws, covering most of the teeth</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0004, CLM-0005</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Iron deficiency anemia: little iron in the diet, because meat is hard to chew</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pain and difficulty on biting and chewing</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gum inflammation where the brush cannot reach</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Bite: front teeth do not meet, two lower canines turned</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0004</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Stared at, touched and photographed without being asked</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0010, CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Skin irritation of the face from a hair-removing cream</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Darker skin on both cheeks after the irritation</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.9 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>75 fL (low)<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>348 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>8 ng/mL (low)<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>1.9 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Testosterone [Mass/volume] in Serum or Plasma</td>
+    <td>31 ng/dL<div class="muted">Reference 18-54 ng/dL</div></td>
+    <td>http://loinc.org · 2986-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.56 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>131 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-10</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-31</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.8 g/dL (low)<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-03-31</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-06-09</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.6 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-06-09</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>83 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-06-09</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>301 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-06-09</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>21 ng/mL (low)<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-06-09</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-06-09</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>4</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-07-17</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-09-15</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-09-15</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>86 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-09-15</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>38 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-09-15</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-10-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1858-10-20</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1858-03-10</td><td>Body height</td><td>137 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Body weight</td><td>51.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>27.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Body height</td><td>137 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Body weight</td><td>51.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Body mass index (BMI) [Ratio]</td><td>27.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-03-31</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Body height</td><td>137 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Body weight</td><td>51.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>27.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Body height</td><td>137 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Body weight</td><td>50.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Body mass index (BMI) [Ratio]</td><td>27.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Systolic blood pressure</td><td>114 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Body temperature</td><td>36.9 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-07-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Body height</td><td>137 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Body weight</td><td>52.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Body mass index (BMI) [Ratio]</td><td>27.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-09-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Body height</td><td>137 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Body weight</td><td>52.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>28 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1858-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Singer and dancer; also plays the guitar. Six shows a week when on tour. Married. Travels for most of the year and keeps a room in town between tours</li><li><span class="badge grade-S" title="Synthetic">S</span> Languages: Cahita first, then Spanish, and good English. She chose a Spanish interpreter for medical talk and was offered a Cahita one by telephone. Written plans in Spanish</li><li><span class="badge grade-S" title="Synthetic">S</span> Seen alone with the interpreter, as every patient here is at a first visit. Asked about safety, money and work: nobody hurts or threatens her, and she holds her own passport and bank card. She has signed contracts that nobody had explained to her, and wants that to stop</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: a glass of wine about once a month. No drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Food: soup, beans, soft tortillas, eggs, mashed squash. No meat for two years because it will not go between her teeth</li><li><span class="badge grade-S" title="Synthetic">S</span> Vaccines at the first visit: childhood vaccines complete, Tdap five years before; never an HPV vaccine</li><li><span class="badge grade-S" title="Synthetic">S</span> Catholic. Gives part of each fee to a shelter and wants time off for its feast day</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in everything. Sings and dances a show of 50 minutes, and for two months before the first visit has had to sit down after the second dance. Cuts food small, chews on the left back teeth, and needs 40 minutes for a meal. Washing and drying her hair, all of it, takes an hour a day</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Warm, quick and exact; corrects the interpreter twice. &#39;Ask me first. Then you may look,&#39; she says. She was asked, and she agreed to each part of the examination. PHQ-2 score 1. No thoughts of death or self-harm. She is tired of being looked at, and does not call it an illness. Skin: thick, straight, dark hair on forehead, cheeks, chin, neck, arms, legs and back; palms, soles and lips bare; clean, no sores. Her beard is combed and oiled. Mouth: firm, pale pink gum, not tender to touch, over two thirds of most teeth in both jaws, red at the edges where food collects; teeth have left dents in the lower gum; front teeth do not meet; lips close with effort. Inner eyelids pale. Thyroid normal. Heart regular, no murmur. Belly soft. Fingers, toes and nails well formed. Voice full; no deepening, no acne, no thinning of scalp hair</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ferrous sulfate 325 mg (65 mg of iron) every other day</li><li><span class="badge grade-S" title="Synthetic">S</span> Chlorhexidine 0.12% mouth rinse, 15 mL twice a day, from the first gum operation until a week after the last</li><li><span class="badge grade-S" title="Synthetic">S</span> Ibuprofen 400 mg every six hours as needed after gum surgery</li><li><span class="badge grade-S" title="Synthetic">S</span> Hydrocortisone 1% cream on the irritated skin of the face, three times a day for up to seven days</li><li><span class="badge grade-S" title="Synthetic">S</span> Folic acid 400 micrograms once a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Panoramic X-ray of the jaws: all permanent teeth present, several covered by gum, two lower canines turned, no loss of bone</li><li><span class="badge grade-S" title="Synthetic">S</span> Microscopy of ten hairs from arm, back and chin, cut with her consent: thick, fully pigmented hair</li><li><span class="badge grade-S" title="Synthetic">S</span> Photographs of face, hands and mouth, with her written consent, for her own chart only</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing test: normal in both ears</li><li><span class="badge grade-S" title="Synthetic">S</span> Teeth cleaned above the gum and under its edge, brushing shown with a small brush</li><li><span class="badge grade-S" title="Synthetic">S</span> Laser test on a patch of 1 cm under the chin: slight redness for a day, no burn</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the heart: normal size, normal pumping, no fluid around it</li><li><span class="badge grade-S" title="Synthetic">S</span> Laser hair removal, first session: upper lip and a finger&#39;s breadth around the mouth</li><li><span class="badge grade-S" title="Synthetic">S</span> Laser hair removal, second session, same area</li><li><span class="badge grade-S" title="Synthetic">S</span> Gum surgery, upper right quarter, under local anesthesia. Tissue: dense fibrous tissue, no sign of a tumor</li><li><span class="badge grade-S" title="Synthetic">S</span> Gum surgery, lower right quarter, under local anesthesia</li><li><span class="badge grade-S" title="Synthetic">S</span> Gum surgery, upper left quarter, under local anesthesia</li><li><span class="badge grade-S" title="Synthetic">S</span> Gum surgery, lower left quarter, under local anesthesia</li><li><span class="badge grade-S" title="Synthetic">S</span> Laser hair removal, third session, same area: skin calm the next day</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> HIV antigen and antibody test: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine test for chlamydia and gonorrhea: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Cervical smear: taken, result to follow by letter</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1853-08-17: Tdap vaccine</li><li><span class="badge grade-S" title="Synthetic">S</span> 1858-03-31: HPV vaccine, first of three doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 1858-06-09: HPV vaccine, second of three doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 1858-10-20: HPV vaccine, third of three doses</li><li><span class="badge grade-S" title="Synthetic">S</span> 1858-10-20: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Since birth: Thick dark hair over face and body since birth <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> Since childhood; no date in the source: Large gums over the teeth <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> Described in 1857: Small stature, about four feet six inches <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1854 and after: Examined by physicians while on tour; no treatment recorded in the sources read <span class="muted">(CLM-0012)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-R" title="Retrospective">R</span> mother: Died while she was a small child, by oral history; cause not recorded in the cited source. Whether she had such hair is not known</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Dance a whole show without sitting down</td><td>1858-06-09</td><td>completed</td><td>Done since the sixth week of iron</td></tr>
+  <tr><td>Hemoglobin of 12 g/dL or more before any gum surgery</td><td>1858-06-09</td><td>completed</td><td>12.6 g/dL</td></tr>
+  <tr><td>Eat a piece of grilled meat</td><td>1858-09-15</td><td>completed</td><td>Done, at a table with friends</td></tr>
+  <tr><td>No hair in her food, and a beard that stays</td><td>1858-09-15</td><td>completed</td><td>The hair at the lip is thinner; the beard is hers and has grown back</td></tr>
+  <tr><td>Read her next contract with someone who explains it, before she signs</td><td>1858-10-20</td><td>completed</td><td>Done; she asked for two changes and got them</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Dermatology consultation in three weeks: name the hair condition, look for anything that goes with it, and tell her what can and cannot be done about hair, if she wants any of it</td><td>completed</td><td>GL-MERCK-HYPERTRICHOSIS, GL-CGH-REVIEW-2015</td></tr>
+  <tr><td>Ask before looking, touching or taking a picture, at every visit and in every department. The request stands at the top of her chart in her own words</td><td>in-progress</td><td>GL-VISIBLE-DIFFERENCE-2025</td></tr>
+  <tr><td>Periodontist: cleaning first, then surgery on the gums in four parts under local anesthesia, if she agrees after seeing the X-ray</td><td>completed</td><td>GL-GFH-CASE-2020, GL-GFH-CASE-2026, GL-HGF-SERIES-2024</td></tr>
+  <tr><td>Iron tablet every other day; blood count after about four weeks, then every three months</td><td>in-progress</td><td>GL-MERCK-IDA, GL-AAFP-IDA-2013, GL-CMID-2026</td></tr>
+  <tr><td>Soft food with more iron and protein: beans with lime, eggs, ground meat in soup; no tea with the iron tablet</td><td>completed</td><td>GL-MERCK-IDA</td></tr>
+  <tr><td>Social worker with the interpreter: who explains a contract to her before she signs it. A performers&#39; union offers this free of charge</td><td>completed</td><td>GL-VISIBLE-DIFFERENCE-2025</td></tr>
+  <tr><td>Laser on the upper lip and a finger&#39;s breadth around the mouth, where hair gets into food: test patch first, then a session every four weeks, up to six. Nowhere else</td><td>in-progress</td><td>GL-DIODE-2024, GL-AAD-LASER, GL-MERCK-HYPERTRICHOSIS</td></tr>
+  <tr><td>No laser inside the bony rim of the eyes; long brow hair is trimmed with blunt scissors</td><td>in-progress</td><td>GL-LASER-EYE-2026</td></tr>
+  <tr><td>Hearing test and one ultrasound of the heart, because some conditions with this kind of hair involve ears or heart</td><td>completed</td><td>GL-CGH-REVIEW-2015, GL-XLINKED-2013</td></tr>
+  <tr><td>Gene test and talk with a genetic counselor: offered, described in writing in Spanish, and hers to take up at any time. Not raised again unless she asks or plans a pregnancy</td><td>scheduled</td><td>GL-17Q24-2009, GL-XLINKED-2013</td></tr>
+  <tr><td>HPV vaccine: three doses in six months</td><td>completed</td><td>GL-IMMUNIZE-HPV</td></tr>
+  <tr><td>Her photographs are locked: each use needs a new signature from her. Her doctor reads the access list every three months</td><td>in-progress</td><td>GL-VISIBLE-DIFFERENCE-2025</td></tr>
+  <tr><td>Mouth care for life: small brush and brushes between the teeth twice a day, professional cleaning every month for the first six months, gum check at one, three and six months after the last operation and then yearly</td><td>in-progress</td><td>GL-HGF-CASE-2014, GL-HGF-SERIES-2024</td></tr>
+  <tr><td>No hair-removing cream on the face. For one evening&#39;s smooth skin: an electric trimmer</td><td>in-progress</td><td>GL-DERMNET-ICD, GL-MERCK-HYPERTRICHOSIS</td></tr>
+  <tr><td>Laser paused until the darker skin has faded, with sunscreen of factor 30 each morning</td><td>completed</td><td>GL-DIODE-2024, GL-AAD-LASER</td></tr>
+  <tr><td>Orthodontist for the bite: her choice, not before the gums have been quiet for six months</td><td>scheduled</td><td>GL-GFH-CASE-2020, GL-GFH-CASE-2026</td></tr>
+  <tr><td>Iron tablets to the end of the year, then ferritin and blood count, and again three months later</td><td>scheduled</td><td>GL-MERCK-IDA, GL-CMID-2026</td></tr>
+  <tr><td>If she wishes for a child: folic acid from now on, a talk with a genetic counselor if she wants one, and an obstetrician before or early in the pregnancy because of her small build</td><td>in-progress</td><td>GL-USPSTF-AB, GL-17Q24-2009</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1858-03-10</strong> — First visit: painful chewing, large gums, tiredness, and her own questions about her hair <span class="muted">(ENC-001)</span></li>
+  <li><strong>1858-03-31</strong> — Three-week review of blood count and chewing, with the dermatology consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>1858-06-09</strong> — Three-month review of blood count, mouth and skin <span class="muted">(ENC-003)</span></li>
+  <li><strong>1858-07-17</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1858-09-15</strong> — Six-month review of mouth, skin and iron <span class="muted">(ENC-004)</span></li>
+  <li><strong>1858-10-20</strong> — Periodic preventive visit <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Focused Visit (Care-plan review)</a></li><li><a href="notes/progress-06.md">Progress note 06 — Preventive Visit</a></li><li><a href="notes/referral-01.md">Dermatology referral</a></li><li><a href="notes/consult-01.md">Dermatology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Preventive Visit</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Dermatology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Dermatology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://doi.org/10.24245/mim.v41iMarzo.8810" target="_blank" rel="noreferrer">Murillo Godínez G. Julia Pastrana. Un caso de hipertricosis congénita generalizada con hiperplasia gingival en el siglo XIX [A case of congenital generalized hypertrichosis with gum overgrowth in the 19th century]</a></td>
+    <td>Medicina Interna de México 41(3):198-203</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.lauraandersonbarbata.com/work/juliapastrana-95bjx" target="_blank" rel="noreferrer">Anderson Barbata L. Julia Pastrana: brief chronology</a></td>
+    <td>Laura Anderson Barbata, artist who led the return of her body</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://dspace.lib.cranfield.ac.uk/handle/1826/15487" target="_blank" rel="noreferrer">Márquez-Grant N. What happened to the body of Julia Pastrana (1834-1860)? Addressing ethical issues and human remains</a></td>
+    <td>Forensic Science International: Reports 2:100103; copy at Cranfield University</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://archive.org/details/b21309474_0002" target="_blank" rel="noreferrer">Buckland FT. Curiosities of Natural History, a new series, volume 2, pages 44 to 46</a></td>
+    <td>Richard Bentley, London; King&#39;s College London copy at the Internet Archive</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/8213906/" target="_blank" rel="noreferrer">Bondeson J, Miles AEW. Article on Julia Pastrana as an example of congenital, generalized hypertrichosis terminalis with gingival hyperplasia (title shortened here; abstract read)</a></td>
+    <td>American Journal of Medical Genetics 47(2):198-212</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/25961852/" target="_blank" rel="noreferrer">Chen W, Ring J, Happle R. Congenital generalized hypertrichosis terminalis: a proposed classification (title shortened here; abstract read)</a></td>
+    <td>European Journal of Dermatology 25(3)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.cambridge.org/core/books/crossings-in-nineteenthcentury-american-culture/mexicobritain-a-history-of-julia-pastranas-teeth-18602013/08D0077630E4C927575E75DD3F1E7F60" target="_blank" rel="noreferrer">López M. Mexico/Britain: A History of Julia Pastrana&#39;s Teeth, 1860-2013 (publisher&#39;s summary read)</a></td>
+    <td>Edinburgh University Press; Cambridge Core page</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/34364062/" target="_blank" rel="noreferrer">Article on the anatomist Ivan Sokolov and his studies of Julia Pastrana and her son after their deaths (title described, not quoted; abstract read)</a></td>
+    <td>Endeavour 45(3)</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/19463983/" target="_blank" rel="noreferrer">Sun M, et al. Copy-number mutations on chromosome 17q24.2-q24.3 in congenital generalized hypertrichosis terminalis with or without gingival hyperplasia (abstract read)</a></td>
+    <td>American Journal of Human Genetics</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check gum surgery without an antibiotic, the use of laser results from women with another cause of hair growth, and iron to the end of the year.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Much of what was written about her was advertising. Her birthday rests on one article. The two main medical papers on her could be read only as an abstract or not at all.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Exhibited for profit in life and after death: show names and comparisons are left out, also from source titles. Pregnancy and death are kept out of the intake notes.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI132-TD&amp;title=%5BHR-NI132-TD%5D%20Julia%20Pastrana%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI132-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
