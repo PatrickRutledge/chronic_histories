@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alice James — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Alice James</h1>
+    <div>Case HR-NI133 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>7 August 1848 – 6 March 1892</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1984-08-07</div>
+        <div class="card"><div class="label">Index visit</div>2026-03-10 at age 41</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI133-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Some illnesses disable a person for years and still have no name. Take the symptoms seriously, do one full work-up, and say plainly what was found and what was not. A normal scan is not proof that nothing is wrong, and &#39;functional&#39; is a diagnosis made from visible signs, not a word for normal tests. Do not force a name when the criteria are not met. Treat what can be treated: here migraine, too many painkiller days and low iron. When effort makes a person worse for days, plan the effort and do not prescribe a fixed increase. Make sure that the plan reaches everyone who treats her. Examine each new symptom as new. Ask about suicide directly and without alarm. The modern course is synthetic. The real Alice James was ill from her teens. Her doctors called it nerves, and no diagnosis has been established since.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI133&amp;title=%5BHR-NI133%5D%20Alice%20James%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>7 August 1848</td><td>Born in New York.</td><td>CLM-0001</td></tr>
+  <tr><td>From puberty, about 1861</td><td>Stomach pains, faints, face pain and at times paralysis.</td><td>CLM-0002</td></tr>
+  <tr><td>1866</td><td>Six months of movement treatment in New York.</td><td>CLM-0003</td></tr>
+  <tr><td>1867 or 1868</td><td>First severe breakdown.</td><td>CLM-0004</td></tr>
+  <tr><td>1872 to 1876</td><td>Travels in Europe; teaches history by letter.</td><td>CLM-0005</td></tr>
+  <tr><td>Summer of 1878</td><td>Second severe breakdown; her legs give way.</td><td>CLM-0006</td></tr>
+  <tr><td>1882</td><td>Death of both parents.</td><td>CLM-0007</td></tr>
+  <tr><td>Summer of 1883</td><td>Patient of the Adams Nervine Asylum, Boston.</td><td>CLM-0008</td></tr>
+  <tr><td>Autumn of 1884</td><td>Goes to England for her health.</td><td>CLM-0009, CLM-0012</td></tr>
+  <tr><td>15 April 1889</td><td>Unable to use her legs, by her brother&#39;s letter.</td><td>CLM-0010</td></tr>
+  <tr><td>31 May 1889</td><td>Begins her diary.</td><td>CLM-0011</td></tr>
+  <tr><td>26 October 1890</td><td>Writes about her first breakdown.</td><td>CLM-0014</td></tr>
+  <tr><td>31 May 1891</td><td>Writes of the diagnosis of breast cancer.</td><td>CLM-0015</td></tr>
+  <tr><td>6 March 1892</td><td>Dies in London.</td><td>CLM-0016</td></tr>
+  <tr><td>1934</td><td>Her diary is published.</td><td>CLM-0017, CLM-0013</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was born in New York on 7 August 1848, the youngest of five children. William and Henry James were her brothers.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/40307" target="_blank" rel="noreferrer">The Letters of William James, volume 1, edited by his son Henry James (prints passages from the diary of Alice James)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From puberty she had stomach pains, fainting fits, neuralgia of the face and, at times, paralysis.</strong><div class="muted">From a biographical encyclopedia. No medical record of that time was found.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1866, at eighteen, she spent about six months in New York under the physician Charles Taylor. He treated nerves with physical exercises and encouraging talk.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.lrb.co.uk/the-paper/v03/n14/mary-kay-wilmers/death-and-the-maiden" target="_blank" rel="noreferrer">Wilmers MK. Death and the Maiden. London Review of Books 1981;3(14)</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Alice_James" target="_blank" rel="noreferrer">Alice James</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1867 or 1868, at nineteen, she had her first severe breakdown. In her own later words she had &#39;violent turns of hysteria&#39;.</strong><div class="muted">&#39;Hysteria&#39; is the word of her time. It is not used as a diagnosis in the modern episode.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.nybooks.com/articles/1981/01/22/a-family-romance/" target="_blank" rel="noreferrer">Dinnage R. A Family Romance. The New York Review of Books, January 22, 1981</a> <span class="relationship">supports</span><br><a href="https://thediaryjunction.blogspot.com/2012/03/geyser-of-emotions.html" target="_blank" rel="noreferrer">Geyser of emotions (dated extracts from the diary of Alice James)</a> <span class="relationship">supports</span><br><a href="https://www.lrb.co.uk/the-paper/v03/n14/mary-kay-wilmers/death-and-the-maiden" target="_blank" rel="noreferrer">Wilmers MK. Death and the Maiden. London Review of Books 1981;3(14)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Between these illnesses she was active. In 1872 she traveled in Europe for five months, and in the 1870s she taught history by letter for the Society to Encourage Studies at Home.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Alice_James" target="_blank" rel="noreferrer">Alice James</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1878 she collapsed again. Her legs gave way, and a year later she could barely walk. She thought of suicide and spoke with her father about it. She made no attempt.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.lrb.co.uk/the-paper/v03/n14/mary-kay-wilmers/death-and-the-maiden" target="_blank" rel="noreferrer">Wilmers MK. Death and the Maiden. London Review of Books 1981;3(14)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span><br><a href="https://www.nybooks.com/articles/1981/01/22/a-family-romance/" target="_blank" rel="noreferrer">Dinnage R. A Family Romance. The New York Review of Books, January 22, 1981</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Both of her parents died in 1882, her mother early in the year and her father in December. She was ill in bed after her father&#39;s death.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/38776" target="_blank" rel="noreferrer">The Letters of Henry James, volume 1, edited by Percy Lubbock</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1883 she was a patient of the Adams Nervine Asylum in Boston, a hospital for nervous illness.</strong><div class="muted">No hospital record was seen. What was done for her there is not stated.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Adams-Nervine_Asylum" target="_blank" rel="noreferrer">Adams-Nervine Asylum</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the autumn of 1884 she went to England for her health. She lived there as an invalid, in London, Bournemouth and Leamington.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/38776" target="_blank" rel="noreferrer">The Letters of Henry James, volume 1, edited by Percy Lubbock</a> <span class="relationship">supports</span><br><a href="https://www.nybooks.com/articles/1981/01/22/a-family-romance/" target="_blank" rel="noreferrer">Dinnage R. A Family Romance. The New York Review of Books, January 22, 1981</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/40307" target="_blank" rel="noreferrer">The Letters of William James, volume 1, edited by his son Henry James (prints passages from the diary of Alice James)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her health went up and down. In October 1888 she was &#39;in very good form&#39; and going out in mild weather. In April 1889 she was &#39;unable to use her legs or brain to any account, but never complaining&#39;.</strong><div class="muted">Both are letters of her brothers, not medical reports.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/38776" target="_blank" rel="noreferrer">The Letters of Henry James, volume 1, edited by Percy Lubbock</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/40307" target="_blank" rel="noreferrer">The Letters of William James, volume 1, edited by his son Henry James (prints passages from the diary of Alice James)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 31 May 1889 she began a diary. In July 1889 she wrote with humor of a sick headache that had lasted five days.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span><br><a href="https://thediaryjunction.blogspot.com/2012/03/geyser-of-emotions.html" target="_blank" rel="noreferrer">Geyser of emotions (dated extracts from the diary of Alice James)</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/40307" target="_blank" rel="noreferrer">The Letters of William James, volume 1, edited by his son Henry James (prints passages from the diary of Alice James)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The doctors of her time found her illness nervous and not organic. It went under the names of hysteria and neurasthenia.</strong><div class="muted">Labels of the nineteenth century. They do not map onto one modern diagnosis.</div></td>
+    <td>probable</td>
+    <td><a href="https://www.nybooks.com/articles/1981/01/22/a-family-romance/" target="_blank" rel="noreferrer">Dinnage R. A Family Romance. The New York Review of Books, January 22, 1981</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Alice_James" target="_blank" rel="noreferrer">Alice James</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/40307" target="_blank" rel="noreferrer">The Letters of William James, volume 1, edited by his son Henry James (prints passages from the diary of Alice James)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>No modern diagnosis of her long illness is established. Writers have read it as neurasthenia, as hysteria, or as an answer to the limits set to women.</strong><div class="muted">No examination findings of her limbs, reflexes or sensation were found.</div></td>
+    <td>disputed</td>
+    <td><a href="https://doi.org/10.18061/dsq.v34i3.3917" target="_blank" rel="noreferrer">Rushford-Spence S. &#39;How well one has to be, to be ill!&#39;: Work, Pain, and the Discourse of Neurasthenia in The Diary of Alice James (abstract). Disability Studies Quarterly 2014;34(3)</a> <span class="relationship">supports</span><br><a href="https://www.lrb.co.uk/the-paper/v03/n14/mary-kay-wilmers/death-and-the-maiden" target="_blank" rel="noreferrer">Wilmers MK. Death and the Maiden. London Review of Books 1981;3(14)</a> <span class="relationship">context</span><br><a href="https://www.nybooks.com/articles/1981/01/22/a-family-romance/" target="_blank" rel="noreferrer">Dinnage R. A Family Romance. The New York Review of Books, January 22, 1981</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 26 October 1890 she looked back on her first breakdown as &#39;a fight simply between my body and my will&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://thediaryjunction.blogspot.com/2012/03/geyser-of-emotions.html" target="_blank" rel="noreferrer">Geyser of emotions (dated extracts from the diary of Alice James)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In late May 1891 a physician found a cancer of the breast that could not be cured. She wrote that she had always &#39;longed and longed for some palpable disease&#39;, and she felt relief.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.themarginalian.org/2017/08/07/diary-of-alice-james-death/" target="_blank" rel="noreferrer">Popova M. Article on the last months of the diary of Alice James (dated extracts)</a> <span class="relationship">supports</span><br><a href="https://www.lrb.co.uk/the-paper/v03/n14/mary-kay-wilmers/death-and-the-maiden" target="_blank" rel="noreferrer">Wilmers MK. Death and the Maiden. London Review of Books 1981;3(14)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She kept the diary to the end and dictated the last entry on 5 March 1892. She died in London on 6 March 1892, aged 43.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.themarginalian.org/2017/08/07/diary-of-alice-james-death/" target="_blank" rel="noreferrer">Popova M. Article on the last months of the diary of Alice James (dated extracts)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/38776" target="_blank" rel="noreferrer">The Letters of Henry James, volume 1, edited by Percy Lubbock</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her diary was first published for the public in 1934, and more fully in 1964.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Alice_James" target="_blank" rel="noreferrer">Alice James</a> <span class="relationship">supports</span><br><a href="https://thediaryjunction.blogspot.com/2012/03/geyser-of-emotions.html" target="_blank" rel="noreferrer">Geyser of emotions (dated extracts from the diary of Alice James)</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Exhaustion for many years that gets worse for days after effort, with sleep that does not refresh; cause not known</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0010, CLM-0012</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Legs that give way after effort, without loss of consciousness; cause not known</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0006, CLM-0010</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Migraine without aura, about two attacks a month</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Iron deficiency without anemia</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Sprain of the right ankle after her legs gave way on the stairs</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.9 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.4 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>83 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>268 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Erythrocyte [Sedimentation Rate] in Blood by Westergren method</td>
+    <td>9 mm/h<div class="muted">Reference 0-20 mm/h</div></td>
+    <td>http://loinc.org · 4537-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.2 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.7 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>111 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Phosphate [Mass/volume] in Serum or Plasma</td>
+    <td>3.6 mg/dL<div class="muted">Reference 3-4.5 mg/dL</div></td>
+    <td>http://loinc.org · 2777-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>17 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>62 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.2 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.1%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Creatine kinase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>71 U/L<div class="muted">Reference 30-135 U/L</div></td>
+    <td>http://loinc.org · 2157-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Cortisol [Mass/volume] in Serum or Plasma</td>
+    <td>14 ug/dL<div class="muted">Reference 5-25 ug/dL</div></td>
+    <td>http://loinc.org · 2143-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>11 ng/mL (low)<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>9</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>4</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>PROMIS fatigue - version 1.0 Tscore</td>
+    <td>72</td>
+    <td>http://loinc.org · 77864-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-10</td>
+    <td>PROMIS physical function - version 1.0 Tscore</td>
+    <td>31</td>
+    <td>http://loinc.org · 77866-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>PROMIS fatigue - version 1.0 Tscore</td>
+    <td>71</td>
+    <td>http://loinc.org · 77864-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-07</td>
+    <td>PROMIS physical function - version 1.0 Tscore</td>
+    <td>32</td>
+    <td>http://loinc.org · 77866-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.2 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>MCV [Entitic mean volume] in Red Blood Cells by Automated count</td>
+    <td>87 fL<div class="muted">Reference 80-98 fL</div></td>
+    <td>http://loinc.org · 787-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>44 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>10</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>PROMIS fatigue - version 1.0 Tscore</td>
+    <td>73</td>
+    <td>http://loinc.org · 77864-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-07</td>
+    <td>PROMIS physical function - version 1.0 Tscore</td>
+    <td>29</td>
+    <td>http://loinc.org · 77866-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-09-15</td>
+    <td>Total score [AUDIT-C]</td>
+    <td>1</td>
+    <td>http://loinc.org · 75626-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.4 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Ferritin [Mass/volume] in Serum or Plasma</td>
+    <td>62 ng/mL<div class="muted">Reference 24-307 ng/mL</div></td>
+    <td>http://loinc.org · 2276-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]</td>
+    <td>5</td>
+    <td>http://loinc.org · 44261-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]</td>
+    <td>3</td>
+    <td>http://loinc.org · 70274-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>PROMIS fatigue - version 1.0 Tscore</td>
+    <td>64</td>
+    <td>http://loinc.org · 77864-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-20</td>
+    <td>PROMIS physical function - version 1.0 Tscore</td>
+    <td>36</td>
+    <td>http://loinc.org · 77866-2</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-03-10</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body weight</td><td>52 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body mass index (BMI) [Ratio]</td><td>20.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body weight</td><td>52.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body mass index (BMI) [Ratio]</td><td>20.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Systolic blood pressure</td><td>106 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body weight</td><td>51.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body mass index (BMI) [Ratio]</td><td>20.1 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Systolic blood pressure</td><td>110 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-07</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body weight</td><td>51.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body mass index (BMI) [Ratio]</td><td>20.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Systolic blood pressure</td><td>112 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Heart rate</td><td>82 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-18</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body weight</td><td>52.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body mass index (BMI) [Ratio]</td><td>20.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Diastolic blood pressure</td><td>68 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-09-15</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body height</td><td>160 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body weight</td><td>52.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>20.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Systolic blood pressure</td><td>108 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Diastolic blood pressure</td><td>66 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>99 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Teaches history by correspondence and video, about six hours a week, mostly lying down. Keeps a diary. Reads three newspapers and has views on all of them</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives alone in a flat up eight outside steps. A paid helper comes three mornings a week for shopping, laundry and bathing</li><li><span class="badge grade-S" title="Synthetic">S</span> Supports: one close woman friend, who visits every week, and two former students who write</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: a glass of sherry about once a month. No drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> Experience with care: has been told at different times that it was nerves, that she should exercise more, and that she should rest in the dark. Each time the next doctor started again from nothing. Comes with a typed page and the hope that somebody will read it</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit: dresses herself in stages; walks about 80 meters indoors before the legs shake; manages the eight steps once a day; out of the house about once a week; in bed about fifteen hours of the day. In her good years she walked for hours</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Thin, alert, dry humor; gives an exact account for forty minutes without losing a word, then grows pale and asks to lie down. Mood: tired of being tired, not hopeless. Asked directly: no thoughts of death or of harming herself. She says that she had such thoughts in a bad summer eleven years before the first visit, told someone, and never acted on them. Memory and attention good in conversation. Eyes, face and speech normal; no drooping of the lids after a minute of looking up. Strength full in arms and legs, tested one by one. Reflexes even, feeling normal, toes down. Rises from a chair five times; after that her thighs tremble. Gait normal at first. No swollen joints. Glands and thyroid not enlarged. Heart and lungs normal</li></ul></section>
+    <section><h2>Structured safety assessment</h2><div class="grid"><div class="card"><div class="label">Current ideation</div>absent</div><div class="card"><div class="label">Intent</div>absent</div><div class="card"><div class="label">Plan</div>absent</div><div class="card"><div class="label">Disposition</div>Low risk at the first visit: PHQ-9 score 9, with question nine at zero, and most points from tiredness and sleep. Thoughts of suicide in one bad summer eleven years before, no attempt. Mood and safety are asked about at every full review. Written plan: her friend, the clinic&#39;s nurse line, the 988 Suicide &amp; Crisis Lifeline (call or text 988), the emergency department</div></div><p class="muted">This assessment is synthetic and does not convert historical behavior into a present-day fact.</p></section>
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Sumatriptan 50 mg tablet, one at the start of a migraine</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablet, two every six hours as needed, no more than six tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Ferrous sulfate 325 mg tablet (65 mg of iron), one a day</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ten minutes of quiet standing: pulse 72 lying and 84 at ten minutes, blood pressure 110/68 and 108/70; legs tired, no dizziness</li><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: normal rhythm, 74 a minute, no sign of an extra conduction path</li><li><span class="badge grade-S" title="Synthetic">S</span> Urine test: no protein, blood or sugar; pregnancy test negative. Blood test for celiac disease negative</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain, done nine days before the consultation and read on that day: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the whole spine, done at the same time: no pressure on the cord or the nerve roots, cord signal normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Nerve conduction study of both legs: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Needle test of four leg muscles: normal</li><li><span class="badge grade-S" title="Synthetic">S</span> Repetitive nerve stimulation, before and after one minute of effort: no fall in the response</li><li><span class="badge grade-S" title="Synthetic">S</span> Antibodies against the acetylcholine receptor and against MuSK: not found</li><li><span class="badge grade-S" title="Synthetic">S</span> Suicide risk assessment: no thoughts, intent or plan</li><li><span class="badge grade-S" title="Synthetic">S</span> Lace-up brace fitted to the right ankle</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Mammogram of both breasts, done three weeks after the preventive visit and read at the next: no sign of cancer</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-15: Influenza vaccine, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> From puberty on: Stomach pains, fainting fits, face pain and at times paralysis <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1866: Six months of treatment with physical exercises in New York <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1867 or 1868: First severe breakdown, lasting some months <span class="muted">(CLM-0004)</span></li><li><span class="badge grade-D" title="Documented">D</span> Summer of 1878: Second severe breakdown: legs gave way, barely walking a year later; thought of suicide, no attempt <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> Summer of 1883: Stay in a hospital for nervous illness in Boston <span class="muted">(CLM-0008)</span></li><li><span class="badge grade-D" title="Documented">D</span> April 1889: Unable to use her legs, by her brother&#39;s letter <span class="muted">(CLM-0010)</span></li><li><span class="badge grade-D" title="Documented">D</span> July 1889: Sick headache of five days <span class="muted">(CLM-0011)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died suddenly early in 1882; one source names bronchial asthma</li><li><span class="badge grade-D" title="Documented">D</span> father: Died in December 1882; cause not recorded in the cited sources</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>One full work-up, explained to her in writing</td><td>2026-04-07</td><td>completed</td><td>Done; no disease of brain, cord, nerve or muscle found</td></tr>
+  <tr><td>Migraine attacks over within a day, with fewer than ten painkiller days a month</td><td>2026-07-07</td><td>completed</td><td>Most attacks over within a day; six painkiller days in the last month</td></tr>
+  <tr><td>Ferritin of 50 ng/mL or more</td><td>2026-10-20</td><td>completed</td><td>62 ng/mL</td></tr>
+  <tr><td>Teach four students each week, and get to the library once a month</td><td>2026-10-20</td><td>completed</td><td>Four students; two library visits in the last month, with the wheelchair</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Neurology consultation: is there a disease of the brain, spinal cord, nerves or muscles behind the legs that give way? MRI, nerve tests and antibodies are arranged before or on that day</td><td>completed</td><td>GL-NICE-NG206-2021, GL-FND-AUSTRALIA-2025, GL-MG-DIAGNOSIS-2021</td></tr>
+  <tr><td>One full work-up, planned together and written down, so that it does not have to be started again each time</td><td>completed</td><td>GL-NICE-NG206-2021, GL-LANCET-PPS-2024</td></tr>
+  <tr><td>Energy plan led by her: a diary of effort and symptoms, rest before she is exhausted, short blocks of activity, no pushing through on a good day, and no fixed increase</td><td>in-progress</td><td>GL-NICE-NG206-2021, GL-CDC-MECFS-CARE</td></tr>
+  <tr><td>Migraine: sumatriptan 50 mg early in an attack, and a limit on days with painkillers</td><td>in-progress</td><td>GL-ICHD-3, GL-AAFP-IHS-2026, GL-FDA-SUMATRIPTAN, GL-FDA-APAP</td></tr>
+  <tr><td>Iron tablet once a day; blood count and ferritin after six weeks and at the four-month review</td><td>completed</td><td>GL-VAUCHER-2012, GL-CMID-2026, GL-FDA-IRON</td></tr>
+  <tr><td>Mood and safety asked about at every full review; written safety plan with the 988 Suicide &amp; Crisis Lifeline</td><td>in-progress</td><td>GL-USPSTF-AB, GL-CDC-MECFS-CARE</td></tr>
+  <tr><td>A plain statement in the chart: the illness is real, its cause is not known, and it is not to be recorded as &#39;all in the mind&#39;. A list of changes that would make us look again</td><td>completed</td><td>GL-LANCET-PPS-2024, GL-NICE-NG206-2021</td></tr>
+  <tr><td>Home physical therapy inside the energy plan: joints, balance and short seated exercises, on days that she chooses</td><td>in-progress</td><td>GL-NICE-NG206-2021, GL-CDC-MECFS-CARE</td></tr>
+  <tr><td>Visits that fit her: 40 minutes, a couch to lie on, every second contact by video</td><td>in-progress</td><td>GL-NICE-NG206-2021</td></tr>
+  <tr><td>Correction after the wrong exercise sheet: the energy plan is page one of every order, and our nurse speaks with the therapist before the first session</td><td>completed</td><td>GL-NICE-NG206-2021</td></tr>
+  <tr><td>Counseling for living with a long illness, six sessions by video; offered as support, not as a cure</td><td>completed</td><td>GL-LANCET-PPS-2024, GL-CDC-MECFS-CARE</td></tr>
+  <tr><td>Ankle brace, seated exercises, and a second handrail on the outside steps</td><td>completed</td><td>GL-AAFP-ANKLE-2025, GL-AAFP-ANKLE-2012, GL-NICE-NG206-2021</td></tr>
+  <tr><td>Lightweight wheelchair for distances, by her own choice, so that her energy goes to the library and not to the way there</td><td>in-progress</td><td>GL-NICE-NG206-2021</td></tr>
+  <tr><td>Review every six months with the same clinician, and at once for a new symptom. New symptoms are examined as new, not put down to the old illness</td><td>scheduled</td><td>GL-NICE-NG206-2021, GL-LANCET-PPS-2024</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-03-10</strong> — First visit: long illness with exhaustion and legs that give way <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-04-07</strong> — Four-week review, with the neurology consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-07-07</strong> — Four-month review of the energy plan, iron and headaches <span class="muted">(ENC-003)</span></li>
+  <li><strong>2026-08-18</strong> — Same-day sick visit <span class="muted">(ENC-004, unscheduled)</span></li>
+  <li><strong>2026-09-15</strong> — Periodic preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-10-20</strong> — Seven-month care-plan review <span class="muted">(ENC-006)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Sick Visit</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Neurology referral</a></li><li><a href="notes/consult-01.md">Neurology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Sick Visit</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Neurology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Neurology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://www.gutenberg.org/ebooks/40307" target="_blank" rel="noreferrer">The Letters of William James, volume 1, edited by his son Henry James (prints passages from the diary of Alice James)</a></td>
+    <td>Atlantic Monthly Press; Project Gutenberg eBook 40307</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.gutenberg.org/ebooks/38776" target="_blank" rel="noreferrer">The Letters of Henry James, volume 1, edited by Percy Lubbock</a></td>
+    <td>Charles Scribner&#39;s Sons; Project Gutenberg eBook 38776</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/james-alice-1848-1892" target="_blank" rel="noreferrer">James, Alice (1848-1892). Women in World History: A Biographical Encyclopedia</a></td>
+    <td>Encyclopedia.com</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://www.lrb.co.uk/the-paper/v03/n14/mary-kay-wilmers/death-and-the-maiden" target="_blank" rel="noreferrer">Wilmers MK. Death and the Maiden. London Review of Books 1981;3(14)</a></td>
+    <td>London Review of Books</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.nybooks.com/articles/1981/01/22/a-family-romance/" target="_blank" rel="noreferrer">Dinnage R. A Family Romance. The New York Review of Books, January 22, 1981</a></td>
+    <td>The New York Review of Books</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://thediaryjunction.blogspot.com/2012/03/geyser-of-emotions.html" target="_blank" rel="noreferrer">Geyser of emotions (dated extracts from the diary of Alice James)</a></td>
+    <td>The Diary Review</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://www.themarginalian.org/2017/08/07/diary-of-alice-james-death/" target="_blank" rel="noreferrer">Popova M. Article on the last months of the diary of Alice James (dated extracts)</a></td>
+    <td>The Marginalian</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://en.wikipedia.org/wiki/Alice_James" target="_blank" rel="noreferrer">Alice James</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://en.wikipedia.org/wiki/Adams-Nervine_Asylum" target="_blank" rel="noreferrer">Adams-Nervine Asylum</a></td>
+    <td>Wikipedia</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://doi.org/10.18061/dsq.v34i3.3917" target="_blank" rel="noreferrer">Rushford-Spence S. &#39;How well one has to be, to be ill!&#39;: Work, Pain, and the Discourse of Neurasthenia in The Diary of Alice James (abstract). Disability Studies Quarterly 2014;34(3)</a></td>
+    <td>The Ohio State University Libraries</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check the choice of symptom codes (R53.82, R29.898) over ME/CFS and functional neurological disorder, the extent of the work-up, iron without anemia, and the ankle sprain treated without an X-ray.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Strongest sources: the letters of her brothers, which print passages of her diary. The diary itself (1934, 1964) and the biography by Strouse could not be opened; extracts and reviews stand in for them.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Her thoughts of suicide in 1878 are told in one factual line, without a method. Her later cancer is history only and is kept out of the intake notes.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI133&amp;title=%5BHR-NI133%5D%20Alice%20James%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI133", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
