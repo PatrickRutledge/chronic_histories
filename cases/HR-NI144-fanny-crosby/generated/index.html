@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fanny Crosby — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Fanny Crosby</h1>
+    <div>Case HR-NI144 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>24 March 1820 – 12 February 1915</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1945-03-24</div>
+        <div class="card"><div class="label">Index visit</div>2026-02-10 at age 80</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI144-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A painful eye in a woman of eighty who has been blind since infancy. A blind eye that hurts deserves the same search for a cause as a seeing one: a numbing drop, dye, pressure, and ultrasound when a scar hides the inside. Treat for comfort, say plainly that no operation can give sight, and respect a person who does not want it. Eye drops are medicines for the whole body: timolol added to metoprolol slows the heart, and a patient who nearly faints at 41 beats a minute goes to hospital. Ask about eye drops in every slow heartbeat. Give medicine labels, blood pressure readings and plans in a form that she can hear, do not assume braille, and make the home safe with a therapist&#39;s visit.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI144&amp;title=%5BHR-NI144%5D%20Fanny%20Crosby%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>24 March 1820</td><td>Born in Putnam County, New York.</td><td>CLM-0001, CLM-0004</td></tr>
+  <tr><td>May 1820</td><td>Inflamed eyes at six weeks, treated with hot poultices; blind afterwards by her own account.</td><td>CLM-0005, CLM-0008, CLM-0009</td></tr>
+  <tr><td>1820 or early 1821</td><td>Her father dies.</td><td>CLM-0002</td></tr>
+  <tr><td>April 1825</td><td>Examined by Valentine Mott in New York: no hope of sight.</td><td>CLM-0006, CLM-0007</td></tr>
+  <tr><td>About 1828</td><td>Makes a verse on being content.</td><td>CLM-0010</td></tr>
+  <tr><td>March 1835</td><td>Enters the New York Institution for the Blind.</td><td>CLM-0011</td></tr>
+  <tr><td>1843 to 1844</td><td>Illness from overwork; recovers in the country.</td><td>CLM-0012</td></tr>
+  <tr><td>Summer of 1849</td><td>Nurses cholera patients.</td><td>CLM-0013</td></tr>
+  <tr><td>1864</td><td>Begins her main work as a hymn writer.</td><td>CLM-0014, CLM-0017</td></tr>
+  <tr><td>2 September 1890</td><td>Her mother dies aged ninety-one.</td><td>CLM-0003</td></tr>
+  <tr><td>Spring of 1900</td><td>Serious illness; moves to Bridgeport.</td><td>CLM-0015, CLM-0016</td></tr>
+  <tr><td>1903</td><td>Writes of her blindness in her Life-Story.</td><td>CLM-0018, CLM-0019</td></tr>
+  <tr><td>2 May 1911</td><td>Speaks in Carnegie Hall at ninety-one.</td><td>CLM-0020</td></tr>
+  <tr><td>12 February 1915</td><td>Died at Bridgeport, Connecticut.</td><td>CLM-0021</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Frances Jane Crosby was born in Putnam County, New York, on 24 March 1820.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/crosby-fanny-1820-1915" target="_blank" rel="noreferrer">Crosby, Fanny (1820-1915)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her father died before she was twelve months old.</strong><div class="muted">No cause of death is given in her own books.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206886" target="_blank" rel="noreferrer">Jackson ST. Fanny Crosby&#39;s Story of Ninety-Four Years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>Her mother died on 2 September 1890, aged ninety-one, after good health until shortly before her death.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206886" target="_blank" rel="noreferrer">Jackson ST. Fanny Crosby&#39;s Story of Ninety-Four Years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>An older woman of her mother&#39;s family reached the age of one hundred and three.</strong><div class="muted">Her three books do not agree on which ancestor it was.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206886" target="_blank" rel="noreferrer">Jackson ST. Fanny Crosby&#39;s Story of Ninety-Four Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>By her own account her eyes became inflamed when she was six weeks old. The family physician was away, a stranger advised hot poultices, and these &#39;ultimately destroyed the sense of sight&#39;.</strong><div class="muted">That she told it so is certain. She could know it only from others. Whether the poultices were the cause is disputed.</div></td>
+    <td>disputed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206886" target="_blank" rel="noreferrer">Jackson ST. Fanny Crosby&#39;s Story of Ninety-Four Years</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In April 1825, just after her fifth birthday, the surgeons Valentine Mott and Delafield examined her eyes in New York and gave no hope of sight.</strong><div class="muted">She wrote that they blamed the early treatment. No report by either surgeon was seen.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As a child, and still at the age of twenty-three, she could tell light and very bright colors, but no objects: on the Hudson at sunset in 1825 and at Niagara Falls in the summer of 1843.</strong><div class="muted">Many accounts call her wholly blind from six weeks. By her own books she kept some perception of light as a young woman.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>She could have been born blind, with the loss noticed only when her eyes were inflamed.</strong><div class="muted">The biographies were not opened. No examination of her eyes with modern means exists.</div></td>
+    <td>possible</td>
+    <td><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Scars on the front of both eyes could explain her blindness.</strong><div class="muted">One popular page speaks of scarring. No description of her corneas by a physician was found. The modern record uses scarred corneas for teaching.</div></td>
+    <td>possible</td>
+    <td><a href="https://christianhistoryinstitute.org/dailystory/permalink/blind-fanny-crosby-wrote-hymns-we-treasure" target="_blank" rel="noreferrer">Blind Fanny Crosby Wrote Hymns We Treasure</a> <span class="relationship">derived_from</span><br><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">derived_from</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At eight or nine she made a verse: &#39;Oh, what a happy soul I am, although I cannot see, I am resolved that in this world contented I will be&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://christianhistoryinstitute.org/dailystory/permalink/blind-fanny-crosby-wrote-hymns-we-treasure" target="_blank" rel="noreferrer">Blind Fanny Crosby Wrote Hymns We Treasure</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She entered the New York Institution for the Blind in March 1835. The pupils read from raised letters, but she wrote that years of knitting had left her fingers &#39;not adapted to learning how to read by such means&#39;.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From the autumn of 1843 she was ill from overwork and lack of sleep. Her physician, J. W. G. Clements, sent her to the country in the summer of 1844 with advice to rest and to drink milk, and she came back in good health.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She stayed in the Institution during the cholera of 1849 and nursed the sick. One day she felt symptoms herself, took many pills of mercury and opium, and was well the next morning.</strong><div class="muted">Whether she really had cholera cannot be known.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She worked as a teacher at the Institution until her marriage in 1858, wrote several thousand hymns from 1864 on, and for decades visited the city missions of New York.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/crosby-fanny-1820-1915" target="_blank" rel="noreferrer">Crosby, Fanny (1820-1915)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1900 a serious illness made her give up her home in Brooklyn and move in May to her relatives in Bridgeport, Connecticut.</strong><div class="muted">She does not name the illness in either book.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The illness of 1900 was a heart condition of some months, and she also still felt the effects of a fall.</strong><div class="muted">The biography was not opened. The kind of heart trouble and the kind of injury are not known.</div></td>
+    <td>probable</td>
+    <td><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She was hardly ever idle: wherever she went she had her knitting, and friends read to her.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/cu31924022206886" target="_blank" rel="noreferrer">Jackson ST. Fanny Crosby&#39;s Story of Ninety-Four Years</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1903 she wrote that in later years even the power to perceive light and color had left her.</strong><div class="muted">When and why this happened is not recorded.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1903 she wrote: &#39;if perfect earthly sight were offered me to-morrow, I would not accept it&#39;, and that hearing, taste, smell and touch were as keen as ever at eighty-three.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1906 she wrote that the reports of her failing health were not true. In May 1911, at ninety-one, she spoke before 5,000 people in Carnegie Hall.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>She died at Bridgeport on 12 February 1915, aged ninety-four, of arteriosclerosis and a cerebral hemorrhage.</strong><div class="muted">The accounts differ on whether she had been ill for months.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/crosby-fanny-1820-1915" target="_blank" rel="noreferrer">Crosby, Fanny (1820-1915)</a> <span class="relationship">supports</span><br><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/cu31924022206886" target="_blank" rel="noreferrer">Jackson ST. Fanny Crosby&#39;s Story of Ninety-Four Years</a> <span class="relationship">context</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Blind in both eyes since infancy; no light seen with either eye</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0005, CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Scarred corneas in both eyes since infancy</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Painful, watering left eye for three months; cause being sought</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>A fall in the year before the first visit, and new rooms to learn by heart</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0016</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Calcium layer on the scarred left cornea (band keratopathy)</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Raised pressure in the blind left eye, from the old scarring</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Very slow heartbeat with near-fainting, on timolol eye drops and metoprolol together</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.8 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>74 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.4 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13 g/dL<div class="muted">Reference 12-16 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Thyrotropin [Units/volume] in Serum or Plasma</td>
+    <td>2.1 mIU/L<div class="muted">Reference 0.5-4 mIU/L</div></td>
+    <td>http://loinc.org · 3016-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Albumin/Creatinine [Mass Ratio] in Urine</td>
+    <td>14 mg/g<div class="muted">Reference &lt;=30 mg/g</div></td>
+    <td>http://loinc.org · 9318-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-10</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-17</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-17</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>6</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-17</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>34 mmHg (high)<div class="muted">Reference 10 to 21; approximate through a scarred cornea</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-17</td>
+    <td>Right eye Intraocular pressure</td>
+    <td>15 mmHg<div class="muted">Reference 10 to 21; approximate through a scarred cornea</div></td>
+    <td>http://loinc.org · 79892-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-26</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-26</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.6 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-26</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.86 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-02-26</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>68 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-03-31</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>23 mmHg (high)<div class="muted">Reference 10 to 21; approximate through a scarred cornea</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-09</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.82 mg/dL<div class="muted">Reference 0.5-1.1 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>72 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-14</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>0</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>0</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-13</td>
+    <td>Left eye Intraocular pressure</td>
+    <td>21 mmHg<div class="muted">Reference 10 to 21; approximate through a scarred cornea</div></td>
+    <td>http://loinc.org · 79893-4</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-02-10</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body weight</td><td>47 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Systolic blood pressure</td><td>156 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Heart rate</td><td>62 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Body weight</td><td>47.1 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Body mass index (BMI) [Ratio]</td><td>20.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Systolic blood pressure</td><td>152 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Heart rate</td><td>61 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Body weight</td><td>46.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Body mass index (BMI) [Ratio]</td><td>20.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Systolic blood pressure</td><td>104 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Diastolic blood pressure</td><td>52 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Heart rate</td><td>41 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Body temperature</td><td>36.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-02-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>96 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body weight</td><td>46.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body mass index (BMI) [Ratio]</td><td>20.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Systolic blood pressure</td><td>158 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-03-31</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body weight</td><td>47.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body mass index (BMI) [Ratio]</td><td>21 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Systolic blood pressure</td><td>146 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-09</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body weight</td><td>47.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body mass index (BMI) [Ratio]</td><td>21.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Systolic blood pressure</td><td>132 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Diastolic blood pressure</td><td>72 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-14</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body height</td><td>150 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body weight</td><td>47.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body mass index (BMI) [Ratio]</td><td>21.3 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Diastolic blood pressure</td><td>70 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Heart rate</td><td>70 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Hymn writer and mission worker. Composes in her head, often several hymns at a time, and dictates them. Travels to speak in churches and missions</li><li><span class="badge grade-S" title="Synthetic">S</span> Reads by listening. Learned raised letters at school, but years of knitting made her fingertips poor readers; does not read braille. Cannot use printed papers or screens</li><li><span class="badge grade-S" title="Synthetic">S</span> Wants to be spoken to directly, by name, and told before she is touched. Takes an offered arm; does not like to be pushed or pitied</li><li><span class="badge grade-S" title="Synthetic">S</span> Content with her blindness and does not wish for sight. Wants comfort, clear words and her work</li><li><span class="badge grade-S" title="Synthetic">S</span> Methodist; prays before she begins to write. Her faith rules out no treatment</li><li><span class="badge grade-S" title="Synthetic">S</span> Moved to Bridgeport in the year before the first visit. Shares a second-floor apartment with a housemate, who reads the mail aloud. Two steps in the hall, gas stove</li><li><span class="badge grade-S" title="Synthetic">S</span> Never smoked. No alcohol, no other drugs. Knits every day</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent in washing, dressing, eating and paying bills by telephone. Goes out with a companion or a white cane. Cooks simple meals</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Bright and quick, jokes, remembers every word said to her. Worried about the eye because it stops her composing. No thoughts of harming herself</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Metoprolol succinate 50 mg long-acting tablet, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Carboxymethylcellulose 0.5 percent eye drops, left eye, four times a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets, two if the eye hurts</li><li><span class="badge grade-S" title="Synthetic">S</span> Latanoprost 0.005 percent eye drops, left eye, each evening</li><li><span class="badge grade-S" title="Synthetic">S</span> Timolol 0.25 percent eye drops, left eye, twice a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Dorzolamide 2 percent eye drops, left eye, three times a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Ofloxacin 0.3 percent eye drops, left eye, for one week</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 2.5 mg tablet, one each morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Amlodipine 5 mg tablet, one each morning</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: regular rhythm, 62 beats a minute, normal conduction</li><li><span class="badge grade-S" title="Synthetic">S</span> Slit lamp examination of both eyes: old scars on both corneas, a gray calcium layer with a raw spot on the left</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of both eyes: no growth, retina attached, the optic nerves deeply hollowed</li><li><span class="badge grade-S" title="Synthetic">S</span> Electrocardiogram: 41 beats a minute, slightly slow conduction, no dropped beats</li><li><span class="badge grade-S" title="Synthetic">S</span> Admission to the hospital by ambulance for a very slow heartbeat</li><li><span class="badge grade-S" title="Synthetic">S</span> Heart monitoring in the hospital for two days: rate back above 60, no pauses</li><li><span class="badge grade-S" title="Synthetic">S</span> Loose surface removed and calcium dissolved from the left cornea with EDTA drops</li><li><span class="badge grade-S" title="Synthetic">S</span> Soft lens placed on the left eye as a dressing, for one week</li><li><span class="badge grade-S" title="Synthetic">S</span> Home visit by the occupational therapist</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2021-04-12: Shingles vaccine, first dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2021-08-16: Shingles vaccine, second dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2021-04-12: Tdap vaccine</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-06-09: Pneumococcal vaccine (PCV20)</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-09-08: RSV vaccine, single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-13: Influenza vaccine, high dose, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> May 1820: Inflamed eyes at six weeks of age, treated with hot poultices, and blind afterwards by her own account <span class="muted">(CLM-0005, CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> Until at least 1843: Some light and bright color still seen as a child and as a young woman <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1843 to 1844: Months of weakness from overwork and lack of sleep; recovered with rest <span class="muted">(CLM-0012)</span></li><li><span class="badge grade-D" title="Documented">D</span> Summer of 1849: One day of symptoms like cholera while she nursed cholera patients; well the next morning <span class="muted">(CLM-0013)</span></li><li><span class="badge grade-D" title="Documented">D</span> Spring of 1900: A serious illness, reported as a heart condition of some months, and a fall; the kind of each is not recorded in the cited source <span class="muted">(CLM-0015, CLM-0016)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died when she was a baby; cause not recorded in the cited source</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died at 91 after good health; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Eye pain of 2 or less out of 10, so that she can work</td><td>2026-03-31</td><td>completed</td><td>1 out of 10 three weeks after the eye procedure</td></tr>
+  <tr><td>Blood pressure below 130/80 mm Hg on the meter that speaks, without dizziness</td><td>2026-10-13</td><td>completed</td><td>Home average 127/71 mm Hg, not dizzy</td></tr>
+  <tr><td>No fall</td><td>2026-10-13</td><td>completed</td><td>None since the first visit; one near-fall in the winter</td></tr>
+  <tr><td>Knows each medicine by touch, by its spoken label and by heart</td><td>2026-10-13</td><td>completed</td><td>Names all three without help, with dose and purpose</td></tr>
+  <tr><td>Go on writing, dictating and speaking in public</td><td>2026-10-13</td><td>completed</td><td>Spoke in four churches and a mission since the summer</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Ophthalmology consultation within a week: where the pain comes from, whether anything dangerous hides behind the scar, and how to make the eye comfortable</td><td>completed</td><td>GL-BPE-2013, GL-BPE-2021</td></tr>
+  <tr><td>Lubricating drops four times a day from single-use vials, and acetaminophen for bad hours</td><td>in-progress</td><td>GL-BPE-2021, GL-FDA-CMC, GL-FDA-APAP</td></tr>
+  <tr><td>Everything she takes carries a label she can hear. The clinic reads papers aloud to her and records them; no printed sheet alone</td><td>in-progress</td><td>GL-ACCESS-RX, GL-ADA-COMM</td></tr>
+  <tr><td>A blood pressure meter that speaks, morning and evening for a week before each review</td><td>in-progress</td><td>GL-CMID-2026</td></tr>
+  <tr><td>Home visit by an occupational therapist to find what could make her trip or bump her head</td><td>completed</td><td>GL-VIP-2005, GL-STEADI</td></tr>
+  <tr><td>Clean the left cornea of calcium in the eye clinic in three weeks, for comfort and not for sight</td><td>completed</td><td>GL-EDTA-2018, GL-BPE-2013</td></tr>
+  <tr><td>One pressure-lowering eye drop at most, and never a beta-blocker drop such as timolol while she takes metoprolol</td><td>completed</td><td>GL-BPE-2013, GL-FDA-TIM, GL-FDA-LAT</td></tr>
+  <tr><td>To the hospital by ambulance for a pulse of 41 with a near-faint; timolol drops and metoprolol both stop</td><td>completed</td><td>GL-FDA-TIM, GL-FDA-MET, GL-TIMOLOL-2020, GL-TIMOLOL-2015</td></tr>
+  <tr><td>One medicine list for all: she carries it as a recording and in her memory, and every clinic and pharmacy hears it before a new medicine; no beta-blocker, as a tablet or as an eye drop</td><td>in-progress</td><td>GL-ACCESS-RX, GL-ADA-COMM, GL-FDA-TIM</td></tr>
+  <tr><td>Amlodipine 2.5 mg each morning in place of metoprolol, raised only if the home readings ask for it</td><td>completed</td><td>GL-FDA-AML, GL-CMID-2026</td></tr>
+  <tr><td>Amlodipine 5 mg each morning</td><td>in-progress</td><td>GL-FDA-AML, GL-CMID-2026</td></tr>
+  <tr><td>Eye clinic every six months while the eye is quiet, and within a day if it hurts or discharges</td><td>in-progress</td><td>GL-BPE-2013, GL-EDTA-2018</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-02-10</strong> — New-patient visit: a painful left eye in a woman who has been blind since infancy <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-02-17</strong> — One-week review, with the ophthalmology consultation the same day <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-02-26</strong> — Same-day sick visit <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>2026-03-31</strong> — Seven-week review: eye comfort, blood pressure and safety at home <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-06-09</strong> — Annual wellness visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-07-14</strong> — Summer review: blood pressure and eye comfort <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-13</strong> — Autumn care-plan review <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Ophthalmology referral</a></li><li><a href="notes/consult-01.md">Ophthalmology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Follow-up)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Ophthalmology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Ophthalmology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://archive.org/details/memoriesofeighty00cros" target="_blank" rel="noreferrer">Crosby FJ. Memories of Eighty Years</a></td>
+    <td>James H. Earle and Company, Boston; scan at the Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://archive.org/details/cu31924022206894" target="_blank" rel="noreferrer">Crosby F. Fanny Crosby&#39;s Life-Story, by Herself</a></td>
+    <td>Every Where Publishing Company, New York; scan at the Internet Archive</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://archive.org/details/cu31924022206886" target="_blank" rel="noreferrer">Jackson ST. Fanny Crosby&#39;s Story of Ninety-Four Years</a></td>
+    <td>Fleming H. Revell Company, New York; scan at the Internet Archive</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://en.wikipedia.org/wiki/Fanny_Crosby" target="_blank" rel="noreferrer">Fanny Crosby</a></td>
+    <td>Wikipedia</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/crosby-fanny-1820-1915" target="_blank" rel="noreferrer">Crosby, Fanny (1820-1915)</a></td>
+    <td>Encyclopedia.com, from Women in World History</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://christianhistoryinstitute.org/dailystory/permalink/blind-fanny-crosby-wrote-hymns-we-treasure" target="_blank" rel="noreferrer">Blind Fanny Crosby Wrote Hymns We Treasure</a></td>
+    <td>Christian History Institute</td>
+    <td>biography</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check first that metoprolol was stopped at once and not restarted after the slow heartbeat, then the choice of eye drops, antibiotic drops after the EDTA cleaning, and the blood pressure goal at 81.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Her blindness from infancy is documented; its cause is disputed. Scarred corneas, calcium, eye pressure, high blood pressure and the slow heartbeat are synthetic. The heart illness and the fall of 1900 rest on an encyclopedia page that cites a biography we did not open.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Her blindness is described without pity, and her faith with respect.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI144&amp;title=%5BHR-NI144%5D%20Fanny%20Crosby%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI144", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
