@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heinrich Schliemann — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <div class="banner">True-date frame: synthetic events are moved into the patient&#39;s historical lifetime. Codes, instruments, and treatments remain modern and are anachronistic.</div>
+  <header>
+    <img class="seal" src="../../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Heinrich Schliemann</h1>
+    <div>Case HR-NI146-TD · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>6 January 1822 – 26 December 1890</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1822-01-06</div>
+        <div class="card"><div class="label">Index visit</div>1890-02-10 at age 68</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI146-SYN-TD</div>
+      </div>
+      <p><strong>Teaching objective:</strong> A running ear with a new headache or lost words is an emergency, even without high fever: hospital, a scan the same day, pus drained and sampled, then weeks of antibiotics and an operation on the ear. In a man of many languages: test speech in more than one language, obtain consent in the one that works best, and check every hand-over to treatment at home. Know that a seizure may come months later, and find a safe way back to the sea instead of a ban he will not keep. The modern episode is synthetic; his bony ear growths, discharge, hearing loss and sea bathing are documented.</p>
+      <div class="downloads">
+        <a href="../../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI146-TD&amp;title=%5BHR-NI146-TD%5D%20Heinrich%20Schliemann%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>6 January 1822</td><td>Born in Neubukow, Mecklenburg.</td><td>CLM-0001</td></tr>
+  <tr><td>1831</td><td>His mother dies.</td><td>CLM-0002</td></tr>
+  <tr><td>1841</td><td>Hurts his chest lifting a cask and spits blood.</td><td>CLM-0003, CLM-0004</td></tr>
+  <tr><td>1842 to 1856</td><td>Learns one language after another.</td><td>CLM-0005</td></tr>
+  <tr><td>Early 1850s</td><td>Severe fevers in the Americas.</td><td>CLM-0006, CLM-0007</td></tr>
+  <tr><td>11 March 1865</td><td>First operation on the left ear, in Batavia.</td><td>CLM-0009</td></tr>
+  <tr><td>From 1871</td><td>Digs at Hissarlik and later at Mycenae.</td><td>CLM-0008, CLM-0010</td></tr>
+  <tr><td>1877</td><td>An ear specialist finds bony growths in the canals and forbids cold bathing.</td><td>CLM-0011, CLM-0012, CLM-0015</td></tr>
+  <tr><td>Summer of 1882</td><td>Malaria at Hissarlik.</td><td>CLM-0013</td></tr>
+  <tr><td>1888</td><td>Sudden deafness and ear pain, which pass.</td><td>CLM-0014</td></tr>
+  <tr><td>Early 1890</td><td>Advised to think of an operation.</td><td>CLM-0016</td></tr>
+  <tr><td>May and June 1890</td><td>Sees an ear doctor in Constantinople during his last season at Hissarlik.</td><td>CLM-0017, CLM-0018</td></tr>
+  <tr><td>13 November 1890</td><td>Both ears are operated on in Halle.</td><td>CLM-0019, CLM-0020</td></tr>
+  <tr><td>10 December 1890</td><td>Leaves the clinic against advice.</td><td>CLM-0021</td></tr>
+  <tr><td>26 December 1890</td><td>Dies in Naples at 68.</td><td>CLM-0022, CLM-0023</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born in Neubukow in Mecklenburg on 6 January 1822, the son of a Protestant minister.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/schliemann-heinrich" target="_blank" rel="noreferrer">Schliemann, Heinrich</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His mother died when he was nine. He had six brothers and sisters.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/ilioscitycountry00schl" target="_blank" rel="noreferrer">Ilios: the city and country of the Trojans, by Heinrich Schliemann</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>At nineteen, as a grocer&#39;s apprentice, he lifted a cask that was too heavy for him, hurt his chest and spat blood. He lost his place over it.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/ilioscitycountry00schl" target="_blank" rel="noreferrer">Ilios: the city and country of the Trojans, by Heinrich Schliemann</a> <span class="relationship">supports</span><br><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Some medical authors write that he had tuberculosis as a young man.</strong><div class="muted">A fear that he wrote down is not a diagnosis.</div></td>
+    <td>disputed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">disputes</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He learned at least fifteen languages. He wrote that six weeks were enough for Russian and six for modern Greek.</strong><div class="muted">The speed is his own account.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/ilioscitycountry00schl" target="_blank" rel="noreferrer">Ilios: the city and country of the Trojans, by Heinrich Schliemann</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the years before 1871 a fever that he caught in the marshes of Nicaragua brought him, in his words, to &#39;the point of death&#39;. A German physician in New York treated him with a large dose of quinine.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/troyanditsremain45190gut" target="_blank" rel="noreferrer">Troy and Its Remains, by Heinrich Schliemann, edited by Philip Smith</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>He had a severe fever in California in the early 1850s. Its kind is not settled.</strong><div class="muted">Two medical papers give two different diseases after his biographers.</div></td>
+    <td>disputed</td>
+    <td><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">context</span><br><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From his youth he took cold baths for his health, in the sea whenever he could, in all seasons. At Hissarlik he rode to the Hellespont every morning before sunrise to bathe.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/trojaresultslat01saycgoog" target="_blank" rel="noreferrer">Troja: results of the latest researches and discoveries on the site of Homer&#39;s Troy, by Heinrich Schliemann</a> <span class="relationship">supports</span><br><a href="https://archive.org/details/ilioscitycountry00schl" target="_blank" rel="noreferrer">Ilios: the city and country of the Trojans, by Heinrich Schliemann</a> <span class="relationship">supports</span><br><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1865 his diary notes discharge from the ear, pain and deafness. Ear washes with zinc, prescribed by von Tröltsch in Würzburg, had not helped. On 11 March 1865 a doctor in Batavia, now Jakarta, removed granulations from his left ear.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He dug at Hissarlik in Turkey from 1871 and at Mycenae in 1876. The Ottoman state took him to court over the finds of 1873, which he had taken out of the country.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10616982/" target="_blank" rel="noreferrer">Virchow and Troy (PMID 37062968)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>From the age of about 54 his ear pain grew worse. His hearing failed step by step, and he had burning headaches.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/17943298/" target="_blank" rel="noreferrer">The otologic problem and death of Heinrich Schliemann, by C. Skoulakis and others (PMID 17943298)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1877 von Tröltsch found large bony growths in his ear canals and told him to give up cold bathing. He went on bathing.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1882 malaria kept him from his weather records at Hissarlik.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://archive.org/details/trojaresultslat01saycgoog" target="_blank" rel="noreferrer">Troja: results of the latest researches and discoveries on the site of Homer&#39;s Troy, by Heinrich Schliemann</a> <span class="relationship">supports</span><br><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1888 he lost his hearing suddenly and had violent ear pain. His friend Rudolf Virchow found the ear canal swollen shut. After some days it passed.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Long bathing in cold water caused the bony growths in his ears.</strong><div class="muted">The link is accepted in general. For him it is an inference.</div></td>
+    <td>probable</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1890 Virchow advised him to think of an operation and named Hermann Schwartze in Halle.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 19 May 1890 a doctor in Constantinople, now Istanbul, counted four bony growths in the left ear canal and two in the right. He called the operation dangerous, advised one side at a time, and asked for six weeks of rest.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 1 June 1890 he noted a gurgling in his ear, and after it his hearing and the ringing were better.</strong><div class="muted">The authors take it as a sign of middle ear disease, possibly with a hole in the eardrum.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 13 November 1890 Schwartze operated on both ears in Halle, under chloroform, for an hour and three quarters. By his letters, three growths were taken from the right ear; those in the left were huge, and a part of the outer ear had to be cut to reach them.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>He had a cholesteatoma in the left ear.</strong><div class="muted">Possible, and no longer provable.</div></td>
+    <td>disputed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">context</span><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10616982/" target="_blank" rel="noreferrer">Virchow and Troy (PMID 37062968)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On the tenth day after the operation pus and severe pain came back in the left ear. On 10 December 1890 he left the clinic against advice.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In Naples at Christmas 1890 he collapsed in the street and could not speak. Paralysis of the right side followed, and pus ran from the left ear when it was opened. He died on 26 December 1890, aged 68. No autopsy is recorded.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/schliemann-heinrich" target="_blank" rel="noreferrer">Schliemann, Heinrich</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>An abscess in the left temporal lobe of the brain, spread from the ear, caused his death.</strong><div class="muted">Lost speech and right-sided paralysis point to the left side of the brain. Nobody looked inside.</div></td>
+    <td>probable</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/17943298/" target="_blank" rel="noreferrer">The otologic problem and death of Heinrich Schliemann, by C. Skoulakis and others (PMID 17943298)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/9711517/" target="_blank" rel="noreferrer">Troy, Mycenae, and the otologic demise of Herr Heinrich Schliemann, by M. Yardley and J. Rutka (PMID 9711517)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/333214/" target="_blank" rel="noreferrer">The operation and death of Henry Schliemann, by F. H. McGovern (PMID 333214)</a> <span class="relationship">supports</span><br><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a> <span class="relationship">supports</span><br><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Bony growths in both ear canals from cold water: at the first visit the left canal almost closed, the right one narrowed</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0012, CLM-0015</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Foul discharge from the left ear, on and off for years; the eardrum cannot be seen and the cause is not known</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0009</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>New headache on the left side for nine days before the first visit, worse when lying down</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Trouble finding words, with words of several languages mixed, since five days before the first visit</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hearing loss in both ears, worse on the left, not yet measured</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011, CLM-0014</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Abscess in the left temporal lobe of the brain, 31 by 26 mm, spread from the left ear</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cholesteatoma of the left ear, in the attic and the mastoid, with a hole in the bone under the brain</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Hearing loss of mixed type in both ears: average 72 dB left and 37 dB right when first measured</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Spell of three minutes without speech, with twitching of the right hand</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Epilepsy with focal seizures, from the scar in the left temporal lobe</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>13.1 10*3/uL (high)<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.4 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>388 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>135 mmol/L (low)<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.98 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>84 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>5.2 mg/dL (high)<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-02-10</td>
+    <td>Hemoglobin A1c/Hemoglobin.total in Blood</td>
+    <td>5.4%<div class="muted">Reference 4-5.6%</div></td>
+    <td>http://loinc.org · 4548-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>6.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>13.6 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>312 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.02 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>80 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>28 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-03-17</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.8 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>14.2 g/dL<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>246 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>C reactive protein [Mass/volume] in Serum or Plasma</td>
+    <td>0.3 mg/dL<div class="muted">Reference &lt;=0.8 mg/dL</div></td>
+    <td>http://loinc.org · 1988-5</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - right --250 Hz</td>
+    <td>30 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 91374-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - right --500 Hz</td>
+    <td>30 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89025-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - right --1000 Hz</td>
+    <td>35 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89017-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - right --2000 Hz</td>
+    <td>45 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89019-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - right --4000 Hz</td>
+    <td>65 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89023-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - left --250 Hz</td>
+    <td>60 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 91375-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - left --500 Hz</td>
+    <td>55 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89024-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - left --1000 Hz</td>
+    <td>55 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89016-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - left --2000 Hz</td>
+    <td>60 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89018-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-05-12</td>
+    <td>Hearing threshold Ear - left --4000 Hz</td>
+    <td>80 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89022-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-06-23</td>
+    <td>Glucose [Mass/volume] in Capillary blood by Glucometer</td>
+    <td>94 mg/dL<div class="muted">Reference 70-99 mg/dL</div></td>
+    <td>http://loinc.org · 41653-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>82 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Cholesterol [Mass/volume] in Serum or Plasma</td>
+    <td>186 mg/dL<div class="muted">Reference &lt;=200 mg/dL</div></td>
+    <td>http://loinc.org · 2093-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Cholesterol in HDL [Mass/volume] in Serum or Plasma</td>
+    <td>54 mg/dL<div class="muted">Reference &gt;=40 mg/dL</div></td>
+    <td>http://loinc.org · 2085-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Triglyceride [Mass/volume] in Serum or Plasma</td>
+    <td>90 mg/dL<div class="muted">Reference &lt;=150 mg/dL</div></td>
+    <td>http://loinc.org · 2571-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-08-11</td>
+    <td>Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation</td>
+    <td>114 mg/dL (high)<div class="muted">Reference &lt;=100 mg/dL</div></td>
+    <td>http://loinc.org · 13457-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - right --250 Hz</td>
+    <td>30 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 91374-9</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - right --500 Hz</td>
+    <td>30 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89025-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - right --1000 Hz</td>
+    <td>35 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89017-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - right --2000 Hz</td>
+    <td>45 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89019-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - right --4000 Hz</td>
+    <td>65 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89023-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - left --250 Hz</td>
+    <td>55 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 91375-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - left --500 Hz</td>
+    <td>50 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89024-4</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - left --1000 Hz</td>
+    <td>55 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89016-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - left --2000 Hz</td>
+    <td>60 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89018-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>1890-10-20</td>
+    <td>Hearing threshold Ear - left --4000 Hz</td>
+    <td>80 dB (high)<div class="muted">Reference 20 dB or better is normal hearing</div></td>
+    <td>http://loinc.org · 89022-8</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>1890-02-10</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Body weight</td><td>66.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Body mass index (BMI) [Ratio]</td><td>23.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Systolic blood pressure</td><td>152 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Diastolic blood pressure</td><td>86 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Body temperature</td><td>37.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-10</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Body weight</td><td>66.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Body mass index (BMI) [Ratio]</td><td>23.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Respiratory rate</td><td>15 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Body temperature</td><td>37.4 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-02-11</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Body weight</td><td>64.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Body mass index (BMI) [Ratio]</td><td>23 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Heart rate</td><td>72 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-03-17</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body weight</td><td>66.5 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body mass index (BMI) [Ratio]</td><td>23.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Diastolic blood pressure</td><td>78 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-05-12</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Body weight</td><td>66.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Body mass index (BMI) [Ratio]</td><td>23.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Systolic blood pressure</td><td>142 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Diastolic blood pressure</td><td>84 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Heart rate</td><td>88 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-06-23</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Body weight</td><td>67 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Body mass index (BMI) [Ratio]</td><td>23.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Heart rate</td><td>66 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-08-11</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Body height</td><td>168 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Body weight</td><td>67.3 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Body mass index (BMI) [Ratio]</td><td>23.8 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Heart rate</td><td>64 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Respiratory rate</td><td>14 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>1890-10-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Work: made his money as a merchant and no longer trades. Pays for excavations and directs them himself, for months at a time, in the sun, on ladders and at the edge of trenches</li><li><span class="badge grade-S" title="Synthetic">S</span> Sea bathing: every day since his youth, winter included, before sunrise; rides to the beach on his own horse. Was told years ago to give it up for the sake of his ears, and did not</li><li><span class="badge grade-S" title="Synthetic">S</span> Languages: German first. Works every day in English, French and Greek, reads and writes many more. Speaks English at visits by his own choice; a German interpreter is booked whenever something must be decided</li><li><span class="badge grade-S" title="Synthetic">S</span> Home: a large house with a housekeeper and a secretary, both paid. Opens his own letters and wants to hear results himself. Has given up driving</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: a glass of wine with supper. No other drugs</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Independent, and proud of it. In company he turns his right ear and misses what is said on his left. Since five days before the first visit his secretary finishes his sentences, which annoys him</li><li><span class="badge grade-S" title="Synthetic">S</span> First visit. Left ear: canal closed to a slit by smooth, hard swellings under the skin, thick foul pus between them, eardrum not seen; pressing the front of the ear hurts little, pressing behind it hurts more. Right ear: two smaller swellings, lower half of the eardrum normal. A tuning fork on the forehead is heard on the left. Throat and teeth normal. Neck supple. Face equal, pupils equal, eye movements full; he misses fingers in the upper right field. The right arm drifts down a little when both are held out; grip equal, walking steady. Heart regular, lungs clear</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Awake, courteous, impatient. Knows the date, the place and why he came. Talks fluently, with wrong or missing nouns: says &#39;the thing for the earth&#39; for a spade, then the Greek word, and does not notice. Follows two-step orders, slips at three steps. Repeats sentences well in German and with slips in English. Can say in German what the doctor proposes, what may happen without it, and what he chooses</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy; has taken penicillin without trouble</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Ceftriaxone 2 g into a vein every 12 hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Metronidazole 500 mg into a vein every 8 hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Metronidazole 500 mg tablets, one every 8 hours; no alcohol</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets, two every 6 hours as needed for pain, no more than six tablets a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Levetiracetam 500 mg tablets, one in the morning and one in the evening</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Naming test at the desk, twenty pictures: 14 named in English, 18 in German; five words came out in Greek or Russian without his noticing</li><li><span class="badge grade-S" title="Synthetic">S</span> Visual fields tested with moving fingers: twice missed on the upper right, with each eye</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain with contrast and pictures of the veins: abscess of 31 by 26 mm in the left temporal lobe with a thin bright rim and swelling around it; the large vein beside the ear open; a sac that lights up on the diffusion pictures in the left attic and mastoid</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of both temporal bones: four bony growths in the left canal and two in the right; the left attic and mastoid worn out by soft tissue; a hole of 6 mm in the bone between ear and brain; the right middle ear clear</li><li><span class="badge grade-S" title="Synthetic">S</span> Abscess of the brain emptied with a needle through a small hole in the skull, under general anesthesia: 14 mL of foul pus, sent to the laboratory</li><li><span class="badge grade-S" title="Synthetic">S</span> Hospital stay after the operation, first on the neurosurgical and then on the ear ward</li><li><span class="badge grade-S" title="Synthetic">S</span> Culture of the pus: Proteus mirabilis and anaerobic rods, both sensitive to the two antibiotics</li><li><span class="badge grade-S" title="Synthetic">S</span> Speech and language therapy in English and German, daily in hospital, then twice a week</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing test at the bedside, air and bone: left average 72 dB by air and 31 dB by bone; right 37 dB by air and 28 dB by bone</li><li><span class="badge grade-S" title="Synthetic">S</span> Left ear operation under general anesthesia: cholesteatoma removed from attic and mastoid, the back wall of the ear canal taken down, the hole toward the brain closed with cartilage and a muscle skin; the facial nerve watched and unharmed</li><li><span class="badge grade-S" title="Synthetic">S</span> Four bony growths of the left ear canal removed in the same operation</li><li><span class="badge grade-S" title="Synthetic">S</span> PICC line in the right arm for the antibiotic at home; removed whole on the last day of treatment</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain with contrast: abscess down to 14 mm</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain with contrast before the end of treatment: a thin ring of 7 mm, no swelling</li><li><span class="badge grade-S" title="Synthetic">S</span> Visual fields by machine: full in both eyes</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing test, air and bone, twelve weeks after the ear operation: left average 57 dB by air and 31 dB by bone; right 37 dB by air and 28 dB by bone</li><li><span class="badge grade-S" title="Synthetic">S</span> Naming test, twenty pictures: all named in English and in German, rare words slowly</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain with contrast: small scar where the abscess was; no new abscess, no bleeding</li><li><span class="badge grade-S" title="Synthetic">S</span> Electroencephalogram: slow waves and single sharp waves over the left temple</li><li><span class="badge grade-S" title="Synthetic">S</span> Two hearing aids fitted, the left one with an open mold so that the cavity stays aired</li><li><span class="badge grade-S" title="Synthetic">S</span> Two swimming plugs made to measure from a print of each ear canal</li><li><span class="badge grade-S" title="Synthetic">S</span> Hepatitis C antibody: negative</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> Stool test for hidden blood (FIT): negative</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the brain and ears with contrast and diffusion pictures: scar only; no cholesteatoma seen</li><li><span class="badge grade-S" title="Synthetic">S</span> Left ear examined and cleaned under the microscope: dry cavity, all corners seen</li><li><span class="badge grade-S" title="Synthetic">S</span> Hearing test, air and bone: left average 55 dB by air, right 37 dB by air; both unchanged by bone</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 1890-05-12: Pneumococcal conjugate vaccine (PCV21), one dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1890-08-11: Shingles vaccine, first dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1890-10-20: Shingles vaccine, second dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 1890-10-20: Influenza vaccine, high dose, this season</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> 1841: Blood spat after lifting a heavy cask at nineteen; cause not recorded in the cited source <span class="muted">(CLM-0003)</span></li><li><span class="badge grade-D" title="Documented">D</span> Before 1871: Severe fever caught in Nicaragua, treated with quinine <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 11 March 1865: Granulations removed from the left ear <span class="muted">(CLM-0009)</span></li><li><span class="badge grade-D" title="Documented">D</span> Summer of 1882: Malaria <span class="muted">(CLM-0013)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1888: Sudden hearing loss and ear pain with a canal swollen shut; passed after some days <span class="muted">(CLM-0014)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> mother: Died when he was nine; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>Finish the whole treatment for the infection</td><td>1890-05-12</td><td>completed</td><td>Reached: eight weeks of ceftriaxone and six of metronidazole</td></tr>
+  <tr><td>A dry left ear</td><td>1890-05-12</td><td>completed</td><td>Reached: dry since six weeks after the operation</td></tr>
+  <tr><td>Find the word in English and in German without a detour</td><td>1890-10-20</td><td>completed</td><td>Reached: 20 of 20 pictures in both; rare words still slow when he is tired</td></tr>
+  <tr><td>Follow a conversation at a table of six</td><td>1890-10-20</td><td>completed</td><td>Reached in part: with both aids in a quiet room, and not in a restaurant</td></tr>
+  <tr><td>Back in the sea, in a way his doctors can accept</td><td>1890-10-20</td><td>completed</td><td>Reached: nine times on his journey, with plugs, a cap and a companion in the water</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Ear, nose and throat consultation in hospital the day after the first visit: what lies behind the bony growths, and whether the ear explains the headache and the lost words</td><td>completed</td><td>GL-OTOGENIC-ABSCESS-2018</td></tr>
+  <tr><td>Ambulance to the hospital within the hour for a brain scan the same evening; the neurosurgeon on call knows of him</td><td>completed</td><td>GL-OTOGENIC-ABSCESS-2018, GL-ESCMID-BRAIN-ABSCESS-2024</td></tr>
+  <tr><td>Antibiotics wait for the scan and for a sample, and for no longer than a day; they start at once if he becomes drowsy, feverish or weak. No lumbar puncture before the scan</td><td>completed</td><td>GL-ESCMID-BRAIN-ABSCESS-2024</td></tr>
+  <tr><td>Plan told in English and in German, with an interpreter on the screen, and written on one page in both</td><td>in-progress</td><td>GL-BILINGUAL-APHASIA-2025, GL-NIDCD-APHASIA</td></tr>
+  <tr><td>Nothing into the ear, no sea bathing and no riding until the cause is known</td><td>completed</td><td>GL-EXOSTOSES-SURFERS-2025</td></tr>
+  <tr><td>Abscess emptied by needle; ceftriaxone and metronidazole into a vein as soon as the pus is taken, for six to eight weeks</td><td>completed</td><td>GL-ESCMID-BRAIN-ABSCESS-2024, GL-OTOGENIC-ABSCESS-2018, GL-ORAL-TRIAL-2021, GL-FDA-CEFTRIAXONE, GL-FDA-METRONIDAZOLE-IV</td></tr>
+  <tr><td>Left ear operation in the first week of the stay: cholesteatoma and bony growths out, the hole toward the brain closed</td><td>completed</td><td>GL-OTOGENIC-ABSCESS-2018, GL-CHOLESTEATOMA-RECUR-2025, GL-EXOSTOSES-SURGERY-2023</td></tr>
+  <tr><td>Speech therapy in two languages from the third day</td><td>completed</td><td>GL-BILINGUAL-APHASIA-2025, GL-NIDCD-APHASIA</td></tr>
+  <tr><td>No tablet to prevent a first seizure; instead a card, in two languages, that says what a seizure looks like and what to do</td><td>completed</td><td>GL-ESCMID-BRAIN-ABSCESS-2024, GL-CDC-SEIZURE-FIRST-AID</td></tr>
+  <tr><td>Home infusion set right: the pharmacy reads each label back to the hospital ward, a chart shows two bags a day, and calls in German reach a nurse with an interpreter. Ceftriaxone for eight weeks in place of six</td><td>completed</td><td>GL-ESCMID-BRAIN-ABSCESS-2024, GL-ORAL-TRIAL-2021</td></tr>
+  <tr><td>Two hearing aids, two swimming plugs and a written plan for water</td><td>completed</td><td>GL-NIDCD-HEARING-AIDS, GL-MASTOID-SWIM-1986, GL-MASTOID-WATER-1988, GL-EXOSTOSES-SURFERS-2025</td></tr>
+  <tr><td>Hospital the same hour for the first spell without speech: scan, brain wave test, neurologist</td><td>completed</td><td>GL-NICE-NG217, GL-AAN-FIRST-SEIZURE-2015</td></tr>
+  <tr><td>Showers only, no bathing, riding, ladders or trench edges until the neurologist agrees; the housekeeper and the secretary learn first aid for seizures</td><td>completed</td><td>GL-NICE-NG217, GL-DROWNING-2008, GL-CDC-SEIZURE-FIRST-AID</td></tr>
+  <tr><td>Levetiracetam 500 mg twice a day; mood and temper asked about at every visit; never stopped from one day to the next</td><td>in-progress</td><td>GL-AAN-FIRST-SEIZURE-2015, GL-ABSCESS-EPILEPSY-2023, GL-FDA-LEVETIRACETAM</td></tr>
+  <tr><td>Stool test for bowel cancer now and every year if negative; two doses of shingles vaccine</td><td>completed</td><td>GL-USPSTF-CRC-2021, GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Left ear cleaned under the microscope every six months for life; MRI with diffusion pictures again about three years after the operation</td><td>in-progress</td><td>GL-CHOLESTEATOMA-RECUR-2025, GL-CHOLESTEATOMA-GROWTH-2026</td></tr>
+  <tr><td>Right ear left alone as long as it is dry and its drum can be seen</td><td>in-progress</td><td>GL-EXOSTOSES-SURGERY-2023, GL-EXOSTOSES-SURFERS-2025</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>1890-02-10</strong> — New-patient visit for a left ear that has run for years, with pain, a new headache and trouble finding words <span class="muted">(ENC-001)</span></li>
+  <li><strong>1890-02-11</strong> — Visit on the hospital ward, on the day of the ear, nose and throat consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>1890-03-17</strong> — Review after the hospital stay <span class="muted">(ENC-003)</span></li>
+  <li><strong>1890-05-12</strong> — Three-month review of ear, speech and hearing <span class="muted">(ENC-004)</span></li>
+  <li><strong>1890-06-23</strong> — Same-day sick visit <span class="muted">(ENC-005, unscheduled)</span></li>
+  <li><strong>1890-08-11</strong> — Annual wellness visit <span class="muted">(ENC-006)</span></li>
+  <li><strong>1890-10-20</strong> — Care-plan review at eight months <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Sick Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Annual Wellness Visit, Subsequent</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Otolaryngology referral</a></li><li><a href="notes/consult-01.md">Otolaryngology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Focused Visit (Follow-up)</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Sick Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Annual Wellness Visit, Subsequent</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Otolaryngology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Otolaryngology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://audiologiaefoniatria.padovauniversitypress.it/2022/1/5" target="_blank" rel="noreferrer">Heinrich Schliemann, his ear disease and hearing impairment: an extraordinary life with a pitiable finale for the most illustrious dilettante in the history of archaeology, by I. Mylonakis, A. Martini and R. Marchese-Ragona (DOI 10.14658/pupj-IJAP-2022-1-5)</a></td>
+    <td>Audiologia e Foniatria 7(1), Padova University Press</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.alphaomegaalpha.org/wp-content/uploads/2021/08/Staecker-Easton-Mackowiak.pdf" target="_blank" rel="noreferrer">The last myrmidon: The life, legacy, and fatal ear disorder of Heinrich Schliemann, by H. Staecker, D. Easton and P. A. Mackowiak (PMID 16752791)</a></td>
+    <td>The Pharos of Alpha Omega Alpha</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/17943298/" target="_blank" rel="noreferrer">The otologic problem and death of Heinrich Schliemann, by C. Skoulakis and others (PMID 17943298)</a></td>
+    <td>European Archives of Oto-Rhino-Laryngology</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/9711517/" target="_blank" rel="noreferrer">Troy, Mycenae, and the otologic demise of Herr Heinrich Schliemann, by M. Yardley and J. Rutka (PMID 9711517)</a></td>
+    <td>The Journal of Otolaryngology</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/333214/" target="_blank" rel="noreferrer">The operation and death of Henry Schliemann, by F. H. McGovern (PMID 333214)</a></td>
+    <td>The Laryngoscope</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0006</td>
+    <td><a href="https://archive.org/details/ilioscitycountry00schl" target="_blank" rel="noreferrer">Ilios: the city and country of the Trojans, by Heinrich Schliemann</a></td>
+    <td>John Murray, London; Internet Archive</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0007</td>
+    <td><a href="https://archive.org/details/troyanditsremain45190gut" target="_blank" rel="noreferrer">Troy and Its Remains, by Heinrich Schliemann, edited by Philip Smith</a></td>
+    <td>John Murray, London; Project Gutenberg text at the Internet Archive</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0008</td>
+    <td><a href="https://archive.org/details/trojaresultslat01saycgoog" target="_blank" rel="noreferrer">Troja: results of the latest researches and discoveries on the site of Homer&#39;s Troy, by Heinrich Schliemann</a></td>
+    <td>John Murray, London; Internet Archive</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0009</td>
+    <td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10616982/" target="_blank" rel="noreferrer">Virchow and Troy (PMID 37062968)</a></td>
+    <td>International Journal of Surgical Pathology</td>
+    <td>other</td>
+  </tr>
+  <tr>
+    <td>SRC-0010</td>
+    <td><a href="https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/schliemann-heinrich" target="_blank" rel="noreferrer">Schliemann, Heinrich</a></td>
+    <td>Complete Dictionary of Scientific Biography, at Encyclopedia.com</td>
+    <td>other</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check first that antibiotics were held for about seventeen hours until the pus was sampled, then the six days between the two operations and the decision against a preventive seizure medicine.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>Bony ear growths, discharge, hearing loss, sea bathing and the operation in Halle are documented (D). The cholesteatoma (possible) and the brain abscess (probable) are R.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>No suicide or self-harm content. Levetiracetam carries a warning on mood, which the notes ask about.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI146-TD&amp;title=%5BHR-NI146-TD%5D%20Heinrich%20Schliemann%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI146-TD", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
