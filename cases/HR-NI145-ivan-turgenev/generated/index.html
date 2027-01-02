@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ivan Turgenev — The Human Record</title>
+  <link rel="icon" type="image/png" href="../../../assets/favicon.png">
+  <style>
+    :root { --navy:#17365d; --blue:#1f4e78; --pale:#eef5fa; --ink:#1f2933; --muted:#66788a; --amber:#fff2cc; --red:#f8d7da; --green:#d9ead3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.5 Arial, sans-serif; color:var(--ink); background:#f6f8fa; }
+    header { background:var(--navy); color:white; padding:24px max(24px,calc((100vw - 1180px)/2)); }
+    header { display:flex; gap:18px; align-items:center; }
+    header h1 { margin:4px 0; font-size:30px; }
+    .seal { flex:none; border-radius:50%; }
+    .portrait { box-sizing:border-box; flex:none; width:180px; margin:0 0 0 auto; padding:10px 10px 8px; background:white; color:#1f2933; border-radius:3px; box-shadow:0 3px 10px rgba(0,0,0,.35); font-size:11px; line-height:1.35; overflow-wrap:anywhere; }
+    .portrait img { display:block; width:160px; height:160px; object-fit:cover; margin-bottom:6px; }
+    .portrait a { color:#1f4e78; }
+    @media (max-width:700px) { header { flex-wrap:wrap; } .portrait { margin:0; } }
+    .feedback { background:#2d6a4f !important; }
+    .banner { background:#b42318; color:white; font-weight:700; text-align:center; padding:10px; letter-spacing:.03em; }
+    main { max-width:1180px; margin:24px auto 60px; padding:0 24px; }
+    section { background:white; border:1px solid #d9e1e8; border-radius:8px; margin:18px 0; padding:20px; }
+    h2 { color:var(--navy); margin:0 0 14px; font-size:22px; }
+    h3 { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .card { background:var(--pale); border-left:4px solid var(--blue); padding:12px; }
+    .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    table { width:100%; border-collapse:collapse; }
+    th { background:var(--blue); color:white; text-align:left; }
+    th,td { padding:9px; border-bottom:1px solid #dfe6ec; vertical-align:top; }
+    .badge { display:inline-block; min-width:28px; text-align:center; font-weight:700; border-radius:12px; padding:2px 8px; }
+    .grade-D { background:var(--green); } .grade-R { background:var(--amber); } .grade-S { background:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    .relationship { color:var(--muted); font-size:12px; }
+    .downloads a { display:inline-block; margin:4px 8px 4px 0; padding:8px 12px; background:var(--blue); color:white; text-decoration:none; border-radius:5px; }
+    @media (max-width:700px) { table { display:block; overflow-x:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">SYNTHETIC RECORD, NOT A REAL MEDICAL RECORD</div>
+  <header>
+    <img class="seal" src="../../../assets/chronos-seal.png" alt="Chronos Archive seal" width="56" height="56">
+    <div>
+    <div>The Human Record</div>
+    <h1>Ivan Turgenev</h1>
+    <div>Case HR-NI145 · Modern EHR teaching episode · Draft for review</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Review summary</h2>
+      <div class="grid">
+        <div class="card"><div class="label">Historical dates</div>9 November 1818 (28 October, Old Style) – 3 September 1883 (22 August, Old Style)</div>
+        <div class="card"><div class="label">Synthetic DOB</div>1962-11-09</div>
+        <div class="card"><div class="label">Index visit</div>2026-04-20 at age 63</div>
+        <div class="card"><div class="label">Synthetic MRN</div>HR-NI145-SYN</div>
+      </div>
+      <p><strong>Teaching objective:</strong> Doubt a label. Chest pain that comes with every jolt, goes when the patient lies still and hurts when the spine is tapped is not angina, even in a man with a heart murmur. Undress and examine the whole patient: here the cause sat under an old scar on the belly, and nobody had asked. Scan the whole spine within days, leave the lump to the sarcoma team, and learn that one type of sarcoma goes to the spine first. Teach the signs of a pressed spinal cord so well that the patient calls in the first hours, give dexamethasone, and send him to the hospital. Treat strong pain early and safely; a naloxone spray that the pharmacy never supplied is recorded as a deviation. Limit a medicine that harms the heart when the heart has a valve disease and the chest has had radiation. Say what can be hoped for when he asks, and accept a pause when he wants one. The modern episode is synthetic. The pain, the wrong label, the lump, the sarcoma in the belly wall and in the spine are documented; the modern name of the tumor is a probable one.</p>
+      <div class="downloads">
+        <a href="../../../index.html">All records</a>
+        <a href="../case.json">Canonical JSON</a>
+        <a href="fhir-bundle.json">FHIR R4 draft</a>
+        <a href="ips.html">International Patient Summary</a> <a href="ips-bundle.json">(JSON)</a>
+        <a href="ccda.html">C-CDA R2.1 summary</a> <a href="ccda.xml">(XML)</a> <a href="review.html">Review checklist</a>
+        <a href="../sources.md">Evidence dossier</a>
+        <a class="feedback" href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI145&amp;title=%5BHR-NI145%5D%20Ivan%20Turgenev%3A%20">Report a problem</a>
+        <a class="feedback" href="#comments">Comments</a>
+      </div>
+    </section>
+    <section><h2>Historical timeline</h2><table><thead><tr><th>Date</th><th>Event</th><th>Claims</th></tr></thead><tbody>
+  <tr><td>9 November 1818 (28 October, Old Style)</td><td>Born in the province of Oryol, Russia.</td><td>CLM-0001, CLM-0002</td></tr>
+  <tr><td>Autumn 1834</td><td>His father dies.</td><td>CLM-0003, CLM-0004</td></tr>
+  <tr><td>1850</td><td>His mother dies.</td><td>CLM-0005</td></tr>
+  <tr><td>1856</td><td>A boil on the lower belly is opened; a lump stays there.</td><td>CLM-0006</td></tr>
+  <tr><td>1860s</td><td>Doctors find disease of the heart and the aorta.</td><td>CLM-0007</td></tr>
+  <tr><td>6 April 1867 (25 March, Old Style)</td><td>Severe gout in a toe, one attack among more than twenty years of them.</td><td>CLM-0008, CLM-0009</td></tr>
+  <tr><td>Spring 1882</td><td>Pain at the left collarbone with every step; it is called angina.</td><td>CLM-0010, CLM-0011</td></tr>
+  <tr><td>11 June 1882</td><td>Describes the pain in a letter. Morphine and a milk diet follow.</td><td>CLM-0012, CLM-0013</td></tr>
+  <tr><td>13 August 1882</td><td>Compares the pain with a wound that every jolt touches.</td><td>CLM-0014</td></tr>
+  <tr><td>17 December 1882</td><td>The old lump on the belly grows fast.</td><td>CLM-0015</td></tr>
+  <tr><td>14 January 1883</td><td>The growth is cut out in Paris. Pain in the back and around the body returns.</td><td>CLM-0016, CLM-0017</td></tr>
+  <tr><td>Late March 1883</td><td>Brings up blood and pus.</td><td>CLM-0018</td></tr>
+  <tr><td>May 1883</td><td>A sarcoma of the spine is suspected.</td><td>CLM-0019</td></tr>
+  <tr><td>3 September 1883 (22 August, Old Style)</td><td>Dies at Bougival. The autopsy shows the same tumor in the belly wall and the spine.</td><td>CLM-0020, CLM-0021, CLM-0022, CLM-0023</td></tr></tbody></table></section>
+    <section><h2>Evidence claims</h2><p class="muted">D = documented, R = retrospective, S = synthetic.</p><table><thead><tr><th>Grade</th><th>Claim</th><th>Certainty</th><th>Sources</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He was born on 9 November 1818 (28 October, Old Style) in the province of Oryol in Russia, to a retired cavalry colonel and a wealthy landowner.</strong><div class="muted">Sources differ between the town and the family estate.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/ivan-sergeyevich" target="_blank" rel="noreferrer">Ivan Sergeyevich Turgenev. Encyclopedia of World Biography</a> <span class="relationship">supports</span><br><a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Turgueniev,_Ivan" target="_blank" rel="noreferrer">Turgueniev, Ivan. Encyclopædia Britannica, 11th edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>As a child he had a feverish illness that was described as being &#39;of the brain&#39;.</strong><div class="muted">No date and no name are given. The article asks whether it was rheumatic; that is a guess.</div></td>
+    <td>possible</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His father died in the autumn of 1834, when he was about sixteen.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/ivan-sergeyevich" target="_blank" rel="noreferrer">Ivan Sergeyevich Turgenev. Encyclopedia of World Biography</a> <span class="relationship">supports</span><br><a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Turgueniev,_Ivan" target="_blank" rel="noreferrer">Turgueniev, Ivan. Encyclopædia Britannica, 11th edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>French was the language of his parents&#39; house, and he had French and German tutors. He learned Russian largely from the servants, and later studied in Moscow, St. Petersburg and Berlin.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/ivan-sergeyevich" target="_blank" rel="noreferrer">Ivan Sergeyevich Turgenev. Encyclopedia of World Biography</a> <span class="relationship">supports</span><br><a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Turgueniev,_Ivan" target="_blank" rel="noreferrer">Turgueniev, Ivan. Encyclopædia Britannica, 11th edition</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>His mother died in 1850.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/ivan-sergeyevich" target="_blank" rel="noreferrer">Ivan Sergeyevich Turgenev. Encyclopedia of World Biography</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In 1856 a boil was opened on his lower belly. A lump, which he called his &#39;neuroma&#39;, formed there afterwards. By his own account it was sometimes sore but did not grow for 25 years.</strong><div class="muted">He wrote this down in late 1882. Whether the lump of those years and the later tumor were one thing is not known.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the 1860s a German professor found a disease of his heart, and about two years later a French one spoke of deposits in his aorta. He himself felt his heart &#39;play&#39; at times.</strong><div class="muted">Dates are approximate and were told to a doctor some twenty years later.</div></td>
+    <td>probable</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In April 1867, in Moscow, an attack of gout in a toe, the worst he had had, kept him awake all night with his bare foot in the air, and a public reading was called off.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://www.gutenberg.org/ebooks/38335" target="_blank" rel="noreferrer">Ivan Tourguéneff. Lettres à Madame Viardot [Letters to Madame Viardot], letter LV, Moscow, 6 April (25 March Old Style) 1867</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>For more than twenty years he had stubborn gout, about two attacks a year, each lasting some weeks.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span><br><a href="https://www.gutenberg.org/ebooks/38335" target="_blank" rel="noreferrer">Ivan Tourguéneff. Lettres à Madame Viardot [Letters to Madame Viardot], letter LV, Moscow, 6 April (25 March Old Style) 1867</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the spring of 1882 he had strong pain at the left collarbone that was worse with every movement and above all with walking.</strong><div class="muted">This is the starting point of the modern episode.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>A famous Paris neurologist named the pain angina and had the shoulder treated with a hot iron and bromides. The Russian doctor who examined him heard a harsh murmur, found his left big toe and knee swollen with gout, and doubted that this was angina.</strong><div class="muted">The heart disease was real. It did not explain this pain.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 11 June 1882 he wrote that he was well when he lay still, but that on standing up or taking a few steps unbearable pain began in the left shoulder and then filled the whole chest.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In the summer of 1882 the pain no longer let him lie down, and he had morphine. A second Paris professor kept the diagnosis of angina and ordered a diet of milk.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In August 1882 he wrote that it felt like a large wound under the skin that he noticed at every jolt, when he trod too hard or sat down too heavily.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In December 1882 the old lump on his lower belly suddenly began to grow fast.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>On 14 January 1883 a surgeon in Paris cut out the growth above the pubic bone in twelve minutes, without chloroform because of his heart.</strong><div class="muted">It was taken for a neuroma before the operation.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span><br><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After the operation the pain returned in the middle of the back and like a belt around the body. He could not sleep without morphine, lost his appetite and became skin and bones.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In late March 1883 he brought up blood and pus, and the pain eased for a time.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>In May 1883 his Russian doctor found a hard, tender scar and enlarged glands in both groins, and told his colleague that he suspected deposits of a sarcoma in the spine.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>He died at Bougival near Paris on 3 September 1883 (22 August, Old Style), aged 64.</strong></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span><br><a href="https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/ivan-sergeyevich" target="_blank" rel="noreferrer">Ivan Sergeyevich Turgenev. Encyclopedia of World Biography</a> <span class="relationship">supports</span><br><a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Turgueniev,_Ivan" target="_blank" rel="noreferrer">Turgueniev, Ivan. Encyclopædia Britannica, 11th edition</a> <span class="relationship">disputes</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>The autopsy found a new tumor of 194 grams under the scar, two vertebral bodies in the upper back destroyed, and an abscess there that opened into the right lung. The microscope showed the same tumor in both places, called a myxosarcoma. The heart was very large, the aortic valve hardened and leaking, and the gallbladder held five stones.</strong><div class="muted">The report names the third to fifth thoracic vertebrae and says that two bodies were gone.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-R" title="Retrospective">R</span></td>
+    <td><strong>Later authors think that the tumor was most likely a myxoid liposarcoma, a type that is known to spread to the spine.</strong><div class="muted">The slides of 1883 cannot be tested for the gene change that proves this type today. The name of the time, myxosarcoma, is the documented one.</div></td>
+    <td>probable</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span><br><a href="https://pubmed.ncbi.nlm.nih.gov/17252290/" target="_blank" rel="noreferrer">Schwab JH, Boland P, Guo T, et al. Skeletal metastases in myxoid liposarcoma: an unusual pattern of distant spread. Ann Surg Oncol. 2007;14(4):1507-1514 (PMID 17252290)</a> <span class="relationship">context</span></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-D" title="Documented">D</span></td>
+    <td><strong>After his death a leading Russian physician said that if the doctors had looked for the lump while he did not complain of it, and had removed it then, his life might have been longer.</strong><div class="muted">A documented opinion, not a fact about what would have happened.</div></td>
+    <td>confirmed</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a> <span class="relationship">supports</span></td>
+  </tr></tbody></table></section>
+    <section><h2>Modern synthetic problem list</h2><table><thead><tr><th>Grade</th><th>Problem</th><th>Clinical status</th><th>Verification</th><th>Placement</th><th>Historical claims</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Firm lump in the belly wall above the pubic bone, under an old scar</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0006</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pain at the left collarbone for five weeks, worse with each step</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0010, CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pain and tenderness of the upper spine, worse at night</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Weight loss of 6 kg in three months without trying</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gout for more than twenty years, with a mild attack in the left big toe and knee at the first visit</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0008, CLM-0009, CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>High blood pressure</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Harsh heart murmur</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007, CLM-0011</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Myxoid liposarcoma of the lower belly wall, 5.2 cm, high grade, with spread to the spine: stage IV</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Spread of the sarcoma to the third, fourth and fifth thoracic vertebrae, the fourth partly collapsed</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Cancer pain from the spine</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Mild narrowing and mild leak of the aortic valve</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>both_with_link</td>
+    <td>CLM-0007</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Gallstones without symptoms</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Constipation from opioid medicine</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Pressure on the spinal cord at the fourth thoracic vertebra</td>
+    <td>resolved</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>Mild anemia with the cancer and its treatment</td>
+    <td>active</td>
+    <td>confirmed</td>
+    <td>active</td>
+    <td></td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic outcome measures</h2><table><thead><tr><th>Grade</th><th>Date</th><th>Measure</th><th>Result</th><th>Coding</th></tr></thead><tbody>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>7</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.9 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>7.4 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>368 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>138 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.4 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1.02 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>83 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.6 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>142 U/L (high)<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>24 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>5.7 mg/dL<div class="muted">Reference 3.0 to 7.0; in treated gout the goal is below 6</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-04-20</td>
+    <td>Troponin T.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method</td>
+    <td>11 ng/L<div class="muted">Reference &lt;=15 ng/L</div></td>
+    <td>http://loinc.org · 67151-1</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-04</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>5</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-05-13</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>8</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>3</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>11.2 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.1 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>3.4 10*3/uL<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>290 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>139 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.2 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.95 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>90 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.2 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.5 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>21 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-06-22</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.6 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-07-13</td>
+    <td>Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]</td>
+    <td>1</td>
+    <td>http://loinc.org · 55758-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>2</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>10.6 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.6 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>3.6 10*3/uL<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>241 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.1 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>0.98 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>87 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>3.7 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>26 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-08-31</td>
+    <td>Bilirubin.total [Mass/volume] in Serum or Plasma</td>
+    <td>0.5 mg/dL<div class="muted">Reference 0.3-1 mg/dL</div></td>
+    <td>http://loinc.org · 1975-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Pain severity - 0-10 verbal numeric rating [Score] - Reported</td>
+    <td>1</td>
+    <td>http://loinc.org · 72514-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Hemoglobin [Mass/volume] in Blood</td>
+    <td>12.1 g/dL (low)<div class="muted">Reference 14-18 g/dL</div></td>
+    <td>http://loinc.org · 718-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Leukocytes [#/volume] in Blood by Automated count</td>
+    <td>5.9 10*3/uL<div class="muted">Reference 4-11 10*3/uL</div></td>
+    <td>http://loinc.org · 6690-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Neutrophils [#/volume] in Blood by Automated count</td>
+    <td>3.7 10*3/uL<div class="muted">Reference 2-8.25 10*3/uL</div></td>
+    <td>http://loinc.org · 751-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Platelets [#/volume] in Blood by Automated count</td>
+    <td>262 10*3/uL<div class="muted">Reference 150-450 10*3/uL</div></td>
+    <td>http://loinc.org · 777-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Sodium [Moles/volume] in Serum or Plasma</td>
+    <td>140 mmol/L<div class="muted">Reference 136-145 mmol/L</div></td>
+    <td>http://loinc.org · 2951-2</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Potassium [Moles/volume] in Serum or Plasma</td>
+    <td>4.3 mmol/L<div class="muted">Reference 3.5-5 mmol/L</div></td>
+    <td>http://loinc.org · 2823-3</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Creatinine [Mass/volume] in Serum or Plasma</td>
+    <td>1 mg/dL<div class="muted">Reference 0.7-1.3 mg/dL</div></td>
+    <td>http://loinc.org · 2160-0</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M</td>
+    <td>85 mL/min/1.73 m²<div class="muted">Reference &gt;=60 mL/min/1.73 m²</div></td>
+    <td>http://loinc.org · 98979-8</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Calcium [Mass/volume] in Serum or Plasma</td>
+    <td>9.1 mg/dL<div class="muted">Reference 8.6-10.2 mg/dL</div></td>
+    <td>http://loinc.org · 17861-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Albumin [Mass/volume] in Serum or Plasma</td>
+    <td>4 g/dL<div class="muted">Reference 3.5-5.5 g/dL</div></td>
+    <td>http://loinc.org · 1751-7</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>118 U/L<div class="muted">Reference 30-120 U/L</div></td>
+    <td>http://loinc.org · 6768-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma</td>
+    <td>22 U/L<div class="muted">Reference 10-40 U/L</div></td>
+    <td>http://loinc.org · 1742-6</td>
+  </tr>
+  <tr>
+    <td><span class="badge grade-S" title="Synthetic">S</span></td>
+    <td>2026-10-26</td>
+    <td>Urate [Mass/volume] in Serum or Plasma</td>
+    <td>5.4 mg/dL<div class="muted">Reference 3.0 to 7.0; in treated gout the goal is below 6</div></td>
+    <td>http://loinc.org · 3084-1</td>
+  </tr></tbody></table></section>
+    <section><h2>Synthetic vital signs</h2><table><thead><tr><th>Date</th><th>Measure</th><th>Result</th><th>LOINC</th><th>Grade</th></tr></thead><tbody>
+  <tr><td>2026-04-20</td><td>Body height</td><td>188 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Body weight</td><td>91 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Body mass index (BMI) [Ratio]</td><td>25.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Systolic blood pressure</td><td>138 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Diastolic blood pressure</td><td>82 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-04-20</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body height</td><td>188 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body weight</td><td>90.2 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body mass index (BMI) [Ratio]</td><td>25.5 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Systolic blood pressure</td><td>134 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Diastolic blood pressure</td><td>80 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Heart rate</td><td>76 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-04</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body height</td><td>188 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body weight</td><td>89.8 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body mass index (BMI) [Ratio]</td><td>25.4 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Systolic blood pressure</td><td>150 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Diastolic blood pressure</td><td>86 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Heart rate</td><td>94 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Respiratory rate</td><td>18 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Body temperature</td><td>36.8 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-05-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body height</td><td>188 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body weight</td><td>87.4 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body mass index (BMI) [Ratio]</td><td>24.7 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-06-22</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body height</td><td>188 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body weight</td><td>88 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body mass index (BMI) [Ratio]</td><td>24.9 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Heart rate</td><td>78 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Body temperature</td><td>36.7 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-07-13</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>97 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Body height</td><td>188 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Body weight</td><td>88.9 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Body mass index (BMI) [Ratio]</td><td>25.2 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Systolic blood pressure</td><td>126 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Diastolic blood pressure</td><td>74 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Heart rate</td><td>80 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Body temperature</td><td>36.6 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-08-31</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body height</td><td>188 cm</td><td>8302-2</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body weight</td><td>90.6 kg</td><td>29463-7</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body mass index (BMI) [Ratio]</td><td>25.6 kg/m2</td><td>39156-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Systolic blood pressure</td><td>128 mm[Hg]</td><td>8480-6</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Diastolic blood pressure</td><td>76 mm[Hg]</td><td>8462-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Heart rate</td><td>74 /min</td><td>8867-4</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Respiratory rate</td><td>16 /min</td><td>9279-1</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Body temperature</td><td>36.5 Cel</td><td>8310-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr>
+  <tr><td>2026-10-26</td><td>Oxygen saturation in Arterial blood by Pulse oximetry</td><td>98 %</td><td>59408-5</td><td><span class="badge grade-S" title="Synthetic">S</span></td></tr></tbody></table></section>
+    <section><h2>Social, functional, and mental status</h2><h3>Social history</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> The complaint at the first visit: five weeks of pain at the left collarbone. Lying still he felt almost well; standing up, a few steps or a stair brought it on at once, and it spread over the chest. Two weeks before the first visit another clinic called it angina and told him to stay in his room and to use nitroglycerin spray, which did nothing. In the last week before the first visit the pain also woke him at night, between the shoulder blades. No numbness, no weak legs, normal bladder</li><li><span class="badge grade-S" title="Synthetic">S</span> The lump on his belly came up only when he was examined. He calls it his old neuroma: it formed under the scar of a boil opened 26 years before the first visit and had been sore now and then. His waistband had been pressing on it since the winter. Nobody had asked</li><li><span class="badge grade-S" title="Synthetic">S</span> He writes for a living, at a desk or, when sitting hurts, by dictation. He wants to go on writing</li><li><span class="badge grade-S" title="Synthetic">S</span> Languages: Russian, French and German, and good English. For consent and for bad news he wants a professional Russian interpreter in the room</li><li><span class="badge grade-S" title="Synthetic">S</span> Lives alone on the third floor of a house with an elevator. A neighbor on the first floor has a key and a telephone</li><li><span class="badge grade-S" title="Synthetic">S</span> Tobacco: never. Alcohol: a glass of wine with dinner on most days. No drugs</li><li><span class="badge grade-S" title="Synthetic">S</span> He likes to hear the whole truth, once, and then to speak of something else</li></ul><h3>Functional status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit walks slowly and sets each foot down with care, because every jolt hurts. Needs nobody for washing and dressing. Before this he walked for hours across the fields</li><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit a tall man, 188 cm, pale and thinner than his clothes. Pressing the collarbone and moving the arm do not bring on the pain; tapping the spine between the shoulder blades does, and so does dropping from the toes onto the heels. Legs strong, feeling and reflexes normal. Blood pressure the same in both arms. Harsh murmur at the right upper edge of the breastbone. Under a round old scar, two fingers above the pubic bone, a firm lump as wide as a small plum, with more of it to be felt below; not tender, does not move with coughing. No glands in the groins. Left big toe and left knee warm and slightly swollen</li></ul><h3>Mental status</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> At the first visit courteous, exact and ironic about his own body. Describes the pain as a wound under the skin that feels every step</li><li><span class="badge grade-S" title="Synthetic">S</span> Worried that he has been told to lie still and wait; not low in mood</li></ul></section>
+    
+    <section><h2>Allergies and medications</h2><h3>Allergies</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> No known allergy</li></ul><h3>Medications</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> Losartan 50 mg, one tablet in the morning</li><li><span class="badge grade-S" title="Synthetic">S</span> Allopurinol 300 mg, one tablet a day</li><li><span class="badge grade-S" title="Synthetic">S</span> Colchicine 0.6 mg tablets for the gout attack: two tablets, then one more after an hour, once only</li><li><span class="badge grade-S" title="Synthetic">S</span> Acetaminophen 500 mg tablets, two tablets up to three times a day for pain; no more than six tablets in 24 hours</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 5 mg tablets, one tablet every 4 to 6 hours as needed for strong pain</li><li><span class="badge grade-S" title="Synthetic">S</span> Senna 8.6 mg tablets, two tablets at bedtime as long as oxycodone is taken</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone extended-release 10 mg, one tablet every 12 hours, swallowed whole</li><li><span class="badge grade-S" title="Synthetic">S</span> Dexamethasone 4 mg tablets: 8 mg in the morning and 8 mg at midday, until the hospital lowers the dose</li><li><span class="badge grade-S" title="Synthetic">S</span> Pantoprazole 40 mg, one tablet a day while taking dexamethasone</li><li><span class="badge grade-S" title="Synthetic">S</span> Naloxone 4 mg nasal spray, one spray into one nostril for suspected opioid overdose, then call 911</li><li><span class="badge grade-S" title="Synthetic">S</span> Zoledronic acid 4 mg into a vein over at least 15 minutes, every four weeks</li><li><span class="badge grade-S" title="Synthetic">S</span> Calcium 500 mg (as calcium carbonate 1250 mg) with vitamin D 400 units, one tablet a day with food</li><li><span class="badge grade-S" title="Synthetic">S</span> Doxorubicin 160 mg (75 mg per square meter) into a vein every 21 days, four treatments in all</li><li><span class="badge grade-S" title="Synthetic">S</span> Pegfilgrastim 6 mg under the skin once after each chemotherapy, not earlier than 24 hours after it</li><li><span class="badge grade-S" title="Synthetic">S</span> Oxycodone 5 mg tablets, regular doses in steps downward: 15 mg a day at first, then 2.5 mg less every two weeks</li></ul></section>
+    <section><h2>Procedures and immunizations</h2><h3>Procedures</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 12-lead ECG during the pain: regular rhythm, no sign of a lack of blood to the heart</li><li><span class="badge grade-S" title="Synthetic">S</span> Ultrasound of the belly wall: solid lump under the old scar, at least 4.5 cm deep and wide, with blood flow in it; not a hernia and not simple fat</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the whole spine with contrast: tumor in the third, fourth and fifth thoracic vertebrae. The fourth has lost about one third of its height, and the joint at its left side is involved. Tumor touches the sac around the spinal cord; the cord itself is free</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the pelvis with contrast: tumor of 5.2 cm in the belly wall above the pubic bone, rich in jelly-like tissue, with a solid part; bladder and bowel free</li><li><span class="badge grade-S" title="Synthetic">S</span> Core needle biopsy of the belly-wall tumor by the sarcoma team, guided by ultrasound, in the line of a later cut. Myxoid liposarcoma with about 15 percent round cells, high grade; rearrangement of the DDIT3 gene found</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the chest, belly and pelvis: the three vertebrae with holes in the bone, lungs clear, no other deposits, no enlarged lymph nodes; five gallstones</li><li><span class="badge grade-S" title="Synthetic">S</span> Echocardiography: aortic valve thickened, mildly narrowed and mildly leaking; pumping function (ejection fraction) 60 percent</li><li><span class="badge grade-S" title="Synthetic">S</span> First visit of the palliative care team, beside the cancer treatment</li><li><span class="badge grade-S" title="Synthetic">S</span> Emergency MRI of the whole spine: tumor behind the fourth thoracic vertebra now presses on the spinal cord</li><li><span class="badge grade-S" title="Synthetic">S</span> Operation from the back: bone and tumor removed around the spinal cord at the fourth thoracic vertebra, and screws and rods from the first to the seventh. The tissue showed the same myxoid liposarcoma as the belly wall</li><li><span class="badge grade-S" title="Synthetic">S</span> External radiation to the third to fifth thoracic vertebrae, 30 Gy in 10 sessions</li><li><span class="badge grade-S" title="Synthetic">S</span> Dental check before bone-protecting medicine: teeth cleaned, no tooth needs to come out</li><li><span class="badge grade-S" title="Synthetic">S</span> Advance care planning conversation</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the chest, belly and pelvis after two chemotherapy treatments: belly-wall tumor 4.1 cm, from 5.2 cm; the vertebrae denser; nothing new</li><li><span class="badge grade-S" title="Synthetic">S</span> Echocardiography after three chemotherapy treatments: ejection fraction 59 percent; valve unchanged</li><li><span class="badge grade-S" title="Synthetic">S</span> MRI of the whole spine: no tumor against the spinal cord, screws and rods in place, no new deposits</li><li><span class="badge grade-S" title="Synthetic">S</span> CT of the chest, belly and pelvis seven weeks after the last chemotherapy: belly-wall tumor 3.4 cm; lungs clear; nothing new</li><li><span class="badge grade-S" title="Synthetic">S</span> Echocardiography seven weeks after the last chemotherapy: ejection fraction 58 percent; valve unchanged</li></ul><h3>Immunizations</h3><ul><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-13: Shingles vaccine (recombinant), dose 1 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-07-13: Pneumococcal conjugate vaccine (PCV20), single dose</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-26: Shingles vaccine (recombinant), dose 2 of 2</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-26: Influenza vaccine, this season, injected</li><li><span class="badge grade-S" title="Synthetic">S</span> 2026-10-26: RSV vaccine, single dose</li></ul></section>
+    <section><h2>Past medical history</h2><p class="muted">True biography with historical dates; not part of the synthetic care timeline.</p><ul><li><span class="badge grade-D" title="Documented">D</span> Date not recorded: Feverish illness in childhood, its kind not known <span class="muted">(CLM-0002)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1856: Boil on the lower belly opened by a doctor; a lump stayed in the place, sometimes sore <span class="muted">(CLM-0006)</span></li><li><span class="badge grade-D" title="Documented">D</span> 1860s: Disease of the heart and deposits in the aorta found by two doctors <span class="muted">(CLM-0007)</span></li><li><span class="badge grade-D" title="Documented">D</span> Before and after 1867: Gout, about two attacks a year, in the toes and knees <span class="muted">(CLM-0008, CLM-0009)</span></li></ul><h3>Family history</h3><ul><li><span class="badge grade-D" title="Documented">D</span> father: Died when the patient was about sixteen; cause not recorded in the cited sources</li><li><span class="badge grade-D" title="Documented">D</span> mother: Died in 1850; cause not recorded in the cited source</li></ul></section>
+    <section><h2>Care-plan goals</h2><table><thead><tr><th>Goal</th><th>Target date</th><th>Status</th><th>Outcome</th></tr></thead><tbody>
+  <tr><td>The pain has a proven cause</td><td>2026-05-04</td><td>completed</td><td>Reached within two weeks</td></tr>
+  <tr><td>Pain of 3 of 10 or less, by day and night</td><td>2026-06-22</td><td>completed</td><td>Reached: 3 of 10 at the nine-week review</td></tr>
+  <tr><td>He walks by himself</td><td>2026-10-26</td><td>completed</td><td>Reached: walks a mile, with a stick outdoors</td></tr>
+  <tr><td>He finishes the story on his desk</td><td>2026-10-26</td><td>completed</td><td>Reached: finished, half of it dictated</td></tr></tbody></table></section>
+    <section><h2>Interventions</h2><table><thead><tr><th>Intervention</th><th>Status</th><th>Guideline</th></tr></thead><tbody>
+  <tr><td>Medical oncology consultation at the regional sarcoma center, within two weeks of the first visit</td><td>completed</td><td>GL-UK-STS-2025</td></tr>
+  <tr><td>MRI of the whole spine and of the belly wall within three days of the first visit, before any other step</td><td>completed</td><td>GL-NHSSCOT-MSCC, GL-UK-STS-2025</td></tr>
+  <tr><td>No needle and no knife in the lump here. The sarcoma team takes the sample, in the line of a later cut</td><td>completed</td><td>GL-UK-STS-2025</td></tr>
+  <tr><td>Warning signs of a pressed spinal cord taught and given on a card: heavy or weak legs, numbness, a belt of pain, trouble with bladder or bowel. Call at once, day or night</td><td>in-progress</td><td>GL-NHSSCOT-MSCC</td></tr>
+  <tr><td>The label of angina and the nitroglycerin spray are taken off his chart; the other clinic is told why</td><td>completed</td><td></td></tr>
+  <tr><td>Pain treated from the first day: acetaminophen, and oxycodone as needed with senna; the dose looked at again within a few days</td><td>in-progress</td><td>GL-ASCO-OPIOID-2023, GL-FDA-OXYCODONE, GL-OTC-SENNA</td></tr>
+  <tr><td>Gout: colchicine for this attack, allopurinol goes on, no anti-inflammatory tablets</td><td>in-progress</td><td>GL-ACR-GOUT-2020, GL-FDA-COLCHICINE, GL-FDA-ALLOPURINOL</td></tr>
+  <tr><td>A professional Russian interpreter for consent and for every talk about results</td><td>in-progress</td><td>GL-INTERPRETER-2023</td></tr>
+  <tr><td>Radiation to the three vertebrae before chemotherapy; the spine surgeon sees him the same week</td><td>completed</td><td>GL-UK-STS-2025, GL-SINS-REVIEW-2022</td></tr>
+  <tr><td>Palliative care team from the start, beside the cancer treatment</td><td>in-progress</td><td>GL-ASCO-PALL-2017, GL-UK-STS-2025</td></tr>
+  <tr><td>Oxycodone by the clock (extended-release) with short-acting tablets in reserve, and a naloxone spray at home</td><td>completed</td><td>GL-ASCO-OPIOID-2023, GL-FDA-OXYCODONE-ER, GL-OTC-NALOXONE</td></tr>
+  <tr><td>By ambulance to the hospital with spine surgery, dexamethasone before he leaves, emergency MRI there</td><td>completed</td><td>GL-NHSSCOT-MSCC, GL-PATCHELL-2005</td></tr>
+  <tr><td>Doxorubicin every 21 days, no more than four treatments (300 mg per square meter in all), with heart scans before, during and after</td><td>completed</td><td>GL-UK-STS-2025, GL-EORTC-62012, GL-FDA-DOXORUBICIN, GL-FDA-PEGFILGRASTIM</td></tr>
+  <tr><td>Zoledronic acid every four weeks with calcium and vitamin D, after a dental check; creatinine before each dose</td><td>in-progress</td><td>GL-FDA-ZOLEDRONIC, GL-UK-STS-2025</td></tr>
+  <tr><td>Naloxone is handed over in the clinic together with the first prescription of a long-acting opioid, and is no longer left to the pharmacy</td><td>in-progress</td><td>GL-FDA-OXYCODONE-ER, GL-OTC-NALOXONE</td></tr>
+  <tr><td>Walking and balance training twice a week, a stick outdoors, no heavy lifting</td><td>in-progress</td><td></td></tr>
+  <tr><td>Fever plan: 38 °C (100.4 °F) or chills during chemotherapy means the hospital at once, not a wait until morning</td><td>completed</td><td>GL-FDA-DOXORUBICIN</td></tr>
+  <tr><td>Vaccines without live virus between treatments</td><td>completed</td><td>GL-CDC-IMZ-NOTES</td></tr>
+  <tr><td>Oxycodone lowered step by step: first from 20 to 15 mg a day, then by 2.5 mg every two weeks, and only as long as the pain allows it</td><td>in-progress</td><td>GL-ASCO-OPIOID-2023, GL-FDA-OXYCODONE</td></tr>
+  <tr><td>A pause in cancer treatment, as he wishes. Scans of the belly, chest and whole spine every three months; trabectedin is the next medicine if the tumor grows</td><td>scheduled</td><td>GL-UK-STS-2025, GL-MLS-MRI-2021, GL-FDA-TRABECTEDIN</td></tr></tbody></table></section>
+    <section><h2>Planned encounters</h2><ul>
+  <li><strong>2026-04-20</strong> — Five weeks of pain at the left collarbone that was called angina <span class="muted">(ENC-001)</span></li>
+  <li><strong>2026-05-04</strong> — Two-week review on the day of the medical oncology consultation <span class="muted">(ENC-002)</span></li>
+  <li><strong>2026-05-13</strong> — Same-day visit for heavy legs and a tight belt around the chest <span class="muted">(ENC-003, unscheduled)</span></li>
+  <li><strong>2026-06-22</strong> — Nine-week review <span class="muted">(ENC-004)</span></li>
+  <li><strong>2026-07-13</strong> — Preventive visit <span class="muted">(ENC-005)</span></li>
+  <li><strong>2026-08-31</strong> — Nineteen-week review <span class="muted">(ENC-006)</span></li>
+  <li><strong>2026-10-26</strong> — Care-plan review at six months <span class="muted">(ENC-007)</span></li></ul></section>
+    <section><h2>Supporting documents</h2><ul><li><a href="notes/hp.md">History and physical</a></li><li><a href="notes/progress-01.md">Progress note 01</a></li><li><a href="notes/progress-02.md">Progress note 02 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-03.md">Progress note 03 — Sick Visit</a></li><li><a href="notes/progress-04.md">Progress note 04 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-05.md">Progress note 05 — Preventive Visit</a></li><li><a href="notes/progress-06.md">Progress note 06 — Focused Visit (Follow-up)</a></li><li><a href="notes/progress-07.md">Progress note 07 — Focused Visit (Care-plan review)</a></li><li><a href="notes/referral-01.md">Medical oncology referral</a></li><li><a href="notes/consult-01.md">Medical oncology consultation</a></li><li><a href="notes/careplan.md">Patient care plan</a></li><li><a href="notes/teaching-note.md">Teaching note</a></li><li><a href="provenance.csv">Provenance CSV</a></li></ul></section>
+    <section><h2>C-CDA note documents</h2><p class="muted">Each link opens a readable copy; the XML beside it is the exchange file.</p><ul><li><a href="ccda/hp-01.html">History and physical</a> <a href="ccda/hp-01.xml">(XML)</a></li><li><a href="ccda/progress-01.html">Progress note 01</a> <a href="ccda/progress-01.xml">(XML)</a></li><li><a href="ccda/progress-02.html">Progress note 02 — Focused Visit (Follow-up)</a> <a href="ccda/progress-02.xml">(XML)</a></li><li><a href="ccda/progress-03.html">Progress note 03 — Sick Visit</a> <a href="ccda/progress-03.xml">(XML)</a></li><li><a href="ccda/progress-04.html">Progress note 04 — Focused Visit (Follow-up)</a> <a href="ccda/progress-04.xml">(XML)</a></li><li><a href="ccda/progress-05.html">Progress note 05 — Preventive Visit</a> <a href="ccda/progress-05.xml">(XML)</a></li><li><a href="ccda/progress-06.html">Progress note 06 — Focused Visit (Follow-up)</a> <a href="ccda/progress-06.xml">(XML)</a></li><li><a href="ccda/progress-07.html">Progress note 07 — Focused Visit (Care-plan review)</a> <a href="ccda/progress-07.xml">(XML)</a></li><li><a href="ccda/referral-01.html">Medical oncology referral</a> <a href="ccda/referral-01.xml">(XML)</a></li><li><a href="ccda/consult-01.html">Medical oncology consultation</a> <a href="ccda/consult-01.xml">(XML)</a></li></ul></section>
+    <section><h2>Sources</h2><table><thead><tr><th>ID</th><th>Source</th><th>Publisher</th><th>Type</th></tr></thead><tbody>
+  <tr>
+    <td>SRC-0001</td>
+    <td><a href="https://ter-arkhiv.ru/0040-3660/article/download/634462/pdf" target="_blank" rel="noreferrer">Дворецкий Л.И. Последняя болезнь И.С. Тургенева [Dvoretsky L.I. The last illness of I.S. Turgenev]. Терапевтический архив. 2024;96(7):713-717. doi:10.26442/00403660.2024.07.202787 (PMID 39106516)</a></td>
+    <td>Consilium Medicum, Terapevticheskii Arkhiv</td>
+    <td>scholarly</td>
+  </tr>
+  <tr>
+    <td>SRC-0002</td>
+    <td><a href="https://www.gutenberg.org/ebooks/38335" target="_blank" rel="noreferrer">Ivan Tourguéneff. Lettres à Madame Viardot [Letters to Madame Viardot], letter LV, Moscow, 6 April (25 March Old Style) 1867</a></td>
+    <td>Project Gutenberg, e-book 38335</td>
+    <td>primary</td>
+  </tr>
+  <tr>
+    <td>SRC-0003</td>
+    <td><a href="https://www.encyclopedia.com/people/literature-and-arts/russian-and-eastern-european-literature-biographies/ivan-sergeyevich" target="_blank" rel="noreferrer">Ivan Sergeyevich Turgenev. Encyclopedia of World Biography</a></td>
+    <td>Gale, on Encyclopedia.com</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0004</td>
+    <td><a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Turgueniev,_Ivan" target="_blank" rel="noreferrer">Turgueniev, Ivan. Encyclopædia Britannica, 11th edition</a></td>
+    <td>Wikisource</td>
+    <td>biography</td>
+  </tr>
+  <tr>
+    <td>SRC-0005</td>
+    <td><a href="https://pubmed.ncbi.nlm.nih.gov/17252290/" target="_blank" rel="noreferrer">Schwab JH, Boland P, Guo T, et al. Skeletal metastases in myxoid liposarcoma: an unusual pattern of distant spread. Ann Surg Oncol. 2007;14(4):1507-1514 (PMID 17252290)</a></td>
+    <td>Annals of Surgical Oncology</td>
+    <td>scholarly</td>
+  </tr></tbody></table></section>
+    <section><h2>Review status</h2><table><thead><tr><th>Review</th><th>Status</th><th>Notes</th></tr></thead><tbody>
+  <tr><td>schema validation</td><td>not_started</td><td>Run scripts/build.ps1 -Conformance.</td></tr>
+  <tr><td>clinical review</td><td>not_started</td><td>Awaiting clinician review; check first the ten days between the spine scan result and the planned radiation, then the limit of four doxorubicin treatments, and the opioid doses.</td></tr>
+  <tr><td>provenance review</td><td>not_started</td><td>The pain, the diagnosis of angina, the gout, the lump, the operation and the autopsy are documented (D), most of them in one medical article that quotes the originals. Myxoid liposarcoma as the modern name is R.</td></tr>
+  <tr><td>safe messaging review</td><td>not_started</td><td>Not a recent death. Suffering at the end of life is told in short, factual words. PHQ-2 score 1.</td></tr></tbody></table></section>
+    <section id="comments">
+      <h2>Comments and corrections</h2>
+      <p class="muted">Sign in with GitHub to comment on this record. To report a specific error, ideally with a source, use the <a href="https://github.com/PatrickRutledge/chronic_histories/issues/new?template=record-feedback.yml&amp;case_id=HR-NI145&amp;title=%5BHR-NI145%5D%20Ivan%20Turgenev%3A%20">feedback form</a>; each report becomes a tracked issue.</p>
+      <div id="giscus-thread"><p class="muted">Comments appear on the online version of this page.</p></div>
+      <script>
+        if (location.hostname.endsWith("github.io")) {
+          const s = document.createElement("script");
+          s.src = "https://giscus.app/client.js"; s.async = true; s.crossOrigin = "anonymous";
+          Object.entries({ repo: "PatrickRutledge/chronic_histories", repoId: "R_kgDOVfWdqQ", category: "Record Comments",
+            categoryId: "DIC_kwDOVfWdqc4DKmRz", mapping: "specific", term: "HR-NI145", strict: "1",
+            reactionsEnabled: "1", emitMetadata: "0", inputPosition: "top", theme: "light", lang: "en", loading: "lazy" })
+            .forEach(([key, value]) => { s.dataset[key] = value; });
+          const box = document.getElementById("giscus-thread"); box.replaceChildren(); box.className = "giscus"; box.after(s);
+        }
+      </script>
+    </section>
+  </main>
+<script>
+if (location.hostname.endsWith("github.io")) for (const a of document.querySelectorAll('a[href$=".md"]')) {
+  a.href = "https://github.com/PatrickRutledge/chronic_histories/blob/main/" + new URL(a.href).pathname.replace(/^\/chronic_histories\//, "");
+}
+</script>
+</body>
+</html>
